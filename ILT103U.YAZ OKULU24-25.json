@@ -1,0 +1,252 @@
+{
+  "exam": {
+    "institution": "Anadolu Üniversitesi - Açıköğretim Sistemi",
+    "term": "2024-2025 Öğretim Yılı Yaz Okulu Sınavı",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "code": "ILT103U.YAZ24-25",
+    "group": "A",
+    "total_questions": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "İnsan yaşamının ilk dönemlerinden itibaren, kendisi ve çevresi hakkında izlenimler edinmeye başlar. İnsandaki bu içsel varlık ya da öz ben hayatın hangi döneminde benlikle ilgili bir sorun yaşamamaktadır?",
+      "options": {
+        "A": "Anne ile birlikte iken",
+        "B": "Baba ile birlikte iken",
+        "C": "Çocukluk arkadaşları ile birlikte iken",
+        "D": "İş arkadaşları ile birlikte iken",
+        "E": "Çevresindekiler ile birlikte iken"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "question": "İşlerin rahatça konuşulduğu, resmi ilişkilerin sürdürüldüğü ilişkisel alan aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kişilerarası alan",
+        "B": "Mahrem alan",
+        "C": "Kişisel alan",
+        "D": "Yasak alan",
+        "E": "Sosyal alan"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 3,
+      "question": "İlk defa iş başvurusuna giden bir kişinin kıyafeti konusunda özen göstererek siyah bir takım giymeye özen göstermesi iletişimin hangi beceri etkinliği ile açıklanabilir?",
+      "options": {
+        "A": "Bilgi yayma",
+        "B": "İmaj",
+        "C": "Yüz yüze konuşma",
+        "D": "Yüz ifadeleri",
+        "E": "Jest ve mimikler"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "question": "Kişilerarası iletişim türlerinden olan ve kendi kendimizle yüzleşebilme sanatı şeklinde de yorumlanan özellik aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sözsüz iletişim",
+        "B": "Teknolojik iletişim",
+        "C": "Örgütsel iletişim",
+        "D": "İçsel iletişim",
+        "E": "Yazılı iletişim"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "question": "Halkla ilişkilerde toplumsal duyarlık neden gereklidir?",
+      "options": {
+        "A": "Toplumsal güven için",
+        "B": "Saygı ve sevgi için",
+        "C": "Toplumsal bilinç ve bağlılık için",
+        "D": "Sosyalleşme ve zenginlik için",
+        "E": "Gelişim ve öğrenme için"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdakilerden hangisi kaynak birimin gönderdiği mesaja karşılık hedef birimin verdiği yanıttır?",
+      "options": {
+        "A": "Algısal eğilim",
+        "B": "Bozucu etki",
+        "C": "Etki",
+        "D": "Besleme",
+        "E": "Geribildirim"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 7,
+      "question": "Aşağıdakilerden hangisi tutum ve davranış ilişkisini yükselten ana unsurlardan biridir?",
+      "options": {
+        "A": "Bireyler sahip oldukları bazı tutumları kendi hayatları için daha önemli olarak algılıyorlarsa, bu tutumlar kuvvetlidir.",
+        "B": "Düşük erişilebilirliği olan tutumlar kuvvetli, yani önemli olanlardır.",
+        "C": "Zayıf bir ilişki ile oluşturulan tutumların değiştirilmesi mümkün olabilmektedir.",
+        "D": "Tutumun bir kere ifade edilmesi, tutumun önemini hem de tutumun erişilebilirliğini artırmaktadır.",
+        "E": "Erişilmesi zor tutumlar seçim yapmayı ve ilgili alanda karar vermeleri kolaylaştırmakta ve kalitesini artırmaktadır."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "question": "Bir kişinin sosyal sorumluluk içeren davranışlarda bulunması için, başkalarının ihtiyaçlarını, hedeflerini anlaması ve buna uygun davranışları sergilemesi aşağıdakilerden hangisiyle tanımlanır?",
+      "options": {
+        "A": "Yetersiz sosyal farkındalığı",
+        "B": "Üstün teknik becerisi",
+        "C": "Pozitif sosyal davranışı",
+        "D": "Farklı görüş açısı",
+        "E": "Nötr bakış açısı"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "question": "İletişimde beklentilerin zaman boyutu ne olursa olsun, bireylere göre hedefleri çok çeşitli olan iletişimin temel amacından söz edebilmek için öncelikle aşağıdakilerden hangisine bakmak gerekir?",
+      "options": {
+        "A": "İnsanın eğitim hayatı ile başlayan bilgiye olan ihtiyaçlarına bakmak gerekir.",
+        "B": "İnsanın doğumundan başlayarak sosyal grupların özelliklerine göre iletişim yaşantısına bakmak gerekir.",
+        "C": "İnsanın ergenlik döneminden başlayarak arkadaş çevresine bakmak gerekir.",
+        "D": "İnsanın yetişkinlik dönemiyle başlayan iş yaşamındaki çevresine bakmak gerekir.",
+        "E": "İnsanın yetişkinlik döneminden itibaren çevresine bakmak gerekir."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "question": "Kişisel ilişkilere olumsuz değerle değil olumlu değer yargılarıyla yaklaşma sanatı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Çekicilik",
+        "B": "İlgileri paylaşmak",
+        "C": "İsimleri hatırda tutmak",
+        "D": "Gülümsemek",
+        "E": "Canayakınlık"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdakilerden hangisi bireyin kendi özünü doğru olarak görme biçimidir?",
+      "options": {
+        "A": "Benlik kurulumu",
+        "B": "Benlik duruşu",
+        "C": "Benlik gelişimi",
+        "D": "Benlik kavramı",
+        "E": "Benlik saygısı"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "question": "-------, kişinin uyarana karşı verdiği tepkinin yüze yansımasıdır ki genellikle bu ifadeler gizlenemez veya saklanamaz. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Jest veya mimikler",
+        "B": "Tebessüm veya duygular",
+        "C": "Yalan veya gerçekler",
+        "D": "Vücut veya fiziksel yapılar",
+        "E": "Gelenek veya görenekler"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "question": "Aşağıdakilerden hangisi empati kavramıyla aynı anlamda kullanılır?",
+      "options": {
+        "A": "Uyma",
+        "B": "Etkileme",
+        "C": "Algılama",
+        "D": "Sosyal duyarlılık",
+        "E": "Benimseme"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "question": "Bir kişi hakkındaki genel görüşün, o kişinin diğer özellikleri hakkındaki beklentileri ve yargıları yönlendirmesine ne ad verilir?",
+      "options": {
+        "A": "Canayakınlık",
+        "B": "Taklit",
+        "C": "Halo etkisi",
+        "D": "İçtenlik",
+        "E": "Özdeşim"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "question": "Aşağıdakilerden hangisi insanların farklı durumlarda benzer davranış göstermeleri ile ilgilidir?",
+      "options": {
+        "A": "Saygınlık",
+        "B": "Güvenirlik",
+        "C": "Prestij",
+        "D": "İtibar",
+        "E": "Tutarlık"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 16,
+      "question": "Aşağıdakilerden hangisi iletişim sürecinde diğerlerine göre etkilidir?",
+      "options": {
+        "A": "Disleksi",
+        "B": "Beden dili",
+        "C": "Konuşma biçimi",
+        "D": "Diksiyon",
+        "E": "Kelimeler"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdakilerden hangisi klasik çalışma sisteminin aksine, kişilerin daha verimli olabilecekleri saatlerde çalışmalarını öngören sistemdir?",
+      "options": {
+        "A": "Rutin çalışma sistemi",
+        "B": "Eş zamanlı çalışma sistemi",
+        "C": "Esnek çalışma sistemi",
+        "D": "Klasik çalışma sistemi",
+        "E": "Koşullu çalışma sistemi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "question": "Bireyin gereksinimlerini tatmin etmesi için ortam yaratarak, etkileyerek ve isteklendirerek onu harekete geçirme sürecine ne ad verilir?",
+      "options": {
+        "A": "Doyum",
+        "B": "Beklenti",
+        "C": "Sosyalizasyon",
+        "D": "Motivasyon",
+        "E": "Güdüleme"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "question": "Kişinin söylenenin bazı kısımlarını duyup diğerlerine ilgi göstermemesi hangi dinleme türü kapsamına girer?",
+      "options": {
+        "A": "Empatik dinleme",
+        "B": "Seçici dinleme",
+        "C": "Geçici dinleme",
+        "D": "Gülerek dinleme",
+        "E": "Dikkatle dinleme"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "question": "İkna sürecinde kabul görmesi gereken en önemli etken aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kaynağın güvenirliği",
+        "B": "Kaynağın konumu",
+        "C": "Kaynağın yakınlığı",
+        "D": "Kaynağın merkezi",
+        "E": "Kaynağın haberi"
+      },
+      "answer": "A"
+    }
+  ]
+}
