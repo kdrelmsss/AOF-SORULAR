@@ -1,0 +1,587 @@
+{
+  "course": "SAK101U - Tıbbi Belgeleme",
+  "period": "2025-2026",
+  "count": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi sağlık hizmetlerinde kullanılan belge türlerinden biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reklam broşürü"
+        },
+        {
+          "key": "B",
+          "text": "Muhasebe fişi"
+        },
+        {
+          "key": "C",
+          "text": "Hasta dosyası"
+        },
+        {
+          "key": "D",
+          "text": "Ziyaretçi kartı"
+        },
+        {
+          "key": "E",
+          "text": "Ürün stok listesi"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Hasta dosyası",
+      "period": "2025-2026"
+    },
+    {
+      "id": 2,
+      "question": "Geçerli bir bilgi üretmenin ilk aşaması geçerli veri girişi yapmaktır. Veri girişi ile ilgili asla unutulmaması gereken kavram aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sağlık önemlidir."
+        },
+        {
+          "key": "B",
+          "text": "Sisteme ne girerse o çıkar."
+        },
+        {
+          "key": "C",
+          "text": "Gizliliğin korunması."
+        },
+        {
+          "key": "D",
+          "text": "Kaliteli sağlık sistemi için doğru belge yönetimi şarttır."
+        },
+        {
+          "key": "E",
+          "text": "Eczacı en yakın sağlık danışmanıdır."
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Sisteme ne girerse o çıkar.",
+      "period": "2025-2026"
+    },
+    {
+      "id": 3,
+      "question": "Hastalara kullanılacak ilaçların istekleri, verilen ilaçların kayıtları, ilaç etkileşimi ve uyumu, alerji uyarıları gibi birçok işlemi yapan bilgi sistemi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eczane Bilgi Sistemleri (EBS)"
+        },
+        {
+          "key": "B",
+          "text": "Laboratuvar Bilgi Sistemleri (LBS)"
+        },
+        {
+          "key": "C",
+          "text": "Yönetici Bilgi Sistemleri"
+        },
+        {
+          "key": "D",
+          "text": "Bilgisayar Destekli Hasta Takip Sistemleri"
+        },
+        {
+          "key": "E",
+          "text": "Radyoloji Bilgi Sistemleri (RIS)"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Eczane Bilgi Sistemleri (EBS)",
+      "period": "2025-2026"
+    },
+    {
+      "id": 4,
+      "question": "Kâğıda dayalı hasta kayıtlarının zayıf yönleri ile ilgili aşağıdakilerden hangisi erişim ve elde edilebilirlik ile ilgili problemler arasında sayılır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yapılması gereken, testler, muayene, tetkikler gibi uygulamaların hiç talep edilmemiş olması"
+        },
+        {
+          "key": "B",
+          "text": "Talep edilmiş test sonuçlarının yanlış dosyaya eklenmesi"
+        },
+        {
+          "key": "C",
+          "text": "Benzer tetkiklerin, testlerin mükerrer yapılması"
+        },
+        {
+          "key": "D",
+          "text": "Kayıtların hastanın muayene olduğu hastanede kalması"
+        },
+        {
+          "key": "E",
+          "text": "Hasta dosyalarının zamanında bulunamaması veya ulaşılamaması"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Hasta dosyalarının zamanında bulunamaması veya ulaşılamaması",
+      "period": "2025-2026"
+    },
+    {
+      "id": 5,
+      "question": "I. Hastanın hastaneye her gelişinde yeni bir dosya açılır. II. Hasta hastaneye ilk gelişinde bir numara verilerek dosya açılır. III. Hastanın her bir dosyası arşivde sıralanırken, sahip olduğu dosya numarasına göre farklı bir rafta sıraya dizilir. IV. Hastanın hastanede tek bir dosyası bulunur. Yukarıda verilen ifadelerden hangisi ünite numaralama sisteminin özelliklerinden biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "I ve III"
+        },
+        {
+          "key": "B",
+          "text": "I ve IV"
+        },
+        {
+          "key": "C",
+          "text": "II ve III"
+        },
+        {
+          "key": "D",
+          "text": "II ve IV"
+        },
+        {
+          "key": "E",
+          "text": "II, III ve IV"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "II ve IV",
+      "period": "2025-2026"
+    },
+    {
+      "id": 6,
+      "question": "Hasta dosyaları arşivinin hastane içindeki konumu ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bodrum katında, erişimi kısıtlı bir yerde olmalıdır."
+        },
+        {
+          "key": "B",
+          "text": "Merkezi konumda olmalı, tüm birimlerin kolayca ulaşabileceği şekilde planlanmalıdır."
+        },
+        {
+          "key": "C",
+          "text": "Her klinik kendi arşivini ayrı ayrı oluşturmalıdır."
+        },
+        {
+          "key": "D",
+          "text": "Sadece yönetim binasında yer almalıdır."
+        },
+        {
+          "key": "E",
+          "text": "Depo koşullarına göre rastgele yerleştirilmelidir."
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Merkezi konumda olmalı, tüm birimlerin kolayca ulaşabileceği şekilde planlanmalıdır.",
+      "period": "2025-2026"
+    },
+    {
+      "id": 7,
+      "question": "Hasta dosyaları arşiv sisteminin etkin ve verimli çalışabilmesi için gerek kurulması aşamasında gerekse kurulduktan sonra bazı temel özelliklere sahip olması gerekir. Aşağıdakilerden hangisi bu özelliklerden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "İnsan gücü"
+        },
+        {
+          "key": "B",
+          "text": "Merkezi Yerleşim Alanı"
+        },
+        {
+          "key": "C",
+          "text": "Yeterli Mali İmkânlar"
+        },
+        {
+          "key": "D",
+          "text": "Hastane Yatak Sayısı"
+        },
+        {
+          "key": "E",
+          "text": "Arşiv Komitesi"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Hastane Yatak Sayısı",
+      "period": "2025-2026"
+    },
+    {
+      "id": 8,
+      "question": "Sağlık kayıtlarının gizliliğini sağlamada aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yetkisiz kişilerin erişiminin engellenmesi ve gizliliğin korunması"
+        },
+        {
+          "key": "B",
+          "text": "Dosyaların ortak bilgisayarlarda açık bırakılması"
+        },
+        {
+          "key": "C",
+          "text": "Hasta onayı olmadan bilgilerin üçüncü şahıslarla paylaşılması"
+        },
+        {
+          "key": "D",
+          "text": "Tüm personele hastaların kayıtlarına erişim izni verilmesi"
+        },
+        {
+          "key": "E",
+          "text": "Telefonla hasta bilgisi paylaşılması"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Yetkisiz kişilerin erişiminin engellenmesi ve gizliliğin korunması",
+      "period": "2025-2026"
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdakilerden hangisi hasta dosyaları arşivinin bölümlerinden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dosyalama bölümü"
+        },
+        {
+          "key": "B",
+          "text": "Eczane kayıt bölümü"
+        },
+        {
+          "key": "C",
+          "text": "Kodlama ve istatistik bölümü"
+        },
+        {
+          "key": "D",
+          "text": "Tıbbi sekreterler bölümü"
+        },
+        {
+          "key": "E",
+          "text": "Eksik dosyalar bölümü"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Eczane kayıt bölümü",
+      "period": "2025-2026"
+    },
+    {
+      "id": 10,
+      "question": "Hasta Hakları Yönetmeliği'nin 19. maddesi gereğince teşhisin hastadan saklanabileceği hallere aşağıdakilerden hangisi doğru örnektir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastalığın açıklanmasının psikolojik veya klinik durumu kötüleştirme riski varsa"
+        },
+        {
+          "key": "B",
+          "text": "Hekim bilgilendirmek istemezse"
+        },
+        {
+          "key": "C",
+          "text": "Dosya gizli belge olarak tanımlanmışsa"
+        },
+        {
+          "key": "D",
+          "text": "Hasta istemese bile bilgilendirilmelidir."
+        },
+        {
+          "key": "E",
+          "text": "Hasta yakını izin vermezse"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Hastalığın açıklanmasının psikolojik veya klinik durumu kötüleştirme riski varsa",
+      "period": "2025-2026"
+    },
+    {
+      "id": 11,
+      "question": "Nosoloji tanımı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Klinik teşhis yöntemlerinin değerlendirilmesi"
+        },
+        {
+          "key": "B",
+          "text": "Hastalıkların istatistiksel olarak sınıflandırılmasıyla ilgilenen bilim dalı"
+        },
+        {
+          "key": "C",
+          "text": "Halk sağlığı stratejilerinin oluşturulması"
+        },
+        {
+          "key": "D",
+          "text": "Sağlık kurumlarının yönetim sistemleri"
+        },
+        {
+          "key": "E",
+          "text": "Epidemiyolojik çalışmaların yürütülmesi"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Hastalıkların istatistiksel olarak sınıflandırılmasıyla ilgilenen bilim dalı",
+      "period": "2025-2026"
+    },
+    {
+      "id": 12,
+      "question": "ICD-10’da “†” (kama) sembolü neyi ifade eder?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alternatif terimleri"
+        },
+        {
+          "key": "B",
+          "text": "Başka yerde sınıflanmamış durumu"
+        },
+        {
+          "key": "C",
+          "text": "Klinik olmayan vakaları"
+        },
+        {
+          "key": "D",
+          "text": "Hastalığın etkilediği organı belirten ikincil kodu"
+        },
+        {
+          "key": "E",
+          "text": "Hastalığın etiyolojisini açıklayan birincil kodu"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Hastalığın etiyolojisini açıklayan birincil kodu",
+      "period": "2025-2026"
+    },
+    {
+      "id": 13,
+      "question": "Resmi yazışmalarda yazı karakteri olarak genellikle hangi font ve punto kullanılır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Arial, 10 punto"
+        },
+        {
+          "key": "B",
+          "text": "Times New Roman, 14 punto"
+        },
+        {
+          "key": "C",
+          "text": "Verdana, 11 punto"
+        },
+        {
+          "key": "D",
+          "text": "Times New Roman, 12 punto"
+        },
+        {
+          "key": "E",
+          "text": "Calibri, 12 punto"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Times New Roman, 12 punto",
+      "period": "2025-2026"
+    },
+    {
+      "id": 14,
+      "question": "Sağlık verilerinin toplanmasının temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sağlık çalışanlarının performansını ölçmek"
+        },
+        {
+          "key": "B",
+          "text": "Yalnızca hasta kayıtlarını düzenlemek"
+        },
+        {
+          "key": "C",
+          "text": "Yalnızca laboratuvar verilerini arşivlemek"
+        },
+        {
+          "key": "D",
+          "text": "Kurumların finansal planlamasını yapmak"
+        },
+        {
+          "key": "E",
+          "text": "Toplumun sağlık sorunlarını belirlemek ve çözüm yolları geliştirmek"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Toplumun sağlık sorunlarını belirlemek ve çözüm yolları geliştirmek",
+      "period": "2025-2026"
+    },
+    {
+      "id": 15,
+      "question": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Otopsi raporu"
+        },
+        {
+          "key": "B",
+          "text": "Keşif raporu"
+        },
+        {
+          "key": "C",
+          "text": "Malûliyet raporu"
+        },
+        {
+          "key": "D",
+          "text": "Yaş tayini raporu"
+        },
+        {
+          "key": "E",
+          "text": "Cinsel suç raporu"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Otopsi raporu",
+      "period": "2025-2026"
+    },
+    {
+      "id": 16,
+      "question": "Uygun dokümantasyon sistemi olmayan bir kurum ne yapmalıdır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dokümanların sayısını azaltmalıdır."
+        },
+        {
+          "key": "B",
+          "text": "Kalite standartlarını kaldırmalıdır."
+        },
+        {
+          "key": "C",
+          "text": "Tüm süreçlerle ilgili doküman eksikliklerini belirlemelidir."
+        },
+        {
+          "key": "D",
+          "text": "Personel sayısını artırmalıdır."
+        },
+        {
+          "key": "E",
+          "text": "Tüm kayıtlarını düzenlemelidir."
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Tüm süreçlerle ilgili doküman eksikliklerini belirlemelidir.",
+      "period": "2025-2026"
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdakilerden hangisi, tıbbi kayıtların sağlık hizmetlerinin kalitesine katkısı arasında yer alır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastaların sosyal medya paylaşımlarını düzenleme"
+        },
+        {
+          "key": "B",
+          "text": "Hasta sayısını azaltma"
+        },
+        {
+          "key": "C",
+          "text": "Kayıtları gizli tutma"
+        },
+        {
+          "key": "D",
+          "text": "Randevu sıklığını belirleme"
+        },
+        {
+          "key": "E",
+          "text": "Klinik ve laboratuvar verimliliğini izleme"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Klinik ve laboratuvar verimliliğini izleme",
+      "period": "2025-2026"
+    },
+    {
+      "id": 18,
+      "question": "Yataksız sağlık kuruluşlarında verilen birinci basamak sağlık hizmetlerinin en temel özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yalnızca acil vakaları kabul etmesi"
+        },
+        {
+          "key": "B",
+          "text": "Hastaların sürekli yatılı kalmasını gerektirmesi"
+        },
+        {
+          "key": "C",
+          "text": "Koruyucu hizmetlerle tedavi hizmetlerini birlikte sunması"
+        },
+        {
+          "key": "D",
+          "text": "Laboratuvar hizmetlerine odaklanması"
+        },
+        {
+          "key": "E",
+          "text": "Yalnızca özel sağlık sigortası kapsamında hizmet vermesi"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Koruyucu hizmetlerle tedavi hizmetlerini birlikte sunması",
+      "period": "2025-2026"
+    },
+    {
+      "id": 19,
+      "question": "Aşağıdakilerden hangisi dokümanların kalitesini etkileyen bir faktördür?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dokümanın sayfa sayısı"
+        },
+        {
+          "key": "B",
+          "text": "Dokümanın kopya sayısı"
+        },
+        {
+          "key": "C",
+          "text": "Belgelerin dijital formatta olması"
+        },
+        {
+          "key": "D",
+          "text": "Doğru bilgi içermesi ve zamanında kronolojik olarak düzenlenmesi"
+        },
+        {
+          "key": "E",
+          "text": "Belgelerin fiziksel rengi"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Doğru bilgi içermesi ve zamanında kronolojik olarak düzenlenmesi",
+      "period": "2025-2026"
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinde görev yapan tıbbi sekreterlerin görevlerindendir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eğitim planı hazırlamak."
+        },
+        {
+          "key": "B",
+          "text": "Hasta muayenesini yapmak."
+        },
+        {
+          "key": "C",
+          "text": "Tüm yazışma işlemlerini yapmak."
+        },
+        {
+          "key": "D",
+          "text": "Laboratuvar tetkiklerini sonuçlandırmak."
+        },
+        {
+          "key": "E",
+          "text": "Reçete düzenlemek."
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Tüm yazışma işlemlerini yapmak.",
+      "period": "2025-2026"
+    }
+  ]
+}
