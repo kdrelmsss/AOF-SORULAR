@@ -1,0 +1,251 @@
+[
+  {
+    "source_file": "ILT103U.DONEM23-24.pdf",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "session": "2023-2024 GÜZ DÖNEM SONU - A",
+    "booklet": "A",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Aşağıdakilerden hangisi gerçekçi olmayan benlik algısına sahip bireylerde olan özelliklerden biridir?",
+        "options": {
+          "A": "Stresli durumlarla karşılaşmaları halinde daha başarılı olmaktadırlar.",
+          "B": "Farklı fikirlere ve yeni düşüncelere açık olur ve bu konudaki eğilimlerini kendi kararları belirler.",
+          "C": "Kendileri ile yüzleşmekten kaçınmaktadırlar.",
+          "D": "Kendi algı ve kanaatlerine güvenmekte, çalışma ortamı içerisindeki durumlarının bireysel çabaları ile belirleneceğine inanmaktadırlar.",
+          "E": "Gelecekten beklentileri, gerçekçi ve ulaşılabilir hedeflerden oluşmaktadır."
+        },
+        "answer": "C"
+      },
+      {
+        "number": 2,
+        "question": "Bir kişinin sosyal sorumluluk içeren davranışlarda bulunması için, başkalarının ihtiyaçlarını, hedeflerini anlaması ve buna uygun davranışları sergilemesi aşağıdakilerden hangisiyle tanımlanır?",
+        "options": {
+          "A": "Yetersiz sosyal farkındalık",
+          "B": "Farklı görüş açısı",
+          "C": "Nötr bakış açısı",
+          "D": "Üstün teknik beceri",
+          "E": "Pozitif sosyal davranış"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 3,
+        "question": "Sosyo-kültürel yönüyle iletişim ortamına bakıldığında, toplum hayatında önemli olan değerler açısından, kişilerin nasıl bir çerçeve içinde ilişki kurdukları önem kazanır. Anadolu da bir erkek, yakını olan bir kişinin eşiyle konuşurken, ona çoğu kez “yenge” der. İletişimde bu konuşma biçimi aşağıdakilerden hangisi ile şekillenmiştir?",
+        "options": {
+          "A": "Toplumun öğrenim düzeyi",
+          "B": "Toplum değerlerinin etkisi",
+          "C": "Toplumun ekonomik varlık etkisi",
+          "D": "Konuşulan kimsenin yaşı",
+          "E": "Konuşulan kişinin mesleği"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 4,
+        "question": "İnsanların “ben” ve “bana ait olan” şeklinde tanımladıkları kavram aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kişilik",
+          "B": "Beceri",
+          "C": "İtibar",
+          "D": "Kimlik",
+          "E": "Benlik"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 5,
+        "question": "Kişilerarası ilişkilerin doğası gereği, karşılıklı olarak geliştirilen ilgi, samimiyet ve güven duygusu kişilerarası iletişimin önemini vurgulamaktadır. İletişimsizliğin sebep olduğu kişilik/kimlik aşağıdakilerden hangisi ile ilişkilidir?",
+        "options": {
+          "A": "Duyarsızlaşmış kişilik",
+          "B": "Girişken kimlik",
+          "C": "Sosyal kimlik",
+          "D": "Baskın kimlik",
+          "E": "Toplumla içiçe geçmiş kişilik"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 6,
+        "question": "Kişilerarası iletişim sürecinde çıkabilecek çatışmalar ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+        "options": {
+          "A": "Çatışma daima kişiler arasındaki zayıf ilişkinin işaretidir.",
+          "B": "Çatışma her zaman yanlış anlamaya dayanır.",
+          "C": "Çatışma her zaman iyi sonuçlar doğurur.",
+          "D": "Çatışmalardan her zaman kaçınılabilir.",
+          "E": "Çatışma her zaman çözümlenebilir."
+        },
+        "answer": "C"
+      },
+      {
+        "number": 7,
+        "question": "Aşağıdakilerden hangisi kaynak birimin gönderdiği mesaja karşılık hedef birimin verdiği yanıttır?",
+        "options": {
+          "A": "Etki",
+          "B": "Geribildirim",
+          "C": "Algısal eğilim",
+          "D": "Besleme",
+          "E": "Bozucu etki"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 8,
+        "question": "İletişim sürecinde kişilere kendilerini gerçekleştirme fırsatı veren bilinçlilik hali aşağıdakilerden hangisiyle gelişir?",
+        "options": {
+          "A": "Gerçek yaşam örnekleri ile",
+          "B": "Düzenli bilinç kontrolleri ile",
+          "C": "Olumlu davranış biçimi ile",
+          "D": "Gerçek olaylar ile",
+          "E": "Geçici düzenlemeler ile"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 9,
+        "question": "Aktif bir dinleyici olarak enerjisini ve dikkatini konuşmaya verdiğini ortaya koymalıdır. Konuşmacıyı onaylayan baş hareketleri, el işaretleri, tasdik anlamında gülümseme vb. sözsüz ifadelerle destek vermelidir. Yukarıdaki ifadeler iyi bir dinleyici olmak için gerekli kurallardan hangisi ile açıklanabilir?",
+        "options": {
+          "A": "Konuşmacı ile göz teması kurmak",
+          "B": "Konuşmacının sözünü kesmemek",
+          "C": "Özetleme yapmak",
+          "D": "Fizikî olarak konuşan kişi ile ilgili olmak",
+          "E": "Konuşmanın amacını belirlemek"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 10,
+        "question": "Empatinin kökeni aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Anlaşım",
+          "B": "Özbilinç",
+          "C": "Özdeşleşme",
+          "D": "Ayrışma",
+          "E": "Sempati"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 11,
+        "question": "Kurum çalışanlarının çoğu, disiplinli çalışma, işletmeye bağlılık ve müşteriye hizmet gibi değerleri onaylamakta ve benimsemekte ise belirtilen işletme çalışanlarınca benimsenen bu değerler, onların kurumsal davranışlarını belirleyen ------- oluşturmaktadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "baskın kültürü",
+          "B": "alt kültürü",
+          "C": "geçici kültürü",
+          "D": "sosyal kültürü",
+          "E": "çalışma kültürü"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 12,
+        "question": "Aşağıdakilerden hangisi klasik çalışma sisteminin aksine, kişilerin daha verimli olabilecekleri saatlerde çalışmalarını öngören sistemdir?",
+        "options": {
+          "A": "Rutin çalışma sistemi",
+          "B": "Koşullu çalışma sistemi",
+          "C": "Esnek çalışma sistemi",
+          "D": "Eş zamanlı çalışma sistemi",
+          "E": "Aralıklı çalışma sistemi"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 13,
+        "question": "Kişinin konumu ve durumu sayesinde sahip olduğu prestije ne ad verilir?",
+        "options": {
+          "A": "Ün",
+          "B": "Reklam",
+          "C": "Şöhret",
+          "D": "Saygınlık",
+          "E": "Güven"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 14,
+        "question": "Aşağıdakilerden hangisi \"söylenenin ancak bir kısmını dikkate alır, diğerlerine ilgi göstermez\" ifadesini açıklar?",
+        "options": {
+          "A": "Dikkat etmeme",
+          "B": "Önemsememe",
+          "C": "Empatik dinleme",
+          "D": "Dikkatle dinleme",
+          "E": "Seçici dinleme"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 15,
+        "question": "\"Algılama süreci sonunda belleğimiz, algılanan şeyin aslına uygun fotoğrafını değil, bir reprodüksiyonunu alır.\" Aşağıdakilerden hangisi bu süreçte yer almaz?",
+        "options": {
+          "A": "Kişinin gelecekle ilgili beklentileri",
+          "B": "Kişinin uyku düzeni",
+          "C": "Kişinin o andaki düşünceleri",
+          "D": "Kişinin o andaki duyguları",
+          "E": "Kişinin geçmiş yaşantıları"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 16,
+        "question": "Kişinin söylenenin bazı kısımlarını duyup diğerlerine ilgi göstermemesi hangi dinleme türü kapsamına girer?",
+        "options": {
+          "A": "Seçici dinleme",
+          "B": "Önemsememe",
+          "C": "Dikkatle dinleme",
+          "D": "Empatik dinleme",
+          "E": "Geçici dinleme"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 17,
+        "question": "Aşağıdakilerden hangisi dinlemeyi etkileyen faktörlerden biri değildir?",
+        "options": {
+          "A": "Kişiler birisini dinlerken geçmişle bağlantılar kurarak, geçmiş deneyimleri ile ilgili hoş, denemeye değer, güzel bir bilgi aktarılıyorsa istekli olarak bu uyarımlarla ilgilenir.",
+          "B": "Dinleme süreci motivasyon ve duygulardan etkilenmektedir.",
+          "C": "Konuşan bir kişiyi dinlerken, kişinin istek ve ihtiyaçları devreye girer.",
+          "D": "Kişilerin sahip olduğu alışkanlıklar, tutumlar ve önyargıları belli uyarı tiplerini serbest bırakarak bu uyarıların sağladığı bilginin alımına izin vermektedir.",
+          "E": "Diğerlerini dinlemek için sarf ettiğimiz seçicilik, uyaran ile uyaran bilgisinin en yakın ve en uzak deneyimlerle benzerliği ya da ilişkisi ölçüsünde etkilenir."
+        },
+        "answer": "D"
+      },
+      {
+        "number": 18,
+        "question": "Kaynak, iknanın kabul görmesinin ön şartı ise en önemli özelliği aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kaynağın güvenilirliği",
+          "B": "Kaynağın statüsü",
+          "C": "Kaynağın bilgisi",
+          "D": "Kaynağın yakınlığı",
+          "E": "Kaynağın çekiciliği"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 19,
+        "question": "-------, bir kurumda çalışanların davranışlarını yönlendiren normlar, davranışlar, değerler, inançlar ve alışkanlıklar sistemidir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Ekonomi kültürü",
+          "B": "Bilişsel kültür",
+          "C": "Aile kültürü",
+          "D": "Kurum kültürü",
+          "E": "Toplum kültürü"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 20,
+        "question": "İletişim sürecinde ikna etmeye başlamadan önce ilk aşama aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Dinleyicinin kim olduğuna ve özelliklerine göre, kişinin doğru benliğini belirlemesi",
+          "B": "Tek bir konu ayrıntılı olarak ve ortak yaşantılar gibi argümanlarla desteklemesi",
+          "C": "Kendine ilişkin olarak ifade edilecek duygu ve düşüncelerden emin olması",
+          "D": "Bir anlatım planı belirleyerek anlatılmak istenenleri bir plan dahilinde düzenlemesi",
+          "E": "Kişinin kendini tanımaya çalışması"
+        },
+        "answer": "E"
+      }
+    ]
+  }
+]
