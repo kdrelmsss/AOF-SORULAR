@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "\"Yeme, yutma\" anlamına gelen kök aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Trop",
+      "B": "Blast/o",
+      "C": "Troph/o",
+      "D": "Plas",
+      "E": "Phag/o"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 2,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "\"Suprascapular\" terimindeki önek, terime hangi anlamı katmıştır?",
+    "siklar": {
+      "A": "Arasında",
+      "B": "Yukarısında",
+      "C": "Altında",
+      "D": "Arkasında",
+      "E": "Yakınında"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 3,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Tıp terimlerinde \"felç\" anlamı veren son ek aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "-lysis",
+      "B": "-philia",
+      "C": "-penia",
+      "D": "-plegia",
+      "E": "-rhexis"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 4,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Aşağıdaki terimlerden hangisi \"diz kapağı\" anlamına gelir?",
+    "siklar": {
+      "A": "Tarsus",
+      "B": "Articulatio",
+      "C": "Osteosit",
+      "D": "Patella",
+      "E": "Fascia"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 5,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "\"İlerletici hareket; yiyecekleri ilerletmek için sindirim duvarı düz kaslarının sıralı ve birbirini izleyen kasılma ve gevşeme dalgaları\" anlamına gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Defekasyon",
+      "B": "Kimus",
+      "C": "Segmentasyon",
+      "D": "Peristaltizm",
+      "E": "Sekresyon"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 6,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "\"Akdeniz anemisi\" olarak da bilinen kalıtsal kan hastalığı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Talasemi",
+      "B": "Lösemi",
+      "C": "Lenfadenit",
+      "D": "Hemofili",
+      "E": "Mikroanjiyopati"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 7,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Bağışıklık sisteminin anormal tepkisinden kaynaklanan, glutene duyarlı enteropati olarak da bilinen hastalık aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Orak hücre hastalığı",
+      "B": "Çölyak hastalığı",
+      "C": "Von Willebrand hastalığı",
+      "D": "Sedef hastalığı",
+      "E": "Crohn hastalığı"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 8,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Tıp etiğinde, \"özerklik\" ilkesinin tanımı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Hastanın tedaviyi reddetme veya seçme hakkıdır.",
+      "B": "Hekim veya sağlık çalışanının hastanın çıkarına en uygun şekilde hareket etme gerekliliğidir.",
+      "C": "Sınırlı sağlık kaynaklarının dağıtımında kimin hangi tedaviyi alacağı kararıdır.",
+      "D": "Uygulamalarda hasta ve sağlık çalışanının dürüst davranmasıdır.",
+      "E": "Hekim ve sağlık çalışanının karar verme aşamasında onurluluk ilkesidir."
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 9,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Mide veya duodenal ülser hastasının tedavisi aşağıdakilerden hangisinin alanına girer?",
+    "siklar": {
+      "A": "Gastroenterolog",
+      "B": "Oftalmolog",
+      "C": "Radyolog",
+      "D": "Romatolog",
+      "E": "Nefrolog"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 10,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Hastaya radyoaktif bir madde verilerek organların işlevlerini değerlendirmek için kullanılan görüntüleme yöntemi aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Elektrokardiyografi",
+      "B": "Ultrasonografi",
+      "C": "Mamografi",
+      "D": "Sintigrafi",
+      "E": "Holter"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 11,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Hastada dispne varlığı ifade edildiğinde aşağıdaki durumlardan hangisi söz konusudur?",
+    "siklar": {
+      "A": "Soluk alıp verme sırasındaki güçlük",
+      "B": "Solunumun geçici bir süre durması",
+      "C": "Solunum hızının normalin altına inmesi",
+      "D": "Solunum hızının normalin üzerinde olması",
+      "E": "Solunum hızının ve derinliğinin artması"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 12,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Hastada tahlil sonucunda nötropeni tespit edilmesi nötrofiller ile ilgili hangi durumu belirtir?",
+    "siklar": {
+      "A": "Durma",
+      "B": "Büyüme",
+      "C": "Şişme",
+      "D": "Genişleme",
+      "E": "Azalma"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 13,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "İlacın hastalığı önlemek amacıyla kullanılması anlamına gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Replasman",
+      "B": "Terapi",
+      "C": "Profilaksi",
+      "D": "Diyagnoz",
+      "E": "Kontrasepsiyon"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 14,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Rinit teşhisi konan hastada, burun mukozasındaki damarlarda kan birikmesine bağlı olarak oluşan şişkinliğin giderilmesi için hangi özellikteki ilaç kullanılır?",
+    "siklar": {
+      "A": "Koleretik",
+      "B": "Dekonjestan",
+      "C": "Antispazmodik",
+      "D": "Miyorelaksan",
+      "E": "Oksitosik"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 15,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Çeşitli sebeplere bağlı olarak ortaya çıkan bulantı ve kusmanın tedavisinde kullanılan ilaçlara karşılık gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Antispazmodik",
+      "B": "Antiasit",
+      "C": "Antiemetik",
+      "D": "Oksitosik",
+      "E": "Antimanik"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 16,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Dokuları yakmaya ya da yakarak kesmeye yarayan ve bu sayede kansız şekilde ameliyatın ilerlemesini sağlayan tıbbi cihaz aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Sistoskop",
+      "B": "Cerrahi aspiratör",
+      "C": "Elektrokoter",
+      "D": "Otoklav",
+      "E": "Negatoskop"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 17,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Etkin maddenin/maddelerin itici ya da çözücü gaz karışımında hazırlandığı, itici gazın kap içinde oluşturduğu basınç sebebiyle içeriği dışarıya püskürtecek şekilde ambalajlanan sıvı dozaj sistemi aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "İnfüzyon",
+      "B": "Süspansiyon",
+      "C": "Aerosol",
+      "D": "Emülsiyon",
+      "E": "Granül"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 18,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Hastada enfeksiyon etkeni tespitinin serum düzeyinde yapıldığı bilim dalı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Farmakoloji",
+      "B": "Seroloji",
+      "C": "Patoloji",
+      "D": "Radyoloji",
+      "E": "Fizyoloji"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 19,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "Aşağıda verilen hematolojik analizlerde ölçülen testler ve akronim eşleştirmelerinden hangisi doğrudur?",
+    "siklar": {
+      "A": "Ortalama eritrosit hemoglobin konsantrasyonu - MCV",
+      "B": "Hemoglobin dağılım genişliği - HCT",
+      "C": "Ortalama platelet hacmi - MCH",
+      "D": "Trombosit - WBC",
+      "E": "Lenfosit - LYM"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 20,
+    "donem": "2024-2025 Yaz Okulu",
+    "soru": "En az 8 saatlik açlık sonrasında sabah kanından kolorimetrik yöntemlerle ölçüm yapıldığında normoglisemik hastada değer 100 mg/dL olarak tespit edilmiştir. Buna göre, hastaya hangi kan glukoz analiz tekniği kullanılmıştır?",
+    "siklar": {
+      "A": "Fruktozamin",
+      "B": "Postprandial kan glukozu",
+      "C": "Glukozillenmiş hemoglobin",
+      "D": "Oral glukoz tolerans testi",
+      "E": "Açlık kan glukozu"
+    },
+    "dogru_cevap": "E"
+  }
+]

@@ -1,0 +1,251 @@
+[
+  {
+    "source_file": "ILT103U.ARA25-26.pdf",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "session": "2025-2026 GÜZ ARA - A",
+    "booklet": "A",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Çift yönlü bir iletişim sağlamayı amaçlayan halkla ilişkilerde, araştırma aşamasında başarıya götürecek ilk şart aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Deneme sorularının belirlenmesi",
+          "B": "Sorunun tanımlanması",
+          "C": "Rapor hazırlanması",
+          "D": "Hedef kitlenin tespiti",
+          "E": "Bilgi toplama yöntemi seçimi"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 2,
+        "question": "Aşağıdakilerden hangisi iletişim süreçleri arasında yeralmaz?",
+        "options": {
+          "A": "Tekrarlama",
+          "B": "Yorumlama",
+          "C": "Kod açma",
+          "D": "Kod",
+          "E": "Kodlama"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 3,
+        "question": "Halkla ilişkiler disiplininin sahip olduğu ilkelerden belki de en önemlisi olan, hedef kitleye verilmek istenen mesajın belirli aralıklarla tekrarlanarak algılanmasının sağlanması anlamına gelen ilke aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kesinlik ilkesi",
+          "B": "Yineleme ilkesi",
+          "C": "Tutarlılık ilkesi",
+          "D": "Gerçekleri yansıtma ilkesi",
+          "E": "Dürüstlük ilkesi"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 4,
+        "question": "Aşağıdaki ifadelerden hangisi örgütlerin varlığı için zorunlu bir koşuldur?",
+        "options": {
+          "A": "Karşılaşılan uyuşmazlıkları görmezden gelmek",
+          "B": "Sadece teknolojik gelişmeleri takip etmek",
+          "C": "Yerinden yönetim ilkesini uygulamamak",
+          "D": "Sosyal sorunlara eğilimi azaltmak",
+          "E": "İletişim sistemi olmadan yaşayamazlar"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 5,
+        "question": "İlk defa iş başvurusuna giden bir kişinin kıyafeti konusunda özen göstererek siyah bir takım giymeye özen göstermesi iletişimin hangi beceri etkinliği ile açıklanabilir?",
+        "options": {
+          "A": "İmaj",
+          "B": "Yüz ifadeleri",
+          "C": "Jest ve mimikler",
+          "D": "Yüz yüze konuşma",
+          "E": "Bilgi yayma"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 6,
+        "question": "-------, kişinin uyarana karşı verdiği tepkinin yüze yansımasıdır ki genellikle bu ifadeler gizlenemez veya saklanamaz. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Yalan veya gerçekler",
+          "B": "Jest veya mimikler",
+          "C": "Tebessüm veya duygular",
+          "D": "Gelenek veya görenekler",
+          "E": "Vücut veya fiziksel yapılar"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 7,
+        "question": "Aşağıdakilerden hangisi etkili iletişim kuramamanın iş yerinde yol açtığı olumsuz sonuçlardan biridir?",
+        "options": {
+          "A": "Sorunların kısa sürede çözülmesi",
+          "B": "Çalışanların morali yüksek olması",
+          "C": "Kötü iş ilişkileri ve zaman/kaynak kaybı olması",
+          "D": "Kaynakların doğru zamanda doğru yerde olması",
+          "E": "Kuruluşun esnek olması"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 8,
+        "question": "Ses tonu, sesin hızı, şiddeti, hangi kelime ve hecelerin vurgulandığı, duraklamalar gibi sesin niteliği ile ilgili iletişim alt sınıfı aşağıdakilerden hangisiyle açıklanır?",
+        "options": {
+          "A": "Dille iletişim",
+          "B": "Dil-ötesi iletişim",
+          "C": "Yazılı iletişim",
+          "D": "Sözsüz iletişim",
+          "E": "İçsel iletişim"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 9,
+        "question": "Tarafların genellikle kendiliğinden ve teklifsizce, nöbetleşe gönderici ve alıcı olduğu, jest veya mimiklerin de gizlenemediği, geri bildirimlerle birbirlerinin doğru algılandığı ortam aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Toplu ortam",
+          "B": "Dijital ortam",
+          "C": "Aile ortamı",
+          "D": "Arkadaş ortamı",
+          "E": "Yüz yüze ortam"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 10,
+        "question": "Kişinin sahip olduğu özellikleri, istekleri ve beklentileri doğrultusunda bir inanış yaratması ve bu inanışa gerçek/gerçekleşmiş gibi bağlanarak davranış sergilemesi aşağıdaki kişilerarası iletişim engellerinden hangisine dayanır?",
+        "options": {
+          "A": "Sıfatlandırma",
+          "B": "Öngörü",
+          "C": "Kalıplaşmış düşünce",
+          "D": "Suçlamak",
+          "E": "Kişiselleştirme A"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 11,
+        "question": "Aşağıdakilerden hangisi kişisel ilişkilerin değerli olmasının asıl nedenidir?",
+        "options": {
+          "A": "Hayal kırıklığı, öfke ve kederle sonuçlanabilmeleridir.",
+          "B": "Bize maddi avantaj sağlamalarıdır.",
+          "C": "Kendimizi iyi hissetmemizi sağlamalarıdır.",
+          "D": "Bizi daha iyi birer insan haline getirmeleridir.",
+          "E": "Yalnızlık duygusunu ortadan kaldırmalarıdır."
+        },
+        "answer": "D"
+      },
+      {
+        "number": 12,
+        "question": "Aşağıdakilerden hangisi gerçekçi olmayan benlik algısına sahip bireylerde olan özelliklerden biridir?",
+        "options": {
+          "A": "Kendi algı ve kanaatlerine güvenmekte, çalışma ortamı içerisindeki durumlarının bireysel çabaları ile belirleneceğine inanmaktadırlar.",
+          "B": "Stresli durumlarla karşılaşmaları halinde daha başarılı olmaktadırlar.",
+          "C": "Kendileri ile yüzleşmekten kaçınmaktadırlar.",
+          "D": "Gelecekten beklentileri, gerçekçi ve ulaşılabilir hedeflerden oluşmaktadır.",
+          "E": "Strese karşı daha dirençli olup daha başarılı olmaktadırlar."
+        },
+        "answer": "C"
+      },
+      {
+        "number": 13,
+        "question": "Kişisel ilişkilerin temelinde yatan, bireye çevresindeki olguları bilinçli olarak ayırt etme imkânı veren ve özü yalnızca kişisel ilişkilerden oluşan yapı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Algı",
+          "B": "Süreklilik",
+          "C": "Özbeceri",
+          "D": "Benlik",
+          "E": "Yeterlik"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 14,
+        "question": "Kişisel ilişkilerde mükemmelliğe ulaşma arzusu olarak tanımlanan benlik ögesi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "İdeal Benlik",
+          "B": "Sosyal Kimlik",
+          "C": "Üst Benlik",
+          "D": "Algılanan Benlik",
+          "E": "Öz Değer"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 15,
+        "question": "Aşağıdakilerden hangisi benlik saygısı yüksek olan kişilerin özelliklerinden biri değildir?",
+        "options": {
+          "A": "Bağımsızlığa önem verirler.",
+          "B": "Sosyal ilişkilerden zevk alırlar.",
+          "C": "Depresyona yatkın olurlar.",
+          "D": "Fiziksel sağlıkları daha iyidir.",
+          "E": "Kendi hayatları üzerinde kontrol gücüne sahiplerdir."
+        },
+        "answer": "C"
+      },
+      {
+        "number": 16,
+        "question": "Bireylerin çevreyi anlamalarına, olayları değerlendirmelerine ve açıklamalarına yarayan, neye dikkat edeceklerini ve olayları nasıl algılayacaklarını belirleyen tutum aşağıdaki işlevlerden hangisidir?",
+        "options": {
+          "A": "İhtiyaçların karşılanması işlevi",
+          "B": "İçsel değerlerin ifade edilme işlevi",
+          "C": "Davranışsal yönlendirme işlevi",
+          "D": "Anlama ve bilgi işlevi",
+          "E": "Benliği koruma işlevi"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 17,
+        "question": "\"Yapılan iyiliklerin karşılığının verilmesi gerekir\" biçiminde ifade edilen ve bir toplumda bireyler arasındaki ilişkilerin adil olmasına yardım eden öğretiye ne ad verilir?",
+        "options": {
+          "A": "Kendini sevdirme taktiği",
+          "B": "Bilgi sağlayıcı etki",
+          "C": "Benliği koruma işlevi",
+          "D": "Eşiğe adım atma taktiği",
+          "E": "Karşılık normu A"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 18,
+        "question": "Anlaşım ve uzlaşmanın gerçekleşebilmesi için, bireyler bazında aşağıdakilerden hangisinin desteklenmesi ve geliştirilmesi gerekmektedir?",
+        "options": {
+          "A": "Toplumsal duyarlık güdüleri",
+          "B": "Ekonomik uzmanlaşma",
+          "C": "Küreselleşme akımları",
+          "D": "Yalnızlaşma duygusu",
+          "E": "Aşırı bireyselleşme"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 19,
+        "question": "Bir kişinin sosyal sorumluluk içeren davranışlarda bulunması için, başkalarının ihtiyaçlarını, hedeflerini anlaması ve buna uygun davranışları sergilemesi aşağıdakilerden hangisiyle tanımlanır?",
+        "options": {
+          "A": "Nötr bakış açısı",
+          "B": "Yetersiz sosyal farkındalığı",
+          "C": "Pozitif sosyal davranışı",
+          "D": "Üstün teknik becerisi",
+          "E": "Farklı görüş açısı"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 20,
+        "question": "Sağlıklı insanlar yetiştirebilmek için, gelişen ekonominin yanında ------- de ön planda tutan, insanı makine gibi görmeyen, insana değer veren bir sosyal yapının da geliştirilmesi gerekmektedir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "zaman ve mekan farklılıklarını",
+          "B": "fiziki yapıları",
+          "C": "para harcama alışkanlıklarını",
+          "D": "çevresel faktörleri",
+          "E": "insani değerleri"
+        },
+        "answer": "E"
+      }
+    ]
+  }
+]

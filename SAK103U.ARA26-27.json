@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Tıbbi terimlerde yer alan 'ph' harfleri Türkçede hangi ses olarak okunur?",
+    "siklar": {
+      "A": "p",
+      "B": "f",
+      "C": "v",
+      "D": "h",
+      "E": "b"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 2,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "-------; kişinin ayakta dik durduğu, yüzünün bize dönük, kollarının yanda ve avuç içlerinin öne doğru olduğu, bacaklarının paralel ve ayak parmaklarının öne doğru olduğu pozisyondur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "siklar": {
+      "A": "Anatomik pozisyon",
+      "B": "Decubitus",
+      "C": "Lateral pozisyon",
+      "D": "Ventral pozisyon",
+      "E": "Dorsal pozisyon"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 3,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Tıp terimlerini inceleyen, tıp alanında kullanılan terimlerin usul ve esaslarını, yazılış ve okunuş kurallarını konu alan bilim dalı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Embriyoloji",
+      "B": "Biyoloji",
+      "C": "Histoloji",
+      "D": "Tıbbi terminoloji",
+      "E": "Anatomi"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 4,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "I. Epitel dokusu vücut yapılarını kaplar ve korur.\nII. Bağ dokusu vücut yapılarını destekler ve bağlar.\nIII. Kas dokusu hareket üretmek için kasılır.\nIV. Sinir dokusu elektriksel uyarıların iletimiyle vücut tepkilerini koordine eder.\nDokuların özellikleri ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+    "siklar": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I, II ve III",
+      "E": "I, II, III ve IV"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 5,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Vücudun orta çizgisine (midline) doğru olan konum ile vücudun yan tarafına doğru olan konumu belirten terimlerin doğru eşleşmesi aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Proximal - Distal",
+      "B": "Superior - Inferior",
+      "C": "Medial - Lateral",
+      "D": "Anterior - Posterior",
+      "E": "Cephalad - Caudal"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 6,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Birçok nöronun aksonunu çevreleyen, nöronları birbirinden elektriksel olarak yalıtan ve aksiyon potansiyelinin daha hızlı iletilmesini sağlayan fosfolipit kılıfa ------- denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "siklar": {
+      "A": "Soma",
+      "B": "Dendrit",
+      "C": "Sinaps",
+      "D": "Miyelin kılıf",
+      "E": "Nörotransmitter"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 7,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "I. Renin salgılanması\nII. Glomerüler filtrasyon\nIII. Tübüler reabsorpsiyon\nIV. Tübüler sekresyon\nYukarıdakilerden hangileri idrar oluşumu süreçleri arasında yer alır?",
+    "siklar": {
+      "A": "I ve II",
+      "B": "III ve IV",
+      "C": "I, II ve III",
+      "D": "I, II ve IV",
+      "E": "II, III ve IV"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 8,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Hareket sisteminin aktif elemanı olarak görev yapan yapı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kıkırdaklar",
+      "B": "Ligamentler",
+      "C": "Kemikler",
+      "D": "Eklemler",
+      "E": "Kaslar"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 9,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Aşağıdakilerden hangisi iskelet sisteminin görevlerinden biri değildir?",
+    "siklar": {
+      "A": "Kırmızı kemik iliğini içermek ve korumak",
+      "B": "Kalsiyum ve fosfor gibi mineralleri depolamak",
+      "C": "Bazı iç organları mekanik hasarlardan korumak",
+      "D": "Vücudu destekleyen bir iskelet sağlamak",
+      "E": "Dokulara oksijen taşınmasını sağlamak"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 10,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Aşağıdakilerden hangisi lenfatik sistemin görevlerinden biri değildir?",
+    "siklar": {
+      "A": "Kandaki glukoz seviyelerinin düzenlenmesi",
+      "B": "İnce bağırsaklardan yağ asitlerinin emilimi",
+      "C": "Dokular arasında kalan sıvının kana geri döndürülmesi",
+      "D": "Lenfositlerin üretilmesi",
+      "E": "Vücudun patojenlere karşı korunması"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 11,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Genellikle 90 günden fazla süren tıbbi tedaviler şeklinde tanımlanan bakım türü aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Akut bakım",
+      "B": "Evde bakım",
+      "C": "Kronik bakım",
+      "D": "Ayaktan tedavi",
+      "E": "Acil bakım"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 12,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Kalbin iç zarının ve kapakçıklarının inflamasyonu olarak tanımlanan hastalık aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Sistit",
+      "B": "Siroz",
+      "C": "Aritmi",
+      "D": "Endokardit",
+      "E": "Hipertansiyon"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 13,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Hafıza, anlama, dil, dikkat ve muhakeme gibi bilişsel işlevlerde ilerleyici bozulma ile seyreden nörodejeneratif hastalık aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Alzheimer hastalığı",
+      "B": "Epilepsi",
+      "C": "Senkop",
+      "D": "Koma",
+      "E": "Nöropati"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 14,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Sindirim sistemi hastalıklarıyla ilgilenen uzmanlık alanı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Üroloji",
+      "B": "Dermatoloji",
+      "C": "Gastroenteroloji",
+      "D": "Kardiyoloji",
+      "E": "Nöroloji"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 15,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Kılcal damarlardaki kanamanın neden olduğu, 4 mm çapında veya daha küçük kırmızı veya mor noktalar şeklinde görülen deri bulgusu aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Egzama",
+      "B": "Peteşi",
+      "C": "Pediküloz",
+      "D": "Hirsutizm",
+      "E": "Akne"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 16,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Tıbbi mikrobiyolojide \"hastalık yapıcı\" anlamında kullanılan terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Dezenfektan",
+      "B": "Patojen",
+      "C": "Antibiyotik",
+      "D": "Probiyotik",
+      "E": "Konakçı"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 17,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Anatomik pozisyon esas alındığında, karın bölgesi için kullanılan terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kraniyal",
+      "B": "Abdominal",
+      "C": "Femoral",
+      "D": "Lomber",
+      "E": "Pektoral"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 18,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Nörolojik tıbbi muayene öncesi hastanın tıbbi öyküsünün alındığı sürece ------- denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "siklar": {
+      "A": "prognoz",
+      "B": "anamnez",
+      "C": "diagnoz",
+      "D": "konsültasyon",
+      "E": "rehabilitasyon"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 19,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "I. Histopatoloji: Dokulardaki mikroskopik değişiklikleri inceler.\nII. Sitopatoloji: Organların çalışma mekanizmasını inceler.\nIII. Otopsi: Ölüm nedenini belirlemek için cesedin kapsamlı incelenmesidir.\nTıbbi patolojik bilimler ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+    "siklar": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 20,
+    "donem": "2026-2027 Güz Ara",
+    "soru": "Sınırlı sağlık kaynaklarının dağıtımı ve kimin hangi tedaviyi alacağına ilişkin kararları kapsayan tıp etiği ilkesi aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Onur",
+      "B": "Yararlılık",
+      "C": "Özerklik",
+      "D": "Dürüstlük",
+      "E": "Adalet"
+    },
+    "dogru_cevap": "E"
+  }
+]

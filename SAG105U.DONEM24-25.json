@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "soru_no": 1,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Aşağıdakilerden hangisi sağlığı etkileyen davranışsal özelliklerden biri değildir?",
+    "secenekler": {
+      "A": "Yeterli ve dengeli beslenme",
+      "B": "Fiziksel çevre",
+      "C": "Fiziksel aktivite",
+      "D": "Özsorumluluk",
+      "E": "Bağımlılık"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 2,
+    "soru_no": 2,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Vitaminler aşağıdakilerden hangisinde görevlideğildir?",
+    "secenekler": {
+      "A": "Kemik oluşumunda",
+      "B": "Bağışıklık sistemi fonksiyonunda",
+      "C": "Oksijen taşımada",
+      "D": "Enerjimetabolizmasında",
+      "E": "Kan üretiminde"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 3,
+    "soru_no": 3,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Aşağıdakilerden hangisi solunum sisteminin hastalıklarından birideğildir?",
+    "secenekler": {
+      "A": "Rinit",
+      "B": "Akut otitis media",
+      "C": "Sinüsitis",
+      "D": "Pnömoni",
+      "E": "Perikarditis"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 4,
+    "soru_no": 4,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Takvim yaşı olarak nitelendirilen ve bireyin dünyaya geldiği tarihten bulunduğumuz zaman dilimine kadar geçen süreyi ifade eden terim aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Kronolojik yaşlanma",
+      "B": "Biyolojik yaşlanma",
+      "C": "Sosyal yaşlanma",
+      "D": "Psikolojik yaşlanma",
+      "E": "Direkt yaşlanma"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 5,
+    "soru_no": 5,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Aşağıdakilerden hangisi sanitasyon işlemleri ile hedeflenen amaçlardan biri değildir?",
+    "secenekler": {
+      "A": "İnsan sağlığının korunması",
+      "B": "Gıda üretim tesislerinde sağlıklı ve kaliteli ürün elde edilmesi",
+      "C": "Çevrenin dengesinin korunması ve yaşanılabilir temiz bir çevrenin devamlılığının sağlanması",
+      "D": "İşletmelerde iş kazalarının azaltılması hatta önlenmesi",
+      "E": "Kaliteli üretim ve azami karlılık oranının azaltılması"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 6,
+    "soru_no": 6,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Ağız sağlığını korumak ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Ayda bir kez diş ipi ile dişlerin temizlenmesi gereklidir.",
+      "B": "Kalsiyum, fosfor ve flor içeren besinlerden kaçınmalıdır.",
+      "C": "Günde en az bir kez usulüne uygunolarak dişler fırçalanmalıdır.",
+      "D": "Sert ve kabuklu yemişler ağızda kırılmamalı veya açılmamalıdır.",
+      "E": "Diş fırçalarının 6 ayda bir değiştirilmesi gereklidir."
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 7,
+    "soru_no": 7,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "El hijyeni ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Kontamine yüzey, alet, materyal, araç ve gereçlerletemasla ellere yerleşen mikroorganizmalar kalıcı florayı oluşturmaktadır.",
+      "B": "Sosyal el yıkama: Sabun ve su ile ellerin yıkanması işlemidir.",
+      "C": "Katı sabunlar bazı mikroorganizmaların üremesine daha az elverişli olması nedeniyle sıvı sabunlara göre tercih edilmelidir.",
+      "D": "Sosyal yıkama ile kaba kirler giderilirken kalıcı floradaki mikroorganizmalar da uzaklaştırılır.",
+      "E": "Ellerde doğumla birlikte oluşan ve kıl folikülleri ile derininiç katmanlarında bulunan \"geçici flora\" vardır."
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 8,
+    "soru_no": 8,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Sadece iş ortamı olarak değil, çevre, yaşam ve çalışma koşullarının insan özelliklerine uygun hale getirilmesi olarak tanımlanan terim aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Sanitasyon",
+      "B": "Hijyen",
+      "C": "Temizlik",
+      "D": "Ergonomi",
+      "E": "Hıfzısıhha"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 9,
+    "soru_no": 9,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Zararlı bakteriler oksijenin az olduğu ortamlarda özellikle evde hazırlanan konservelerde gelişir ve toksin üretirler. Bu konservelerin yenmesi ile gerçekleşen zehirlenme türü aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Poliomyelitis",
+      "B": "Yara botulismusu",
+      "C": "Bebek botulismusu",
+      "D": "Dizanteri",
+      "E": "Gıda botulismusu"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 10,
+    "soru_no": 10,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Kene, sivrisinek veya pire gibi ara taşıyıcıların mikroorganizmaları sağlıklı organizmaya taşımasıyla meydana gelen bulaşma türü aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Solunum yoluyla bulaşma",
+      "B": "Sindirim yoluyla bulaşma",
+      "C": "Transplasental yolla bulaşma",
+      "D": "Vektörlerle bulaşma",
+      "E": "Ağız yoluyla bulaşma"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 11,
+    "soru_no": 11,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Aşağıdakilerden hangisi tedavisi olmayan ancak toplumsal bağışıklık düzeyinin iyileştirilmesi(aşılama) ile önlenen hastalıklardan biridir?",
+    "secenekler": {
+      "A": "Dizanteri",
+      "B": "Kolera",
+      "C": "Çocuk felci",
+      "D": "Tifüs",
+      "E": "Sıtma"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 12,
+    "soru_no": 12,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Aşağıdaki hastalıklardan hangisi içme sularının temiz kaynaklardan alınması sağlanarak önlenebilir?",
+    "secenekler": {
+      "A": "Tifo",
+      "B": "Kabakulak",
+      "C": "Kızamık",
+      "D": "Su çiçeği",
+      "E": "Soğuk algınlığı"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 13,
+    "soru_no": 13,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "65 yaşındaki erkek hasta yüz, kol veya bacakta ani uyuşma, hâlsizlik, yürümede zorlanma, aniden bir gözde bulanık görme şikayetiyle hastaneye başvurmuştur.Hekim hastaya gülümsemesini söyleyip yüzün bir tarafı farklı mı diye kontrol etmiştir. Ardından her iki kolunu da kaldırmasını söyleyip kollardan biri tam kalkıyor mu diye kontrol etmiştir. Buna göre he kim aşağıdaki durumların hangisinden şüpheleniyordur?",
+    "secenekler": {
+      "A": "Kalp krizi",
+      "B": "İnme",
+      "C": "Astım",
+      "D": "Hipertansif kriz",
+      "E": "Gut"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 14,
+    "soru_no": 14,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Hava yollarının uzun süreli iltihabı olarak tanımlanan, sıklığının ve yoğunluğunun değişken olduğu, kontrol altına alınabilen fakat tedavi edilemeyen kronik iltihabi akciğer hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Uyku apnesi",
+      "B": "Pnömoni",
+      "C": "Sars",
+      "D": "İnme",
+      "E": "Astım"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 15,
+    "soru_no": 15,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Vücutta aşırı miktarda yağ dokusu birikimi sonucu ortaya çıkan çok ciddi bir hastalıktır. Varlığında diyabet, kalp hastalığı, yüksek tansiyon ve bazı kanser türlerinin görülme riski artmaktadır. Kalıtsal, fizyolojik ve çevresel faktörlerin sağlıksız diyet ve yetersiz fiziksel aktivite ile birleştiği durumlarda ortaya çıkar. Tanıda beden kitle indeksi skalası kullanılmaktadır. Yukarıda özellikleri verilen kronik hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Serebral palsi",
+      "B": "Gut",
+      "C": "Obezite",
+      "D": "Hiperkolestrolemi",
+      "E": "Hipertansiyon"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 16,
+    "soru_no": 16,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Hayatı boyunca tedavi için vücuduna insülin enjekte etmek zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Osteoporoz",
+      "B": "Anksiyete",
+      "C": "Diabetes mellitus",
+      "D": "Addison hastalığı",
+      "E": "Parkinson"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 17,
+    "soru_no": 17,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Atorvastatin ile eritromisin, klaritromisinin birlikte kullanılması sonucu meydana gelen miyopati ve rabdomiyoliz hangi etkileşim türüne örnektir?",
+    "secenekler": {
+      "A": "İlaç-İlaç",
+      "B": "Gıda-İlaç",
+      "C": "Bitki-İlaç",
+      "D": "Çevre-İlaç",
+      "E": "Hastalık-İlaç"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 18,
+    "soru_no": 18,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Aşağıdakilerden hangisi yaşlılarda güvenli ilaç kullanımı için uygun bir stratejidir?",
+    "secenekler": {
+      "A": "Mevcut ilaç tedavisini periyodik olarak gözden geçirmek",
+      "B": "Tüm ilaçların kullanımını kesmek",
+      "C": "Eşdeğer ilaç kullanımını azaltmak",
+      "D": "Çok düşük doz ilaç kullanmak",
+      "E": "Sadece farmakolojik tedavi stratejilerini göz önünde bulundurmak"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 19,
+    "soru_no": 19,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "\"Bir ilacın bir hastalığın profilaksisi, teşhisi veya tedavisi için kullanıldığı dozlarda meydana gelen, ilacın farmakolojik özellikleri ile ilgili ve genellikle öngörülen istenmeyen etkileri\" şeklinde tanımlanan kavram aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "İlacın terapötik etkileri",
+      "B": "Ters ilaç reaksiyonları",
+      "C": "Toksik ilaç reaksiyonları",
+      "D": "İlaç yan etkileri",
+      "E": "Advers ilaç etkileri"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 20,
+    "soru_no": 20,
+    "kitapcik": "A",
+    "donem": "2024-2025",
+    "soru": "Aşağıdakilerden hangisi hamilelikte asla kullanılmaması gereken ilaçlardan biri değildir?",
+    "secenekler": {
+      "A": "Fenitoin",
+      "B": "Folik asit",
+      "C": "Sitotoksik ilaçlar",
+      "D": "A vitamini ve türevleri",
+      "E": "Tetrasiklin antibiyotikler"
+    },
+    "dogru_cevap": "B"
+  }
+]

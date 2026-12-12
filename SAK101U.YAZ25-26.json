@@ -1,0 +1,2260 @@
+{
+  "kaynak_dosya": "SAK101U.YAZ25-26.pdf",
+  "ders_kodu": "SAK101U",
+  "ders_adi": "TIBBİ BELGELEME",
+  "sinav": "2025-2026 Öğretim Yılı Yaz Okulu Sınavı",
+  "toplam_soru_kaydi": 80,
+  "ozgun_soru_sayisi": 20,
+  "gruplar": {
+    "A": [
+      {
+        "soru_no": 1,
+        "kaynak_soru_no": 1,
+        "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+        "secenekler": {
+          "A": "Kalite izleme değerlendirme",
+          "B": "Bilimsel araştırmalar",
+          "C": "Hasta bakım hizmetlerinin yönetimi",
+          "D": "Hastanın sigorta ödemeleri ile ilgili itirazları",
+          "E": "Yasal meseleler"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 2,
+        "kaynak_soru_no": 2,
+        "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+        "secenekler": {
+          "A": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+          "B": "Önemli karar ya da işlemler için gerekli bir belge olması",
+          "C": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması",
+          "D": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+          "E": "Araştırmacılar tarafından kullanılmayacak olması"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 3,
+        "kaynak_soru_no": 3,
+        "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Tıbbi kayıt",
+          "B": "Taşınır fiş",
+          "C": "Vekil dosya",
+          "D": "Hasta dosyası",
+          "E": "Yardımcı dosya"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 4,
+        "kaynak_soru_no": 4,
+        "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+        "secenekler": {
+          "A": "Aylık kazanç",
+          "B": "Dosya numarası",
+          "C": "Medeni durum",
+          "D": "Meslek",
+          "E": "Kan grubu"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 5,
+        "kaynak_soru_no": 5,
+        "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+        "secenekler": {
+          "A": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+          "B": "İlk yatırım maliyetlerinin yüksek olması",
+          "C": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği",
+          "D": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması",
+          "E": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 6,
+        "kaynak_soru_no": 6,
+        "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "sağlık raporu",
+          "B": "tıbbi belge",
+          "C": "hasta dosyası",
+          "D": "reçete",
+          "E": "hasta raporu"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 7,
+        "kaynak_soru_no": 7,
+        "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+        "secenekler": {
+          "A": "Arşiv tesisat bakımını yapmak.",
+          "B": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+          "C": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+          "D": "Arşiv malzemesini tekrar yararlanmaya sunmak.",
+          "E": "Arşiv malzemesini belirlemek ve ayırmak."
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 8,
+        "kaynak_soru_no": 8,
+        "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+        "secenekler": {
+          "A": "Sağlık bakanına",
+          "B": "Hastane müdürüne",
+          "C": "Sağlık kuruluşuna",
+          "D": "Hastane başhekimine",
+          "E": "İl sağlık müdürüne"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 9,
+        "kaynak_soru_no": 9,
+        "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+        "secenekler": {
+          "A": "Grev hakkı",
+          "B": "Hayat hakkı",
+          "C": "Sağlık hizmeti alma hakkı",
+          "D": "Özel hayata ve aile hayatına saygı hakkı",
+          "E": "Ayrımcılığa maruz kalmama hakkı"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 10,
+        "kaynak_soru_no": 10,
+        "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Kodlamanın rastgele yapılması",
+          "B": "Yalnızca bilgisayar sistemine güvenilmesi",
+          "C": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama",
+          "D": "Sadece idari personelin kodlama yapması",
+          "E": "Hastane dışı kişilerin kayıt tutması"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 11,
+        "kaynak_soru_no": 11,
+        "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+        "secenekler": {
+          "A": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+          "B": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+          "C": "Ölüm nedeniyle maddi ve manevi tazminat",
+          "D": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+          "E": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 12,
+        "kaynak_soru_no": 12,
+        "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+          "B": "Alfa-nümerik kod yapısına sahip olması",
+          "C": "Sadece ölümler için kullanılması",
+          "D": "3 cilt yerine tek ciltlik yapıya sahip olması",
+          "E": "2 basamaklı tanı kodları içermesi"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 13,
+        "kaynak_soru_no": 13,
+        "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Cinsel suç raporu",
+          "B": "Yaş tayini raporu",
+          "C": "Keşif raporu",
+          "D": "Malûliyet raporu",
+          "E": "Otopsi raporu"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 14,
+        "kaynak_soru_no": 14,
+        "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+        "secenekler": {
+          "A": "Hastalıkların genel bölümleri",
+          "B": "Hastalıkların alt başlıkları (bloklar)",
+          "C": "Alfabetik dizin",
+          "D": "Yalnızca ölüm nedenlerinin kodları",
+          "E": "Hastalıkların ülkelere göre sınıflandırılması"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 15,
+        "kaynak_soru_no": 15,
+        "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+        "secenekler": {
+          "A": "Stok raporu",
+          "B": "Reçete",
+          "C": "İzin talebi",
+          "D": "Devlet yazısı",
+          "E": "İşe giriş raporu"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 16,
+        "kaynak_soru_no": 16,
+        "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+        "secenekler": {
+          "A": "Hastanın kimlik bilgileri bulunmaz.",
+          "B": "Hastanın anamnezine yer verilmez.",
+          "C": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+          "D": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+          "E": "Hastanede ayakta tedavi olan hastalara verilir."
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 17,
+        "kaynak_soru_no": 17,
+        "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+        "secenekler": {
+          "A": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+          "B": "Hastanın tanımlamasının her formun üstünde olması",
+          "C": "Gerekli tüm raporların bulunması",
+          "D": "Zayıf belgeleme modellerinin ortaya çıkması",
+          "E": "İyi kayıt pratikleri"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 18,
+        "kaynak_soru_no": 18,
+        "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "İsmail Gelenbevi'dir",
+          "B": "Ali Kuşçu'dur",
+          "C": "İbn-i Sina'dır",
+          "D": "Akşemseddin'dir",
+          "E": "İbrahim Efendi'dir"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 19,
+        "kaynak_soru_no": 19,
+        "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+        "secenekler": {
+          "A": "Ağız ve diş sağlığı hizmetleri",
+          "B": "Acil sağlık hizmetleri",
+          "C": "Kadın ve üreme sağlığı hizmetleri",
+          "D": "Ecza depolarından ilaç temini",
+          "E": "Ruh sağlığı programlarına dair hizmetler"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 20,
+        "kaynak_soru_no": 20,
+        "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Birinci Basamak Tedavi Hizmetleri",
+          "B": "İkinci Basamak Tedavi Hizmetleri",
+          "C": "Üçüncü Basamak Tedavi Hizmetleri",
+          "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+          "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+        },
+        "dogru_cevap": "A"
+      }
+    ],
+    "B": [
+      {
+        "soru_no": 1,
+        "kaynak_soru_no": 2,
+        "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+        "secenekler": {
+          "A": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+          "B": "Önemli karar ya da işlemler için gerekli bir belge olması",
+          "C": "Araştırmacılar tarafından kullanılmayacak olması",
+          "D": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+          "E": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 2,
+        "kaynak_soru_no": 1,
+        "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+        "secenekler": {
+          "A": "Hasta bakım hizmetlerinin yönetimi",
+          "B": "Kalite izleme değerlendirme",
+          "C": "Bilimsel araştırmalar",
+          "D": "Yasal meseleler",
+          "E": "Hastanın sigorta ödemeleri ile ilgili itirazları"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 3,
+        "kaynak_soru_no": 5,
+        "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+        "secenekler": {
+          "A": "İlk yatırım maliyetlerinin yüksek olması",
+          "B": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+          "C": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması",
+          "D": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi",
+          "E": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 4,
+        "kaynak_soru_no": 3,
+        "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Yardımcı dosya",
+          "B": "Vekil dosya",
+          "C": "Tıbbi kayıt",
+          "D": "Taşınır fiş",
+          "E": "Hasta dosyası"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 5,
+        "kaynak_soru_no": 6,
+        "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "sağlık raporu",
+          "B": "reçete",
+          "C": "hasta dosyası",
+          "D": "tıbbi belge",
+          "E": "hasta raporu"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 6,
+        "kaynak_soru_no": 4,
+        "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+        "secenekler": {
+          "A": "Aylık kazanç",
+          "B": "Dosya numarası",
+          "C": "Meslek",
+          "D": "Medeni durum",
+          "E": "Kan grubu"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 7,
+        "kaynak_soru_no": 9,
+        "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+        "secenekler": {
+          "A": "Grev hakkı",
+          "B": "Hayat hakkı",
+          "C": "Sağlık hizmeti alma hakkı",
+          "D": "Özel hayata ve aile hayatına saygı hakkı",
+          "E": "Ayrımcılığa maruz kalmama hakkı"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 8,
+        "kaynak_soru_no": 7,
+        "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+        "secenekler": {
+          "A": "Arşiv malzemesini belirlemek ve ayırmak.",
+          "B": "Arşiv tesisat bakımını yapmak.",
+          "C": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+          "D": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+          "E": "Arşiv malzemesini tekrar yararlanmaya sunmak."
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 9,
+        "kaynak_soru_no": 8,
+        "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+        "secenekler": {
+          "A": "Sağlık kuruluşuna",
+          "B": "Hastane başhekimine",
+          "C": "İl sağlık müdürüne",
+          "D": "Sağlık bakanına",
+          "E": "Hastane müdürüne"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 10,
+        "kaynak_soru_no": 11,
+        "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+        "secenekler": {
+          "A": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+          "B": "Ölüm nedeniyle maddi ve manevi tazminat",
+          "C": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+          "D": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+          "E": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 11,
+        "kaynak_soru_no": 12,
+        "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+          "B": "3 cilt yerine tek ciltlik yapıya sahip olması",
+          "C": "Sadece ölümler için kullanılması",
+          "D": "2 basamaklı tanı kodları içermesi",
+          "E": "Alfa-nümerik kod yapısına sahip olması"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 12,
+        "kaynak_soru_no": 10,
+        "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Hastane dışı kişilerin kayıt tutması",
+          "B": "Yalnızca bilgisayar sistemine güvenilmesi",
+          "C": "Kodlamanın rastgele yapılması",
+          "D": "Sadece idari personelin kodlama yapması",
+          "E": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 13,
+        "kaynak_soru_no": 14,
+        "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+        "secenekler": {
+          "A": "Hastalıkların ülkelere göre sınıflandırılması",
+          "B": "Yalnızca ölüm nedenlerinin kodları",
+          "C": "Hastalıkların alt başlıkları (bloklar)",
+          "D": "Hastalıkların genel bölümleri",
+          "E": "Alfabetik dizin"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 14,
+        "kaynak_soru_no": 15,
+        "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+        "secenekler": {
+          "A": "İzin talebi",
+          "B": "Reçete",
+          "C": "Devlet yazısı",
+          "D": "İşe giriş raporu",
+          "E": "Stok raporu"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 15,
+        "kaynak_soru_no": 16,
+        "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+        "secenekler": {
+          "A": "Hastanede ayakta tedavi olan hastalara verilir.",
+          "B": "Hastanın kimlik bilgileri bulunmaz.",
+          "C": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+          "D": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+          "E": "Hastanın anamnezine yer verilmez."
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 16,
+        "kaynak_soru_no": 13,
+        "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Cinsel suç raporu",
+          "B": "Otopsi raporu",
+          "C": "Yaş tayini raporu",
+          "D": "Malûliyet raporu",
+          "E": "Keşif raporu"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 17,
+        "kaynak_soru_no": 18,
+        "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "İsmail Gelenbevi'dir",
+          "B": "Ali Kuşçu'dur",
+          "C": "İbrahim Efendi'dir",
+          "D": "İbn-i Sina'dır",
+          "E": "Akşemseddin'dir"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 18,
+        "kaynak_soru_no": 19,
+        "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+        "secenekler": {
+          "A": "Ecza depolarından ilaç temini",
+          "B": "Ruh sağlığı programlarına dair hizmetler",
+          "C": "Ağız ve diş sağlığı hizmetleri",
+          "D": "Kadın ve üreme sağlığı hizmetleri",
+          "E": "Acil sağlık hizmetleri"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 19,
+        "kaynak_soru_no": 17,
+        "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+        "secenekler": {
+          "A": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+          "B": "Hastanın tanımlamasının her formun üstünde olması",
+          "C": "Gerekli tüm raporların bulunması",
+          "D": "İyi kayıt pratikleri",
+          "E": "Zayıf belgeleme modellerinin ortaya çıkması"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 20,
+        "kaynak_soru_no": 20,
+        "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Birinci Basamak Tedavi Hizmetleri",
+          "B": "İkinci Basamak Tedavi Hizmetleri",
+          "C": "Üçüncü Basamak Tedavi Hizmetleri",
+          "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+          "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+        },
+        "dogru_cevap": "A"
+      }
+    ],
+    "C": [
+      {
+        "soru_no": 1,
+        "kaynak_soru_no": 2,
+        "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+        "secenekler": {
+          "A": "Önemli karar ya da işlemler için gerekli bir belge olması",
+          "B": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması",
+          "C": "Araştırmacılar tarafından kullanılmayacak olması",
+          "D": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+          "E": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 2,
+        "kaynak_soru_no": 5,
+        "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+        "secenekler": {
+          "A": "İlk yatırım maliyetlerinin yüksek olması",
+          "B": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi",
+          "C": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği",
+          "D": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+          "E": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 3,
+        "kaynak_soru_no": 1,
+        "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+        "secenekler": {
+          "A": "Yasal meseleler",
+          "B": "Kalite izleme değerlendirme",
+          "C": "Bilimsel araştırmalar",
+          "D": "Hasta bakım hizmetlerinin yönetimi",
+          "E": "Hastanın sigorta ödemeleri ile ilgili itirazları"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 4,
+        "kaynak_soru_no": 3,
+        "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Vekil dosya",
+          "B": "Hasta dosyası",
+          "C": "Tıbbi kayıt",
+          "D": "Yardımcı dosya",
+          "E": "Taşınır fiş"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 5,
+        "kaynak_soru_no": 4,
+        "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+        "secenekler": {
+          "A": "Dosya numarası",
+          "B": "Medeni durum",
+          "C": "Aylık kazanç",
+          "D": "Kan grubu",
+          "E": "Meslek"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 6,
+        "kaynak_soru_no": 6,
+        "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "sağlık raporu",
+          "B": "reçete",
+          "C": "hasta dosyası",
+          "D": "tıbbi belge",
+          "E": "hasta raporu"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 7,
+        "kaynak_soru_no": 9,
+        "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+        "secenekler": {
+          "A": "Grev hakkı",
+          "B": "Hayat hakkı",
+          "C": "Sağlık hizmeti alma hakkı",
+          "D": "Özel hayata ve aile hayatına saygı hakkı",
+          "E": "Ayrımcılığa maruz kalmama hakkı"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 8,
+        "kaynak_soru_no": 7,
+        "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+        "secenekler": {
+          "A": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+          "B": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+          "C": "Arşiv malzemesini belirlemek ve ayırmak.",
+          "D": "Arşiv tesisat bakımını yapmak.",
+          "E": "Arşiv malzemesini tekrar yararlanmaya sunmak."
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 9,
+        "kaynak_soru_no": 11,
+        "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+        "secenekler": {
+          "A": "Ölüm nedeniyle maddi ve manevi tazminat",
+          "B": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat",
+          "C": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+          "D": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+          "E": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 10,
+        "kaynak_soru_no": 8,
+        "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+        "secenekler": {
+          "A": "Hastane başhekimine",
+          "B": "Sağlık bakanına",
+          "C": "Hastane müdürüne",
+          "D": "İl sağlık müdürüne",
+          "E": "Sağlık kuruluşuna"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 11,
+        "kaynak_soru_no": 12,
+        "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+          "B": "3 cilt yerine tek ciltlik yapıya sahip olması",
+          "C": "Sadece ölümler için kullanılması",
+          "D": "Alfa-nümerik kod yapısına sahip olması",
+          "E": "2 basamaklı tanı kodları içermesi"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 12,
+        "kaynak_soru_no": 14,
+        "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+        "secenekler": {
+          "A": "Yalnızca ölüm nedenlerinin kodları",
+          "B": "Hastalıkların genel bölümleri",
+          "C": "Hastalıkların ülkelere göre sınıflandırılması",
+          "D": "Alfabetik dizin",
+          "E": "Hastalıkların alt başlıkları (bloklar)"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 13,
+        "kaynak_soru_no": 10,
+        "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Kodlamanın rastgele yapılması",
+          "B": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama",
+          "C": "Sadece idari personelin kodlama yapması",
+          "D": "Hastane dışı kişilerin kayıt tutması",
+          "E": "Yalnızca bilgisayar sistemine güvenilmesi"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 14,
+        "kaynak_soru_no": 13,
+        "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Cinsel suç raporu",
+          "B": "Yaş tayini raporu",
+          "C": "Keşif raporu",
+          "D": "Malûliyet raporu",
+          "E": "Otopsi raporu"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 15,
+        "kaynak_soru_no": 15,
+        "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+        "secenekler": {
+          "A": "Stok raporu",
+          "B": "Reçete",
+          "C": "İşe giriş raporu",
+          "D": "İzin talebi",
+          "E": "Devlet yazısı"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 16,
+        "kaynak_soru_no": 16,
+        "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+        "secenekler": {
+          "A": "Hastanın kimlik bilgileri bulunmaz.",
+          "B": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+          "C": "Hastanede ayakta tedavi olan hastalara verilir.",
+          "D": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+          "E": "Hastanın anamnezine yer verilmez."
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 17,
+        "kaynak_soru_no": 18,
+        "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "İsmail Gelenbevi'dir",
+          "B": "Ali Kuşçu'dur",
+          "C": "İbn-i Sina'dır",
+          "D": "Akşemseddin'dir",
+          "E": "İbrahim Efendi'dir"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 18,
+        "kaynak_soru_no": 19,
+        "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+        "secenekler": {
+          "A": "Ecza depolarından ilaç temini",
+          "B": "Acil sağlık hizmetleri",
+          "C": "Ruh sağlığı programlarına dair hizmetler",
+          "D": "Ağız ve diş sağlığı hizmetleri",
+          "E": "Kadın ve üreme sağlığı hizmetleri"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 19,
+        "kaynak_soru_no": 17,
+        "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+        "secenekler": {
+          "A": "Gerekli tüm raporların bulunması",
+          "B": "Zayıf belgeleme modellerinin ortaya çıkması",
+          "C": "Hastanın tanımlamasının her formun üstünde olması",
+          "D": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+          "E": "İyi kayıt pratikleri"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 20,
+        "kaynak_soru_no": 20,
+        "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Birinci Basamak Tedavi Hizmetleri",
+          "B": "İkinci Basamak Tedavi Hizmetleri",
+          "C": "Üçüncü Basamak Tedavi Hizmetleri",
+          "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+          "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+        },
+        "dogru_cevap": "A"
+      }
+    ],
+    "D": [
+      {
+        "soru_no": 1,
+        "kaynak_soru_no": 2,
+        "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+        "secenekler": {
+          "A": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+          "B": "Önemli karar ya da işlemler için gerekli bir belge olması",
+          "C": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+          "D": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması",
+          "E": "Araştırmacılar tarafından kullanılmayacak olması"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 2,
+        "kaynak_soru_no": 1,
+        "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+        "secenekler": {
+          "A": "Bilimsel araştırmalar",
+          "B": "Kalite izleme değerlendirme",
+          "C": "Hasta bakım hizmetlerinin yönetimi",
+          "D": "Hastanın sigorta ödemeleri ile ilgili itirazları",
+          "E": "Yasal meseleler"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 3,
+        "kaynak_soru_no": 5,
+        "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+        "secenekler": {
+          "A": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+          "B": "İlk yatırım maliyetlerinin yüksek olması",
+          "C": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi",
+          "D": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği",
+          "E": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 4,
+        "kaynak_soru_no": 3,
+        "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Taşınır fiş",
+          "B": "Yardımcı dosya",
+          "C": "Vekil dosya",
+          "D": "Hasta dosyası",
+          "E": "Tıbbi kayıt"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 5,
+        "kaynak_soru_no": 7,
+        "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+        "secenekler": {
+          "A": "Arşiv malzemesini belirlemek ve ayırmak.",
+          "B": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+          "C": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+          "D": "Arşiv malzemesini tekrar yararlanmaya sunmak.",
+          "E": "Arşiv tesisat bakımını yapmak."
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 6,
+        "kaynak_soru_no": 4,
+        "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+        "secenekler": {
+          "A": "Medeni durum",
+          "B": "Dosya numarası",
+          "C": "Kan grubu",
+          "D": "Meslek",
+          "E": "Aylık kazanç"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 7,
+        "kaynak_soru_no": 6,
+        "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "hasta raporu",
+          "B": "reçete",
+          "C": "hasta dosyası",
+          "D": "tıbbi belge",
+          "E": "sağlık raporu"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 8,
+        "kaynak_soru_no": 9,
+        "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+        "secenekler": {
+          "A": "Grev hakkı",
+          "B": "Hayat hakkı",
+          "C": "Sağlık hizmeti alma hakkı",
+          "D": "Özel hayata ve aile hayatına saygı hakkı",
+          "E": "Ayrımcılığa maruz kalmama hakkı"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 9,
+        "kaynak_soru_no": 11,
+        "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+        "secenekler": {
+          "A": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+          "B": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+          "C": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat",
+          "D": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+          "E": "Ölüm nedeniyle maddi ve manevi tazminat"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 10,
+        "kaynak_soru_no": 8,
+        "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+        "secenekler": {
+          "A": "Sağlık kuruluşuna",
+          "B": "Hastane müdürüne",
+          "C": "Hastane başhekimine",
+          "D": "İl sağlık müdürüne",
+          "E": "Sağlık bakanına"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 11,
+        "kaynak_soru_no": 14,
+        "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+        "secenekler": {
+          "A": "Hastalıkların ülkelere göre sınıflandırılması",
+          "B": "Hastalıkların alt başlıkları (bloklar)",
+          "C": "Hastalıkların genel bölümleri",
+          "D": "Alfabetik dizin",
+          "E": "Yalnızca ölüm nedenlerinin kodları"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 12,
+        "kaynak_soru_no": 12,
+        "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+          "B": "3 cilt yerine tek ciltlik yapıya sahip olması",
+          "C": "Sadece ölümler için kullanılması",
+          "D": "Alfa-nümerik kod yapısına sahip olması",
+          "E": "2 basamaklı tanı kodları içermesi"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 13,
+        "kaynak_soru_no": 10,
+        "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Sadece idari personelin kodlama yapması",
+          "B": "Hastane dışı kişilerin kayıt tutması",
+          "C": "Yalnızca bilgisayar sistemine güvenilmesi",
+          "D": "Kodlamanın rastgele yapılması",
+          "E": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 14,
+        "kaynak_soru_no": 15,
+        "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+        "secenekler": {
+          "A": "İzin talebi",
+          "B": "Stok raporu",
+          "C": "İşe giriş raporu",
+          "D": "Devlet yazısı",
+          "E": "Reçete"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 15,
+        "kaynak_soru_no": 13,
+        "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Cinsel suç raporu",
+          "B": "Yaş tayini raporu",
+          "C": "Keşif raporu",
+          "D": "Malûliyet raporu",
+          "E": "Otopsi raporu"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 16,
+        "kaynak_soru_no": 16,
+        "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+        "secenekler": {
+          "A": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+          "B": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+          "C": "Hastanede ayakta tedavi olan hastalara verilir.",
+          "D": "Hastanın anamnezine yer verilmez.",
+          "E": "Hastanın kimlik bilgileri bulunmaz."
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 17,
+        "kaynak_soru_no": 18,
+        "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "İbn-i Sina'dır",
+          "B": "Ali Kuşçu'dur",
+          "C": "İbrahim Efendi'dir",
+          "D": "Akşemseddin'dir",
+          "E": "İsmail Gelenbevi'dir"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 18,
+        "kaynak_soru_no": 17,
+        "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+        "secenekler": {
+          "A": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+          "B": "İyi kayıt pratikleri",
+          "C": "Zayıf belgeleme modellerinin ortaya çıkması",
+          "D": "Gerekli tüm raporların bulunması",
+          "E": "Hastanın tanımlamasının her formun üstünde olması"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 19,
+        "kaynak_soru_no": 20,
+        "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Birinci Basamak Tedavi Hizmetleri",
+          "B": "İkinci Basamak Tedavi Hizmetleri",
+          "C": "Üçüncü Basamak Tedavi Hizmetleri",
+          "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+          "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 20,
+        "kaynak_soru_no": 19,
+        "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+        "secenekler": {
+          "A": "Ağız ve diş sağlığı hizmetleri",
+          "B": "Acil sağlık hizmetleri",
+          "C": "Ecza depolarından ilaç temini",
+          "D": "Kadın ve üreme sağlığı hizmetleri",
+          "E": "Ruh sağlığı programlarına dair hizmetler"
+        },
+        "dogru_cevap": "C"
+      }
+    ]
+  },
+  "tum_sorular": [
+    {
+      "genel_sira": 1,
+      "grup": "A",
+      "soru_no": 1,
+      "kaynak_soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+      "secenekler": {
+        "A": "Kalite izleme değerlendirme",
+        "B": "Bilimsel araştırmalar",
+        "C": "Hasta bakım hizmetlerinin yönetimi",
+        "D": "Hastanın sigorta ödemeleri ile ilgili itirazları",
+        "E": "Yasal meseleler"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 2,
+      "grup": "A",
+      "soru_no": 2,
+      "kaynak_soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+        "B": "Önemli karar ya da işlemler için gerekli bir belge olması",
+        "C": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması",
+        "D": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+        "E": "Araştırmacılar tarafından kullanılmayacak olması"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 3,
+      "grup": "A",
+      "soru_no": 3,
+      "kaynak_soru_no": 3,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Tıbbi kayıt",
+        "B": "Taşınır fiş",
+        "C": "Vekil dosya",
+        "D": "Hasta dosyası",
+        "E": "Yardımcı dosya"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 4,
+      "grup": "A",
+      "soru_no": 4,
+      "kaynak_soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+      "secenekler": {
+        "A": "Aylık kazanç",
+        "B": "Dosya numarası",
+        "C": "Medeni durum",
+        "D": "Meslek",
+        "E": "Kan grubu"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 5,
+      "grup": "A",
+      "soru_no": 5,
+      "kaynak_soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+      "secenekler": {
+        "A": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+        "B": "İlk yatırım maliyetlerinin yüksek olması",
+        "C": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği",
+        "D": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması",
+        "E": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 6,
+      "grup": "A",
+      "soru_no": 6,
+      "kaynak_soru_no": 6,
+      "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "sağlık raporu",
+        "B": "tıbbi belge",
+        "C": "hasta dosyası",
+        "D": "reçete",
+        "E": "hasta raporu"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 7,
+      "grup": "A",
+      "soru_no": 7,
+      "kaynak_soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+      "secenekler": {
+        "A": "Arşiv tesisat bakımını yapmak.",
+        "B": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+        "C": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+        "D": "Arşiv malzemesini tekrar yararlanmaya sunmak.",
+        "E": "Arşiv malzemesini belirlemek ve ayırmak."
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 8,
+      "grup": "A",
+      "soru_no": 8,
+      "kaynak_soru_no": 8,
+      "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+      "secenekler": {
+        "A": "Sağlık bakanına",
+        "B": "Hastane müdürüne",
+        "C": "Sağlık kuruluşuna",
+        "D": "Hastane başhekimine",
+        "E": "İl sağlık müdürüne"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 9,
+      "grup": "A",
+      "soru_no": 9,
+      "kaynak_soru_no": 9,
+      "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+      "secenekler": {
+        "A": "Grev hakkı",
+        "B": "Hayat hakkı",
+        "C": "Sağlık hizmeti alma hakkı",
+        "D": "Özel hayata ve aile hayatına saygı hakkı",
+        "E": "Ayrımcılığa maruz kalmama hakkı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 10,
+      "grup": "A",
+      "soru_no": 10,
+      "kaynak_soru_no": 10,
+      "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kodlamanın rastgele yapılması",
+        "B": "Yalnızca bilgisayar sistemine güvenilmesi",
+        "C": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama",
+        "D": "Sadece idari personelin kodlama yapması",
+        "E": "Hastane dışı kişilerin kayıt tutması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 11,
+      "grup": "A",
+      "soru_no": 11,
+      "kaynak_soru_no": 11,
+      "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+      "secenekler": {
+        "A": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+        "B": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+        "C": "Ölüm nedeniyle maddi ve manevi tazminat",
+        "D": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+        "E": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 12,
+      "grup": "A",
+      "soru_no": 12,
+      "kaynak_soru_no": 12,
+      "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+        "B": "Alfa-nümerik kod yapısına sahip olması",
+        "C": "Sadece ölümler için kullanılması",
+        "D": "3 cilt yerine tek ciltlik yapıya sahip olması",
+        "E": "2 basamaklı tanı kodları içermesi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 13,
+      "grup": "A",
+      "soru_no": 13,
+      "kaynak_soru_no": 13,
+      "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Cinsel suç raporu",
+        "B": "Yaş tayini raporu",
+        "C": "Keşif raporu",
+        "D": "Malûliyet raporu",
+        "E": "Otopsi raporu"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 14,
+      "grup": "A",
+      "soru_no": 14,
+      "kaynak_soru_no": 14,
+      "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "A": "Hastalıkların genel bölümleri",
+        "B": "Hastalıkların alt başlıkları (bloklar)",
+        "C": "Alfabetik dizin",
+        "D": "Yalnızca ölüm nedenlerinin kodları",
+        "E": "Hastalıkların ülkelere göre sınıflandırılması"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 15,
+      "grup": "A",
+      "soru_no": 15,
+      "kaynak_soru_no": 15,
+      "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+      "secenekler": {
+        "A": "Stok raporu",
+        "B": "Reçete",
+        "C": "İzin talebi",
+        "D": "Devlet yazısı",
+        "E": "İşe giriş raporu"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 16,
+      "grup": "A",
+      "soru_no": 16,
+      "kaynak_soru_no": 16,
+      "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hastanın kimlik bilgileri bulunmaz.",
+        "B": "Hastanın anamnezine yer verilmez.",
+        "C": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+        "D": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+        "E": "Hastanede ayakta tedavi olan hastalara verilir."
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 17,
+      "grup": "A",
+      "soru_no": 17,
+      "kaynak_soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+      "secenekler": {
+        "A": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+        "B": "Hastanın tanımlamasının her formun üstünde olması",
+        "C": "Gerekli tüm raporların bulunması",
+        "D": "Zayıf belgeleme modellerinin ortaya çıkması",
+        "E": "İyi kayıt pratikleri"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 18,
+      "grup": "A",
+      "soru_no": 18,
+      "kaynak_soru_no": 18,
+      "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "İsmail Gelenbevi'dir",
+        "B": "Ali Kuşçu'dur",
+        "C": "İbn-i Sina'dır",
+        "D": "Akşemseddin'dir",
+        "E": "İbrahim Efendi'dir"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 19,
+      "grup": "A",
+      "soru_no": 19,
+      "kaynak_soru_no": 19,
+      "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+      "secenekler": {
+        "A": "Ağız ve diş sağlığı hizmetleri",
+        "B": "Acil sağlık hizmetleri",
+        "C": "Kadın ve üreme sağlığı hizmetleri",
+        "D": "Ecza depolarından ilaç temini",
+        "E": "Ruh sağlığı programlarına dair hizmetler"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 20,
+      "grup": "A",
+      "soru_no": 20,
+      "kaynak_soru_no": 20,
+      "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Birinci Basamak Tedavi Hizmetleri",
+        "B": "İkinci Basamak Tedavi Hizmetleri",
+        "C": "Üçüncü Basamak Tedavi Hizmetleri",
+        "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+        "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 21,
+      "grup": "B",
+      "soru_no": 1,
+      "kaynak_soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+        "B": "Önemli karar ya da işlemler için gerekli bir belge olması",
+        "C": "Araştırmacılar tarafından kullanılmayacak olması",
+        "D": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+        "E": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 22,
+      "grup": "B",
+      "soru_no": 2,
+      "kaynak_soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+      "secenekler": {
+        "A": "Hasta bakım hizmetlerinin yönetimi",
+        "B": "Kalite izleme değerlendirme",
+        "C": "Bilimsel araştırmalar",
+        "D": "Yasal meseleler",
+        "E": "Hastanın sigorta ödemeleri ile ilgili itirazları"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 23,
+      "grup": "B",
+      "soru_no": 3,
+      "kaynak_soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+      "secenekler": {
+        "A": "İlk yatırım maliyetlerinin yüksek olması",
+        "B": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+        "C": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması",
+        "D": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi",
+        "E": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 24,
+      "grup": "B",
+      "soru_no": 4,
+      "kaynak_soru_no": 3,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yardımcı dosya",
+        "B": "Vekil dosya",
+        "C": "Tıbbi kayıt",
+        "D": "Taşınır fiş",
+        "E": "Hasta dosyası"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 25,
+      "grup": "B",
+      "soru_no": 5,
+      "kaynak_soru_no": 6,
+      "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "sağlık raporu",
+        "B": "reçete",
+        "C": "hasta dosyası",
+        "D": "tıbbi belge",
+        "E": "hasta raporu"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 26,
+      "grup": "B",
+      "soru_no": 6,
+      "kaynak_soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+      "secenekler": {
+        "A": "Aylık kazanç",
+        "B": "Dosya numarası",
+        "C": "Meslek",
+        "D": "Medeni durum",
+        "E": "Kan grubu"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 27,
+      "grup": "B",
+      "soru_no": 7,
+      "kaynak_soru_no": 9,
+      "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+      "secenekler": {
+        "A": "Grev hakkı",
+        "B": "Hayat hakkı",
+        "C": "Sağlık hizmeti alma hakkı",
+        "D": "Özel hayata ve aile hayatına saygı hakkı",
+        "E": "Ayrımcılığa maruz kalmama hakkı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 28,
+      "grup": "B",
+      "soru_no": 8,
+      "kaynak_soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+      "secenekler": {
+        "A": "Arşiv malzemesini belirlemek ve ayırmak.",
+        "B": "Arşiv tesisat bakımını yapmak.",
+        "C": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+        "D": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+        "E": "Arşiv malzemesini tekrar yararlanmaya sunmak."
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 29,
+      "grup": "B",
+      "soru_no": 9,
+      "kaynak_soru_no": 8,
+      "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+      "secenekler": {
+        "A": "Sağlık kuruluşuna",
+        "B": "Hastane başhekimine",
+        "C": "İl sağlık müdürüne",
+        "D": "Sağlık bakanına",
+        "E": "Hastane müdürüne"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 30,
+      "grup": "B",
+      "soru_no": 10,
+      "kaynak_soru_no": 11,
+      "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+      "secenekler": {
+        "A": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+        "B": "Ölüm nedeniyle maddi ve manevi tazminat",
+        "C": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+        "D": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+        "E": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 31,
+      "grup": "B",
+      "soru_no": 11,
+      "kaynak_soru_no": 12,
+      "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+        "B": "3 cilt yerine tek ciltlik yapıya sahip olması",
+        "C": "Sadece ölümler için kullanılması",
+        "D": "2 basamaklı tanı kodları içermesi",
+        "E": "Alfa-nümerik kod yapısına sahip olması"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 32,
+      "grup": "B",
+      "soru_no": 12,
+      "kaynak_soru_no": 10,
+      "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Hastane dışı kişilerin kayıt tutması",
+        "B": "Yalnızca bilgisayar sistemine güvenilmesi",
+        "C": "Kodlamanın rastgele yapılması",
+        "D": "Sadece idari personelin kodlama yapması",
+        "E": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 33,
+      "grup": "B",
+      "soru_no": 13,
+      "kaynak_soru_no": 14,
+      "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "A": "Hastalıkların ülkelere göre sınıflandırılması",
+        "B": "Yalnızca ölüm nedenlerinin kodları",
+        "C": "Hastalıkların alt başlıkları (bloklar)",
+        "D": "Hastalıkların genel bölümleri",
+        "E": "Alfabetik dizin"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 34,
+      "grup": "B",
+      "soru_no": 14,
+      "kaynak_soru_no": 15,
+      "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+      "secenekler": {
+        "A": "İzin talebi",
+        "B": "Reçete",
+        "C": "Devlet yazısı",
+        "D": "İşe giriş raporu",
+        "E": "Stok raporu"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 35,
+      "grup": "B",
+      "soru_no": 15,
+      "kaynak_soru_no": 16,
+      "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hastanede ayakta tedavi olan hastalara verilir.",
+        "B": "Hastanın kimlik bilgileri bulunmaz.",
+        "C": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+        "D": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+        "E": "Hastanın anamnezine yer verilmez."
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 36,
+      "grup": "B",
+      "soru_no": 16,
+      "kaynak_soru_no": 13,
+      "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Cinsel suç raporu",
+        "B": "Otopsi raporu",
+        "C": "Yaş tayini raporu",
+        "D": "Malûliyet raporu",
+        "E": "Keşif raporu"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 37,
+      "grup": "B",
+      "soru_no": 17,
+      "kaynak_soru_no": 18,
+      "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "İsmail Gelenbevi'dir",
+        "B": "Ali Kuşçu'dur",
+        "C": "İbrahim Efendi'dir",
+        "D": "İbn-i Sina'dır",
+        "E": "Akşemseddin'dir"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 38,
+      "grup": "B",
+      "soru_no": 18,
+      "kaynak_soru_no": 19,
+      "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+      "secenekler": {
+        "A": "Ecza depolarından ilaç temini",
+        "B": "Ruh sağlığı programlarına dair hizmetler",
+        "C": "Ağız ve diş sağlığı hizmetleri",
+        "D": "Kadın ve üreme sağlığı hizmetleri",
+        "E": "Acil sağlık hizmetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 39,
+      "grup": "B",
+      "soru_no": 19,
+      "kaynak_soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+      "secenekler": {
+        "A": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+        "B": "Hastanın tanımlamasının her formun üstünde olması",
+        "C": "Gerekli tüm raporların bulunması",
+        "D": "İyi kayıt pratikleri",
+        "E": "Zayıf belgeleme modellerinin ortaya çıkması"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 40,
+      "grup": "B",
+      "soru_no": 20,
+      "kaynak_soru_no": 20,
+      "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Birinci Basamak Tedavi Hizmetleri",
+        "B": "İkinci Basamak Tedavi Hizmetleri",
+        "C": "Üçüncü Basamak Tedavi Hizmetleri",
+        "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+        "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 41,
+      "grup": "C",
+      "soru_no": 1,
+      "kaynak_soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Önemli karar ya da işlemler için gerekli bir belge olması",
+        "B": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması",
+        "C": "Araştırmacılar tarafından kullanılmayacak olması",
+        "D": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+        "E": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 42,
+      "grup": "C",
+      "soru_no": 2,
+      "kaynak_soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+      "secenekler": {
+        "A": "İlk yatırım maliyetlerinin yüksek olması",
+        "B": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi",
+        "C": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği",
+        "D": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+        "E": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 43,
+      "grup": "C",
+      "soru_no": 3,
+      "kaynak_soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+      "secenekler": {
+        "A": "Yasal meseleler",
+        "B": "Kalite izleme değerlendirme",
+        "C": "Bilimsel araştırmalar",
+        "D": "Hasta bakım hizmetlerinin yönetimi",
+        "E": "Hastanın sigorta ödemeleri ile ilgili itirazları"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 44,
+      "grup": "C",
+      "soru_no": 4,
+      "kaynak_soru_no": 3,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Vekil dosya",
+        "B": "Hasta dosyası",
+        "C": "Tıbbi kayıt",
+        "D": "Yardımcı dosya",
+        "E": "Taşınır fiş"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 45,
+      "grup": "C",
+      "soru_no": 5,
+      "kaynak_soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+      "secenekler": {
+        "A": "Dosya numarası",
+        "B": "Medeni durum",
+        "C": "Aylık kazanç",
+        "D": "Kan grubu",
+        "E": "Meslek"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 46,
+      "grup": "C",
+      "soru_no": 6,
+      "kaynak_soru_no": 6,
+      "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "sağlık raporu",
+        "B": "reçete",
+        "C": "hasta dosyası",
+        "D": "tıbbi belge",
+        "E": "hasta raporu"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 47,
+      "grup": "C",
+      "soru_no": 7,
+      "kaynak_soru_no": 9,
+      "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+      "secenekler": {
+        "A": "Grev hakkı",
+        "B": "Hayat hakkı",
+        "C": "Sağlık hizmeti alma hakkı",
+        "D": "Özel hayata ve aile hayatına saygı hakkı",
+        "E": "Ayrımcılığa maruz kalmama hakkı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 48,
+      "grup": "C",
+      "soru_no": 8,
+      "kaynak_soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+      "secenekler": {
+        "A": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+        "B": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+        "C": "Arşiv malzemesini belirlemek ve ayırmak.",
+        "D": "Arşiv tesisat bakımını yapmak.",
+        "E": "Arşiv malzemesini tekrar yararlanmaya sunmak."
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 49,
+      "grup": "C",
+      "soru_no": 9,
+      "kaynak_soru_no": 11,
+      "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+      "secenekler": {
+        "A": "Ölüm nedeniyle maddi ve manevi tazminat",
+        "B": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat",
+        "C": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+        "D": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+        "E": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 50,
+      "grup": "C",
+      "soru_no": 10,
+      "kaynak_soru_no": 8,
+      "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+      "secenekler": {
+        "A": "Hastane başhekimine",
+        "B": "Sağlık bakanına",
+        "C": "Hastane müdürüne",
+        "D": "İl sağlık müdürüne",
+        "E": "Sağlık kuruluşuna"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 51,
+      "grup": "C",
+      "soru_no": 11,
+      "kaynak_soru_no": 12,
+      "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+        "B": "3 cilt yerine tek ciltlik yapıya sahip olması",
+        "C": "Sadece ölümler için kullanılması",
+        "D": "Alfa-nümerik kod yapısına sahip olması",
+        "E": "2 basamaklı tanı kodları içermesi"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 52,
+      "grup": "C",
+      "soru_no": 12,
+      "kaynak_soru_no": 14,
+      "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "A": "Yalnızca ölüm nedenlerinin kodları",
+        "B": "Hastalıkların genel bölümleri",
+        "C": "Hastalıkların ülkelere göre sınıflandırılması",
+        "D": "Alfabetik dizin",
+        "E": "Hastalıkların alt başlıkları (bloklar)"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 53,
+      "grup": "C",
+      "soru_no": 13,
+      "kaynak_soru_no": 10,
+      "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kodlamanın rastgele yapılması",
+        "B": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama",
+        "C": "Sadece idari personelin kodlama yapması",
+        "D": "Hastane dışı kişilerin kayıt tutması",
+        "E": "Yalnızca bilgisayar sistemine güvenilmesi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 54,
+      "grup": "C",
+      "soru_no": 14,
+      "kaynak_soru_no": 13,
+      "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Cinsel suç raporu",
+        "B": "Yaş tayini raporu",
+        "C": "Keşif raporu",
+        "D": "Malûliyet raporu",
+        "E": "Otopsi raporu"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 55,
+      "grup": "C",
+      "soru_no": 15,
+      "kaynak_soru_no": 15,
+      "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+      "secenekler": {
+        "A": "Stok raporu",
+        "B": "Reçete",
+        "C": "İşe giriş raporu",
+        "D": "İzin talebi",
+        "E": "Devlet yazısı"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 56,
+      "grup": "C",
+      "soru_no": 16,
+      "kaynak_soru_no": 16,
+      "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hastanın kimlik bilgileri bulunmaz.",
+        "B": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+        "C": "Hastanede ayakta tedavi olan hastalara verilir.",
+        "D": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+        "E": "Hastanın anamnezine yer verilmez."
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 57,
+      "grup": "C",
+      "soru_no": 17,
+      "kaynak_soru_no": 18,
+      "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "İsmail Gelenbevi'dir",
+        "B": "Ali Kuşçu'dur",
+        "C": "İbn-i Sina'dır",
+        "D": "Akşemseddin'dir",
+        "E": "İbrahim Efendi'dir"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 58,
+      "grup": "C",
+      "soru_no": 18,
+      "kaynak_soru_no": 19,
+      "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+      "secenekler": {
+        "A": "Ecza depolarından ilaç temini",
+        "B": "Acil sağlık hizmetleri",
+        "C": "Ruh sağlığı programlarına dair hizmetler",
+        "D": "Ağız ve diş sağlığı hizmetleri",
+        "E": "Kadın ve üreme sağlığı hizmetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 59,
+      "grup": "C",
+      "soru_no": 19,
+      "kaynak_soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+      "secenekler": {
+        "A": "Gerekli tüm raporların bulunması",
+        "B": "Zayıf belgeleme modellerinin ortaya çıkması",
+        "C": "Hastanın tanımlamasının her formun üstünde olması",
+        "D": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+        "E": "İyi kayıt pratikleri"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 60,
+      "grup": "C",
+      "soru_no": 20,
+      "kaynak_soru_no": 20,
+      "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Birinci Basamak Tedavi Hizmetleri",
+        "B": "İkinci Basamak Tedavi Hizmetleri",
+        "C": "Üçüncü Basamak Tedavi Hizmetleri",
+        "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+        "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 61,
+      "grup": "D",
+      "soru_no": 1,
+      "kaynak_soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi bir belgenin \"arşiv belgesi\" olabilmesi için gerekli olan özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+        "B": "Önemli karar ya da işlemler için gerekli bir belge olması",
+        "C": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+        "D": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması",
+        "E": "Araştırmacılar tarafından kullanılmayacak olması"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 62,
+      "grup": "D",
+      "soru_no": 2,
+      "kaynak_soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+      "secenekler": {
+        "A": "Bilimsel araştırmalar",
+        "B": "Kalite izleme değerlendirme",
+        "C": "Hasta bakım hizmetlerinin yönetimi",
+        "D": "Hastanın sigorta ödemeleri ile ilgili itirazları",
+        "E": "Yasal meseleler"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 63,
+      "grup": "D",
+      "soru_no": 3,
+      "kaynak_soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+      "secenekler": {
+        "A": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+        "B": "İlk yatırım maliyetlerinin yüksek olması",
+        "C": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi",
+        "D": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği",
+        "E": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 64,
+      "grup": "D",
+      "soru_no": 4,
+      "kaynak_soru_no": 3,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Taşınır fiş",
+        "B": "Yardımcı dosya",
+        "C": "Vekil dosya",
+        "D": "Hasta dosyası",
+        "E": "Tıbbi kayıt"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 65,
+      "grup": "D",
+      "soru_no": 5,
+      "kaynak_soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+      "secenekler": {
+        "A": "Arşiv malzemesini belirlemek ve ayırmak.",
+        "B": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+        "C": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+        "D": "Arşiv malzemesini tekrar yararlanmaya sunmak.",
+        "E": "Arşiv tesisat bakımını yapmak."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 66,
+      "grup": "D",
+      "soru_no": 6,
+      "kaynak_soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+      "secenekler": {
+        "A": "Medeni durum",
+        "B": "Dosya numarası",
+        "C": "Kan grubu",
+        "D": "Meslek",
+        "E": "Aylık kazanç"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 67,
+      "grup": "D",
+      "soru_no": 7,
+      "kaynak_soru_no": 6,
+      "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ------- adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "hasta raporu",
+        "B": "reçete",
+        "C": "hasta dosyası",
+        "D": "tıbbi belge",
+        "E": "sağlık raporu"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 68,
+      "grup": "D",
+      "soru_no": 8,
+      "kaynak_soru_no": 9,
+      "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+      "secenekler": {
+        "A": "Grev hakkı",
+        "B": "Hayat hakkı",
+        "C": "Sağlık hizmeti alma hakkı",
+        "D": "Özel hayata ve aile hayatına saygı hakkı",
+        "E": "Ayrımcılığa maruz kalmama hakkı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 69,
+      "grup": "D",
+      "soru_no": 9,
+      "kaynak_soru_no": 11,
+      "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+      "secenekler": {
+        "A": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+        "B": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+        "C": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat",
+        "D": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+        "E": "Ölüm nedeniyle maddi ve manevi tazminat"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 70,
+      "grup": "D",
+      "soru_no": 10,
+      "kaynak_soru_no": 8,
+      "soru": "Hasta Hakları Yönetmeliği'ne göre kayıtların mülkiyeti esasen kime aittir?",
+      "secenekler": {
+        "A": "Sağlık kuruluşuna",
+        "B": "Hastane müdürüne",
+        "C": "Hastane başhekimine",
+        "D": "İl sağlık müdürüne",
+        "E": "Sağlık bakanına"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 71,
+      "grup": "D",
+      "soru_no": 11,
+      "kaynak_soru_no": 14,
+      "soru": "ICD-10'un ikinci düzeyi aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "A": "Hastalıkların ülkelere göre sınıflandırılması",
+        "B": "Hastalıkların alt başlıkları (bloklar)",
+        "C": "Hastalıkların genel bölümleri",
+        "D": "Alfabetik dizin",
+        "E": "Yalnızca ölüm nedenlerinin kodları"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 72,
+      "grup": "D",
+      "soru_no": 12,
+      "kaynak_soru_no": 12,
+      "soru": "Uluslararası Hastalık Sınıflandırması (ICD) 10. sürümünün en belirgin özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sadece rakamlardan oluşan kod sistemi kullanması",
+        "B": "3 cilt yerine tek ciltlik yapıya sahip olması",
+        "C": "Sadece ölümler için kullanılması",
+        "D": "Alfa-nümerik kod yapısına sahip olması",
+        "E": "2 basamaklı tanı kodları içermesi"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 73,
+      "grup": "D",
+      "soru_no": 13,
+      "kaynak_soru_no": 10,
+      "soru": "Klinik kodlama sürecinde kaliteli veri oluşturmanın temel koşullarından biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sadece idari personelin kodlama yapması",
+        "B": "Hastane dışı kişilerin kayıt tutması",
+        "C": "Yalnızca bilgisayar sistemine güvenilmesi",
+        "D": "Kodlamanın rastgele yapılması",
+        "E": "Eğitimli personel tarafından yapılan doğru, tam ve güvenilir kodlama"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 74,
+      "grup": "D",
+      "soru_no": 14,
+      "kaynak_soru_no": 15,
+      "soru": "Aşağıdakilerden hangisi tıbbi-idari rapor türlerinden biridir?",
+      "secenekler": {
+        "A": "İzin talebi",
+        "B": "Stok raporu",
+        "C": "İşe giriş raporu",
+        "D": "Devlet yazısı",
+        "E": "Reçete"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 75,
+      "grup": "D",
+      "soru_no": 15,
+      "kaynak_soru_no": 13,
+      "soru": "Ölen kişinin ölüm nedenini saptama amacıyla verilen adli rapor aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Cinsel suç raporu",
+        "B": "Yaş tayini raporu",
+        "C": "Keşif raporu",
+        "D": "Malûliyet raporu",
+        "E": "Otopsi raporu"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 76,
+      "grup": "D",
+      "soru_no": 16,
+      "kaynak_soru_no": 16,
+      "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+        "B": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+        "C": "Hastanede ayakta tedavi olan hastalara verilir.",
+        "D": "Hastanın anamnezine yer verilmez.",
+        "E": "Hastanın kimlik bilgileri bulunmaz."
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 77,
+      "grup": "D",
+      "soru_no": 17,
+      "kaynak_soru_no": 18,
+      "soru": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve \"Büyük Üstat\" ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "İbn-i Sina'dır",
+        "B": "Ali Kuşçu'dur",
+        "C": "İbrahim Efendi'dir",
+        "D": "Akşemseddin'dir",
+        "E": "İsmail Gelenbevi'dir"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 78,
+      "grup": "D",
+      "soru_no": 18,
+      "kaynak_soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+      "secenekler": {
+        "A": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+        "B": "İyi kayıt pratikleri",
+        "C": "Zayıf belgeleme modellerinin ortaya çıkması",
+        "D": "Gerekli tüm raporların bulunması",
+        "E": "Hastanın tanımlamasının her formun üstünde olması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 79,
+      "grup": "D",
+      "soru_no": 19,
+      "kaynak_soru_no": 20,
+      "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Birinci Basamak Tedavi Hizmetleri",
+        "B": "İkinci Basamak Tedavi Hizmetleri",
+        "C": "Üçüncü Basamak Tedavi Hizmetleri",
+        "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+        "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 80,
+      "grup": "D",
+      "soru_no": 20,
+      "kaynak_soru_no": 19,
+      "soru": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+      "secenekler": {
+        "A": "Ağız ve diş sağlığı hizmetleri",
+        "B": "Acil sağlık hizmetleri",
+        "C": "Ecza depolarından ilaç temini",
+        "D": "Kadın ve üreme sağlığı hizmetleri",
+        "E": "Ruh sağlığı programlarına dair hizmetler"
+      },
+      "dogru_cevap": "C"
+    }
+  ]
+}

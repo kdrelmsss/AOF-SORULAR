@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "\"Osteomalacia\" teriminin anlamı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Göz ağrısı",
+      "B": "Göğüs ağrısı",
+      "C": "Kemik yumuşaması",
+      "D": "Böbrek iltihabı",
+      "E": "Kulak kanaması"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 2,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Tıp terimlerinde \"felç\" anlamı veren son ek aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "-plegia",
+      "B": "-philia",
+      "C": "-lysis",
+      "D": "-rhexis",
+      "E": "-penia"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 3,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "\"Yeme, yutma\" anlamına gelen kök aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Phag/o",
+      "B": "Blast/o",
+      "C": "Troph/o",
+      "D": "Plas",
+      "E": "Trop"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 4,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "\"Cytogenesis\" teriminin kökünün anlamı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Salgı bezi",
+      "B": "Çekirdek",
+      "C": "Doku",
+      "D": "Hücre",
+      "E": "Vücut"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 5,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Tıp terminolojisinde \"g\" harfi \"e, i, y\" harflerinden önce gelirse nasıl okunur?",
+    "siklar": {
+      "A": "s",
+      "B": "p",
+      "C": "g",
+      "D": "h",
+      "E": "j"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 6,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Aşağıdaki terimlerden hangisi \"diz kapağı\" anlamına gelir?",
+    "siklar": {
+      "A": "Tarsus",
+      "B": "Articulatio",
+      "C": "Osteosit",
+      "D": "Fascia",
+      "E": "Patella"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 7,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Dokular arasında kalan sıvının kana geri döndürülmesi, ince bağırsaklardan yağ asitlerinin, gliserolün ve yağda eriyen vitaminlerin emiliminin sağlanması, vücudun patojenlere ve diğer yabancı maddelere karşı korunması gibi görevleri olan sistem aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Endokrin sistem",
+      "B": "Lenfatik sistem",
+      "C": "Üriner sistem",
+      "D": "İmmün sistem",
+      "E": "Portal sistem"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 8,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "\"Macula lutea bölgesinde hasar\" dendiğinde aşağıdaki bölgelerden hangisi kastedilmektedir?",
+    "siklar": {
+      "A": "Koku duyusu ile ilgili epitelin bulunduğu kısım",
+      "B": "Labyrinthus osseus'un ortasında bulunan boşluk",
+      "C": "Sarı pigmentli ve retinanın ışığa en duyarlı olduğu alan",
+      "D": "Göz yuvarlağı boşlukları",
+      "E": "Göz küresinin ortadaki damarlı tabakası"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 9,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "\"İlerletici hareket; yiyecekleri ilerletmek için sindirim duvarı düz kaslarının sıralı ve birbirini izleyen kasılma ve gevşeme dalgaları\" anlamına gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Segmentasyon",
+      "B": "Sekresyon",
+      "C": "Peristaltizm",
+      "D": "Defekasyon",
+      "E": "Kimus"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 10,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Koku haricindeki tüm duyu organlarından gelen uyaranların kortekse ulaşmadan önce geçtiği bölge aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Hypothalamus",
+      "B": "Hemispherium",
+      "C": "Mesencephalon",
+      "D": "Thalamus",
+      "E": "Diencephalon"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 11,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Aşağıdakilerden hangisi birinci basamak sağlık hizmeti sunan kurum/kuruluşlar arasında yer alır?",
+    "siklar": {
+      "A": "Özel hastaneler",
+      "B": "Üremeye yardımcı tedavi merkezleri",
+      "C": "Tıbbi laboratuvarlar",
+      "D": "Hiperbarik oksijen tedavi merkezleri",
+      "E": "Toplum sağlığı merkezleri"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 12,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Bağışıklık sisteminin anormal tepkisinden kaynaklanan, glutene duyarlı enteropati olarak da bilinen hastalık aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Orak hücre hastalığı",
+      "B": "Çölyak hastalığı",
+      "C": "Sedef hastalığı",
+      "D": "Von Willebrand hastalığı",
+      "E": "Crohn hastalığı"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 13,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Aşağıdakilerden hangisi solunum sistemine ait hastalıklardan biridir?",
+    "siklar": {
+      "A": "Guillain-Barré sendromu",
+      "B": "Kistik fibrozis",
+      "C": "Miyokard enfarktüsü",
+      "D": "Lenfadenopati",
+      "E": "Seboreik keratoz"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 14,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "\"Akdeniz anemisi\" olarak da bilinen kalıtsal kan hastalığı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Talasemi",
+      "B": "Lenfadenit",
+      "C": "Hemofili",
+      "D": "Mikroanjiyopati",
+      "E": "Lösemi"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 15,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Ağrılı döküntülerle karakterize, virüs kaynaklı deri sistemi enfeksiyon hastalığı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Egzama",
+      "B": "Ekimoz",
+      "C": "Bası ülseri",
+      "D": "Zona",
+      "E": "Psoriasis"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 16,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Oftalmolojide \"göz tembelliği\" anlamına gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Ambliyopi",
+      "B": "Katarakt",
+      "C": "Üveit",
+      "D": "Miyopi",
+      "E": "Glokom"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 17,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Aşağıdaki tıp bölümlerinden hangisinin temel alanlarından biri skolyoz tedavisidir?",
+    "siklar": {
+      "A": "İmmünoloji ve Alerji Hastalıkları",
+      "B": "Ortopedi ve Travmatoloji",
+      "C": "Deri ve Zührevi Hastalıklar",
+      "D": "Cerrahi Onkoloji",
+      "E": "Kadın Hastalıkları ve Doğum"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 18,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Tıp etiğinde, \"özerklik\" ilkesinin tanımı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Hekim ve sağlık çalışanının karar verme aşamasında onurluluk ilkesidir.",
+      "B": "Uygulamalarda hasta ve sağlık çalışanının dürüst davranmasıdır.",
+      "C": "Sınırlı sağlık kaynaklarının dağıtımında kimin hangi tedaviyi alacağı kararıdır.",
+      "D": "Hekim veya sağlık çalışanının hastanın çıkarına en uygun şekilde hareket etme gerekliliğidir.",
+      "E": "Hastanın tedaviyi reddetme veya seçme hakkıdır."
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 19,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Sinirin seyri boyunca hissedilen ağrıyı ifade eden terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Akromegali",
+      "B": "Tendinit",
+      "C": "Nevralji",
+      "D": "Bursit",
+      "E": "Mediyastin"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 20,
+    "donem": "2024-2025 Güz Ara",
+    "soru": "Mide veya duodenal ülser hastasının tedavisi aşağıdakilerden hangisinin alanına girer?",
+    "siklar": {
+      "A": "Radyolog",
+      "B": "Oftalmolog",
+      "C": "Nefrolog",
+      "D": "Gastroenterolog",
+      "E": "Romatolog"
+    },
+    "dogru_cevap": "D"
+  }
+]

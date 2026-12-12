@@ -1,0 +1,243 @@
+{
+  "ders_kodu": "SAK101U",
+  "ders_adi": "Tıbbi Belgeleme",
+  "kaynak_dosya": "SAK101U.ARA23-24.pdf",
+  "donem": "2023 - 2024 Güz Dönemi Ara Sınavı",
+  "grup": "A",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi hastane bilgi sistemlerinin ana unsurlarından biri değildir ?",
+      "secenekler": {
+        "A": "Network",
+        "B": "Barkod okuyucu",
+        "C": "İzleme komitesi",
+        "D": "Yazılım",
+        "E": "Donanım"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Renkli dosyalama sisteminin kullanım amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Dosyaların yanlış yerlere kaldırılmasını ve zaman kaybını önlemek",
+        "B": "Arşivde yer ve malzeme tasarrufu sağlamak",
+        "C": "Dosyaların maliyetlerini düşürerek tasarruf sağlamak",
+        "D": "Dosyaların daha temiz ve güzel görünmesini sağlamak",
+        "E": "Dosyaların yıpranmasını önleyerek daha uzun süre kullanımını sağlamak"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir ?",
+      "secenekler": {
+        "A": "Arşiv malzemesini belirlemek ve ayırmak.",
+        "B": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+        "C": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+        "D": "Arşiv malzemesini tekrar yararlanmaya sunmak.",
+        "E": "Arşiv tesisat bakımını yapmak."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi bir belgenin “arşiv belgesi” olabilmesi için gerekli olan özelliklerden biri değildir ?",
+      "secenekler": {
+        "A": "Önemli karar ya da işlemler için gerekli bir belge olması",
+        "B": "Herhangi bir alanda (siyaset, sanat, edebiyat, bilimsel vb.) değer taşıması",
+        "C": "Araştırmacılar tarafından kullanılmayacak olması",
+        "D": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+        "E": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi Hastane Bilgi Sistemine ihtiyaç duyulmasının nedenlerinden biri değildir ?",
+      "secenekler": {
+        "A": "Hastane müdürünün atanması",
+        "B": "Rekabet edebilme stratejilerini planlama",
+        "C": "Yenilikçi yönetim yaklaşımı sunma",
+        "D": "Günlük iş ve işlemlerin yönetimi",
+        "E": "Veri miktarının işlenmesi"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi hastayı tanımlayan sosyoekonomik verilerden biridir?",
+      "secenekler": {
+        "A": "Sigorta ödemeleri",
+        "B": "Gelir kaynağı",
+        "C": "Cepten ödemeler",
+        "D": "Kamu bütçesinden gelen pay",
+        "E": "Geri ödemeler"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi merkezi hasta dosyaları arşiv sisteminin uygulanmasının faydalarından biri değildir ?",
+      "secenekler": {
+        "A": "Hastanenin diğer resmi ve özel kurumlara karşı saygınlık kazanmasına yardımcı olması",
+        "B": "Tıbbi kayıtlar ve hasta dosyalarının daha düzenli tutulması",
+        "C": "Daha az personelle daha etkin bir hizmetin sunulmasını sağlaması",
+        "D": "Hastanın önceki sağlık durumu ile ilgili bilgilere kolayca ulaşılacağından gereksiz tetkik yapılmasının önlenmesi",
+        "E": "Hastane maliyetlerini arttırması"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 8,
+      "soru": "“Geçmişin bekçisi, geleceğin kurucusu” olarak tanımlanan meslek aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İdari mali işler müdürü",
+        "B": "Sağlık bakım hizmetleri müdürü",
+        "C": "Başhekim",
+        "D": "Arşivci",
+        "E": "Kalite ve destek hizmetleri müdürü"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Tıbbi belgelerin bilimsel kurallara uygun olarak toplanması, yeniden düzenlenmesi, saklanması ve gerektiğinde hizmete sunulması ile ilgili işlemlerin tümüne ne ad verilir?",
+      "secenekler": {
+        "A": "Belge yönetimi",
+        "B": "Dosyalama",
+        "C": "Tıbbi belgeleme",
+        "D": "Veri girişi",
+        "E": "Veri yönetimi"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Üniversite hastaneleri yönetim yapısı ve organizasyonuna göre arşiv müdürü kime bağlı olarak çalışmaktadır?",
+      "secenekler": {
+        "A": "Hastane başhekimine",
+        "B": "Mesul müdüre",
+        "C": "Dosyalama bölümü sorumlusuna",
+        "D": "Hastane baş müdürüne",
+        "E": "İdari mali işler müdürüne"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 11,
+      "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir ?",
+      "secenekler": {
+        "A": "Ölüm nedeniyle maddi ve manevi tazminat",
+        "B": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+        "C": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+        "D": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat",
+        "E": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Bu soru iptal edilmiştir.",
+      "secenekler": {},
+      "dogru_cevap": "İptal"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Sağlık kurumlarına müracaat eden hastaların, sağlık kurumunda kaldıkları süre içinde muayene, teşhis, tedavi ve bakımları ile ilgili işlemlere ait kayıtların elektronik ortamda tutulması ile oluşturulan dosyalara ne ad verilir?",
+      "secenekler": {
+        "A": "Elektronik hasta dosyası",
+        "B": "Web dokümanı",
+        "C": "Dijital veri kaydı",
+        "D": "Elektronik belge",
+        "E": "Dijital hasta kaydı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Hasta Hakları Yönetmeliği’ne göre kayıtların mülkiyeti esasen kime aittir?",
+      "secenekler": {
+        "A": "Hastane başhekimine",
+        "B": "İl sağlık müdürüne",
+        "C": "Sağlık bakanına",
+        "D": "Sağlık kuruluşuna",
+        "E": "Hastane müdürüne"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Bir hastaya ait dosyanın kaybedilmesi aşağıdaki kusurlardan hangisine örnektir?",
+      "secenekler": {
+        "A": "Sağlık kusuruna",
+        "B": "Kişisel kusura",
+        "C": "Hizmet kusuruna",
+        "D": "Hasta yakınının kusuruna",
+        "E": "Tüzel kusura"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Kayıtları tutmakla yükümlü sağlık çalışanının kayıtlarda yanlışlık yapması sonucu hastaya yanlış dozda ilaç verilmesi aşağıdaki kişisel kusur türlerinden hangisine girer?",
+      "secenekler": {
+        "A": "Kayıtların yanlışlığından doğan sorumluluk",
+        "B": "Kayıtların eksikliğinden doğan sorumluluk",
+        "C": "Sır saklama yükümlülüğü açısından sorumluluk",
+        "D": "Bilgilendirilme sorumluluğu",
+        "E": "İyi bir hizmet verme sorumluluğu"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Bu soru iptal edilmiştir. Aşağıdakilerden hangisi hasta dosyasının, hasta açısından önemini ifade etmektedir?",
+      "secenekler": {
+        "A": "Hastanedeki ilaç ve malzeme yönetimi gibi konuların araştırılmasına yardımcı olması",
+        "B": "Sağlık profesyonellerin yaptıkları işlemler ve bunların uygunluğunun denetlenmesi",
+        "C": "Hastane hakkında detaylı istatistiki bilgiye ulaşılabilmesi",
+        "D": "Hastanenin kendi kalite sistemini ve hizmet kalitesini değerlendirmesi",
+        "E": "Hastaya kısa zamanda kesin tanı konulmasına yardımcı olması"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıdakilerden hangisi hasta dosyalarının kullanıcıları ve kullanım alanları arasında sayılmaz ?",
+      "secenekler": {
+        "A": "Halk sağlığı birimlerinde, bölgesel hastalıkların dokusunun çıkarılarak verilecek hizmet ve eğitimlerin planlanması",
+        "B": "Ameliyathanelerde cerrahi yöntemlerin belirlenmesi",
+        "C": "Mahkemelerde, adli vakalarla ilgili hüküm verileceği zamanlar",
+        "D": "Eğitim kurumlarında, var olan programların gözden geçirilip uygun yeni programların geliştirilmesi",
+        "E": "Devlet hizmetlerinde, sağlık ve eğitim kurumlarına ödenecek bütçeyi belirleme"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Vekil dosya",
+        "B": "Taşınır fiş",
+        "C": "Tıbbi kayıt",
+        "D": "Yardımcı dosya",
+        "E": "Hasta dosyası"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 20,
+      "soru": "Tıp Fakültesi Hastanelerinde adli rapor dosyaları kurum arşivlerinde kaç yıl süre ile saklanmalıdır?",
+      "secenekler": {
+        "A": "10",
+        "B": "20",
+        "C": "50",
+        "D": "100",
+        "E": "150"
+      },
+      "dogru_cevap": "D"
+    }
+  ]
+}

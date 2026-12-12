@@ -1,0 +1,731 @@
+{
+  "exam": {
+    "institution": "Anadolu Üniversitesi - Açıköğretim Sistemi",
+    "term": "2026-2027 Güz Dönemi Ara Sınavı",
+    "course": "TEMEL BİLGİ TEKNOLOJİLERİ",
+    "code": "BIL111A.ARA26-27",
+    "total_questions": 60
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Geleneksel yöntemlerle işlenmesi ve çözümlenmesi zor olan yüksek hacimli veri kümesine ne ad verilir?",
+      "options": {
+        "A": "Enformasyon",
+        "B": "Büyük veri",
+        "C": "Semantik bellek",
+        "D": "Bilgi",
+        "E": "Ham öge"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 2,
+      "question": "Yerel alan ağlarından (LAN) belirli ölçüde daha geniş olan, büyük iş yerlerinde, üniversitelerde veya devlet dairelerinin farklı şubeleri arasında ele alınan ağ türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Eşdüzey (P2P) ağlar",
+        "B": "Özel sanal ağlar (VPN)",
+        "C": "Geniş alan ağları (WAN)",
+        "D": "Depolama alan ağları (SAN)",
+        "E": "Metropol alan ağları (MAN)"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 3,
+      "question": "Bilgisayarın omurgası olarak tüm donanım birimlerinin birbirleriyle veri iletişimini sağlayan sistem birimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Merkezî işlem birimi",
+        "B": "Sabit disk",
+        "C": "Güç bağlantı noktası",
+        "D": "Anakart",
+        "E": "Ekran kartı"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "question": "Fiziksel tüm parçaların kullanıcı amaçları doğrultusunda gerekli işlemleri yapabilmesine olanak tanıyan programlar aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yazılım",
+        "B": "Mikrodenetleyici",
+        "C": "Yarı iletken malzeme",
+        "D": "Dijital cihaz",
+        "E": "Donanım"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdakilerden hangisi sanallaştırma (sanal makine) oluşturmak için kullanılan yazılımlardan biridir?",
+      "options": {
+        "A": "macOS",
+        "B": "VirtualBox",
+        "C": "Pardus",
+        "D": "MS-DOS",
+        "E": "Android"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "question": "Microsoft Word'te Gezinti Bölmesi olarak adlandırılan ve belgeye genel bir bakış sağlayan başlıkları bir arada görme işlevinin, Google Docs'taki karşılığı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Paragraf boşluğu",
+        "B": "Giriş araçları",
+        "C": "Bağlı nesneler",
+        "D": "Kontrol listesi",
+        "E": "Doküman sekmeleri"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 7,
+      "question": "Bir konuya başka bir eserdeki içerikten bahsedilerek veya alıntı yapılarak gerçekleşen değinme biçimlerinin her birine ne ad verilir?",
+      "options": {
+        "A": "Alıntı (Atıf)",
+        "B": "Paragraf aralığı",
+        "C": "Durum çubuğu",
+        "D": "Alt bilgi",
+        "E": "Üst bilgi"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "question": "Bilgisayarın temel bileşenleri ve bu bileşenlere örnek olan aygıtlar eşleştirmelerinden hangisi doğrudur?",
+      "options": {
+        "A": "Klavye - Depolama birimi",
+        "B": "Mikrofon - Depolama birimi",
+        "C": "Yazıcı - Giriş birimi",
+        "D": "Ağ kartı - İletişim birimi",
+        "E": "SSD - İletişim birimi"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "question": "Bir yazılım projesinde aynı geliştiricinin hem kullanıcıların gördüğü arayüzü hem de sunucu ve veri tabanı işlemlerini hazırlaması istenmektedir. Buna göre bu görev için belirlenen rol aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Veri Analitiği Uzmanı",
+        "B": "Frontend Developer",
+        "C": "UX Designer",
+        "D": "Full Stack Developer",
+        "E": "DevOps Mühendisi"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "question": "İnternet ile World Wide Web arasındaki ilişki aşağıdakilerden hangisinde doğru açıklanmıştır?",
+      "options": {
+        "A": "İnternet yalnızca web sayfalarından oluşur.",
+        "B": "WWW fiziksel bir ağ, internet ise uygulama yazılımıdır.",
+        "C": "WWW, internet altyapısı üzerinde çalışan hizmetlerden biridir.",
+        "D": "WWW yalnızca e-posta gönderimi için kullanılan bir protokoldür.",
+        "E": "İnternet ve WWW farklı adlarla ifade edilen aynı sistemdir."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "question": "Tarayıcıyla bilgisayara aktarılan bir görüntünün içindeki yazılı metinlerin algılanarak metne dönüştürülmesini sağlayan teknoloji aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Optik karakter tanıma (OCR)",
+        "B": "Optik işaret tanıma (OMR)",
+        "C": "Dosya transfer protokolü (FTP)",
+        "D": "Alan adı sistemi (DNS)",
+        "E": "Hiper-metin transfer protokolü (HTTP)"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "question": "Projeksiyon cihazlarında yansıtılan görüntünün ışık gücünü ifade etmek için kullanılan değer aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "inç",
+        "B": "Hertz",
+        "C": "Volt",
+        "D": "ANSI lümen",
+        "E": "DPI"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "question": "Ekran kartlarında grafik üretmek için kullanılan özel işlemci aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "BIOS",
+        "B": "GPU",
+        "C": "ROM",
+        "D": "RAM",
+        "E": "CPU"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "question": "Ortak özelliklere sahip dosyaların bir arada tutulduğu bölümler hangisidir?",
+      "options": {
+        "A": "Metin belgesi",
+        "B": "Kabuk",
+        "C": "Klasör",
+        "D": "İşlem",
+        "E": "Uzantı"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "question": "Aşağıdakilerden hangisi Linux dağıtımlarından biridir?",
+      "options": {
+        "A": "macOS",
+        "B": "iOS",
+        "C": "Red Hat",
+        "D": "MS-DOS",
+        "E": "Vista"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 16,
+      "question": "Microsoft Word'de bir kurumun birimleri arasındaki hiyerarşiyi hazır bir diyagram düzeni kullanarak göstermek isteyen kullanıcı aşağıdaki özelliklerden hangisinden yararlanmalıdır?",
+      "options": {
+        "A": "WordArt",
+        "B": "Simgeler",
+        "C": "Filigran",
+        "D": "Bağlantı",
+        "E": "SmartArt"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 17,
+      "question": "Uzun bir Word belgesinin giriş ve sonuç bölümlerini aynı anda ekranda görüntülemek isteyen kullanıcının yararlanması gereken düğme aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gezinti bölmesi",
+        "B": "Kılavuz çizgileri",
+        "C": "Böl",
+        "D": "Yakınlaştır",
+        "E": "Cetvel"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "question": "Google Docs'ta aynı belge üzerinde çalışan kişilerin yorum eklemesi, öneriler sunması ve değişiklikleri çalışma sırasında inceleyebilmesi aşağıdakilerden hangisi ile ifade edilir?",
+      "options": {
+        "A": "Sayfa düzenini biçimlendirme",
+        "B": "Bağlı nesneleri güncelleme",
+        "C": "Belge şablonu uygulama",
+        "D": "Otomatik kaynakça oluşturma",
+        "E": "Gerçek zamanlı ortak çalışma"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 19,
+      "question": "Windows işletim sisteminde komut istemi penceresine ulaşmak için \"Çalıştır\" ekranına aşağıdakilerden hangisi yazılmalıdır?",
+      "options": {
+        "A": "touch",
+        "B": "cmd",
+        "C": "Z shell",
+        "D": "execute",
+        "E": "command"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdakilerden hangisi çevre birimlerinin bilgisayara bağlanmasını sağlayan bağlantı noktalarından (port) biri değildir?",
+      "options": {
+        "A": "ROM",
+        "B": "USB",
+        "C": "VGA",
+        "D": "DVI",
+        "E": "HDMI"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 21,
+      "question": "Bilgi ile sıkça karıştırılan ve hızlı tüketilen bir veri çözümlemesi çıktısı olan kavrama ne ad verilir?",
+      "options": {
+        "A": "Bilgelik",
+        "B": "Bilgi",
+        "C": "Bilişim",
+        "D": "Veri",
+        "E": "Enformasyon"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 22,
+      "question": "Yerel internet servis sağlayıcı ile kurumsal yerel ağlar arasında güvenli bir tünel üzerinden veri iletimi gerçekleştirerek çalışan ağ türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Eşdüzey (P2P) ağlar",
+        "B": "Geniş alan ağları (WAN)",
+        "C": "Özel sanal ağlar (VPN)",
+        "D": "Depolama alan ağları (SAN)",
+        "E": "Metropol alan ağları (MAN)"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "question": "Bir belge üzerindeki resim, yazı, çizim veya nesnenin görüntüsünün bilgisayar ortamına aktarılması için kullanılan girdi birimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Web kamerası",
+        "B": "Barkod okuyucu",
+        "C": "Optik okuyucu",
+        "D": "Tarayıcı",
+        "E": "Joystick"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "question": "Anakart üzerinde sabit bulunan, üzerinde bulunan bilgilerin silinemediği, değiştirilemediği ve sadece okunduğu kalıcı bellek türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ön bellek",
+        "B": "Flash bellek",
+        "C": "ROM",
+        "D": "Sabit disk",
+        "E": "RAM"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "question": "Yazılımların sınıflandırıldığı iki temel kategori aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Donanım ve BIOS yazılımı",
+        "B": "İşletim sistemi ve sürücü yazılımı",
+        "C": "İnternet ve ağ yazılımı",
+        "D": "Ofis ve medya yazılımı",
+        "E": "Sistem ve uygulama yazılımı"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 26,
+      "question": "Bilgisayar sistemlerinde mevcut bulunan fiziksel donanımları kullanarak sanal makinelerin oluşturulması işlemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Dosya transferi",
+        "B": "Bellek yönetimi",
+        "C": "Sanallaştırma",
+        "D": "Grafik arayüzü",
+        "E": "Kaynak yönetimi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "question": "Metin belgelerinin oluşturulup düzenlenmesine ve kaydedilip yazdırılmasına olanak tanıyan elektronik cihaz ya da yazılımlara ne ad verilir?",
+      "options": {
+        "A": "Hesap tablosu",
+        "B": "Sunum aracı",
+        "C": "Kelime işlemci",
+        "D": "Yazılım geliştirme aracı",
+        "E": "Sanallaştırma aracı"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "question": "I. Yazı Tipi\nII. Tablolar\nIII. Paragraf\nIV. Stiller\nYukarıdakilerden hangileri doğrudan metinlerle ilişkili uygulamalardandır?",
+      "options": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "question": "Bir e-ticaret işletmesi, her gün oluşan milyonlarca işlemi yönetmek istemektedir. İşletme, verilerin doğru olup olmadığını denetlemekte ve ileride ulaşacağı veri hacmini tahmin etmek istemektedir. Buna göre bu işletmenin kullanması gereken yaklaşım aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşlenmemiş veri",
+        "B": "Nitel veri",
+        "C": "Nicel veri",
+        "D": "Enformasyon",
+        "E": "Büyük veri"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 30,
+      "question": "Bilgi işleme yaklaşımına göre bilgilerin geçici olarak tutulduğu bellek türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşlemsel bellek",
+        "B": "İmgesel bellek",
+        "C": "Anısal bellek",
+        "D": "Anlamsal bellek",
+        "E": "Kısa süreli bellek"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 31,
+      "question": "Tanıtım amacıyla bir süre ücretsiz olarak kullanılabilen ancak daha sonra kullanıcıdan lisans ücreti talep eden yazılım türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ön sürüm (beta) yazılım",
+        "B": "Kitlesel açık kaynak yazılım",
+        "C": "Ücretsiz (freeware) yazılım",
+        "D": "Demo (shareware) yazılım",
+        "E": "Özgür yazılım"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "question": "Farklı boyutlardaki kağıtlar üzerinde işaretlenmiş alanları algılayıp sayısal değerlere dönüştürerek bilgisayar ortamına aktaran donanım birimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Optik okuyucu",
+        "B": "Mikrofon",
+        "C": "Web kamerası",
+        "D": "Işıklı kalem",
+        "E": "Barkod okuyucu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "question": "Merkezî işlem biriminin içerisinde bulunan ve işlemcinin yaptığı işlerde ilk olarak kullandığı küçük kapasiteli bellek aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sabit disk",
+        "B": "Optik disk",
+        "C": "Flash bellek",
+        "D": "Ön bellek",
+        "E": "Bellek kartı"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "question": "Dosya transfer protokolünü kullanarak kendisine bağlanan istemcilere dosya aktarımı sağlayan sunucu türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Proxy sunucusu",
+        "B": "FTP sunucusu",
+        "C": "Güvenlik sunucusu",
+        "D": "E-posta sunucusu",
+        "E": "DNS sunucusu"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "question": "Bir kullanıcının sabit diskteki dosyaları kopyalaması, taşıması ve silmesi, işletim sisteminin aşağıdaki görevlerinden hangisiyle doğrudan ilişkilidir?",
+      "options": {
+        "A": "Dosya yönetimi",
+        "B": "İşlem yönetimi",
+        "C": "Donanımı başlatma",
+        "D": "Ana bellek tahsisi",
+        "E": "Giriş çıkış yönetimi"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 36,
+      "question": "Pardus işletim sisteminin temel aldığı Linux dağıtımı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Debian",
+        "B": "Fedora",
+        "C": "Ubuntu",
+        "D": "Red Hat",
+        "E": "Kali Linux"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "question": "VirtualBox kurulumunda, sanal makineye yüklenecek işletim sisteminin önyüklenebilir kurulum imaj dosya biçimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "VM",
+        "B": "ISO",
+        "C": "CFG",
+        "D": "CONF",
+        "E": "LOG"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "question": "Microsoft Word (Windows OS) belgesinde geçen bir sözcüğü bulup başka bir sözcükle değiştirmek için kullanılan klavye kısayolu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CTRL+H",
+        "B": "CTRL+B",
+        "C": "CTRL+N",
+        "D": "CTRL+P",
+        "E": "CTRL+O"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "question": "Aşağıdakilerden hangisi Microsoft Word'de belgeyi korumaya yönelik işlemlerden biri değildir?",
+      "options": {
+        "A": "Belge üzerinde düzenlemeyi kısıtlama",
+        "B": "Belgenin farklı sürümleri arasındaki farkları karşılaştırma",
+        "C": "Belgeye erişimi kısıtlama",
+        "D": "Belgeyi parola ile şifreleme",
+        "E": "Belgeye dijital imza ekleme"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "question": "Google Docs'ta kullanıcının konuşmasının doğrudan belge metnine dönüştürülmesini sağlayan özellik aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Belgeyi çevir",
+        "B": "Sesle yazma",
+        "C": "Yazım ve dil bilgisi",
+        "D": "Önerme modu",
+        "E": "Giriş araçları"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 41,
+      "question": "Ackoff tarafından 1989 yılında tanımlanan bilgi hiyerarşisinin dört temel unsuru aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bilgelik, yapay zeka, enformasyon, veri",
+        "B": "Makine öğrenmesi, bilgi, bilgelik, bilişim",
+        "C": "Veri, bilgi, bilişim, enformasyon",
+        "D": "Bilişim, veri, bilgi, bilgelik",
+        "E": "Veri, enformasyon, bilgi, bilgelik"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 42,
+      "question": "Aşağıdakilerden hangisi ağ cihazlarını görüntüleyip yönetmeye yarayan yönetim protokollerinden biridir?",
+      "options": {
+        "A": "IRC (İnternet Aktarmalı Sohbet)",
+        "B": "IP (İnternet Protokolü)",
+        "C": "SSL (Güvenli Soket Katmanı)",
+        "D": "SNMP (Basit Ağ Yönetim Protokolü)",
+        "E": "SFTP (Güvenli Dosya Transferi Protokolü)"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 43,
+      "question": "Bilgisayarı oluşturan fiziksel tüm parçalara ne ad verilir?",
+      "options": {
+        "A": "Merkezî işlem birimi",
+        "B": "Sistem birimi",
+        "C": "Çevre birimi",
+        "D": "Donanım",
+        "E": "Yazılım"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "question": "Anlam ifade eden en küçük veri birimi olan ve 8 Bit'in bir araya gelmesiyle oluşan ölçü birimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bayt",
+        "B": "Bit",
+        "C": "Kilobayt",
+        "D": "Terabayt",
+        "E": "Petabayt"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 45,
+      "question": "Aşağıdakilerden hangisi, işletim sistemlerinin görevlerine destek işlem programlarından (hizmet yazılımlarından) biridir?",
+      "options": {
+        "A": "Video konferans programları",
+        "B": "Çizim programları",
+        "C": "Animasyon yapım programları",
+        "D": "Disk biçimlendirme yazılımları",
+        "E": "Sunum programları"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "question": "Microsoft firmasının geliştirdiği Windows Pro işletim sistemi yüklü ve 64-bit işlemcili bilgisayarlarda kullanılan sanallaştırma yazılımı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hyper-V",
+        "B": "VirtualBox",
+        "C": "iOS",
+        "D": "MS-DOS",
+        "E": "VMware Workstation Player"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "question": "Kelime işlemcilerde farklı işlevlere sahip sekmeleri içeren üst erişim yapısına ne ad verilir?",
+      "options": {
+        "A": "Ek pencere",
+        "B": "Sekme",
+        "C": "Alt menü",
+        "D": "Düğme",
+        "E": "Şerit"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 48,
+      "question": "Microsoft Word uygulamasında belge metninin arka planında ve tüm sayfalarda yer alan, yazara veya kuruma özel tanımlayıcı metin veya resimlere ne ad verilir?",
+      "options": {
+        "A": "Dipnot",
+        "B": "Filigran",
+        "C": "Yer işareti",
+        "D": "Tema",
+        "E": "Altbilgi"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 49,
+      "question": "Microsoft Word uygulamasında yeni bir belge açma işlevini gerçekleştiren klavye kısayolu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CTRL+P",
+        "B": "CTRL+Y",
+        "C": "CTRL+K",
+        "D": "CTRL+N",
+        "E": "CTRL+F"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "question": "Aşağıdakilerden hangisi uygulama yazılımlarına verilecek örneklerden biridir?",
+      "options": {
+        "A": "Windows",
+        "B": "Google Chrome",
+        "C": "Mac OS",
+        "D": "Ubuntu",
+        "E": "Red Hat"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 51,
+      "question": "Bir verinin, ağ üzerinden gönderilmeden önce paketlere ayrılması ve hedef ağ adresine yönlendirilmesi süresinde görev alan protokoller aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "HTTP - HTTPS",
+        "B": "SNMP - ICMP",
+        "C": "SSL - SFTP",
+        "D": "UDP - TCP",
+        "E": "TCP - IP"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 52,
+      "question": "Yedekleme, depolama ve veri paylaşımına olanak tanıyan ağ türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "LAN",
+        "B": "MAN",
+        "C": "WAN",
+        "D": "VPN",
+        "E": "SAN"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 53,
+      "question": "Ekranlarda görüntü .......... adı verilen yanıp sönebilen çok küçük noktalar yardımıyla oluşturulmaktadır. Bu noktalar kırmızı, yeşil ve mavi renklerin farklı oranlarda birleşimi ile oluşmaktadır. Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "piksel",
+        "B": "amper",
+        "C": "ohm",
+        "D": "watt",
+        "E": "hertz"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 54,
+      "question": "Bilgisayarın kablolu ağa bağlanması için kullanılan ethernet kablosunun takıldığı bağlantı noktası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "PS/2",
+        "B": "RJ-45",
+        "C": "HDMI",
+        "D": "SATA",
+        "E": "VGA"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 55,
+      "question": "Daha önce ziyaret edilen web sayfalarına ait verilerin bir kopyasını tutarak aynı sayfalara yeniden erişmek isteyen istemcilere verileri hızlı biçimde sunabilen sunucu türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "FTP sunucusu",
+        "B": "DNS sunucusu",
+        "C": "Proxy sunucusu",
+        "D": "E-posta sunucusu",
+        "E": "Güvenlik sunucusu"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 56,
+      "question": "Kullanıcının işlemleri metin biçiminde komutlar yazarak gerçekleştirdiği arayüz türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mobil kullanıcı arayüzü",
+        "B": "Grafik kullanıcı arayüzü",
+        "C": "Komut satırı arayüzü",
+        "D": "Çekirdek arayüzü",
+        "E": "Kabuk arayüzü"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 57,
+      "question": "Bilgisayara bağlanan bir yazıcının işletim sistemi tarafından otomatik olarak tanınmaması durumunda aşağıdaki işlemlerden hangisinin yapılması gerekir?",
+      "options": {
+        "A": "Kullanıcı hesabının parolasının değiştirilmesi",
+        "B": "Yazıcının marka ve modeline uygun aygıt sürücüsünün manuel tanıtılması",
+        "C": "Ekranın çözünürlük değerinin artırılması",
+        "D": "Bilgisayarın tarih ve saat ayarlarının düzenlenmesi",
+        "E": "Yazdırılacak belgenin farklı bir klasöre taşınması"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 58,
+      "question": "Mobil işletim sistemlerinin kişisel bilgisayar işletim sistemlerinden farklılaşmasının temel nedeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mobil cihazlarda veri depolanamaması",
+        "B": "Mobil cihazların yalnızca internete bağlıyken çalışabilmesi",
+        "C": "Mobil cihazların donanım özellikleri ve kullanım gereksinimlerinin farklı olması",
+        "D": "Mobil cihazlarda uygulama yazılımlarının çalıştırılamaması",
+        "E": "Mobil cihazların kullanıcı arayüzüne ihtiyaç duymaması"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 59,
+      "question": "Bir Google Docs belgesinde başka dosyalarla bağlantılı olarak kullanılan grafik, tablo veya çizimleri görüntülemek ve güncellemek için kullanılan özellik aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Giriş araçları",
+        "B": "Doküman sekmeleri",
+        "C": "Bağlı nesneler",
+        "D": "Denklem düzenleyicisi",
+        "E": "Kontrol listesi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 60,
+      "question": "Microsoft Word'de (Windows OS) hazırlanan bir belgenin karakter, sözcük, satır, paragraf ve sayfa sayılarını ayrıntılı olarak görmek için kullanılan özellik aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sözcük sayısı",
+        "B": "Eş anlamlılar",
+        "C": "Değişiklikleri izle",
+        "D": "Yazım ve dil bilgisi",
+        "E": "Karşılaştır"
+      },
+      "answer": "A"
+    }
+  ]
+}

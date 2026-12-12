@@ -1,0 +1,587 @@
+{
+  "course": "SAK101U - Tıbbi Belgeleme",
+  "period": "2022-2023",
+  "count": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastanın sigorta ödemeleri ile ilgili itirazları"
+        },
+        {
+          "key": "B",
+          "text": "Yasal meseleler"
+        },
+        {
+          "key": "C",
+          "text": "Kalite izleme değerlendirme"
+        },
+        {
+          "key": "D",
+          "text": "Hasta bakım hizmetlerinin yönetimi"
+        },
+        {
+          "key": "E",
+          "text": "Bilimsel araştırmalar"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Hastanın sigorta ödemeleri ile ilgili itirazları",
+      "period": "2022-2023"
+    },
+    {
+      "id": 2,
+      "question": "Aşağıdakilerden hangisi Hastane Bilgi Sistemine ihtiyaç duyulmasının nedenlerinden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yenilikçi yönetim yaklaşımı sunma"
+        },
+        {
+          "key": "B",
+          "text": "Veri miktarının işlenmesi"
+        },
+        {
+          "key": "C",
+          "text": "Hastane müdürünün atanması"
+        },
+        {
+          "key": "D",
+          "text": "Rekabet edebilme stratejilerini planlama"
+        },
+        {
+          "key": "E",
+          "text": "Günlük iş ve işlemlerin yönetimi"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Hastane müdürünün atanması",
+      "period": "2022-2023"
+    },
+    {
+      "id": 3,
+      "question": "Aşağıdakilerden hangisi hasta dosyasının, hasta açısından önemini ifade etmektedir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastaya kısa zamanda kesin tanı konulmasına yardımcı olması"
+        },
+        {
+          "key": "B",
+          "text": "Hastanenin kendi kalite sistemini ve hizmet kalitesini değerlendirmesi"
+        },
+        {
+          "key": "C",
+          "text": "Hastane hakkında detaylı istatistiki bilgiye ulaşılabilmesi"
+        },
+        {
+          "key": "D",
+          "text": "Hastanedeki ilaç ve malzeme yönetimi gibi konuların araştırılmasına yardımcı olması"
+        },
+        {
+          "key": "E",
+          "text": "Sağlık profesyonellerin yaptıkları işlemler ve bunların uygunluğunun denetlenmesi"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Hastaya kısa zamanda kesin tanı konulmasına yardımcı olması",
+      "period": "2022-2023"
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdakilerden hangisi elektronik hasta kayıt sisteminin zayıf yönlerinden biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi"
+        },
+        {
+          "key": "B",
+          "text": "İlk yatırım maliyetlerinin yüksek olması"
+        },
+        {
+          "key": "C",
+          "text": "Ayni dokümana birden fazla kullanıcının aynı anda ulaşabilmesi"
+        },
+        {
+          "key": "D",
+          "text": "Arşiv olarak kullanılacak fiziksel alanda çok büyük ölçüde kazanç sağlanması"
+        },
+        {
+          "key": "E",
+          "text": "Verilerin birleştirilmesini kolaylaştırması"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "İlk yatırım maliyetlerinin yüksek olması",
+      "period": "2022-2023"
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdakilerden hangisi hasta dosyaları arşiv komitesinin görev ve sorumluluklarından biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mahkemelerden gelen yazılara zamanında cevap vermek"
+        },
+        {
+          "key": "B",
+          "text": "Tıbbi karar verme sürecinde özellikle hekimlerin ihtiyaç duydukları desteği sağlamak"
+        },
+        {
+          "key": "C",
+          "text": "Hasta dosyalarının istenilen standartlara uygun olarak tamamlanmasını sağlamak"
+        },
+        {
+          "key": "D",
+          "text": "Tıbbi kayıt sistemini kurmak"
+        },
+        {
+          "key": "E",
+          "text": "Hastanın önceki sağlık durumu ile ilgili bilgilere ulaşmak"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Hasta dosyalarının istenilen standartlara uygun olarak tamamlanmasını sağlamak",
+      "period": "2022-2023"
+    },
+    {
+      "id": 6,
+      "question": "Renkli dosyalama sisteminin kullanım amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dosyaların maliyetlerini düşürerek tasarruf sağlamak"
+        },
+        {
+          "key": "B",
+          "text": "Dosyaların yanlış yerlere kaldırılmasını ve zaman kaybını önlemek"
+        },
+        {
+          "key": "C",
+          "text": "Dosyaların yıpranmasını önleyerek daha uzun süre kullanımını sağlamak"
+        },
+        {
+          "key": "D",
+          "text": "Dosyaların daha temiz ve güzel görünmesini sağlamak"
+        },
+        {
+          "key": "E",
+          "text": "Arşivde yer ve malzeme tasarrufu sağlamak"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Dosyaların yanlış yerlere kaldırılmasını ve zaman kaybını önlemek",
+      "period": "2022-2023"
+    },
+    {
+      "id": 7,
+      "question": "Tıp Fakültesi Hastanelerinde hasta dosyaları kurum arşivlerinde kaç yıl süre ile saklanmalıdır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 yıl"
+        },
+        {
+          "key": "B",
+          "text": "50 yıl"
+        },
+        {
+          "key": "C",
+          "text": "100 yıl"
+        },
+        {
+          "key": "D",
+          "text": "25 yıl"
+        },
+        {
+          "key": "E",
+          "text": "10 yıl"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "100 yıl",
+      "period": "2022-2023"
+    },
+    {
+      "id": 8,
+      "question": "Mesleki ilişki nedeni ile öğrenilen hasta bilgileri aşağıdaki durumların hangisinde kullanılabilir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toplantı ve yayınlarda kullanılabilir."
+        },
+        {
+          "key": "B",
+          "text": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir."
+        },
+        {
+          "key": "C",
+          "text": "Ticari ilişkiler doğrultusunda üçüncü şahıslarla paylaşılabilir."
+        },
+        {
+          "key": "D",
+          "text": "Tıbbi amaçlı olması durumunda üçüncü şahıslarla paylaşılabilir."
+        },
+        {
+          "key": "E",
+          "text": "Hastanın ismi kullanılmadan kişisel verileri paylaşılabilir."
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir.",
+      "period": "2022-2023"
+    },
+    {
+      "id": 9,
+      "question": "Bu sınıflandırma özellikle kanser hastalarının tedavi ve izlemlerinin yapıldığı merkezler tarafından yaygın olarak kullanılmaktadır. Bu sistemde sınıflandırma, tümörün morfolojisi ve vücutta bulunduğu yere göre yapılır. Yukarıda anlatılan hastalık sınıflandırma sistemi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Read Klinik Sınıflandırması"
+        },
+        {
+          "key": "B",
+          "text": "Uluslararası Temel Sağlık Hizmetleri Sınıflandırması"
+        },
+        {
+          "key": "C",
+          "text": "Tıp ve Veteriner Hekimlikte Sistematik Terminoloji"
+        },
+        {
+          "key": "D",
+          "text": "Uluslararası Hastalık Sınıflandırması Onkoloji"
+        },
+        {
+          "key": "E",
+          "text": "Evrensel Medikal Dil Sistemi"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Uluslararası Hastalık Sınıflandırması Onkoloji",
+      "period": "2022-2023"
+    },
+    {
+      "id": 10,
+      "question": "Hastalıkların uluslararası sınıflandırmasından sorumlu olan uluslararası örgüt aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dünya Aile Hekimleri Birliği"
+        },
+        {
+          "key": "B",
+          "text": "Pan Amerikan Sağlık Örgütü"
+        },
+        {
+          "key": "C",
+          "text": "Uluslararası Hekimler Birliği"
+        },
+        {
+          "key": "D",
+          "text": "Birleşmiş Milletler"
+        },
+        {
+          "key": "E",
+          "text": "Dünya Sağlık Örgütü"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Dünya Sağlık Örgütü",
+      "period": "2022-2023"
+    },
+    {
+      "id": 11,
+      "question": "Ağız boşluğu ve ilişkili dokularda oluşan hastalıkların kodlanması amacıyla doğrudan ICD 10’dan geliştirilmiş sınıflandırma sistemi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uluslararası Hastalık Sınıflandırması Onkoloji"
+        },
+        {
+          "key": "B",
+          "text": "Tıp ve Veteriner Hekimlikte Sistematik Terminoloji"
+        },
+        {
+          "key": "C",
+          "text": "Evrensel Medikal Dil Sistemi"
+        },
+        {
+          "key": "D",
+          "text": "Diş Hekimliği ve Stomatoloji"
+        },
+        {
+          "key": "E",
+          "text": "Read Klinik Sınıflandırması"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Diş Hekimliği ve Stomatoloji",
+      "period": "2022-2023"
+    },
+    {
+      "id": 12,
+      "question": "Kullanımı sağlık raporuna bağlı ve katılım payından muaf ilaçlar için düzenlenmesi gereken raporlar aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tıbbi-Bilimsel Raporlar"
+        },
+        {
+          "key": "B",
+          "text": "Epikriz Raporu-Çıkış Özeti"
+        },
+        {
+          "key": "C",
+          "text": "Ameliyat Raporları"
+        },
+        {
+          "key": "D",
+          "text": "Özürlü Sağlık Kurulu Raporu"
+        },
+        {
+          "key": "E",
+          "text": "İlaç Kullanım Raporları"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "İlaç Kullanım Raporları",
+      "period": "2022-2023"
+    },
+    {
+      "id": 13,
+      "question": "Aşağıdakilerden hangisi Tıbbi-İdari Raporlar sınıflandırması içerisinde yer alan hastalık raporlarından biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "İlaç raporları"
+        },
+        {
+          "key": "B",
+          "text": "İşe giriş raporları"
+        },
+        {
+          "key": "C",
+          "text": "İstirahat raporları"
+        },
+        {
+          "key": "D",
+          "text": "Ameliyat raporları"
+        },
+        {
+          "key": "E",
+          "text": "Özürlü raporları"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "İşe giriş raporları",
+      "period": "2022-2023"
+    },
+    {
+      "id": 14,
+      "question": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastanın kimlik bilgileri bulunmaz."
+        },
+        {
+          "key": "B",
+          "text": "Hastanın anamnezine yer verilmez."
+        },
+        {
+          "key": "C",
+          "text": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez."
+        },
+        {
+          "key": "D",
+          "text": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur."
+        },
+        {
+          "key": "E",
+          "text": "Hastanede ayakta tedavi olan hastalara verilir."
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+      "period": "2022-2023"
+    },
+    {
+      "id": 15,
+      "question": "Bir hastaneye başvuran hastaya tanı ve tedavi sürecinde yapılan tüm işlemlerin, uygulanan tedavi yöntemlerinin, kullanılan ilaç ve malzemelerin takibinin yapıldığı parametre aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dosya tamamlama"
+        },
+        {
+          "key": "B",
+          "text": "Belgeleme"
+        },
+        {
+          "key": "C",
+          "text": "Hizmet tanımı ve izlenebilirliği"
+        },
+        {
+          "key": "D",
+          "text": "Tıbbi dokuman tamamlama"
+        },
+        {
+          "key": "E",
+          "text": "Dokuman tamamlama"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Hizmet tanımı ve izlenebilirliği",
+      "period": "2022-2023"
+    },
+    {
+      "id": 16,
+      "question": "Sağlık hizmetlerinde yapılan bir işin ilk seferinde ve her seferinde istendik koşullarda yapılmasına ne ad verilir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yönetim"
+        },
+        {
+          "key": "B",
+          "text": "Eğitim"
+        },
+        {
+          "key": "C",
+          "text": "İhtiyaç"
+        },
+        {
+          "key": "D",
+          "text": "Kalite"
+        },
+        {
+          "key": "E",
+          "text": "Bilgi"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Kalite",
+      "period": "2022-2023"
+    },
+    {
+      "id": 17,
+      "question": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye’de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Birinci Basamak Tedavi Hizmetleri"
+        },
+        {
+          "key": "B",
+          "text": "İkinci Basamak Tedavi Hizmetleri"
+        },
+        {
+          "key": "C",
+          "text": "Üçüncü Basamak Tedavi Hizmetleri"
+        },
+        {
+          "key": "D",
+          "text": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri"
+        },
+        {
+          "key": "E",
+          "text": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Birinci Basamak Tedavi Hizmetleri",
+      "period": "2022-2023"
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdakilerden hangisi tıbbi dokümantasyonun amaçlarından biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sistemde meydana gelen değişikliklere uyum sağlamak"
+        },
+        {
+          "key": "B",
+          "text": "Sağlık çalışanlarını eğitmek"
+        },
+        {
+          "key": "C",
+          "text": "Ortaya çıkabilecek hukuki durumlara karşı önlem almak"
+        },
+        {
+          "key": "D",
+          "text": "Yasal düzenlemeler ile getirilen zorunlulukları yerine getirmek"
+        },
+        {
+          "key": "E",
+          "text": "Elektronik belge yönetim sistemi ile ilişkili satın almayı tamamlamak"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Elektronik belge yönetim sistemi ile ilişkili satın almayı tamamlamak",
+      "period": "2022-2023"
+    },
+    {
+      "id": 19,
+      "question": "Aşağıdakilerden hangisi Toplum Sağlığı Merkezine bağlı birimlerden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "112 Acil Sağlık Hizmetleri"
+        },
+        {
+          "key": "B",
+          "text": "Deri ve Zührevi Hastalıklar Birimi"
+        },
+        {
+          "key": "C",
+          "text": "Toplum Sağlığı Merkezi İş Sağlığı ve Güvenliği (İSG) Birimi"
+        },
+        {
+          "key": "D",
+          "text": "Verem Savaş Dispanseri (VSD) Birimi"
+        },
+        {
+          "key": "E",
+          "text": "Ana Çocuk Sağlığı ve Aile Planlaması (AÇS-AP) Birimi"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "112 Acil Sağlık Hizmetleri",
+      "period": "2022-2023"
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdakilerden hangisi çevreye yönelik koruyucu sağlık hizmetleri kapsamındadır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aile planlaması"
+        },
+        {
+          "key": "B",
+          "text": "Kişisel hijyen"
+        },
+        {
+          "key": "C",
+          "text": "İlaçla koruma"
+        },
+        {
+          "key": "D",
+          "text": "Sağlık eğitimi"
+        },
+        {
+          "key": "E",
+          "text": "Vektörlerle (haşerelerle) mücadele"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Vektörlerle (haşerelerle) mücadele",
+      "period": "2022-2023"
+    }
+  ]
+}

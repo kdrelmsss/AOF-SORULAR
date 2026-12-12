@@ -1,0 +1,1136 @@
+{
+  "kaynak_dosya": "SAK101U.ARA21-22.pdf",
+  "ders_kodu": "SAK101U",
+  "ders_adi": "TIBBİ BELGELEME",
+  "sinav": "2021-2022 Öğretim Yılı Güz Dönemi Ara Sınavı",
+  "toplam_soru_kaydi": 40,
+  "ozgun_soru_sayisi": 20,
+  "gruplar": {
+    "A": [
+      {
+        "soru_no": 1,
+        "kaynak_soru_no": 1,
+        "soru": "\"Geçmişin bekçisi, geleceğin kurucusu\" olarak tanımlanan meslek aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Arşivci",
+          "B": "Başhekim",
+          "C": "İdari mali işler müdürü",
+          "D": "Sağlık bakım hizmetleri müdürü",
+          "E": "Kalite ve destek hizmetleri müdürü"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 2,
+        "kaynak_soru_no": 2,
+        "soru": "Kişisel becerilere dayanan ve kaydedilmesi daha zor bilgi türlerine ne ad verilir?",
+        "secenekler": {
+          "A": "Veri",
+          "B": "Veri işleme",
+          "C": "Örtük bilgi",
+          "D": "Açık bilgi",
+          "E": "Belge"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 3,
+        "kaynak_soru_no": 3,
+        "soru": "M.Ö. 3000 yılına ait olan ve ilaca dair bilinen ilk kayıt aşağıdaki uygarlıklardan hangisine aittir?",
+        "secenekler": {
+          "A": "Sümerler",
+          "B": "Latinler",
+          "C": "Hititler",
+          "D": "Mısırlılar",
+          "E": "Yunanlar"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 4,
+        "kaynak_soru_no": 4,
+        "soru": "Özel hastanenin tıbbi kayıt ve arşiv sistemini oluşturmak ve kayıtların düzenli ve doğru bir şekilde tutulmasını sağlamak aşağıdakilerden hangisinin görevidir?",
+        "secenekler": {
+          "A": "Başhekim",
+          "B": "İdari Mali İşler Müdür Yardımcısı",
+          "C": "Hasta Dosyaları Arşiv Sorumlusu",
+          "D": "Tıbbi Sekreterlik Bölümü",
+          "E": "Mesul Müdür"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 5,
+        "kaynak_soru_no": 5,
+        "soru": "Aşağıdakilerden hangisi hasta dosyaları arşivlerinde uygulanan örgütlenme modellerindendir?",
+        "secenekler": {
+          "A": "Merkezi örgüt modeli",
+          "B": "Alfabetik örgüt modeli",
+          "C": "Bölgesel (coğrafik) örgüt modeli",
+          "D": "Kronolojik örgüt modeli",
+          "E": "Sayısal örgüt modeli"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 6,
+        "kaynak_soru_no": 6,
+        "soru": "Aşağıdakilerden hangisi sosyoekonomik verilerden biri değildir?",
+        "secenekler": {
+          "A": "Etnik köken",
+          "B": "Meslek",
+          "C": "Eğitim",
+          "D": "Evlilik durumu",
+          "E": "Doktor istemleri"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 7,
+        "kaynak_soru_no": 7,
+        "soru": "Renkli dosyalama sisteminin kullanım amacı aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Arşivde yer ve malzeme tasarrufu sağlamak",
+          "B": "Dosyaların yanlış yerlere kaldırılmasını ve zaman kaybını önlemek",
+          "C": "Dosyaların maliyetlerini düşürerek tasarruf sağlamak",
+          "D": "Dosyaların daha temiz ve güzel görünmesini sağlamak",
+          "E": "Dosyaların yıpranmasını önleyerek daha uzun süre kullanımını sağlamak"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 8,
+        "kaynak_soru_no": 8,
+        "soru": "Aşağıdakilerden hangisi her türlü örgütün faaliyetleri sonucunda oluşan bilginin düzenlenmesi, denetimi, yayımı, kullanımı ve kullanıcılara iletilmesi gibi yönetim ilkelerinin uygulanması olarak tanımlanır?",
+        "secenekler": {
+          "A": "Veri işleme",
+          "B": "Örtük bilgi",
+          "C": "Açık bilgi",
+          "D": "Arşivleme",
+          "E": "Bilgi yönetimi"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 9,
+        "kaynak_soru_no": 9,
+        "soru": "Aşağıdakilerden hangisi klinik veriler arasında yer almaz?",
+        "secenekler": {
+          "A": "Patoloji raporları",
+          "B": "Progres notları",
+          "C": "Cinsiyet",
+          "D": "Hemşire bakım planı",
+          "E": "Ameliyet raporları"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 10,
+        "kaynak_soru_no": 10,
+        "soru": "Hasta indeks kartı özellikle aşağıdakilerden hangisine kısa sürede ulaşmak amacıyla kullanılır?",
+        "secenekler": {
+          "A": "Hasta yakını bilgilerine",
+          "B": "Hastalık kod numarasına",
+          "C": "Hastanın tıbbi geçmişine",
+          "D": "Hasta dosya numarasına",
+          "E": "Hastanın doktor bilgilerine"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 11,
+        "kaynak_soru_no": 11,
+        "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+        "secenekler": {
+          "A": "Grev hakkı",
+          "B": "Hayat hakkı",
+          "C": "Sağlık hizmeti alma hakkı",
+          "D": "Özel hayata ve aile hayatına saygı hakkı",
+          "E": "Ayrımcılığa maruz kalmama hakkı"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 12,
+        "kaynak_soru_no": 12,
+        "soru": "Hasta kayıtlarının saklanma süresi ile ilgili olarak Özel Hastaneler Yönetmeliği'nin 49. maddesine göre, özel hastanelerde tutulan hasta dosyalarının ne kadar süre ile saklanması gerekir?",
+        "secenekler": {
+          "A": "5 Yıl",
+          "B": "10 Yıl",
+          "C": "15 Yıl",
+          "D": "20 Yıl",
+          "E": "25 Yıl"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 13,
+        "kaynak_soru_no": 13,
+        "soru": "I. Sigorta davaları\nII. Yanlış tedavi davaları\nIII. Vasiyetname ve vekalet davaları\nYukarıdakilerden hangisi veya hangileri hasta dosyalarının mahkemelerde delil olarak kullanıldığı davalardır?",
+        "secenekler": {
+          "A": "Yalnız III",
+          "B": "I ve II",
+          "C": "I ve III",
+          "D": "II ve III",
+          "E": "I,II ve III"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 14,
+        "kaynak_soru_no": 14,
+        "soru": "Aşağıdakilerden hangisi problem odaklı hasta kayıtlarında yer almaz?",
+        "secenekler": {
+          "A": "İlerleme notların yazılması",
+          "B": "Problem listesi çıkarılması",
+          "C": "Taburcu notların yazılması",
+          "D": "Kayıtların hizmet verilen klinik, birim veya laboratuvara göre sıralanması",
+          "E": "Tedavi planı ortaya konması"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 15,
+        "kaynak_soru_no": 15,
+        "soru": "I. Hastanın hastaneye olan güveni artacak, kurum saygınlık kazanacaktır,\nII. Tekrar eden tetkik masrafları azalacak,\nIII. Olası tazminat riskleri ile karşılaşılmayacak,\nIV. Sigorta kurumları ile hastane arasındaki anlaşmazlıklar minimize edilecek,\nV. Hastanenin kendi kalite sistemini ve hizmet kalitesini değerlendirilmesinde katkı sağlayacaktır.\nYukarıda verilen özellikler \"hasta dosyasının önemi\" konusunda hangi başlık altında değerlendirilir?",
+        "secenekler": {
+          "A": "Mahkemeler ve Adli Tıp Kurumları Açısından Önemi",
+          "B": "Hastane Açısından Önemi",
+          "C": "Tıbbi Bakımın Değerlendirilmesi Açısından Önemi",
+          "D": "Halk Sağlığı Açısından Açısından Önemi",
+          "E": "Araştırmalar Açısından Önemi"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 16,
+        "kaynak_soru_no": 16,
+        "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği belgeye ne ad verilir?",
+        "secenekler": {
+          "A": "Kişisel kayıt",
+          "B": "Doküman",
+          "C": "Tıbbı doküman",
+          "D": "Hasta dosyası",
+          "E": "Vekil dosya"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 17,
+        "kaynak_soru_no": 17,
+        "soru": "Hastalara kullanılacak ilaçların istekleri, verilen ilaçların kayıtları, ilaç etkileşimi ve uyumu, alerji uyarıları gibi birçok işlemi yapan bilgi sistemi aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Radyoloji Bilgi Sistemleri (RIS)",
+          "B": "Eczane Bilgi Sistemleri (EBS)",
+          "C": "Yönetici Bilgi Sistemleri",
+          "D": "Laboratuvar Bilgi Sistemleri (LBS)",
+          "E": "Bilgisayar Destekli Hasta Takip Sistemleri"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 18,
+        "kaynak_soru_no": 18,
+        "soru": "\"-------, hastaların yaralıların ve sağlığından şüphe edenlerin sağlık kurumuna müracaat ettikten sonra, kurumdan ayrılana kadar hastalığı ile ilgili tutulan tanı ve tedaviye yönelik her türlü yazı, resim, röntgen filmi, bilgisayar çıktısı veya elektronik ortamda tutulan her türlü dokümandır.\" Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "Tıbbi belgeleme",
+          "B": "Belgeleme",
+          "C": "Tıbbi kayıt",
+          "D": "Veri",
+          "E": "Kayıt"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 19,
+        "kaynak_soru_no": 19,
+        "soru": "Kayıtların eksikliğinden doğan sorumluluk aşağıdaki hangi kusur kapsamında değerlendirilir?",
+        "secenekler": {
+          "A": "Hizmet kusuru",
+          "B": "Kişisel kusur",
+          "C": "Kişisel verilerle ilgili kusur",
+          "D": "Bilişim kusuru",
+          "E": "Bilgi edinme kusuru"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 20,
+        "kaynak_soru_no": 20,
+        "soru": "Mesleki ilişki nedeni ile öğrenilen hasta bilgileri aşağıdaki durumların hangisinde kullanılabilir?",
+        "secenekler": {
+          "A": "Tıbbi amaçlı olması durumunda üçüncü şahıslarla paylaşılabilir.",
+          "B": "Toplantı ve yayınlarda kullanılabilir.",
+          "C": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir.",
+          "D": "Ticari ilişkiler doğrultusunda üçüncü şahıslarla paylaşılabilir.",
+          "E": "Hastanın ismi kullanılmadan kişisel verileri paylaşılabilir."
+        },
+        "dogru_cevap": "C"
+      }
+    ],
+    "B": [
+      {
+        "soru_no": 1,
+        "kaynak_soru_no": 7,
+        "soru": "Renkli dosyalama sisteminin kullanım amacı aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Dosyaların yıpranmasını önleyerek daha uzun süre kullanımını sağlamak",
+          "B": "Arşivde yer ve malzeme tasarrufu sağlamak",
+          "C": "Dosyaların daha temiz ve güzel görünmesini sağlamak",
+          "D": "Dosyaların maliyetlerini düşürerek tasarruf sağlamak",
+          "E": "Dosyaların yanlış yerlere kaldırılmasını ve zaman kaybını önlemek"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 2,
+        "kaynak_soru_no": 5,
+        "soru": "Aşağıdakilerden hangisi hasta dosyaları arşivlerinde uygulanan örgütlenme modellerindendir?",
+        "secenekler": {
+          "A": "Alfabetik örgüt modeli",
+          "B": "Merkezi örgüt modeli",
+          "C": "Bölgesel (coğrafik) örgüt modeli",
+          "D": "Kronolojik örgüt modeli",
+          "E": "Sayısal örgüt modeli"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 3,
+        "kaynak_soru_no": 1,
+        "soru": "\"Geçmişin bekçisi, geleceğin kurucusu\" olarak tanımlanan meslek aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Arşivci",
+          "B": "Başhekim",
+          "C": "İdari mali işler müdürü",
+          "D": "Sağlık bakım hizmetleri müdürü",
+          "E": "Kalite ve destek hizmetleri müdürü"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 4,
+        "kaynak_soru_no": 3,
+        "soru": "M.Ö. 3000 yılına ait olan ve ilaca dair bilinen ilk kayıt aşağıdaki uygarlıklardan hangisine aittir?",
+        "secenekler": {
+          "A": "Mısırlılar",
+          "B": "Latinler",
+          "C": "Sümerler",
+          "D": "Yunanlar",
+          "E": "Hititler"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 5,
+        "kaynak_soru_no": 10,
+        "soru": "Hasta indeks kartı özellikle aşağıdakilerden hangisine kısa sürede ulaşmak amacıyla kullanılır?",
+        "secenekler": {
+          "A": "Hasta dosya numarasına",
+          "B": "Hasta yakını bilgilerine",
+          "C": "Hastanın doktor bilgilerine",
+          "D": "Hastalık kod numarasına",
+          "E": "Hastanın tıbbi geçmişine"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 6,
+        "kaynak_soru_no": 8,
+        "soru": "Aşağıdakilerden hangisi her türlü örgütün faaliyetleri sonucunda oluşan bilginin düzenlenmesi, denetimi, yayımı, kullanımı ve kullanıcılara iletilmesi gibi yönetim ilkelerinin uygulanması olarak tanımlanır?",
+        "secenekler": {
+          "A": "Örtük bilgi",
+          "B": "Veri işleme",
+          "C": "Arşivleme",
+          "D": "Bilgi yönetimi",
+          "E": "Açık bilgi"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 7,
+        "kaynak_soru_no": 2,
+        "soru": "Kişisel becerilere dayanan ve kaydedilmesi daha zor bilgi türlerine ne ad verilir?",
+        "secenekler": {
+          "A": "Veri",
+          "B": "Açık bilgi",
+          "C": "Örtük bilgi",
+          "D": "Belge",
+          "E": "Veri işleme"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 8,
+        "kaynak_soru_no": 9,
+        "soru": "Aşağıdakilerden hangisi klinik veriler arasında yer almaz?",
+        "secenekler": {
+          "A": "Patoloji raporları",
+          "B": "Progres notları",
+          "C": "Ameliyet raporları",
+          "D": "Cinsiyet",
+          "E": "Hemşire bakım planı"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 9,
+        "kaynak_soru_no": 6,
+        "soru": "Aşağıdakilerden hangisi sosyoekonomik verilerden biri değildir?",
+        "secenekler": {
+          "A": "Etnik köken",
+          "B": "Doktor istemleri",
+          "C": "Meslek",
+          "D": "Eğitim",
+          "E": "Evlilik durumu"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 10,
+        "kaynak_soru_no": 4,
+        "soru": "Özel hastanenin tıbbi kayıt ve arşiv sistemini oluşturmak ve kayıtların düzenli ve doğru bir şekilde tutulmasını sağlamak aşağıdakilerden hangisinin görevidir?",
+        "secenekler": {
+          "A": "Tıbbi Sekreterlik Bölümü",
+          "B": "Hasta Dosyaları Arşiv Sorumlusu",
+          "C": "İdari Mali İşler Müdür Yardımcısı",
+          "D": "Başhekim",
+          "E": "Mesul Müdür"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 11,
+        "kaynak_soru_no": 20,
+        "soru": "Mesleki ilişki nedeni ile öğrenilen hasta bilgileri aşağıdaki durumların hangisinde kullanılabilir?",
+        "secenekler": {
+          "A": "Toplantı ve yayınlarda kullanılabilir.",
+          "B": "Hastanın ismi kullanılmadan kişisel verileri paylaşılabilir.",
+          "C": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir.",
+          "D": "Ticari ilişkiler doğrultusunda üçüncü şahıslarla paylaşılabilir.",
+          "E": "Tıbbi amaçlı olması durumunda üçüncü şahıslarla paylaşılabilir."
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 12,
+        "kaynak_soru_no": 18,
+        "soru": "\"-------, hastaların yaralıların ve sağlığından şüphe edenlerin sağlık kurumuna müracaat ettikten sonra, kurumdan ayrılana kadar hastalığı ile ilgili tutulan tanı ve tedaviye yönelik her türlü yazı, resim, röntgen filmi, bilgisayar çıktısı veya elektronik ortamda tutulan her türlü dokümandır.\" Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "secenekler": {
+          "A": "Tıbbi kayıt",
+          "B": "Kayıt",
+          "C": "Veri",
+          "D": "Belgeleme",
+          "E": "Tıbbi belgeleme"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 13,
+        "kaynak_soru_no": 12,
+        "soru": "Hasta kayıtlarının saklanma süresi ile ilgili olarak Özel Hastaneler Yönetmeliği'nin 49. maddesine göre, özel hastanelerde tutulan hasta dosyalarının ne kadar süre ile saklanması gerekir?",
+        "secenekler": {
+          "A": "5 Yıl",
+          "B": "10 Yıl",
+          "C": "15 Yıl",
+          "D": "20 Yıl",
+          "E": "25 Yıl"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 14,
+        "kaynak_soru_no": 16,
+        "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği belgeye ne ad verilir?",
+        "secenekler": {
+          "A": "Hasta dosyası",
+          "B": "Doküman",
+          "C": "Tıbbı doküman",
+          "D": "Kişisel kayıt",
+          "E": "Vekil dosya"
+        },
+        "dogru_cevap": "A"
+      },
+      {
+        "soru_no": 15,
+        "kaynak_soru_no": 11,
+        "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+        "secenekler": {
+          "A": "Sağlık hizmeti alma hakkı",
+          "B": "Hayat hakkı",
+          "C": "Grev hakkı",
+          "D": "Özel hayata ve aile hayatına saygı hakkı",
+          "E": "Ayrımcılığa maruz kalmama hakkı"
+        },
+        "dogru_cevap": "C"
+      },
+      {
+        "soru_no": 16,
+        "kaynak_soru_no": 14,
+        "soru": "Aşağıdakilerden hangisi problem odaklı hasta kayıtlarında yer almaz?",
+        "secenekler": {
+          "A": "Problem listesi çıkarılması",
+          "B": "Kayıtların hizmet verilen klinik, birim veya laboratuvara göre sıralanması",
+          "C": "İlerleme notların yazılması",
+          "D": "Tedavi planı ortaya konması",
+          "E": "Taburcu notların yazılması"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 17,
+        "kaynak_soru_no": 13,
+        "soru": "I. Sigorta davaları\nII. Yanlış tedavi davaları\nIII. Vasiyetname ve vekalet davaları\nYukarıdakilerden hangisi veya hangileri hasta dosyalarının mahkemelerde delil olarak kullanıldığı davalardır?",
+        "secenekler": {
+          "A": "Yalnız III",
+          "B": "I ve II",
+          "C": "I ve III",
+          "D": "II ve III",
+          "E": "I,II ve III"
+        },
+        "dogru_cevap": "E"
+      },
+      {
+        "soru_no": 18,
+        "kaynak_soru_no": 15,
+        "soru": "I. Hastanın hastaneye olan güveni artacak, kurum saygınlık kazanacaktır,\nII. Tekrar eden tetkik masrafları azalacak,\nIII. Olası tazminat riskleri ile karşılaşılmayacak,\nIV. Sigorta kurumları ile hastane arasındaki anlaşmazlıklar minimize edilecek,\nV. Hastanenin kendi kalite sistemini ve hizmet kalitesini değerlendirilmesinde katkı sağlayacaktır.\nYukarıda verilen özellikler \"hasta dosyasının önemi\" konusunda hangi başlık altında değerlendirilir?",
+        "secenekler": {
+          "A": "Mahkemeler ve Adli Tıp Kurumları Açısından Önemi",
+          "B": "Hastane Açısından Önemi",
+          "C": "Halk Sağlığı Açısından Açısından Önemi",
+          "D": "Araştırmalar Açısından Önemi",
+          "E": "Tıbbi Bakımın Değerlendirilmesi Açısından Önemi"
+        },
+        "dogru_cevap": "B"
+      },
+      {
+        "soru_no": 19,
+        "kaynak_soru_no": 17,
+        "soru": "Hastalara kullanılacak ilaçların istekleri, verilen ilaçların kayıtları, ilaç etkileşimi ve uyumu, alerji uyarıları gibi birçok işlemi yapan bilgi sistemi aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Bilgisayar Destekli Hasta Takip Sistemleri",
+          "B": "Laboratuvar Bilgi Sistemleri (LBS)",
+          "C": "Yönetici Bilgi Sistemleri",
+          "D": "Eczane Bilgi Sistemleri (EBS)",
+          "E": "Radyoloji Bilgi Sistemleri (RIS)"
+        },
+        "dogru_cevap": "D"
+      },
+      {
+        "soru_no": 20,
+        "kaynak_soru_no": 19,
+        "soru": "Kayıtların eksikliğinden doğan sorumluluk aşağıdaki hangi kusur kapsamında değerlendirilir?",
+        "secenekler": {
+          "A": "Bilgi edinme kusuru",
+          "B": "Bilişim kusuru",
+          "C": "Kişisel verilerle ilgili kusur",
+          "D": "Hizmet kusuru",
+          "E": "Kişisel kusur"
+        },
+        "dogru_cevap": "E"
+      }
+    ]
+  },
+  "tum_sorular": [
+    {
+      "genel_sira": 1,
+      "grup": "A",
+      "soru_no": 1,
+      "kaynak_soru_no": 1,
+      "soru": "\"Geçmişin bekçisi, geleceğin kurucusu\" olarak tanımlanan meslek aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Arşivci",
+        "B": "Başhekim",
+        "C": "İdari mali işler müdürü",
+        "D": "Sağlık bakım hizmetleri müdürü",
+        "E": "Kalite ve destek hizmetleri müdürü"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 2,
+      "grup": "A",
+      "soru_no": 2,
+      "kaynak_soru_no": 2,
+      "soru": "Kişisel becerilere dayanan ve kaydedilmesi daha zor bilgi türlerine ne ad verilir?",
+      "secenekler": {
+        "A": "Veri",
+        "B": "Veri işleme",
+        "C": "Örtük bilgi",
+        "D": "Açık bilgi",
+        "E": "Belge"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 3,
+      "grup": "A",
+      "soru_no": 3,
+      "kaynak_soru_no": 3,
+      "soru": "M.Ö. 3000 yılına ait olan ve ilaca dair bilinen ilk kayıt aşağıdaki uygarlıklardan hangisine aittir?",
+      "secenekler": {
+        "A": "Sümerler",
+        "B": "Latinler",
+        "C": "Hititler",
+        "D": "Mısırlılar",
+        "E": "Yunanlar"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 4,
+      "grup": "A",
+      "soru_no": 4,
+      "kaynak_soru_no": 4,
+      "soru": "Özel hastanenin tıbbi kayıt ve arşiv sistemini oluşturmak ve kayıtların düzenli ve doğru bir şekilde tutulmasını sağlamak aşağıdakilerden hangisinin görevidir?",
+      "secenekler": {
+        "A": "Başhekim",
+        "B": "İdari Mali İşler Müdür Yardımcısı",
+        "C": "Hasta Dosyaları Arşiv Sorumlusu",
+        "D": "Tıbbi Sekreterlik Bölümü",
+        "E": "Mesul Müdür"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 5,
+      "grup": "A",
+      "soru_no": 5,
+      "kaynak_soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi hasta dosyaları arşivlerinde uygulanan örgütlenme modellerindendir?",
+      "secenekler": {
+        "A": "Merkezi örgüt modeli",
+        "B": "Alfabetik örgüt modeli",
+        "C": "Bölgesel (coğrafik) örgüt modeli",
+        "D": "Kronolojik örgüt modeli",
+        "E": "Sayısal örgüt modeli"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 6,
+      "grup": "A",
+      "soru_no": 6,
+      "kaynak_soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi sosyoekonomik verilerden biri değildir?",
+      "secenekler": {
+        "A": "Etnik köken",
+        "B": "Meslek",
+        "C": "Eğitim",
+        "D": "Evlilik durumu",
+        "E": "Doktor istemleri"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 7,
+      "grup": "A",
+      "soru_no": 7,
+      "kaynak_soru_no": 7,
+      "soru": "Renkli dosyalama sisteminin kullanım amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Arşivde yer ve malzeme tasarrufu sağlamak",
+        "B": "Dosyaların yanlış yerlere kaldırılmasını ve zaman kaybını önlemek",
+        "C": "Dosyaların maliyetlerini düşürerek tasarruf sağlamak",
+        "D": "Dosyaların daha temiz ve güzel görünmesini sağlamak",
+        "E": "Dosyaların yıpranmasını önleyerek daha uzun süre kullanımını sağlamak"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 8,
+      "grup": "A",
+      "soru_no": 8,
+      "kaynak_soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi her türlü örgütün faaliyetleri sonucunda oluşan bilginin düzenlenmesi, denetimi, yayımı, kullanımı ve kullanıcılara iletilmesi gibi yönetim ilkelerinin uygulanması olarak tanımlanır?",
+      "secenekler": {
+        "A": "Veri işleme",
+        "B": "Örtük bilgi",
+        "C": "Açık bilgi",
+        "D": "Arşivleme",
+        "E": "Bilgi yönetimi"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 9,
+      "grup": "A",
+      "soru_no": 9,
+      "kaynak_soru_no": 9,
+      "soru": "Aşağıdakilerden hangisi klinik veriler arasında yer almaz?",
+      "secenekler": {
+        "A": "Patoloji raporları",
+        "B": "Progres notları",
+        "C": "Cinsiyet",
+        "D": "Hemşire bakım planı",
+        "E": "Ameliyet raporları"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 10,
+      "grup": "A",
+      "soru_no": 10,
+      "kaynak_soru_no": 10,
+      "soru": "Hasta indeks kartı özellikle aşağıdakilerden hangisine kısa sürede ulaşmak amacıyla kullanılır?",
+      "secenekler": {
+        "A": "Hasta yakını bilgilerine",
+        "B": "Hastalık kod numarasına",
+        "C": "Hastanın tıbbi geçmişine",
+        "D": "Hasta dosya numarasına",
+        "E": "Hastanın doktor bilgilerine"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 11,
+      "grup": "A",
+      "soru_no": 11,
+      "kaynak_soru_no": 11,
+      "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+      "secenekler": {
+        "A": "Grev hakkı",
+        "B": "Hayat hakkı",
+        "C": "Sağlık hizmeti alma hakkı",
+        "D": "Özel hayata ve aile hayatına saygı hakkı",
+        "E": "Ayrımcılığa maruz kalmama hakkı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 12,
+      "grup": "A",
+      "soru_no": 12,
+      "kaynak_soru_no": 12,
+      "soru": "Hasta kayıtlarının saklanma süresi ile ilgili olarak Özel Hastaneler Yönetmeliği'nin 49. maddesine göre, özel hastanelerde tutulan hasta dosyalarının ne kadar süre ile saklanması gerekir?",
+      "secenekler": {
+        "A": "5 Yıl",
+        "B": "10 Yıl",
+        "C": "15 Yıl",
+        "D": "20 Yıl",
+        "E": "25 Yıl"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 13,
+      "grup": "A",
+      "soru_no": 13,
+      "kaynak_soru_no": 13,
+      "soru": "I. Sigorta davaları\nII. Yanlış tedavi davaları\nIII. Vasiyetname ve vekalet davaları\nYukarıdakilerden hangisi veya hangileri hasta dosyalarının mahkemelerde delil olarak kullanıldığı davalardır?",
+      "secenekler": {
+        "A": "Yalnız III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I,II ve III"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 14,
+      "grup": "A",
+      "soru_no": 14,
+      "kaynak_soru_no": 14,
+      "soru": "Aşağıdakilerden hangisi problem odaklı hasta kayıtlarında yer almaz?",
+      "secenekler": {
+        "A": "İlerleme notların yazılması",
+        "B": "Problem listesi çıkarılması",
+        "C": "Taburcu notların yazılması",
+        "D": "Kayıtların hizmet verilen klinik, birim veya laboratuvara göre sıralanması",
+        "E": "Tedavi planı ortaya konması"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 15,
+      "grup": "A",
+      "soru_no": 15,
+      "kaynak_soru_no": 15,
+      "soru": "I. Hastanın hastaneye olan güveni artacak, kurum saygınlık kazanacaktır,\nII. Tekrar eden tetkik masrafları azalacak,\nIII. Olası tazminat riskleri ile karşılaşılmayacak,\nIV. Sigorta kurumları ile hastane arasındaki anlaşmazlıklar minimize edilecek,\nV. Hastanenin kendi kalite sistemini ve hizmet kalitesini değerlendirilmesinde katkı sağlayacaktır.\nYukarıda verilen özellikler \"hasta dosyasının önemi\" konusunda hangi başlık altında değerlendirilir?",
+      "secenekler": {
+        "A": "Mahkemeler ve Adli Tıp Kurumları Açısından Önemi",
+        "B": "Hastane Açısından Önemi",
+        "C": "Tıbbi Bakımın Değerlendirilmesi Açısından Önemi",
+        "D": "Halk Sağlığı Açısından Açısından Önemi",
+        "E": "Araştırmalar Açısından Önemi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 16,
+      "grup": "A",
+      "soru_no": 16,
+      "kaynak_soru_no": 16,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği belgeye ne ad verilir?",
+      "secenekler": {
+        "A": "Kişisel kayıt",
+        "B": "Doküman",
+        "C": "Tıbbı doküman",
+        "D": "Hasta dosyası",
+        "E": "Vekil dosya"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 17,
+      "grup": "A",
+      "soru_no": 17,
+      "kaynak_soru_no": 17,
+      "soru": "Hastalara kullanılacak ilaçların istekleri, verilen ilaçların kayıtları, ilaç etkileşimi ve uyumu, alerji uyarıları gibi birçok işlemi yapan bilgi sistemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Radyoloji Bilgi Sistemleri (RIS)",
+        "B": "Eczane Bilgi Sistemleri (EBS)",
+        "C": "Yönetici Bilgi Sistemleri",
+        "D": "Laboratuvar Bilgi Sistemleri (LBS)",
+        "E": "Bilgisayar Destekli Hasta Takip Sistemleri"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 18,
+      "grup": "A",
+      "soru_no": 18,
+      "kaynak_soru_no": 18,
+      "soru": "\"-------, hastaların yaralıların ve sağlığından şüphe edenlerin sağlık kurumuna müracaat ettikten sonra, kurumdan ayrılana kadar hastalığı ile ilgili tutulan tanı ve tedaviye yönelik her türlü yazı, resim, röntgen filmi, bilgisayar çıktısı veya elektronik ortamda tutulan her türlü dokümandır.\" Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "Tıbbi belgeleme",
+        "B": "Belgeleme",
+        "C": "Tıbbi kayıt",
+        "D": "Veri",
+        "E": "Kayıt"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 19,
+      "grup": "A",
+      "soru_no": 19,
+      "kaynak_soru_no": 19,
+      "soru": "Kayıtların eksikliğinden doğan sorumluluk aşağıdaki hangi kusur kapsamında değerlendirilir?",
+      "secenekler": {
+        "A": "Hizmet kusuru",
+        "B": "Kişisel kusur",
+        "C": "Kişisel verilerle ilgili kusur",
+        "D": "Bilişim kusuru",
+        "E": "Bilgi edinme kusuru"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 20,
+      "grup": "A",
+      "soru_no": 20,
+      "kaynak_soru_no": 20,
+      "soru": "Mesleki ilişki nedeni ile öğrenilen hasta bilgileri aşağıdaki durumların hangisinde kullanılabilir?",
+      "secenekler": {
+        "A": "Tıbbi amaçlı olması durumunda üçüncü şahıslarla paylaşılabilir.",
+        "B": "Toplantı ve yayınlarda kullanılabilir.",
+        "C": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir.",
+        "D": "Ticari ilişkiler doğrultusunda üçüncü şahıslarla paylaşılabilir.",
+        "E": "Hastanın ismi kullanılmadan kişisel verileri paylaşılabilir."
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 21,
+      "grup": "B",
+      "soru_no": 1,
+      "kaynak_soru_no": 7,
+      "soru": "Renkli dosyalama sisteminin kullanım amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Dosyaların yıpranmasını önleyerek daha uzun süre kullanımını sağlamak",
+        "B": "Arşivde yer ve malzeme tasarrufu sağlamak",
+        "C": "Dosyaların daha temiz ve güzel görünmesini sağlamak",
+        "D": "Dosyaların maliyetlerini düşürerek tasarruf sağlamak",
+        "E": "Dosyaların yanlış yerlere kaldırılmasını ve zaman kaybını önlemek"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 22,
+      "grup": "B",
+      "soru_no": 2,
+      "kaynak_soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi hasta dosyaları arşivlerinde uygulanan örgütlenme modellerindendir?",
+      "secenekler": {
+        "A": "Alfabetik örgüt modeli",
+        "B": "Merkezi örgüt modeli",
+        "C": "Bölgesel (coğrafik) örgüt modeli",
+        "D": "Kronolojik örgüt modeli",
+        "E": "Sayısal örgüt modeli"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 23,
+      "grup": "B",
+      "soru_no": 3,
+      "kaynak_soru_no": 1,
+      "soru": "\"Geçmişin bekçisi, geleceğin kurucusu\" olarak tanımlanan meslek aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Arşivci",
+        "B": "Başhekim",
+        "C": "İdari mali işler müdürü",
+        "D": "Sağlık bakım hizmetleri müdürü",
+        "E": "Kalite ve destek hizmetleri müdürü"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 24,
+      "grup": "B",
+      "soru_no": 4,
+      "kaynak_soru_no": 3,
+      "soru": "M.Ö. 3000 yılına ait olan ve ilaca dair bilinen ilk kayıt aşağıdaki uygarlıklardan hangisine aittir?",
+      "secenekler": {
+        "A": "Mısırlılar",
+        "B": "Latinler",
+        "C": "Sümerler",
+        "D": "Yunanlar",
+        "E": "Hititler"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 25,
+      "grup": "B",
+      "soru_no": 5,
+      "kaynak_soru_no": 10,
+      "soru": "Hasta indeks kartı özellikle aşağıdakilerden hangisine kısa sürede ulaşmak amacıyla kullanılır?",
+      "secenekler": {
+        "A": "Hasta dosya numarasına",
+        "B": "Hasta yakını bilgilerine",
+        "C": "Hastanın doktor bilgilerine",
+        "D": "Hastalık kod numarasına",
+        "E": "Hastanın tıbbi geçmişine"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 26,
+      "grup": "B",
+      "soru_no": 6,
+      "kaynak_soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi her türlü örgütün faaliyetleri sonucunda oluşan bilginin düzenlenmesi, denetimi, yayımı, kullanımı ve kullanıcılara iletilmesi gibi yönetim ilkelerinin uygulanması olarak tanımlanır?",
+      "secenekler": {
+        "A": "Örtük bilgi",
+        "B": "Veri işleme",
+        "C": "Arşivleme",
+        "D": "Bilgi yönetimi",
+        "E": "Açık bilgi"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 27,
+      "grup": "B",
+      "soru_no": 7,
+      "kaynak_soru_no": 2,
+      "soru": "Kişisel becerilere dayanan ve kaydedilmesi daha zor bilgi türlerine ne ad verilir?",
+      "secenekler": {
+        "A": "Veri",
+        "B": "Açık bilgi",
+        "C": "Örtük bilgi",
+        "D": "Belge",
+        "E": "Veri işleme"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 28,
+      "grup": "B",
+      "soru_no": 8,
+      "kaynak_soru_no": 9,
+      "soru": "Aşağıdakilerden hangisi klinik veriler arasında yer almaz?",
+      "secenekler": {
+        "A": "Patoloji raporları",
+        "B": "Progres notları",
+        "C": "Ameliyet raporları",
+        "D": "Cinsiyet",
+        "E": "Hemşire bakım planı"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 29,
+      "grup": "B",
+      "soru_no": 9,
+      "kaynak_soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi sosyoekonomik verilerden biri değildir?",
+      "secenekler": {
+        "A": "Etnik köken",
+        "B": "Doktor istemleri",
+        "C": "Meslek",
+        "D": "Eğitim",
+        "E": "Evlilik durumu"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 30,
+      "grup": "B",
+      "soru_no": 10,
+      "kaynak_soru_no": 4,
+      "soru": "Özel hastanenin tıbbi kayıt ve arşiv sistemini oluşturmak ve kayıtların düzenli ve doğru bir şekilde tutulmasını sağlamak aşağıdakilerden hangisinin görevidir?",
+      "secenekler": {
+        "A": "Tıbbi Sekreterlik Bölümü",
+        "B": "Hasta Dosyaları Arşiv Sorumlusu",
+        "C": "İdari Mali İşler Müdür Yardımcısı",
+        "D": "Başhekim",
+        "E": "Mesul Müdür"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 31,
+      "grup": "B",
+      "soru_no": 11,
+      "kaynak_soru_no": 20,
+      "soru": "Mesleki ilişki nedeni ile öğrenilen hasta bilgileri aşağıdaki durumların hangisinde kullanılabilir?",
+      "secenekler": {
+        "A": "Toplantı ve yayınlarda kullanılabilir.",
+        "B": "Hastanın ismi kullanılmadan kişisel verileri paylaşılabilir.",
+        "C": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir.",
+        "D": "Ticari ilişkiler doğrultusunda üçüncü şahıslarla paylaşılabilir.",
+        "E": "Tıbbi amaçlı olması durumunda üçüncü şahıslarla paylaşılabilir."
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 32,
+      "grup": "B",
+      "soru_no": 12,
+      "kaynak_soru_no": 18,
+      "soru": "\"-------, hastaların yaralıların ve sağlığından şüphe edenlerin sağlık kurumuna müracaat ettikten sonra, kurumdan ayrılana kadar hastalığı ile ilgili tutulan tanı ve tedaviye yönelik her türlü yazı, resim, röntgen filmi, bilgisayar çıktısı veya elektronik ortamda tutulan her türlü dokümandır.\" Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "Tıbbi kayıt",
+        "B": "Kayıt",
+        "C": "Veri",
+        "D": "Belgeleme",
+        "E": "Tıbbi belgeleme"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 33,
+      "grup": "B",
+      "soru_no": 13,
+      "kaynak_soru_no": 12,
+      "soru": "Hasta kayıtlarının saklanma süresi ile ilgili olarak Özel Hastaneler Yönetmeliği'nin 49. maddesine göre, özel hastanelerde tutulan hasta dosyalarının ne kadar süre ile saklanması gerekir?",
+      "secenekler": {
+        "A": "5 Yıl",
+        "B": "10 Yıl",
+        "C": "15 Yıl",
+        "D": "20 Yıl",
+        "E": "25 Yıl"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 34,
+      "grup": "B",
+      "soru_no": 14,
+      "kaynak_soru_no": 16,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği belgeye ne ad verilir?",
+      "secenekler": {
+        "A": "Hasta dosyası",
+        "B": "Doküman",
+        "C": "Tıbbı doküman",
+        "D": "Kişisel kayıt",
+        "E": "Vekil dosya"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "genel_sira": 35,
+      "grup": "B",
+      "soru_no": 15,
+      "kaynak_soru_no": 11,
+      "soru": "Aşağıdaki haklardan hangisi kişisel sağlık verileri ile bağlantılı değildir?",
+      "secenekler": {
+        "A": "Sağlık hizmeti alma hakkı",
+        "B": "Hayat hakkı",
+        "C": "Grev hakkı",
+        "D": "Özel hayata ve aile hayatına saygı hakkı",
+        "E": "Ayrımcılığa maruz kalmama hakkı"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "genel_sira": 36,
+      "grup": "B",
+      "soru_no": 16,
+      "kaynak_soru_no": 14,
+      "soru": "Aşağıdakilerden hangisi problem odaklı hasta kayıtlarında yer almaz?",
+      "secenekler": {
+        "A": "Problem listesi çıkarılması",
+        "B": "Kayıtların hizmet verilen klinik, birim veya laboratuvara göre sıralanması",
+        "C": "İlerleme notların yazılması",
+        "D": "Tedavi planı ortaya konması",
+        "E": "Taburcu notların yazılması"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 37,
+      "grup": "B",
+      "soru_no": 17,
+      "kaynak_soru_no": 13,
+      "soru": "I. Sigorta davaları\nII. Yanlış tedavi davaları\nIII. Vasiyetname ve vekalet davaları\nYukarıdakilerden hangisi veya hangileri hasta dosyalarının mahkemelerde delil olarak kullanıldığı davalardır?",
+      "secenekler": {
+        "A": "Yalnız III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I,II ve III"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "genel_sira": 38,
+      "grup": "B",
+      "soru_no": 18,
+      "kaynak_soru_no": 15,
+      "soru": "I. Hastanın hastaneye olan güveni artacak, kurum saygınlık kazanacaktır,\nII. Tekrar eden tetkik masrafları azalacak,\nIII. Olası tazminat riskleri ile karşılaşılmayacak,\nIV. Sigorta kurumları ile hastane arasındaki anlaşmazlıklar minimize edilecek,\nV. Hastanenin kendi kalite sistemini ve hizmet kalitesini değerlendirilmesinde katkı sağlayacaktır.\nYukarıda verilen özellikler \"hasta dosyasının önemi\" konusunda hangi başlık altında değerlendirilir?",
+      "secenekler": {
+        "A": "Mahkemeler ve Adli Tıp Kurumları Açısından Önemi",
+        "B": "Hastane Açısından Önemi",
+        "C": "Halk Sağlığı Açısından Açısından Önemi",
+        "D": "Araştırmalar Açısından Önemi",
+        "E": "Tıbbi Bakımın Değerlendirilmesi Açısından Önemi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "genel_sira": 39,
+      "grup": "B",
+      "soru_no": 19,
+      "kaynak_soru_no": 17,
+      "soru": "Hastalara kullanılacak ilaçların istekleri, verilen ilaçların kayıtları, ilaç etkileşimi ve uyumu, alerji uyarıları gibi birçok işlemi yapan bilgi sistemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Bilgisayar Destekli Hasta Takip Sistemleri",
+        "B": "Laboratuvar Bilgi Sistemleri (LBS)",
+        "C": "Yönetici Bilgi Sistemleri",
+        "D": "Eczane Bilgi Sistemleri (EBS)",
+        "E": "Radyoloji Bilgi Sistemleri (RIS)"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "genel_sira": 40,
+      "grup": "B",
+      "soru_no": 20,
+      "kaynak_soru_no": 19,
+      "soru": "Kayıtların eksikliğinden doğan sorumluluk aşağıdaki hangi kusur kapsamında değerlendirilir?",
+      "secenekler": {
+        "A": "Bilgi edinme kusuru",
+        "B": "Bilişim kusuru",
+        "C": "Kişisel verilerle ilgili kusur",
+        "D": "Hizmet kusuru",
+        "E": "Kişisel kusur"
+      },
+      "dogru_cevap": "E"
+    }
+  ]
+}

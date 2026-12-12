@@ -1,0 +1,500 @@
+[
+  {
+    "source_file": "ILT103U.ARA21-22.pdf",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "session": "2022 GÜZ ARA - A",
+    "booklet": "A",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Halkla ilişkiler sürecinin temel işlevleri aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Araştırma, planlama, uygulama, değerlendirme",
+          "B": "Araştırma, planlama, uygulama, yöneltme",
+          "C": "Araştırma, planlama, teori, kuram",
+          "D": "Araştırma, kuram, değerlendirme, yönelim",
+          "E": "Araştırma, çözümleme, yönelim, bilgi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 2,
+        "question": "Kaynak birimdeki içeriğin, bir seçim sürecinden geçirilmiş ifadesi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Hedef kitle",
+          "B": "Amaç",
+          "C": "Önem",
+          "D": "Mesaj",
+          "E": "Beklenti"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 3,
+        "question": "Aşağıdakilerden hangisi iletişim sürecini etkileyen ve çalıştıran unsurlardan biri değildir?",
+        "options": {
+          "A": "Tutum",
+          "B": "İlişkili olma",
+          "C": "Mesaj",
+          "D": "Birim",
+          "E": "Geribildirim"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 4,
+        "question": "Birtakım bilgilerin/sembollerin, birtakım hedefler tarafından üretilmesi ve geniş insan topluluklarına iletilmesi ve bu insanlar tarafından yorumlanması sürecine ne ad verilir?",
+        "options": {
+          "A": "Sosyalleşme",
+          "B": "Sosyal iletişim",
+          "C": "Örgütsel iletişim",
+          "D": "Kişilerarası iletişim",
+          "E": "Kitle iletişimi"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 5,
+        "question": "Kaynak birimin gönderdiği mesaja karşılık hedef birimin verdiği yanıta ne ad verilir?",
+        "options": {
+          "A": "Algısal eğilim",
+          "B": "Bozucu etki",
+          "C": "Geribildirim",
+          "D": "Etki",
+          "E": "Besleme"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 6,
+        "question": "Kaynağını ve hedefini insanların oluşturduğu iletişime ne ad verilir?",
+        "options": {
+          "A": "Kaynak",
+          "B": "Kişilerarası iletişim",
+          "C": "Hedef kitle",
+          "D": "Geribildirim",
+          "E": "Kod"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 7,
+        "question": "İletişim sürecinde üst üste atılan kollar ve bacaklar aşağıdakilerden hangisinin ifadesidir?",
+        "options": {
+          "A": "Atılgan ve dışa dönük",
+          "B": "Sıkılma",
+          "C": "Kendine güven",
+          "D": "Savunmacı ve korumacı",
+          "E": "İlişkiye kapalı"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 8,
+        "question": "İletişim sürecinde, sohbet ederken bütün konuları ve anlatımları birleştirerek yorumlamak aşağıdakilerden hangisini temsil eder?",
+        "options": {
+          "A": "Yoruma gitme",
+          "B": "Analize gitme",
+          "C": "Senteze gitme",
+          "D": "Ayrıştırma yapma",
+          "E": "Etkin dinleme"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 9,
+        "question": "Kişinin çevresindeki her olaydan, davranıştan ya da kişiden kendisiyle ilgili bir anlam çıkarmasına ne ad verilir?",
+        "options": {
+          "A": "Dargınlık",
+          "B": "Alınganlık",
+          "C": "Nem kapma",
+          "D": "Kişiselleştirme",
+          "E": "Değiştirme"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 10,
+        "question": "İşlerin rahatça konuşulduğu, resmi ilişkilerin sürdürüldüğü ilişkisel alan aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Yasak alan",
+          "B": "Kişisel alan",
+          "C": "Mahrem alan",
+          "D": "Kişilerarası alan",
+          "E": "Sosyal alan"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 11,
+        "question": "Aşağıdakilerden hangisi kişinin kendi özünü algılama biçimidir?",
+        "options": {
+          "A": "Benlik kavramı",
+          "B": "Benlik saygısı",
+          "C": "Benlik yönelimi",
+          "D": "Benlik krizi",
+          "E": "Benlik yitimi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 12,
+        "question": "Fiziksel olarak çekici kişilerin, doğru olmasa bile, olumlu bir dizi niteliğe sahip olarak algılanmaları aşağıdakilerden hangisiyle açıklanır?",
+        "options": {
+          "A": "Beğenilme duygusu",
+          "B": "Kazanma eğilimi",
+          "C": "Algısal etki",
+          "D": "Geribildirim",
+          "E": "Halo etkisi"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 13,
+        "question": "Kişinin kendini değerlendirmesi sonucu ulaştığı kendini beğeni durumuna ne ad verilir?",
+        "options": {
+          "A": "Güven",
+          "B": "Egoizm",
+          "C": "Özsaygı",
+          "D": "Beğenilme",
+          "E": "Narsizm"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 14,
+        "question": "Kişisel ilişkilerde mükemmelliğe ulaşma isteği aşağıdaki hangi benliğin özelliğidir?",
+        "options": {
+          "A": "Sosyal benlik",
+          "B": "İdeal benlik",
+          "C": "Yüksek benlik",
+          "D": "Bilinçli benlik",
+          "E": "Öz benlik"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 15,
+        "question": "Kişisel ilişkilere olumsuz değerle değil olumlu değer yargılarıyla yaklaşma sanatı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "İsimleri hatırda tutmak",
+          "B": "Gülümsemek",
+          "C": "Çekicilik",
+          "D": "Canayakınlık",
+          "E": "İlgileri paylaşmak A"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 16,
+        "question": "Aşağıdakilerden hangisi tutum ve davranış etkileşiminin birlikte algılanan özelliklerinden biridir?",
+        "options": {
+          "A": "Tutumun kuvvetlilik derecesi",
+          "B": "Gereksinimlerin karşılanması",
+          "C": "Benliği koruma",
+          "D": "İçsel değerlerin ifade edilmesi",
+          "E": "Anlama ve bilgi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 17,
+        "question": "Kişisel ilişkileri düzenleyen ve onlara seviye getiren kavrama ne ad verilir?",
+        "options": {
+          "A": "Tutumlar",
+          "B": "Duyarlık bilinci",
+          "C": "Anlaşım",
+          "D": "Güdülenme",
+          "E": "Motivasyon"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 18,
+        "question": "Bireylerin bilinçli veya bilinçsiz olarak, diğer kişi veya kişilerin herhangi bir konuda duygu, düşünce ve davranışlarını değiştirme işlemine ne ad verilir?",
+        "options": {
+          "A": "Sosyal işlem",
+          "B": "Sosyalleşme",
+          "C": "Sosyal uyum",
+          "D": "Sosyal tepki",
+          "E": "Sosyal etki"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 19,
+        "question": "Bireyin kendine ya da çevresindeki herhangi bir nesne, toplumsal konu ya da olaya karşı deneyim, bilgi, duygu ve motivasyonuna dayanarak örgütlediği zihinsel, duygusal ve davranışsal tepki ve ön eğilime ne ad verilir?",
+        "options": {
+          "A": "Güdülenme",
+          "B": "Tutum",
+          "C": "Anlaşım",
+          "D": "Uzlaşım",
+          "E": "Motivasyon"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 20,
+        "question": "Bireyin veya bireylerin bilinçli veya bilinçsiz olarak, diğer kişi veya kişilerin herhangi bir konuda duygu, düşünce ve davranışlarını değiştirme işlemine ne ad verilir?",
+        "options": {
+          "A": "Sosyalleşme",
+          "B": "İletişim",
+          "C": "Sosyal etki",
+          "D": "Etkileşim",
+          "E": "Eğitim"
+        },
+        "answer": "C"
+      }
+    ]
+  },
+  {
+    "source_file": "ILT103U.ARA21-22.pdf",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "session": "2022 GÜZ ARA - B",
+    "booklet": "B",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Aşağıdakilerden hangisi iletişim sürecini etkileyen ve çalıştıran unsurlardan biri değildir?",
+        "options": {
+          "A": "Tutum",
+          "B": "İlişkili olma",
+          "C": "Mesaj",
+          "D": "Birim",
+          "E": "Geribildirim"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 2,
+        "question": "Kaynak birimdeki içeriğin, bir seçim sürecinden geçirilmiş ifadesi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Beklenti",
+          "B": "Önem",
+          "C": "Mesaj",
+          "D": "Amaç",
+          "E": "Hedef kitle"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 3,
+        "question": "Kaynak birimin gönderdiği mesaja karşılık hedef birimin verdiği yanıta ne ad verilir?",
+        "options": {
+          "A": "Algısal eğilim",
+          "B": "Geribildirim",
+          "C": "Bozucu etki",
+          "D": "Etki",
+          "E": "Besleme"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 4,
+        "question": "Halkla ilişkiler sürecinin temel işlevleri aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Araştırma, planlama, uygulama, değerlendirme",
+          "B": "Araştırma, planlama, uygulama, yöneltme",
+          "C": "Araştırma, planlama, teori, kuram",
+          "D": "Araştırma, kuram, değerlendirme, yönelim",
+          "E": "Araştırma, çözümleme, yönelim, bilgi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 5,
+        "question": "Birtakım bilgilerin/sembollerin, birtakım hedefler tarafından üretilmesi ve geniş insan topluluklarına iletilmesi ve bu insanlar tarafından yorumlanması sürecine ne ad verilir?",
+        "options": {
+          "A": "Sosyalleşme",
+          "B": "Sosyal iletişim",
+          "C": "Kitle iletişimi",
+          "D": "Örgütsel iletişim",
+          "E": "Kişilerarası iletişim"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 6,
+        "question": "İletişim sürecinde, sohbet ederken bütün konuları ve anlatımları birleştirerek yorumlamak aşağıdakilerden hangisini temsil eder?",
+        "options": {
+          "A": "Senteze gitme",
+          "B": "Analize gitme",
+          "C": "Yoruma gitme",
+          "D": "Ayrıştırma yapma",
+          "E": "Etkin dinleme"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 7,
+        "question": "Kaynağını ve hedefini insanların oluşturduğu iletişime ne ad verilir?",
+        "options": {
+          "A": "Geribildirim",
+          "B": "Hedef kitle",
+          "C": "Kaynak",
+          "D": "Kişilerarası iletişim",
+          "E": "Kod"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 8,
+        "question": "İşlerin rahatça konuşulduğu, resmi ilişkilerin sürdürüldüğü ilişkisel alan aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kişilerarası alan",
+          "B": "Yasak alan",
+          "C": "Sosyal alan",
+          "D": "Mahrem alan",
+          "E": "Kişisel alan"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 9,
+        "question": "Kişinin çevresindeki her olaydan, davranıştan ya da kişiden kendisiyle ilgili bir anlam çıkarmasına ne ad verilir?",
+        "options": {
+          "A": "Alınganlık",
+          "B": "Dargınlık",
+          "C": "Nem kapma",
+          "D": "Değiştirme",
+          "E": "Kişiselleştirme"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 10,
+        "question": "İletişim sürecinde üst üste atılan kollar ve bacaklar aşağıdakilerden hangisinin ifadesidir?",
+        "options": {
+          "A": "Atılgan ve dışa dönük",
+          "B": "Kendine güven",
+          "C": "Savunmacı ve korumacı",
+          "D": "İlişkiye kapalı",
+          "E": "Sıkılma"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 11,
+        "question": "Kişisel ilişkilere olumsuz değerle değil olumlu değer yargılarıyla yaklaşma sanatı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Çekicilik",
+          "B": "Canayakınlık",
+          "C": "Gülümsemek",
+          "D": "İlgileri paylaşmak",
+          "E": "İsimleri hatırda tutmak"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 12,
+        "question": "Aşağıdakilerden hangisi kişinin kendi özünü algılama biçimidir?",
+        "options": {
+          "A": "Benlik saygısı",
+          "B": "Benlik krizi",
+          "C": "Benlik yönelimi",
+          "D": "Benlik kavramı",
+          "E": "Benlik yitimi"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 13,
+        "question": "Kişisel ilişkilerde mükemmelliğe ulaşma isteği aşağıdaki hangi benliğin özelliğidir?",
+        "options": {
+          "A": "Bilinçli benlik",
+          "B": "İdeal benlik",
+          "C": "Öz benlik",
+          "D": "Sosyal benlik",
+          "E": "Yüksek benlik"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 14,
+        "question": "Fiziksel olarak çekici kişilerin, doğru olmasa bile, olumlu bir dizi niteliğe sahip olarak algılanmaları aşağıdakilerden hangisiyle açıklanır?",
+        "options": {
+          "A": "Kazanma eğilimi",
+          "B": "Geribildirim",
+          "C": "Beğenilme duygusu",
+          "D": "Algısal etki",
+          "E": "Halo etkisi"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 15,
+        "question": "Kişinin kendini değerlendirmesi sonucu ulaştığı kendini beğeni durumuna ne ad verilir?",
+        "options": {
+          "A": "Egoizm",
+          "B": "Özsaygı",
+          "C": "Güven",
+          "D": "Beğenilme",
+          "E": "Narsizm B"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 16,
+        "question": "Bireylerin bilinçli veya bilinçsiz olarak, diğer kişi veya kişilerin herhangi bir konuda duygu, düşünce ve davranışlarını değiştirme işlemine ne ad verilir?",
+        "options": {
+          "A": "Sosyal işlem",
+          "B": "Sosyalleşme",
+          "C": "Sosyal uyum",
+          "D": "Sosyal tepki",
+          "E": "Sosyal etki"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 17,
+        "question": "Bireyin kendine ya da çevresindeki herhangi bir nesne, toplumsal konu ya da olaya karşı deneyim, bilgi, duygu ve motivasyonuna dayanarak örgütlediği zihinsel, duygusal ve davranışsal tepki ve ön eğilime ne ad verilir?",
+        "options": {
+          "A": "Uzlaşım",
+          "B": "Güdülenme",
+          "C": "Anlaşım",
+          "D": "Tutum",
+          "E": "Motivasyon"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 18,
+        "question": "Aşağıdakilerden hangisi tutum ve davranış etkileşiminin birlikte algılanan özelliklerinden biridir?",
+        "options": {
+          "A": "Tutumun kuvvetlilik derecesi",
+          "B": "Gereksinimlerin karşılanması",
+          "C": "Benliği koruma",
+          "D": "İçsel değerlerin ifade edilmesi",
+          "E": "Anlama ve bilgi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 19,
+        "question": "Kişisel ilişkileri düzenleyen ve onlara seviye getiren kavrama ne ad verilir?",
+        "options": {
+          "A": "Anlaşım",
+          "B": "Güdülenme",
+          "C": "Tutumlar",
+          "D": "Motivasyon",
+          "E": "Duyarlık bilinci"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 20,
+        "question": "Bireyin veya bireylerin bilinçli veya bilinçsiz olarak, diğer kişi veya kişilerin herhangi bir konuda duygu, düşünce ve davranışlarını değiştirme işlemine ne ad verilir?",
+        "options": {
+          "A": "Sosyalleşme",
+          "B": "Etkileşim",
+          "C": "İletişim",
+          "D": "Sosyal etki",
+          "E": "Eğitim"
+        },
+        "answer": "D"
+      }
+    ]
+  }
+]

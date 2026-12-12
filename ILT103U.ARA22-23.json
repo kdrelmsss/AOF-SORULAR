@@ -1,0 +1,500 @@
+[
+  {
+    "source_file": "ILT103U.ARA22-23.pdf",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "session": "2023 GÜZ ARA - A",
+    "booklet": "A",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Birtakım bilgilerin/sembollerin, birtakım hedefler tarafından üretilmesi ve geniş insan topluluklarına iletilmesi ve bu insanlar tarafından yorumlanması sürecine ne ad verilir?",
+        "options": {
+          "A": "Örgütsel iletişim",
+          "B": "Sosyal iletişim",
+          "C": "Sosyalleşme",
+          "D": "Kitle iletişimi",
+          "E": "Kişilerarası iletişim"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 2,
+        "question": "Kodlanarak gelen mesajın içeriğini yeniden elde etmek için yapılan çözümleme sürecine ne ad verilir?",
+        "options": {
+          "A": "Yükleme",
+          "B": "İlgilenme",
+          "C": "Yorumlama",
+          "D": "Anlam verme",
+          "E": "Kod açma"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 3,
+        "question": "Karşıdaki kişiyle iletişim kurulmak istenmiyorsa, ona hangi şans tanınmamıştır?",
+        "options": {
+          "A": "İçerik üretme",
+          "B": "Yeterli alan",
+          "C": "Geribildirimde bulunma",
+          "D": "Umursamaz tavırlar",
+          "E": "Sesli uyarı"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 4,
+        "question": "İletişim tanımları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+        "options": {
+          "A": "En yalın ve mekanik tanım olarak iletişim, kaynaktan alıcıya herhangi bir iletinin aktarılması sürecidir.",
+          "B": "İletişim, karşımızdaki kişinin görüntüsüne bakarak, onu anlama etkinliği olarak tanımlanır.",
+          "C": "Nitelikleri ne olursa olsun, iki sistem arasındaki bilgi alışverişi iletişim olarak kabul edilir.",
+          "D": "İletişim, kaynaktan alıcıya herhangi bir iletinin aktarılması sürecidir.",
+          "E": "İletişim, dünyayı anlamlı kıldığımız ve bu anlamı başkalarıyla paylaştığımız insani bir süreçtir."
+        },
+        "answer": "B"
+      },
+      {
+        "number": 5,
+        "question": "Karşılıklı miyavlayan İki kedi, karşılıklı satranç oynayan iki bilgisayardan her biri iletişim içerisindeyse bunlar ne olarak adlandırılır?",
+        "options": {
+          "A": "Yüz el işaretleri",
+          "B": "Yanıt mesaj",
+          "C": "İlişkili olma",
+          "D": "Geri bildirim",
+          "E": "İletişim birimi"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 6,
+        "question": "Aşağıdakilerden hangisi psikolojide, kişilerarası iletişimde bulunan kişilerin odaklandığı özelliklerden biridir?",
+        "options": {
+          "A": "Duygusal yapılar",
+          "B": "Değerler",
+          "C": "Roller",
+          "D": "Normlar",
+          "E": "Sosyal kurallar"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 7,
+        "question": "Aşağıdakilerden hangisi bir iletişimin kişilerarası iletişim olarak kabul edilmesi için gerekli özelliklerden biri değildir?",
+        "options": {
+          "A": "İki Yönlü",
+          "B": "Süreç",
+          "C": "Roller",
+          "D": "Stres",
+          "E": "Anlam"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 8,
+        "question": "-------, kişinin uyarana karşı verdiği tepkinin yüze yansımasıdır ki genellikle bu ifadeler gizlenemez veya saklanamaz. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Gelenek veya görenekler",
+          "B": "Jest veya mimikler",
+          "C": "Tebessüm veya gerginlikler",
+          "D": "Yalan veya gerçek",
+          "E": "Vücut veya beden dili"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 9,
+        "question": "Aşağıdakilerden hangisi önyargının diğer ifade şeklidir?",
+        "options": {
+          "A": "Basmakalıp yargı",
+          "B": "Yargılama",
+          "C": "Yeterli yargı süreci",
+          "D": "Kişilik sorunu",
+          "E": "Yetersiz kişilik"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 10,
+        "question": "Mahrem alan ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+        "options": {
+          "A": "Yasak olanları kapsar.",
+          "B": "Bizim için özel olan kimseleri kapsar.",
+          "C": "Sınıf arkadaşlarını kapsar.",
+          "D": "Genel alanı kapsar.",
+          "E": "Herkese açıktır."
+        },
+        "answer": "B"
+      },
+      {
+        "number": 11,
+        "question": "Kişisel ilişkilere olumsuz değerle değil olumlu değer yargılarıyla yaklaşma sanatı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Canayakınlık",
+          "B": "Çekicilik",
+          "C": "İsimleri hatırda tutmak",
+          "D": "İlgileri paylaşmak",
+          "E": "Gülümsemek"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 12,
+        "question": "Çocukluğun başlangıcındaki ilk iki yıldan sonra, haz prensibinin işlemesinin önünde engel olan ebeveynlerin temsil ettiği karşı değerler sistemi, bu yargılayıcı katman -------’tir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Bellek",
+          "B": "Davranış",
+          "C": "Yeterlik",
+          "D": "Algı",
+          "E": "Üst-benlik"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 13,
+        "question": "Fiziksel olarak çekici kişilerin, doğru olmasa bile, olumlu bir dizi niteliğe sahip olarak algılanmaları aşağıdakilerden hangisiyle açıklanır?",
+        "options": {
+          "A": "Algısal etki",
+          "B": "Kazanma eğilimi",
+          "C": "Geribildirim",
+          "D": "Halo etkisi",
+          "E": "Beğenilme duygusu"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 14,
+        "question": "Kişisel ilişkilerin temelinde yatan, bireye çevresindeki olguları bilinçli olarak ayırt etme imkânı veren ve özü yalnızca kişisel ilişkilerden oluşan yapı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Yeterlik",
+          "B": "Süreklilik",
+          "C": "Benlik",
+          "D": "Algı",
+          "E": "Özbeceri"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 15,
+        "question": "Kişisel ilişkilerde mükemmelliğe ulaşma isteği aşağıdaki hangi benliğin özelliğidir?",
+        "options": {
+          "A": "İdeal benlik",
+          "B": "Öz benlik",
+          "C": "Sosyal benlik",
+          "D": "Yüksek benlik",
+          "E": "Bilinçli benlik A"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 16,
+        "question": "Bir kişinin sosyal sorumluluk içeren davranışlarda bulunması için, başkalarının ihtiyaçlarını, hedeflerini anlaması ve buna uygun davranışları sergilemesi aşağıdakilerden hangisiyle tanımlanır?",
+        "options": {
+          "A": "Yetersiz sosyal farkındalık",
+          "B": "Pozitif sosyal davranış",
+          "C": "Pozitif bakış açısı",
+          "D": "Pozitif teknik beceri",
+          "E": "Farklı görüş açısı"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 17,
+        "question": "Bireylerin bilinçli veya bilinçsiz olarak, diğer kişi veya kişilerin herhangi bir konuda duygu, düşünce ve davranışlarını değiştirme işlemine ne ad verilir?",
+        "options": {
+          "A": "Sosyal tepki",
+          "B": "Sosyal uyum",
+          "C": "Sosyalleşme",
+          "D": "Sosyal etki",
+          "E": "Sosyal işlem"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 18,
+        "question": "Aşağıdakilerden hangisi bireyin davranış veya inançlarını açık bir istek olmadan diğer kişilere göre değiştirmesidir?",
+        "options": {
+          "A": "Sosyalleşme",
+          "B": "Etki",
+          "C": "Uyma",
+          "D": "İletişim",
+          "E": "Bilgilenme"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 19,
+        "question": "Farklı akımlara ve küreselleşmeye rağmen bizi aşırı bireyselleşme ve uzmanlaşmaya doğru götüren sorunun en temelinde aşağıdakilerden hangisi bulunmaktadır?",
+        "options": {
+          "A": "Anlaşım",
+          "B": "Yardımlaşma",
+          "C": "Uzlaşma",
+          "D": "Eğitim",
+          "E": "Toplumsal duyarlık"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 20,
+        "question": "Bireyin kendine ya da çevresindeki herhangi bir nesne, toplumsal konu ya da olaya karşı deneyim, bilgi, duygu ve motivasyonuna dayanarak örgütlediği zihinsel, duygusal ve davranışsal tepki ve ön eğilime ne ad verilir?",
+        "options": {
+          "A": "Güdülenme",
+          "B": "Uzlaşım",
+          "C": "Tutum",
+          "D": "Anlaşım",
+          "E": "Motivasyon"
+        },
+        "answer": "C"
+      }
+    ]
+  },
+  {
+    "source_file": "ILT103U.ARA22-23.pdf",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "session": "2023 GÜZ ARA - B",
+    "booklet": "B",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Karşılıklı miyavlayan İki kedi, karşılıklı satranç oynayan iki bilgisayardan her biri iletişim içerisindeyse bunlar ne olarak adlandırılır?",
+        "options": {
+          "A": "İlişkili olma",
+          "B": "Yüz el işaretleri",
+          "C": "İletişim birimi",
+          "D": "Yanıt mesaj",
+          "E": "Geri bildirim"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 2,
+        "question": "Karşıdaki kişiyle iletişim kurulmak istenmiyorsa, ona hangi şans tanınmamıştır?",
+        "options": {
+          "A": "İçerik üretme",
+          "B": "Yeterli alan",
+          "C": "Sesli uyarı",
+          "D": "Geribildirimde bulunma",
+          "E": "Umursamaz tavırlar"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 3,
+        "question": "İletişim tanımları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+        "options": {
+          "A": "İletişim, dünyayı anlamlı kıldığımız ve bu anlamı başkalarıyla paylaştığımız insani bir süreçtir.",
+          "B": "Nitelikleri ne olursa olsun, iki sistem arasındaki bilgi alışverişi iletişim olarak kabul edilir.",
+          "C": "İletişim, kaynaktan alıcıya herhangi bir iletinin aktarılması sürecidir.",
+          "D": "En yalın ve mekanik tanım olarak iletişim, kaynaktan alıcıya herhangi bir iletinin aktarılması sürecidir.",
+          "E": "İletişim, karşımızdaki kişinin görüntüsüne bakarak, onu anlama etkinliği olarak tanımlanır."
+        },
+        "answer": "E"
+      },
+      {
+        "number": 4,
+        "question": "Birtakım bilgilerin/sembollerin, birtakım hedefler tarafından üretilmesi ve geniş insan topluluklarına iletilmesi ve bu insanlar tarafından yorumlanması sürecine ne ad verilir?",
+        "options": {
+          "A": "Örgütsel iletişim",
+          "B": "Kitle iletişimi",
+          "C": "Kişilerarası iletişim",
+          "D": "Sosyal iletişim",
+          "E": "Sosyalleşme"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 5,
+        "question": "Kodlanarak gelen mesajın içeriğini yeniden elde etmek için yapılan çözümleme sürecine ne ad verilir?",
+        "options": {
+          "A": "Anlam verme",
+          "B": "Yorumlama",
+          "C": "Yükleme",
+          "D": "Kod açma",
+          "E": "İlgilenme"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 6,
+        "question": "Aşağıdakilerden hangisi önyargının diğer ifade şeklidir?",
+        "options": {
+          "A": "Yeterli yargı süreci",
+          "B": "Basmakalıp yargı",
+          "C": "Yetersiz kişilik",
+          "D": "Kişilik sorunu",
+          "E": "Yargılama"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 7,
+        "question": "-------, kişinin uyarana karşı verdiği tepkinin yüze yansımasıdır ki genellikle bu ifadeler gizlenemez veya saklanamaz. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Yalan veya gerçek",
+          "B": "Gelenek veya görenekler",
+          "C": "Vücut veya beden dili",
+          "D": "Tebessüm veya gerginlikler",
+          "E": "Jest veya mimikler"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 8,
+        "question": "Aşağıdakilerden hangisi psikolojide, kişilerarası iletişimde bulunan kişilerin odaklandığı özelliklerden biridir?",
+        "options": {
+          "A": "Normlar",
+          "B": "Sosyal kurallar",
+          "C": "Duygusal yapılar",
+          "D": "Değerler",
+          "E": "Roller"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 9,
+        "question": "Mahrem alan ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+        "options": {
+          "A": "Bizim için özel olan kimseleri kapsar.",
+          "B": "Sınıf arkadaşlarını kapsar.",
+          "C": "Yasak olanları kapsar.",
+          "D": "Genel alanı kapsar.",
+          "E": "Herkese açıktır."
+        },
+        "answer": "A"
+      },
+      {
+        "number": 10,
+        "question": "Aşağıdakilerden hangisi bir iletişimin kişilerarası iletişim olarak kabul edilmesi için gerekli özelliklerden biri değildir?",
+        "options": {
+          "A": "Süreç",
+          "B": "Roller",
+          "C": "İki Yönlü",
+          "D": "Stres",
+          "E": "Anlam"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 11,
+        "question": "Fiziksel olarak çekici kişilerin, doğru olmasa bile, olumlu bir dizi niteliğe sahip olarak algılanmaları aşağıdakilerden hangisiyle açıklanır?",
+        "options": {
+          "A": "Halo etkisi",
+          "B": "Beğenilme duygusu",
+          "C": "Kazanma eğilimi",
+          "D": "Algısal etki",
+          "E": "Geribildirim"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 12,
+        "question": "Çocukluğun başlangıcındaki ilk iki yıldan sonra, haz prensibinin işlemesinin önünde engel olan ebeveynlerin temsil ettiği karşı değerler sistemi, bu yargılayıcı katman -------’tir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Bellek",
+          "B": "Algı",
+          "C": "Üst-benlik",
+          "D": "Davranış",
+          "E": "Yeterlik"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 13,
+        "question": "Kişisel ilişkilerde mükemmelliğe ulaşma isteği aşağıdaki hangi benliğin özelliğidir?",
+        "options": {
+          "A": "Sosyal benlik",
+          "B": "Öz benlik",
+          "C": "Bilinçli benlik",
+          "D": "İdeal benlik",
+          "E": "Yüksek benlik"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 14,
+        "question": "Kişisel ilişkilere olumsuz değerle değil olumlu değer yargılarıyla yaklaşma sanatı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Canayakınlık",
+          "B": "İsimleri hatırda tutmak",
+          "C": "Çekicilik",
+          "D": "Gülümsemek",
+          "E": "İlgileri paylaşmak"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 15,
+        "question": "Kişisel ilişkilerin temelinde yatan, bireye çevresindeki olguları bilinçli olarak ayırt etme imkânı veren ve özü yalnızca kişisel ilişkilerden oluşan yapı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Algı",
+          "B": "Benlik",
+          "C": "Özbeceri",
+          "D": "Yeterlik",
+          "E": "Süreklilik B"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 16,
+        "question": "Bir kişinin sosyal sorumluluk içeren davranışlarda bulunması için, başkalarının ihtiyaçlarını, hedeflerini anlaması ve buna uygun davranışları sergilemesi aşağıdakilerden hangisiyle tanımlanır?",
+        "options": {
+          "A": "Farklı görüş açısı",
+          "B": "Pozitif bakış açısı",
+          "C": "Yetersiz sosyal farkındalık",
+          "D": "Pozitif teknik beceri",
+          "E": "Pozitif sosyal davranış"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 17,
+        "question": "Bireyin kendine ya da çevresindeki herhangi bir nesne, toplumsal konu ya da olaya karşı deneyim, bilgi, duygu ve motivasyonuna dayanarak örgütlediği zihinsel, duygusal ve davranışsal tepki ve ön eğilime ne ad verilir?",
+        "options": {
+          "A": "Güdülenme",
+          "B": "Tutum",
+          "C": "Anlaşım",
+          "D": "Motivasyon",
+          "E": "Uzlaşım"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 18,
+        "question": "Bireylerin bilinçli veya bilinçsiz olarak, diğer kişi veya kişilerin herhangi bir konuda duygu, düşünce ve davranışlarını değiştirme işlemine ne ad verilir?",
+        "options": {
+          "A": "Sosyal işlem",
+          "B": "Sosyal uyum",
+          "C": "Sosyal etki",
+          "D": "Sosyal tepki",
+          "E": "Sosyalleşme"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 19,
+        "question": "Aşağıdakilerden hangisi bireyin davranış veya inançlarını açık bir istek olmadan diğer kişilere göre değiştirmesidir?",
+        "options": {
+          "A": "Etki",
+          "B": "İletişim",
+          "C": "Sosyalleşme",
+          "D": "Bilgilenme",
+          "E": "Uyma"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 20,
+        "question": "Farklı akımlara ve küreselleşmeye rağmen bizi aşırı bireyselleşme ve uzmanlaşmaya doğru götüren sorunun en temelinde aşağıdakilerden hangisi bulunmaktadır?",
+        "options": {
+          "A": "Toplumsal duyarlık",
+          "B": "Anlaşım",
+          "C": "Yardımlaşma",
+          "D": "Eğitim",
+          "E": "Uzlaşma"
+        },
+        "answer": "A"
+      }
+    ]
+  }
+]

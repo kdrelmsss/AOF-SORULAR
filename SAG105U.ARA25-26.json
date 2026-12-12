@@ -1,0 +1,267 @@
+{
+  "ders_kodu": "SAG105U",
+  "ders_adi": "TEMEL SAĞLIK VE HASTALIK BİLGİSİ",
+  "sinav": "2025-2026 Güz Dönemi Ara Sınavı",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi, toplumu oluşturan bireylerin sağlığının olumsuz etkilenmesi ve bozulması durumunda yapılması gereken önemli müdahalelerden biri değildir?",
+      "secenekler": {
+        "A": "Kişilerin ekonomik durumlarına destek vermek",
+        "B": "Hastalığa ya da diğer etkenlere bağlı ortaya çıkan tıbbi ya da sosyal engellilik oluşursa kişiye yönelik olarak kişileri rehabilite etmek",
+        "C": "Etkin tedavi yöntemlerini uygulamak",
+        "D": "Olumsuzluğu erken dönemde tespit etmek",
+        "E": "Tespit edilir edilmez gerekli müdahalelerde bulunmak"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Tespit edilir edilmez gerekli müdahalelerde bulunmak"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Türkiye'de Ulusal Neonatal Tarama Programı kapsamında, bebeklerden alınan topuk kanı ile erken tanı konulabilen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kızamık",
+        "B": "Suçiçeği",
+        "C": "İşitme kaybı",
+        "D": "Gelişimsel kalça displazisi",
+        "E": "Fenilketonüri"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Kızamık"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdaki örneklerden hangisi bedende homeostasisin bozulmasına sebep olmaz?",
+      "secenekler": {
+        "A": "Su toksikasyonu",
+        "B": "Dehidratasyon",
+        "C": "Bradikardi",
+        "D": "Dengeli beslenme",
+        "E": "Malnütrisyon"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Bradikardi"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aile planlaması hizmetlerinin amaçları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Nüfusu azaltmaya yönelik zorunlu politikalar uygular.",
+        "B": "Çiftlerin istedikleri sayıda çocuk sahibi olmalarını sağlar.",
+        "C": "İstenmeyen gebelikleri önler.",
+        "D": "Anne ve bebek sağlığını korur, ölümlerini önler.",
+        "E": "Çocuk sahibi olmak isteyenlere gerekli destek ve eğitimleri verir. HASTALIK BİLGİSİ"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Anne ve bebek sağlığını korur, ölümlerini önler."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Canlı bir organizmanın, değişen iç ve dış koşullara rağmen iç ortamını (vücut ısısı, sıvı dengesi, nabız vb.) sabit tutma yeteneğine ne ad verilir?",
+      "secenekler": {
+        "A": "Rehabilitasyon",
+        "B": "Biyopsikososyal denge",
+        "C": "Anomali",
+        "D": "Metabolizma",
+        "E": "Homeostasis"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Metabolizma"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Temel enerji kaynağıdırlar. İçerdikleri şeker molekülü sayısına göre basit ve kompleks şekerler olarak isimlendirilirler. Normalden fazla miktarda alındıklarında glikojen olarak depolanırlar. Yukarıda açıklanan besin ögesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yağ",
+        "B": "Karbonhidrat",
+        "C": "Vitamin",
+        "D": "Mineral",
+        "E": "Protein"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Yağ"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi yetişkinlerde hareketsiz (sedanter) yaşam tarzının yol açtığı olumsuz sağlık sonuçları arasında yer almaz?",
+      "secenekler": {
+        "A": "Hipertansiyon",
+        "B": "Kalp rahatsızlıkları",
+        "C": "Obezite",
+        "D": "Kas kitlesinde artış",
+        "E": "Bel ve sırt ağrıları"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Bel ve sırt ağrıları"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi enerjinin oksijen kullanılmadan, ağırlıklı olarak glikozdan elde edildiği, kısa süreli anaerobik egzersiz örneğidir?",
+      "secenekler": {
+        "A": "Tempolu yürüyüş",
+        "B": "Yüzme",
+        "C": "Bisiklet sürme",
+        "D": "Ağır halter kaldırma",
+        "E": "Yoga 2025-2026 GÜZ ARA - A"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Bisiklet sürme"
+    },
+    {
+      "soru_no": 9,
+      "soru": "\"Planlı, programlı, düzenli, tekrarlı ve sağlığı geliştirmek gibi belirli bir hedefe yönelik\" olmasıyla \"fiziksel aktivite\"den ayrılan kavram aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Spor",
+        "B": "Egzersiz",
+        "C": "Rekreasyon",
+        "D": "Sedanter yaşam",
+        "E": "Antrenman"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Antrenman"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdakilerden hangisi denge egzersizlerine örnektir?",
+      "secenekler": {
+        "A": "Bisiklete binmek",
+        "B": "Tek ayak üzerinde çömelip kalkmak",
+        "C": "Şınav çekmek",
+        "D": "Ağırlık kaldırmak",
+        "E": "Ayak yanlarına uzanmak"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Şınav çekmek"
+    },
+    {
+      "soru_no": 11,
+      "soru": "Kalbin ritmik bir şekilde kasılıp gevşemesini sağlayan elektriksel uyarı sisteminin başlangıç noktası olan ve kalbin \"doğal pili\" olarak kabul edilen yapı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sinoatriyal düğüm (SAD)",
+        "B": "Atriyo-ventriküler (A-V) düğüm",
+        "C": "Purkinje lifleri",
+        "D": "His demeti",
+        "E": "Miyokard"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Miyokard"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Bir hastanın ani başlayan, tekrarlayıcı ve beklenmedik elektriksel deşarjlar sonucu bilinç kaybı, vücutta kasılma (tonik faz) ve ardından ritmik çırpınmalar (klonik faz) yaşadığı gözlemleniyor. Yukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Parkinson",
+        "B": "Multiple Skleroz (MS)",
+        "C": "Epilepsi (Sara)",
+        "D": "Serebrovasküler olay (İnme)",
+        "E": "Menenjit"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Menenjit"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Aşağıdakilerden hangisi hipertansiyonu olumsuz yönde etkileyen risk faktörlerinden biri değildir?",
+      "secenekler": {
+        "A": "Sebzegibi lifli gıdalarla beslenme",
+        "B": "İleri yaş",
+        "C": "Diyabet hastası olma",
+        "D": "Annede hipertansiyon olması",
+        "E": "Stresli bir işte çalışma"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "İleri yaş"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Halk arasında \"kelebek hastalığı\" olarak da bilinen, özellikle yüzde, burun ve yanaklarda güneşe maruz kalındığında döküntü ile karakterize olan ve böbrekler, kalp, sinir sistemi gibi birçok organı etkileyebilen otoimmün hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Romatoid Artrit (RA)",
+        "B": "Behçet Hastalığı",
+        "C": "Fibromiyalji",
+        "D": "Sistemik Lupus Eritematozis (SLE)",
+        "E": "Dejeneratif Osteoartrit"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Fibromiyalji"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Çocuklarda, yaşlılarda, takma diş kullananlarda, bağışıklık sistemindezayıflama olduğunda ortaya çıkan ağız içindeki mukozada meydana gelen yaralara ------ denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "akne",
+        "B": "divertikül",
+        "C": "uçuk",
+        "D": "varis",
+        "E": "aft"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "varis"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Eklemin tüm hareket genişliği boyunca hareket etme kapasitesini artırmak için kasları uzatan tai chi, yoga gibi egzersizlere ne ad verilir?",
+      "secenekler": {
+        "A": "Aerobik egzersiz",
+        "B": "Denge egzersizi",
+        "C": "Fleksibilite veya germe egzersizi",
+        "D": "Progresif dirençli egzersiz",
+        "E": "Yaşam tarzının modifikasyonu 2025-2026 GÜZ ARA - A"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Progresif dirençli egzersiz"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi yaşlı bireylerde düzenli egzersiz yapmanın sağladığı faydalardan biri değildir?",
+      "secenekler": {
+        "A": "Düşme ve düşmeye bağlı yaralanmaların önlenmesi",
+        "B": "Koroner arter hastalığı, diyabet gibi kronik hastalık riskinin azalması",
+        "C": "Fonksiyonel yeteneklerin geliştirilmesi",
+        "D": "Mortalitede (ölüm oranı) azalma",
+        "E": "Kemik yoğunluğunun hızla azalması ve osteoporoz riskinin artması"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Düşme ve düşmeye bağlı yaralanmaların önlenmesi"
+    },
+    {
+      "soru_no": 18,
+      "soru": "I. Beyin ağırlığının nöron kayıplarına bağlı olarak azalması II. Böbreklerin kanı filtre etme hızınınartması III.Göz merceğinin elastikiyetini kaybederek yakını görme sorununun (presbiyopi) başlaması IV.Mesane kapasitesinin azalması ve idrara çıkma hissinin sıklaşması Yukarıdakilerden hangileri yaşlanmayla birlikte ortaya çıkan fizyolojik değişimler arasında yer alır?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, III ve IV",
+        "D": "I, II ve III",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "II ve IV"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Yaşlılık döneminde görülen fizyolojik değişikliklerden biri olan \"sarkopeni\" teriminin tanımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kemik yoğunluğunun azalması",
+        "B": "Kas kütlesi ve gücünün azalması",
+        "C": "Sinir iletim hızının yavaşlaması",
+        "D": "Akciğer kapasitesinin azalması",
+        "E": "Hormon salgılamasının düzensizleşmesi"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Hormon salgılamasının düzensizleşmesi"
+    },
+    {
+      "soru_no": 20,
+      "soru": "Aşağıdakilerden hangisi yaşlanma ile endokrin sistemde meydana gelen değişikliklerden biridir?",
+      "secenekler": {
+        "A": "Total vücut ağırlığında yaşla birlikte değişim söz konusu olması ve yağsız vücut kitlesinde 40 yaşından itibaren her on yılda ortalama %6 artışın ortaya çıkması",
+        "B": "Yaşlanmayla birlikte pankreas insülin salınımının azalması",
+        "C": "Endokrin bezlerinde ağırlık kaybı, vaskülarizasyonda azalma ve yer yer atrofi gözlenmesi",
+        "D": "Yaşlılıkla birlikte östrojen ve testosteron, dehidro epiandrosteron, büyüme hormonu/insülin benzeri büyüme faktörü olmak üzere üç hormonal sistemde ciddi artışların olması",
+        "E": "Hücrelerde insülinduyarlılığının artması"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Yaşlanmayla birlikte pankreas insülin salınımının azalması"
+    }
+  ]
+}

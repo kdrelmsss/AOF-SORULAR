@@ -1,0 +1,998 @@
+[
+  {
+    "source_file": "B111U.YAZ2025-2026.pdf",
+    "course": "TEMEL BİLGİ TEKNOLOJİLERİ",
+    "session": "2026 YAZ OKULU - A",
+    "booklet": "A",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Bilginin geçici olarak tutulması görevini gören ve anahtar sözcüğü \"geçici işleme\" olan bellek türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Uzun süreli bellek",
+          "B": "Duyusal bellek",
+          "C": "Kısa süreli bellek",
+          "D": "Bilişsel bellek",
+          "E": "Gizil bellek"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 2,
+        "question": "Hipermetin (hypertext) ve hipermedya (hypermedia) denilen ve metin, ses, video, grafik ve benzeri ögelerin yalnızca tek başlarına ele alınmadığı ve çeşitli yönlendirme bağlantılarını içerdikleri hâliyle şekillenen sistem aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "E-Posta",
+          "B": "World Wide Web",
+          "C": "UDP",
+          "D": "Sosyal Medya",
+          "E": "HTTP"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 3,
+        "question": "Ackoff tarafından 1989 yılında tanımlanan bilgi hiyerarşisinin dört temel unsuru aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Bilişim, veri, bilgi, bilgelik",
+          "B": "Veri, bilgi, bilişim, enformasyon",
+          "C": "Veri, enformasyon, bilgi, bilgelik",
+          "D": "Makine öğrenmesi, bilgi, bilgelik, bilişim",
+          "E": "Bilgelik, yapay zeka, enformasyon, veri"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 4,
+        "question": "Web ağı üzerindeki web sitelerini oluşturan tüm dosyaların kaydedildiği ve web ağına 7/24 kesintisiz olarak bağlı bulunan bilgisayarlara ne ad verilir?",
+        "options": {
+          "A": "Web Sunucusu",
+          "B": "E-posta Sunucusu",
+          "C": "DNS Sunucusu",
+          "D": "FTP Sunucusu",
+          "E": "Güvenlik Sunucusu"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 5,
+        "question": "Bilgisayarın omurgası olarak tanımlanan ve tüm donanım birimlerinin birbirleriyle veri iletişimini sağlayan sistem birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Merkezî işlem birimi",
+          "B": "Ekran kartı",
+          "C": "Güç bağlantı noktası",
+          "D": "Sabit disk",
+          "E": "Anakart EKNOLOJİLERİ A"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 6,
+        "question": "Aşağıdakilerden hangisi sanal makine oluşturmak için kullanılan sanallaştırma yazılımlarından biridir?",
+        "options": {
+          "A": "Ubuntu",
+          "B": "BIOS",
+          "C": "VMware",
+          "D": "Apache",
+          "E": "Debian"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 7,
+        "question": "Aşağıdakilerden hangisi, işletim sistemlerinin görevlerine destek veren hizmet yazılımlarından biridir?",
+        "options": {
+          "A": "Kelime işlem programları",
+          "B": "Çizim programları",
+          "C": "Video konferans programları",
+          "D": "Disk biçimlendirme yazılımları",
+          "E": "Animasyon yapım programları"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 8,
+        "question": "2024 Kasım ayına ait Statcounter verilerine göre dünya genelinde tabletlerde en yaygın kullanılan mobil işletim sistemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Windows",
+          "B": "BalckBerry OS",
+          "C": "Linux",
+          "D": "Android",
+          "E": "iOS"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 9,
+        "question": "Microsoft Word uygulamasında belgedeki bir ögeyi kopyalamak için kullanılan klavye kısayolu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CTRL+Z",
+          "B": "CTRL+Y",
+          "C": "CTRL+C",
+          "D": "CTRL+K",
+          "E": "CTRL+P"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 10,
+        "question": "Metin belgelerinin oluşturulup düzenlenmesine ve kaydedilip yazdırılmasına olanak tanıyan elektronik cihaz ya da yazılımlara ne ad verilir?",
+        "options": {
+          "A": "Sunum aracı",
+          "B": "Sanallaştırma aracı",
+          "C": "Yazılım geliştirme aracı",
+          "D": "Hesap tablosu",
+          "E": "Kelime işlemci"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 11,
+        "question": "Excel'de birden fazla çalışma sayfası içerebilen dosya bütünü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Hücre adresi",
+          "B": "Çalışma kitabı",
+          "C": "Şerit yapısı",
+          "D": "Ad kutusu",
+          "E": "Formül çubuğu"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 12,
+        "question": "Zaman içinde değişen verileri göstermek için ideal olan ve verilerin noktalar halinde yerleştirildiği grafik türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Pasta grafiği",
+          "B": "Çizgi grafiği",
+          "C": "Dağılım grafiği",
+          "D": "Çubuk grafiği",
+          "E": "Kombinasyon grafik"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 13,
+        "question": "Hızlı tasarım olanakları, geniş şablon yelpazesi ve kullanıcı dostu arayüzü sayesinde özellikle görsel ağırlıklı ve tasarım odaklı sunumlar için uygun olan platform aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Google Drive",
+          "B": "Zoom",
+          "C": "Microsoft Excel",
+          "D": "Canva",
+          "E": "Google Dokümanlar"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 14,
+        "question": "Microsoft Excel'de büyük veri kümeleri içinde sadece belirli kriterlere uyan satırları geçici olarak görüntülemeyi sağlayan veri analiz aracı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Regresyon analizi",
+          "B": "Veri filtreleme",
+          "C": "Özetleme işlevi",
+          "D": "Veri sıralama",
+          "E": "Koşullu biçimlendirme"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 15,
+        "question": "Özellikle eğitim ve profesyonel sunumlarda, izleyicilerin belirli bir kod aracılığıyla bağlanarak sorulan sorulara yanıt verdikleri, katılımı ve motivasyonu artıran çevrim içi yarışma platformu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Microsoft Teams",
+          "B": "Slido",
+          "C": "Google Drive",
+          "D": "Kahoot",
+          "E": "Jigsaw"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 16,
+        "question": "Belirli bir amacı gerçekleştirmek üzere yapılandırılmış, birbirleriyle ilişkili verilerin bütününe ne ad verilir?",
+        "options": {
+          "A": "Veri tabanı",
+          "B": "Ham gerçekler",
+          "C": "Fiziksel tasarım",
+          "D": "Bilgi yönetim sistemi",
+          "E": "İlişkisel bütünlük ilkesi A"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 17,
+        "question": "İlişkisel veri tabanında, bir varlık kümesinin bir örneği diğer varlık kümesininyalnızca bir örneğiyle ilişkiliyse bu ilişki türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Bire bir (1:1) ilişki",
+          "B": "Çoktan çoğa (M:N) ilişki",
+          "C": "Çoklu bağlantı",
+          "D": "Bire çok (1:N) ilişki",
+          "E": "Birleşim ilişkisi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 18,
+        "question": "İnsan zihninin sınırsız bir bilgi işleme kapasitesine sahip olmadığını ve çalışan belleğin kapasitesinin sınırlı olduğunu öne süren bilişsel yaklaşım aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "İkili kodlama teorisi",
+          "B": "Zamansal yakınlık ilkesi",
+          "C": "Konumsal yakınlık ilkesi",
+          "D": "Sınırlı kapasite varsayımı",
+          "E": "Etkili bilişsel yük teorisi"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 19,
+        "question": "Veri tabanı kullanıcılarının belirli koşulu sağlayan verileri görüntülemesine olanak tanıyan temel DQL (Veri sorgulama dili) komutu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "SELECT",
+          "B": "CREATE",
+          "C": "UPDATE",
+          "D": "DELETE",
+          "E": "INSERT"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 20,
+        "question": "Çoklu ortam içeriklerine hareketlilik kazandırarak hem dikkat çekme hem de kullanıcı etkileşimini artırma amacıyla kullanılan unsur aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Sınırlı kapasite varsayımı",
+          "B": "Tipografik hiyerarşi",
+          "C": "Yapay zekâ üretimi",
+          "D": "Tersine görsel arama",
+          "E": "Görsel efektler"
+        },
+        "answer": "E"
+      }
+    ]
+  },
+  {
+    "source_file": "B111U.YAZ2025-2026.pdf",
+    "course": "TEMEL BİLGİ TEKNOLOJİLERİ",
+    "session": "2026 YAZ OKULU - B",
+    "booklet": "B",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Hipermetin (hypertext) ve hipermedya (hypermedia) denilen ve metin, ses, video, grafik ve benzeri ögelerin yalnızca tek başlarına ele alınmadığı ve çeşitli yönlendirme bağlantılarını içerdikleri hâliyle şekillenen sistem aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "HTTP",
+          "B": "UDP",
+          "C": "World Wide Web",
+          "D": "E-Posta",
+          "E": "Sosyal Medya"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 2,
+        "question": "Ackoff tarafından 1989 yılında tanımlanan bilgi hiyerarşisinin dört temel unsuru aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Bilişim, veri, bilgi, bilgelik",
+          "B": "Makine öğrenmesi, bilgi, bilgelik, bilişim",
+          "C": "Veri, enformasyon, bilgi, bilgelik",
+          "D": "Veri, bilgi, bilişim, enformasyon",
+          "E": "Bilgelik, yapay zeka, enformasyon, veri"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 3,
+        "question": "Bilgisayarın omurgası olarak tanımlanan ve tüm donanım birimlerinin birbirleriyle veri iletişimini sağlayan sistem birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Ekran kartı",
+          "B": "Anakart",
+          "C": "Merkezî işlem birimi",
+          "D": "Sabit disk",
+          "E": "Güç bağlantı noktası"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 4,
+        "question": "Bilginin geçici olarak tutulması görevini gören ve anahtar sözcüğü \"geçici işleme\" olan bellek türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Gizil bellek",
+          "B": "Duyusal bellek",
+          "C": "Kısa süreli bellek",
+          "D": "Bilişsel bellek",
+          "E": "Uzun süreli bellek"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 5,
+        "question": "Web ağı üzerindeki web sitelerini oluşturan tüm dosyaların kaydedildiği ve web ağına 7/24 kesintisiz olarak bağlı bulunan bilgisayarlara ne ad verilir?",
+        "options": {
+          "A": "Güvenlik Sunucusu",
+          "B": "E-posta Sunucusu",
+          "C": "DNS Sunucusu",
+          "D": "FTP Sunucusu",
+          "E": "Web Sunucusu EKNOLOJİLERİ B"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 6,
+        "question": "Aşağıdakilerden hangisi, işletim sistemlerinin görevlerine destek veren hizmet yazılımlarından biridir?",
+        "options": {
+          "A": "Kelime işlem programları",
+          "B": "Animasyon yapım programları",
+          "C": "Çizim programları",
+          "D": "Disk biçimlendirme yazılımları",
+          "E": "Video konferans programları"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 7,
+        "question": "Aşağıdakilerden hangisi sanal makine oluşturmak için kullanılan sanallaştırma yazılımlarından biridir?",
+        "options": {
+          "A": "BIOS",
+          "B": "VMware",
+          "C": "Ubuntu",
+          "D": "Apache",
+          "E": "Debian"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 8,
+        "question": "2024 Kasım ayına ait Statcounter verilerine göre dünya genelinde tabletlerde en yaygın kullanılan mobil işletim sistemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "BalckBerry OS",
+          "B": "Linux",
+          "C": "Android",
+          "D": "Windows",
+          "E": "iOS"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 9,
+        "question": "Microsoft Word uygulamasında belgedeki bir ögeyi kopyalamak için kullanılan klavye kısayolu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CTRL+Y",
+          "B": "CTRL+C",
+          "C": "CTRL+Z",
+          "D": "CTRL+K",
+          "E": "CTRL+P"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 10,
+        "question": "Metin belgelerinin oluşturulup düzenlenmesine ve kaydedilip yazdırılmasına olanak tanıyan elektronik cihaz ya da yazılımlara ne ad verilir?",
+        "options": {
+          "A": "Yazılım geliştirme aracı",
+          "B": "Sanallaştırma aracı",
+          "C": "Sunum aracı",
+          "D": "Kelime işlemci",
+          "E": "Hesap tablosu"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 11,
+        "question": "Microsoft Excel'de büyük veri kümeleri içinde sadece belirli kriterlere uyan satırları geçici olarak görüntülemeyi sağlayan veri analiz aracı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Veri filtreleme",
+          "B": "Veri sıralama",
+          "C": "Koşullu biçimlendirme",
+          "D": "Özetleme işlevi",
+          "E": "Regresyon analizi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 12,
+        "question": "Excel'de birden fazla çalışma sayfası içerebilen dosya bütünü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Çalışma kitabı",
+          "B": "Formül çubuğu",
+          "C": "Ad kutusu",
+          "D": "Şerit yapısı",
+          "E": "Hücre adresi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 13,
+        "question": "Zaman içinde değişen verileri göstermek için ideal olan ve verilerin noktalar halinde yerleştirildiği grafik türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Dağılım grafiği",
+          "B": "Pasta grafiği",
+          "C": "Çubuk grafiği",
+          "D": "Kombinasyon grafik",
+          "E": "Çizgi grafiği"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 14,
+        "question": "Hızlı tasarım olanakları, geniş şablon yelpazesi ve kullanıcı dostu arayüzü sayesinde özellikle görsel ağırlıklı ve tasarım odaklı sunumlar için uygun olan platform aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Canva",
+          "B": "Zoom",
+          "C": "Microsoft Excel",
+          "D": "Google Drive",
+          "E": "Google Dokümanlar"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 15,
+        "question": "Özellikle eğitim ve profesyonel sunumlarda, izleyicilerin belirli bir kod aracılığıyla bağlanarak sorulan sorulara yanıt verdikleri, katılımı ve motivasyonu artıran çevrim içi yarışma platformu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Microsoft Teams",
+          "B": "Jigsaw",
+          "C": "Google Drive",
+          "D": "Kahoot",
+          "E": "Slido B"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 16,
+        "question": "Veri tabanı kullanıcılarının belirli koşulu sağlayan verileri görüntülemesine olanak tanıyan temel DQL (Veri sorgulama dili) komutu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "INSERT",
+          "B": "CREATE",
+          "C": "SELECT",
+          "D": "UPDATE",
+          "E": "DELETE"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 17,
+        "question": "İlişkisel veri tabanında, bir varlık kümesinin bir örneği diğer varlık kümesininyalnızca bir örneğiyle ilişkiliyse bu ilişki türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Çoklu bağlantı",
+          "B": "Çoktan çoğa (M:N) ilişki",
+          "C": "Bire çok (1:N) ilişki",
+          "D": "Bire bir (1:1) ilişki",
+          "E": "Birleşim ilişkisi"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 18,
+        "question": "Belirli bir amacı gerçekleştirmek üzere yapılandırılmış, birbirleriyle ilişkili verilerin bütününe ne ad verilir?",
+        "options": {
+          "A": "Bilgi yönetim sistemi",
+          "B": "Fiziksel tasarım",
+          "C": "Ham gerçekler",
+          "D": "İlişkisel bütünlük ilkesi",
+          "E": "Veri tabanı"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 19,
+        "question": "Çoklu ortam içeriklerine hareketlilik kazandırarak hem dikkat çekme hem de kullanıcı etkileşimini artırma amacıyla kullanılan unsur aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Görsel efektler",
+          "B": "Sınırlı kapasite varsayımı",
+          "C": "Tipografik hiyerarşi",
+          "D": "Tersine görsel arama",
+          "E": "Yapay zekâ üretimi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 20,
+        "question": "İnsan zihninin sınırsız bir bilgi işleme kapasitesine sahip olmadığını ve çalışan belleğin kapasitesinin sınırlı olduğunu öne süren bilişsel yaklaşım aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Etkili bilişsel yük teorisi",
+          "B": "Sınırlı kapasite varsayımı",
+          "C": "Konumsal yakınlık ilkesi",
+          "D": "İkili kodlama teorisi",
+          "E": "Zamansal yakınlık ilkesi"
+        },
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "source_file": "B111U.YAZ2025-2026.pdf",
+    "course": "TEMEL BİLGİ TEKNOLOJİLERİ",
+    "session": "2026 YAZ OKULU - C",
+    "booklet": "C",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Hipermetin (hypertext) ve hipermedya (hypermedia) denilen ve metin, ses, video, grafik ve benzeri ögelerin yalnızca tek başlarına ele alınmadığı ve çeşitli yönlendirme bağlantılarını içerdikleri hâliyle şekillenen sistem aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Sosyal Medya",
+          "B": "HTTP",
+          "C": "E-Posta",
+          "D": "UDP",
+          "E": "World Wide Web"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 2,
+        "question": "Ackoff tarafından 1989 yılında tanımlanan bilgi hiyerarşisinin dört temel unsuru aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Bilgelik, yapay zeka, enformasyon, veri",
+          "B": "Makine öğrenmesi, bilgi, bilgelik, bilişim",
+          "C": "Veri, bilgi, bilişim, enformasyon",
+          "D": "Bilişim, veri, bilgi, bilgelik",
+          "E": "Veri, enformasyon, bilgi, bilgelik"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 3,
+        "question": "Bilginin geçici olarak tutulması görevini gören ve anahtar sözcüğü \"geçici işleme\" olan bellek türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Gizil bellek",
+          "B": "Bilişsel bellek",
+          "C": "Uzun süreli bellek",
+          "D": "Kısa süreli bellek",
+          "E": "Duyusal bellek"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 4,
+        "question": "Bilgisayarın omurgası olarak tanımlanan ve tüm donanım birimlerinin birbirleriyle veri iletişimini sağlayan sistem birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Anakart",
+          "B": "Merkezî işlem birimi",
+          "C": "Ekran kartı",
+          "D": "Güç bağlantı noktası",
+          "E": "Sabit disk"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 5,
+        "question": "Web ağı üzerindeki web sitelerini oluşturan tüm dosyaların kaydedildiği ve web ağına 7/24 kesintisiz olarak bağlı bulunan bilgisayarlara ne ad verilir?",
+        "options": {
+          "A": "E-posta Sunucusu",
+          "B": "FTP Sunucusu",
+          "C": "Web Sunucusu",
+          "D": "DNS Sunucusu",
+          "E": "Güvenlik Sunucusu EKNOLOJİLERİ C"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 6,
+        "question": "2024 Kasım ayına ait Statcounter verilerine göre dünya genelinde tabletlerde en yaygın kullanılan mobil işletim sistemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Android",
+          "B": "iOS",
+          "C": "Linux",
+          "D": "Windows",
+          "E": "BalckBerry OS"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 7,
+        "question": "Aşağıdakilerden hangisi sanal makine oluşturmak için kullanılan sanallaştırma yazılımlarından biridir?",
+        "options": {
+          "A": "VMware",
+          "B": "BIOS",
+          "C": "Debian",
+          "D": "Ubuntu",
+          "E": "Apache"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 8,
+        "question": "Aşağıdakilerden hangisi, işletim sistemlerinin görevlerine destek veren hizmet yazılımlarından biridir?",
+        "options": {
+          "A": "Kelime işlem programları",
+          "B": "Video konferans programları",
+          "C": "Çizim programları",
+          "D": "Disk biçimlendirme yazılımları",
+          "E": "Animasyon yapım programları"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 9,
+        "question": "Microsoft Word uygulamasında belgedeki bir ögeyi kopyalamak için kullanılan klavye kısayolu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CTRL+Y",
+          "B": "CTRL+C",
+          "C": "CTRL+Z",
+          "D": "CTRL+K",
+          "E": "CTRL+P"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 10,
+        "question": "Metin belgelerinin oluşturulup düzenlenmesine ve kaydedilip yazdırılmasına olanak tanıyan elektronik cihaz ya da yazılımlara ne ad verilir?",
+        "options": {
+          "A": "Sunum aracı",
+          "B": "Hesap tablosu",
+          "C": "Sanallaştırma aracı",
+          "D": "Yazılım geliştirme aracı",
+          "E": "Kelime işlemci"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 11,
+        "question": "Microsoft Excel'de büyük veri kümeleri içinde sadece belirli kriterlere uyan satırları geçici olarak görüntülemeyi sağlayan veri analiz aracı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Veri filtreleme",
+          "B": "Veri sıralama",
+          "C": "Koşullu biçimlendirme",
+          "D": "Özetleme işlevi",
+          "E": "Regresyon analizi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 12,
+        "question": "Excel'de birden fazla çalışma sayfası içerebilen dosya bütünü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Ad kutusu",
+          "B": "Şerit yapısı",
+          "C": "Formül çubuğu",
+          "D": "Çalışma kitabı",
+          "E": "Hücre adresi"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 13,
+        "question": "Zaman içinde değişen verileri göstermek için ideal olan ve verilerin noktalar halinde yerleştirildiği grafik türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Çizgi grafiği",
+          "B": "Pasta grafiği",
+          "C": "Kombinasyon grafik",
+          "D": "Dağılım grafiği",
+          "E": "Çubuk grafiği"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 14,
+        "question": "Hızlı tasarım olanakları, geniş şablon yelpazesi ve kullanıcı dostu arayüzü sayesinde özellikle görsel ağırlıklı ve tasarım odaklı sunumlar için uygun olan platform aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Google Drive",
+          "B": "Microsoft Excel",
+          "C": "Google Dokümanlar",
+          "D": "Zoom",
+          "E": "Canva"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 15,
+        "question": "Özellikle eğitim ve profesyonel sunumlarda, izleyicilerin belirli bir kod aracılığıyla bağlanarak sorulan sorulara yanıt verdikleri, katılımı ve motivasyonu artıran çevrim içi yarışma platformu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Microsoft Teams",
+          "B": "Slido",
+          "C": "Kahoot",
+          "D": "Jigsaw",
+          "E": "Google Drive C"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 16,
+        "question": "Veri tabanı kullanıcılarının belirli koşulu sağlayan verileri görüntülemesine olanak tanıyan temel DQL (Veri sorgulama dili) komutu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CREATE",
+          "B": "SELECT",
+          "C": "INSERT",
+          "D": "UPDATE",
+          "E": "DELETE"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 17,
+        "question": "Belirli bir amacı gerçekleştirmek üzere yapılandırılmış, birbirleriyle ilişkili verilerin bütününe ne ad verilir?",
+        "options": {
+          "A": "Fiziksel tasarım",
+          "B": "Ham gerçekler",
+          "C": "Veri tabanı",
+          "D": "Bilgi yönetim sistemi",
+          "E": "İlişkisel bütünlük ilkesi"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 18,
+        "question": "İlişkisel veri tabanında, bir varlık kümesinin bir örneği diğer varlık kümesininyalnızca bir örneğiyle ilişkiliyse bu ilişki türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Birleşim ilişkisi",
+          "B": "Bire bir (1:1) ilişki",
+          "C": "Çoktan çoğa (M:N) ilişki",
+          "D": "Çoklu bağlantı",
+          "E": "Bire çok (1:N) ilişki"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 19,
+        "question": "İnsan zihninin sınırsız bir bilgi işleme kapasitesine sahip olmadığını ve çalışan belleğin kapasitesinin sınırlı olduğunu öne süren bilişsel yaklaşım aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Konumsal yakınlık ilkesi",
+          "B": "Etkili bilişsel yük teorisi",
+          "C": "Sınırlı kapasite varsayımı",
+          "D": "Zamansal yakınlık ilkesi",
+          "E": "İkili kodlama teorisi"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 20,
+        "question": "Çoklu ortam içeriklerine hareketlilik kazandırarak hem dikkat çekme hem de kullanıcı etkileşimini artırma amacıyla kullanılan unsur aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Tipografik hiyerarşi",
+          "B": "Sınırlı kapasite varsayımı",
+          "C": "Yapay zekâ üretimi",
+          "D": "Görsel efektler",
+          "E": "Tersine görsel arama"
+        },
+        "answer": "D"
+      }
+    ]
+  },
+  {
+    "source_file": "B111U.YAZ2025-2026.pdf",
+    "course": "TEMEL BİLGİ TEKNOLOJİLERİ",
+    "session": "2026 YAZ OKULU - D",
+    "booklet": "D",
+    "total_questions": 20,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Bilginin geçici olarak tutulması görevini gören ve anahtar sözcüğü \"geçici işleme\" olan bellek türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kısa süreli bellek",
+          "B": "Duyusal bellek",
+          "C": "Uzun süreli bellek",
+          "D": "Bilişsel bellek",
+          "E": "Gizil bellek"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 2,
+        "question": "Ackoff tarafından 1989 yılında tanımlanan bilgi hiyerarşisinin dört temel unsuru aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Bilişim, veri, bilgi, bilgelik",
+          "B": "Veri, enformasyon, bilgi, bilgelik",
+          "C": "Veri, bilgi, bilişim, enformasyon",
+          "D": "Makine öğrenmesi, bilgi, bilgelik, bilişim",
+          "E": "Bilgelik, yapay zeka, enformasyon, veri"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 3,
+        "question": "Hipermetin (hypertext) ve hipermedya (hypermedia) denilen ve metin, ses, video, grafik ve benzeri ögelerin yalnızca tek başlarına ele alınmadığı ve çeşitli yönlendirme bağlantılarını içerdikleri hâliyle şekillenen sistem aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "World Wide Web",
+          "B": "Sosyal Medya",
+          "C": "UDP",
+          "D": "E-Posta",
+          "E": "HTTP"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 4,
+        "question": "Bilgisayarın omurgası olarak tanımlanan ve tüm donanım birimlerinin birbirleriyle veri iletişimini sağlayan sistem birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Merkezî işlem birimi",
+          "B": "Güç bağlantı noktası",
+          "C": "Sabit disk",
+          "D": "Anakart",
+          "E": "Ekran kartı"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 5,
+        "question": "Web ağı üzerindeki web sitelerini oluşturan tüm dosyaların kaydedildiği ve web ağına 7/24 kesintisiz olarak bağlı bulunan bilgisayarlara ne ad verilir?",
+        "options": {
+          "A": "DNS Sunucusu",
+          "B": "E-posta Sunucusu",
+          "C": "FTP Sunucusu",
+          "D": "Web Sunucusu",
+          "E": "Güvenlik Sunucusu EKNOLOJİLERİ D"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 6,
+        "question": "2024 Kasım ayına ait Statcounter verilerine göre dünya genelinde tabletlerde en yaygın kullanılan mobil işletim sistemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "BalckBerry OS",
+          "B": "Android",
+          "C": "Linux",
+          "D": "Windows",
+          "E": "iOS"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 7,
+        "question": "Aşağıdakilerden hangisi, işletim sistemlerinin görevlerine destek veren hizmet yazılımlarından biridir?",
+        "options": {
+          "A": "Çizim programları",
+          "B": "Video konferans programları",
+          "C": "Kelime işlem programları",
+          "D": "Disk biçimlendirme yazılımları",
+          "E": "Animasyon yapım programları"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 8,
+        "question": "Aşağıdakilerden hangisi sanal makine oluşturmak için kullanılan sanallaştırma yazılımlarından biridir?",
+        "options": {
+          "A": "BIOS",
+          "B": "Debian",
+          "C": "Ubuntu",
+          "D": "Apache",
+          "E": "VMware"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 9,
+        "question": "Metin belgelerinin oluşturulup düzenlenmesine ve kaydedilip yazdırılmasına olanak tanıyan elektronik cihaz ya da yazılımlara ne ad verilir?",
+        "options": {
+          "A": "Yazılım geliştirme aracı",
+          "B": "Kelime işlemci",
+          "C": "Sanallaştırma aracı",
+          "D": "Hesap tablosu",
+          "E": "Sunum aracı"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 10,
+        "question": "Microsoft Word uygulamasında belgedeki bir ögeyi kopyalamak için kullanılan klavye kısayolu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CTRL+Y",
+          "B": "CTRL+C",
+          "C": "CTRL+Z",
+          "D": "CTRL+P",
+          "E": "CTRL+K"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 11,
+        "question": "Excel'de birden fazla çalışma sayfası içerebilen dosya bütünü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Hücre adresi",
+          "B": "Formül çubuğu",
+          "C": "Çalışma kitabı",
+          "D": "Şerit yapısı",
+          "E": "Ad kutusu"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 12,
+        "question": "Microsoft Excel'de büyük veri kümeleri içinde sadece belirli kriterlere uyan satırları geçici olarak görüntülemeyi sağlayan veri analiz aracı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Koşullu biçimlendirme",
+          "B": "Veri sıralama",
+          "C": "Veri filtreleme",
+          "D": "Özetleme işlevi",
+          "E": "Regresyon analizi"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 13,
+        "question": "Zaman içinde değişen verileri göstermek için ideal olan ve verilerin noktalar halinde yerleştirildiği grafik türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kombinasyon grafik",
+          "B": "Çubuk grafiği",
+          "C": "Pasta grafiği",
+          "D": "Dağılım grafiği",
+          "E": "Çizgi grafiği"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 14,
+        "question": "Özellikle eğitim ve profesyonel sunumlarda, izleyicilerin belirli bir kod aracılığıyla bağlanarak sorulan sorulara yanıt verdikleri, katılımı ve motivasyonu artıran çevrim içi yarışma platformu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kahoot",
+          "B": "Jigsaw",
+          "C": "Slido",
+          "D": "Google Drive",
+          "E": "Microsoft Teams"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 15,
+        "question": "Hızlı tasarım olanakları, geniş şablon yelpazesi ve kullanıcı dostu arayüzü sayesinde özellikle görsel ağırlıklı ve tasarım odaklı sunumlar için uygun olan platform aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Google Drive",
+          "B": "Google Dokümanlar",
+          "C": "Microsoft Excel",
+          "D": "Canva",
+          "E": "Zoom"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 16,
+        "question": "Belirli bir amacı gerçekleştirmek üzere yapılandırılmış, birbirleriyle ilişkili verilerin bütününe ne ad verilir?",
+        "options": {
+          "A": "Fiziksel tasarım",
+          "B": "Veri tabanı",
+          "C": "İlişkisel bütünlük ilkesi",
+          "D": "Bilgi yönetim sistemi",
+          "E": "Ham gerçekler D"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 17,
+        "question": "Veri tabanı kullanıcılarının belirli koşulu sağlayan verileri görüntülemesine olanak tanıyan temel DQL (Veri sorgulama dili) komutu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "DELETE",
+          "B": "CREATE",
+          "C": "INSERT",
+          "D": "UPDATE",
+          "E": "SELECT"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 18,
+        "question": "İlişkisel veri tabanında, bir varlık kümesinin bir örneği diğer varlık kümesininyalnızca bir örneğiyle ilişkiliyse bu ilişki türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Bire bir (1:1) ilişki",
+          "B": "Bire çok (1:N) ilişki",
+          "C": "Çoktan çoğa (M:N) ilişki",
+          "D": "Çoklu bağlantı",
+          "E": "Birleşim ilişkisi"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 19,
+        "question": "Çoklu ortam içeriklerine hareketlilik kazandırarak hem dikkat çekme hem de kullanıcı etkileşimini artırma amacıyla kullanılan unsur aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Tipografik hiyerarşi",
+          "B": "Sınırlı kapasite varsayımı",
+          "C": "Görsel efektler",
+          "D": "Tersine görsel arama",
+          "E": "Yapay zekâ üretimi"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 20,
+        "question": "İnsan zihninin sınırsız bir bilgi işleme kapasitesine sahip olmadığını ve çalışan belleğin kapasitesinin sınırlı olduğunu öne süren bilişsel yaklaşım aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Konumsal yakınlık ilkesi",
+          "B": "Zamansal yakınlık ilkesi",
+          "C": "Sınırlı kapasite varsayımı",
+          "D": "İkili kodlama teorisi",
+          "E": "Etkili bilişsel yük teorisi"
+        },
+        "answer": "C"
+      }
+    ]
+  }
+]

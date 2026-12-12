@@ -1,0 +1,587 @@
+{
+  "course": "SAK101U - Tıbbi Belgeleme",
+  "period": "2023-2024",
+  "count": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi Hastane Bilgi Sistemine ihtiyaç duyulmasının nedenlerinden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastane müdürünün atanması"
+        },
+        {
+          "key": "B",
+          "text": "Günlük iş ve işlemlerin yönetimi"
+        },
+        {
+          "key": "C",
+          "text": "Yenilikçi yönetim yaklaşımı sunma"
+        },
+        {
+          "key": "D",
+          "text": "Veri miktarının işlenmesi"
+        },
+        {
+          "key": "E",
+          "text": "Rekabet edebilme stratejilerini planlama"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Hastane müdürünün atanması",
+      "period": "2023-2024"
+    },
+    {
+      "id": 2,
+      "question": "Kâğıt formların ve bilgisayar görüntülerinin tasarımı ve veri içeriği teknolojinin buluştuğu yerlerdir. İyi tasarlanmış bir yapı sağlık bilgi yönetiminin en önemli bileşenidir ve hem tasarım hem de kontrolü içerir. Aşağıdakilerden hangisi tasarım basamağının unsurlarından biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yığın toplamları"
+        },
+        {
+          "key": "B",
+          "text": "Fiziki bir tasarım oluşturma"
+        },
+        {
+          "key": "C",
+          "text": "Gizliliğin korunması"
+        },
+        {
+          "key": "D",
+          "text": "Maliyet kontrolü"
+        },
+        {
+          "key": "E",
+          "text": "Denetim geçmişi"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Fiziki bir tasarım oluşturma",
+      "period": "2023-2024"
+    },
+    {
+      "id": 3,
+      "question": "Kâğıda dayalı hasta kayıtlarının zayıf yönleri ile ilgili aşağıdakilerden hangisi erişim ve elde edilebilirlik ile ilgili problemler arasında sayılır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hasta dosyalarının zamanında bulunamaması veya ulaşılamaması"
+        },
+        {
+          "key": "B",
+          "text": "Yapılması gereken, testler, muayene, tetkikler gibi uygulamaların hiç talep edilmemiş olması"
+        },
+        {
+          "key": "C",
+          "text": "Benzer tetkiklerin, testlerin mükerrer yapılması"
+        },
+        {
+          "key": "D",
+          "text": "Talep edilmiş test sonuçlarının yanlış dosyaya eklenmesi"
+        },
+        {
+          "key": "E",
+          "text": "Kayıtların hastanın muayene olduğu hastanede kalması"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "Hasta dosyalarının zamanında bulunamaması veya ulaşılamaması",
+      "period": "2023-2024"
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdakilerden hangisi hasta dosyasının hastane açısından önemini ifade eder?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastaya kısa zamanda kesin tanı konulmasına yardımcı olması"
+        },
+        {
+          "key": "B",
+          "text": "Olası tazminat riskleri ile karşılaşılmayacak olması"
+        },
+        {
+          "key": "C",
+          "text": "Hastanın gereksiz yere harcamalar yapmasını önlemesi"
+        },
+        {
+          "key": "D",
+          "text": "Hastaya etkili tedavinin yapılmasına katkı sağlaması"
+        },
+        {
+          "key": "E",
+          "text": "Hastaya psikolojik olarak rahatlık sağlaması"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Olası tazminat riskleri ile karşılaşılmayacak olması",
+      "period": "2023-2024"
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdakilerden hangisi elektronik hasta kayıtlarının güçlü yönlerinden biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kanuni zorunluluklar nedeniyle bazı doküman türlerinin fiziksel olarak saklanması"
+        },
+        {
+          "key": "B",
+          "text": "İlk yatırım maliyetlerinin yüksek olması"
+        },
+        {
+          "key": "C",
+          "text": "Dosyaların yükleme ve indirme zamanlarının uzun olması"
+        },
+        {
+          "key": "D",
+          "text": "Kullanıcı alışkanlıkları çoğunlukla verileri kâğıt üzerinde görme isteği"
+        },
+        {
+          "key": "E",
+          "text": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi",
+      "period": "2023-2024"
+    },
+    {
+      "id": 6,
+      "question": "Özel hastanenin tıbbi kayıt ve arşiv sistemini oluşturmak ve kayıtların düzenli ve doğru bir şekilde tutulmasını sağlamak görevi doğrudan kime verilmiştir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dosyalama Bölümü Sorumlusuna"
+        },
+        {
+          "key": "B",
+          "text": "Hastane Baş Müdürüne"
+        },
+        {
+          "key": "C",
+          "text": "İdari Mali İşler Müdürüne"
+        },
+        {
+          "key": "D",
+          "text": "Mesul Müdüre"
+        },
+        {
+          "key": "E",
+          "text": "Hasta Dosyaları Arşiv Müdürüne"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Mesul Müdüre",
+      "period": "2023-2024"
+    },
+    {
+      "id": 7,
+      "question": "Hasta dosyaları arşiv sisteminin etkin ve verimli çalışabilmesi için gerek kurulması aşamasında gerekse kurulduktan sonra bazı temel özelliklere sahip olması gerekir. Aşağıdakilerden hangisi bu özelliklerden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Arşiv Komitesi"
+        },
+        {
+          "key": "B",
+          "text": "Merkezi Yerleşim Alanı"
+        },
+        {
+          "key": "C",
+          "text": "İnsan gücü"
+        },
+        {
+          "key": "D",
+          "text": "Yeterli Mali İmkânlar"
+        },
+        {
+          "key": "E",
+          "text": "Hastane Yatak Sayısı"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "Hastane Yatak Sayısı",
+      "period": "2023-2024"
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdakilerden hangisi hastalık/ameliyat indeksi kartında bulunan bilgiler arasındadır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aylık kazanç"
+        },
+        {
+          "key": "B",
+          "text": "Dosya numarası"
+        },
+        {
+          "key": "C",
+          "text": "Kan grubu"
+        },
+        {
+          "key": "D",
+          "text": "Meslek"
+        },
+        {
+          "key": "E",
+          "text": "Medeni durum"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Dosya numarası",
+      "period": "2023-2024"
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdakilerden hangisi hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalardan biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gereksiz ameliyat ve tedavi nedeniyle tazminat"
+        },
+        {
+          "key": "B",
+          "text": "Sır saklama yükümlülüğüne aykırılık nedeniyle tazminat"
+        },
+        {
+          "key": "C",
+          "text": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat"
+        },
+        {
+          "key": "D",
+          "text": "Ağır yaralıyı veya hastayı hızla müdahale eden hastane yönetimine karşı maddi ve manevi tazminat"
+        },
+        {
+          "key": "E",
+          "text": "Gereksiz tedavi masrafları yaptırılması ve aşırı ücret alınması nedeniyle tazminat"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Ağır yaralıyı veya hastayı hızla müdahale eden hastane yönetimine karşı maddi ve manevi tazminat",
+      "period": "2023-2024"
+    },
+    {
+      "id": 10,
+      "question": "Aşağıdakilerden hangisi elektronik belgelere ait saklama kriterlerinden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tarihi Kriter"
+        },
+        {
+          "key": "B",
+          "text": "Teşhis Kriteri"
+        },
+        {
+          "key": "C",
+          "text": "İdari Kriter"
+        },
+        {
+          "key": "D",
+          "text": "Mali Kriter"
+        },
+        {
+          "key": "E",
+          "text": "Hukuki Kriter"
+        }
+      ],
+      "answer_key": "B",
+      "answer_text": "Teşhis Kriteri",
+      "period": "2023-2024"
+    },
+    {
+      "id": 11,
+      "question": "Hastalığın etkenine ve niteliğine yönelik kodları ifade eden simge aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nokta Tire"
+        },
+        {
+          "key": "B",
+          "text": "Köşeli Parantez"
+        },
+        {
+          "key": "C",
+          "text": "Parantezler"
+        },
+        {
+          "key": "D",
+          "text": "Kama Simgesi"
+        },
+        {
+          "key": "E",
+          "text": "Yıldız Simgesi"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Kama Simgesi",
+      "period": "2023-2024"
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdakilerden hangisi sağlıkla ilişkili veri kodlamaların kullanım alanları arasında değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "İlaç veriliş yollarının düzenlenmesi"
+        },
+        {
+          "key": "B",
+          "text": "Sağlık hizmetlerinin karşılaştırılması"
+        },
+        {
+          "key": "C",
+          "text": "Maliyet hesaplamaları"
+        },
+        {
+          "key": "D",
+          "text": "Sağlık hizmetlerinin değerlendirilmesi"
+        },
+        {
+          "key": "E",
+          "text": "Sağlık politikalarının geliştirilmesi"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "İlaç veriliş yollarının düzenlenmesi",
+      "period": "2023-2024"
+    },
+    {
+      "id": 13,
+      "question": "ICD–10 toplam kaç ciltten oluşmaktadır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        },
+        {
+          "key": "E",
+          "text": "5"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "3",
+      "period": "2023-2024"
+    },
+    {
+      "id": 14,
+      "question": "Aşağıdakilerden hangisi EBYS’nin faydaları arasında sayılmaz?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kâğıt tüketiminin azaltılmasını sağlar."
+        },
+        {
+          "key": "B",
+          "text": "Evrak akışını hızlı ve doğru sonuçlandırır."
+        },
+        {
+          "key": "C",
+          "text": "Bilginin en etkin şekilde kullanımına imkân verir."
+        },
+        {
+          "key": "D",
+          "text": "Değiştirilmesi kolaydır."
+        },
+        {
+          "key": "E",
+          "text": "İletişimi kolaylaştırır."
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "İletişimi kolaylaştırır.",
+      "period": "2023-2024"
+    },
+    {
+      "id": 15,
+      "question": "Üst ve aynı düzey makamlara yazılan yazılar hangi biçimde bitirilir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Arz ve rica ederim."
+        },
+        {
+          "key": "B",
+          "text": "Rica ederim."
+        },
+        {
+          "key": "C",
+          "text": "Arz ederim."
+        },
+        {
+          "key": "D",
+          "text": "Teşekkür ederim."
+        },
+        {
+          "key": "E",
+          "text": "Saygılarımla."
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Arz ederim.",
+      "period": "2023-2024"
+    },
+    {
+      "id": 16,
+      "question": "Sağlık enformasyon sistemi içerisinde tıbbi raporlar bilgisayar ortamında hangi programda yazılmaktadır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "MEDULA"
+        },
+        {
+          "key": "B",
+          "text": "E-NABIZ"
+        },
+        {
+          "key": "C",
+          "text": "E-Devlet"
+        },
+        {
+          "key": "D",
+          "text": "E-RAPOR"
+        },
+        {
+          "key": "E",
+          "text": "RX"
+        }
+      ],
+      "answer_key": "A",
+      "answer_text": "MEDULA",
+      "period": "2023-2024"
+    },
+    {
+      "id": 17,
+      "question": "Hazırladığı Tıbbi dokümanlar (tıp kitapları) ile bilinen, dünyayı en çok etkileyen kişi -------. Tıp ve felsefe alanına ağırlık verdiği değişik alanlarda 200 kitap yazmıştır. Orta Çağ Modern Biliminin kurucusu ve hekimlerin önderi olarak bilinir ve “Büyük Üstat” ismi ile tanınır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "İsmail Gelenbevi'dir"
+        },
+        {
+          "key": "B",
+          "text": "İbrahim Efendi'dir"
+        },
+        {
+          "key": "C",
+          "text": "Akşemseddin'dir"
+        },
+        {
+          "key": "D",
+          "text": "Ali Kuşçu'dur"
+        },
+        {
+          "key": "E",
+          "text": "İbn-i Sina'dır"
+        }
+      ],
+      "answer_key": "E",
+      "answer_text": "İbn-i Sina'dır",
+      "period": "2023-2024"
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdakilerden hangisi kullanılan akreditasyon standardı olan JCI'nın organizasyon odaklı standartlarından biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hasta ve Yakınlarının Hakları"
+        },
+        {
+          "key": "B",
+          "text": "İnsan Denekli Araştırma Programlar"
+        },
+        {
+          "key": "C",
+          "text": "Enfeksiyonların Önlenmesi ve Kontrolü"
+        },
+        {
+          "key": "D",
+          "text": "Hastaların Değerlendirilmesi"
+        },
+        {
+          "key": "E",
+          "text": "Medikal Profesyonel Eğitimi"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Enfeksiyonların Önlenmesi ve Kontrolü",
+      "period": "2023-2024"
+    },
+    {
+      "id": 19,
+      "question": "Birinci basamak sağlık kuruluşları ile işbirliği yaparak toplum eğitimi, toplum taraması, riskli ailelerin taranması ile rehberlik hizmetleri verir. Bölgesindeki hasta sayısını, taşıyıcı sıklığını vb. tespit eder, taşıyıcı ve hasta bireylere genetik rehberlik hizmeti sunar. Evli çiftlerin taramasını yaparak taşıyıcı belgesi verir. Yukarıda sözü edilen toplum sağlığı merkezine bağlı birim aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sıtma ile Mücadele Birimi"
+        },
+        {
+          "key": "B",
+          "text": "Diyabet ve Obezite Birimi"
+        },
+        {
+          "key": "C",
+          "text": "Deri ve Zührevi Hastalıklar Birimi"
+        },
+        {
+          "key": "D",
+          "text": "Hemoglobinopati Tanı Birimi"
+        },
+        {
+          "key": "E",
+          "text": "Verem Savaş Dispanseri (VSD) Birimi"
+        }
+      ],
+      "answer_key": "D",
+      "answer_text": "Hemoglobinopati Tanı Birimi",
+      "period": "2023-2024"
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdakilerden hangisi toplum sağlığı merkezlerinin sunduğu hizmetlerden değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ağız ve diş sağlığı hizmetleri"
+        },
+        {
+          "key": "B",
+          "text": "Acil sağlık hizmetleri"
+        },
+        {
+          "key": "C",
+          "text": "Ecza depolarından ilaç temini"
+        },
+        {
+          "key": "D",
+          "text": "Kadın ve üreme sağlığı hizmetleri"
+        },
+        {
+          "key": "E",
+          "text": "Ruh sağlığı programlarına dair hizmetler"
+        }
+      ],
+      "answer_key": "C",
+      "answer_text": "Ecza depolarından ilaç temini",
+      "period": "2023-2024"
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "ders_kodu": "SAG105U",
+  "ders_adi": "TEMEL SAĞLIK VE HASTALIK BİLGİSİ",
+  "sinav": "2022-2023 Güz Dönemi Ara Sınavı",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "\"İnsanların yaşadığı çevre olarak değerlendirildiğinde sağlığı olumsuz yönde etkileyen/etkileyecek çevre ve çevresel ögelerin önüne geçilmeli, olumlu örnekler oluşturulmalı, gerekli iyileştirmelerin yapılması sağlanmalıdır.\" ifadesi sağlığın geliştirilmesi için belirlenen aşağıdaki eylemlerden hangisinin kapsamında yer alır?",
+      "secenekler": {
+        "A": "Sağlıklı kamu politikaları oluşturmak",
+        "B": "Destekleyici çevreler yaratmak",
+        "C": "Toplum eylemini güçlendirmek",
+        "D": "Sağlık hizmetlerini yeniden düzenlemek",
+        "E": "Kişisel beceriler geliştirmek"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Sağlıklı kamu politikaları oluşturmak"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Sağlığın, hekimlerce belirlenen güncel ve yenilenen bilimsel ölçütlere göre normal olarak tanımlanan değerlerin içinde olması, yani anormallik, patolojik durum, sapma saptanmaması durumuna ne ad verilir?",
+      "secenekler": {
+        "A": "Objektif sağlık",
+        "B": "Subjektif sağlık",
+        "C": "Rahatsızlık",
+        "D": "Malnütrisyon",
+        "E": "Homeostasis"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Malnütrisyon"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdaki örneklerden hangisi bedende homeostasisin bozulmasına sebep olmaz?",
+      "secenekler": {
+        "A": "Malnütrisyon",
+        "B": "Bradikardi",
+        "C": "Dehidratasyon",
+        "D": "Dengeli beslenme",
+        "E": "Su toksikasyonu"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Malnütrisyon"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi primordiyal korunmayı tanımlar?",
+      "secenekler": {
+        "A": "Potansiyel hastalığın erken evrelerde teşhis edilmesi",
+        "B": "Görme kusuru olan bir kişinin gözlük kullanması",
+        "C": "Hastalıklarda rol oynayan etmenlerin etkisinin azaltılması/yok edilmesi",
+        "D": "Hastalığın oluşum sürecinin geçilip klinik bulgu ve belirtilerinin ortaya çıkmasından sonra hastalığın tedavi edilmesi",
+        "E": "Hastalık ciddiyetini azaltmaya yönelik müdahale edilmesi HASTALIK BİLGİSİ"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Görme kusuru olan bir kişinin gözlük kullanması"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi bireyin sosyal yönden iyilik haline katkıda bulunur?",
+      "secenekler": {
+        "A": "Yeterli su içmesi",
+        "B": "Dengeli beslenmesi",
+        "C": "Tek başına koşuya çıkması",
+        "D": "Aşılanması",
+        "E": "Kişinin çalışması"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Aşılanması"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdaki kişilerden hangisi kesinlikle hekim kontrolünde egzersize başlamalıdır?",
+      "secenekler": {
+        "A": "Sağlık öyküsü olumlu olanlar",
+        "B": "Uzun süredir düzenli egzersiz yapanlar",
+        "C": "40 yaşın altındakiler",
+        "D": "Bilinen herhangi bir rahatsızlığı olmayanlar",
+        "E": "Konjenital kalp hastalığı olanlar"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Bilinen herhangi bir rahatsızlığı olmayanlar"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Bedenin yaklaşık %16’sını oluştururlar. Hücrenin, hücre zarının, bedenin temel yapı taşı olup sağlıklı yaşam için gereklidir. Yapı taşları amino asitlerdir. Yukarıda özellikleri verilen besin maddesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yağ",
+        "B": "Karbonhidrat",
+        "C": "Mukopolisakkarit",
+        "D": "Protein",
+        "E": "Mineral"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Mineral"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerin hangisi vitaminlerin başlıca görev aldığı alanlardan birideğildir?",
+      "secenekler": {
+        "A": "Enerji metabolizması",
+        "B": "Kemik oluşumu",
+        "C": "Oksijen taşınmasında",
+        "D": "Kan üretimi",
+        "E": "Hücre hasarı tamiri"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Kemik oluşumu"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Isınma egzersizleri olarak da bilinen ve eklemlerin hareket yeteneklerini geliştiren egzersiz türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Denge egzersizi",
+        "B": "Esneklik egzersizi",
+        "C": "Yüksek şiddette egzersiz",
+        "D": "Dayanıklılık egzersizi",
+        "E": "Kuvvet egzersizi 2023 GÜZ ARA - A"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Denge egzersizi"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Egzersiz ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Egzersiz strese sebep olarak intihar, depresyon gibi durumları tetikler.",
+        "B": "Düzenli egzersizin kişilerin kilo kontrolünde rolü yoktur.",
+        "C": "Egzersiz sonucu yaşlanma süreçleri hızlanır.",
+        "D": "Ne kadar erken yaşta egzersize başlanırsa o kadar iyidir.",
+        "E": "Egzersiz sonucu yaşlanmanın etkileri daha fazla görülür."
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Egzersiz strese sebep olarak intihar, depresyon gibi durumları tetikler."
+    },
+    {
+      "soru_no": 11,
+      "soru": "At nalı böbrek ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Yapışık böbrek demektir.",
+        "B": "Böbreğin alt veya üst kısımlarından birleşme olur.",
+        "C": "Yapısal olarak böbreklerin normal yapıda ancak boyutlarının daha küçük ve nefron sayısının az olduğu böbrektir.",
+        "D": "Belirti vermez (asemptomatiktir).",
+        "E": "Kardiyovasküler veya sinir sistemindeki bazı doğumsal sorunlarla birlikte olabilir."
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Yapışık böbrek demektir."
+    },
+    {
+      "soru_no": 12,
+      "soru": "\"Anal fissür\"ün tanımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Anal bölgedeki venlerin genişlemesidir.",
+        "B": "Anal mukozada çatlak olmasıdır.",
+        "C": "Anal kanalla anüs etrafındaki cilt arasında oluşan ince borucuk şeklinde bir yoldur.",
+        "D": "Kolon mukozasının da zayıflaması sonucu o bölgede cepleşme veya keseleşme olmasıdır.",
+        "E": "Kalın barsağın enflamasyonuna denir."
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Kolon mukozasının da zayıflaması sonucu o bölgede cepleşme veya keseleşme olmasıdır."
+    },
+    {
+      "soru_no": 13,
+      "soru": "- Toplumda “ince hastalık” olarak anılır. - Özellikle sosyoekonomik düzeyi düşük ve yaşam koşullarının kötü olduğu yerlerde yaşayanlarda görülür. - Günümüzde azalmakla birlikte bu hastalık için risk grubu tozlu işlerde çalışanlar ile HIV / AIDS olgularında sıklığı artmaktadır. - İlk belirtileri açıklanamayan kilo kaybı, gece terlemesi, kronik ve balgamlı öksürük, hemoptizidir. Yukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Akciğer embolisi",
+        "B": "Pnömoni",
+        "C": "Tüberküloz",
+        "D": "Astım",
+        "E": "KOAH"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Akciğer embolisi"
+    },
+    {
+      "soru_no": 14,
+      "soru": "21 yaşındaki üniversite öğrencisi Fatma peşpeşe hapşırma, seröz bir burun akıntısı ve göz yaşarması gibi şikayetlerle hastaneye başvurmuştur. Hastanın öyküsü alındığında hemen hemen her yıl dışarıya bahar aylarında çıktığında ağaç ve çiçek tozları ile karşılaştığında bu durumla karşılaştığını söylemiştir. Buna göre, Fatma'nın hastalığı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "A": "Larenjit",
+        "B": "Sinüsitis",
+        "C": "Pnömoni",
+        "D": "Farenjit",
+        "E": "Alerjik rinit"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Farenjit"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Kalbin doku ve organlara ihtiyaçlarını karşılayacak düzeyde kanı pompalayarak gönderememesi şeklinde gerçekleşen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kalp yetmezliği",
+        "B": "Hipertansiyon",
+        "C": "Aritmi",
+        "D": "Hipotansiyon",
+        "E": "Diyabet 2023 GÜZ ARA - A"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Hipertansiyon"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Takvim yaşı olarak nitellendirilen ve bireyin dünyaya geldiği tarihten bulunduğumuz zaman dilimine kadar geçen süreyi ifade eden terim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Biyolojik yaşlanma",
+        "B": "Direkt yaşlanma",
+        "C": "Psikolojik yaşlanma",
+        "D": "Sosyal yaşlanma",
+        "E": "Kronolojik yaşlanma"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Sosyal yaşlanma"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Yaşlılıkta karşılaşılan kas iskelet sistemi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Kas dokusunda bir artma olur.",
+        "B": "Kas çevresinde yağ birikiminde azalma olur.",
+        "C": "Mineral depolanması artar.",
+        "D": "Kemik yoğunluğunda azalma olur.",
+        "E": "Eklem ve kıkırdak dokusunda artma olur."
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Mineral depolanması artar."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Yaşlılıkta mortalite ve morbiditenin en sık karşılaşılan nedeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kardiyovasküler hastalıklar",
+        "B": "Böbrek hastalıkları",
+        "C": "Sinir sistemi hastalıkları",
+        "D": "Solunum sistemi hastalıkları",
+        "E": "Endokrin sistem hastalıkları"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Sinir sistemi hastalıkları"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Endokrin bezlerin hormon salgılamalarındaki düzensizliklerinin yaşlanmayı harekete geçirdiğini savunan teori aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İmmünite",
+        "B": "Hormon",
+        "C": "Otoimmun",
+        "D": "Serbest radikal",
+        "E": "Genetik yaşlanma"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Genetik yaşlanma"
+    },
+    {
+      "soru_no": 20,
+      "soru": "Yaşlılıkta endokrin sistem ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "İnsülin duyarlılığı artar.",
+        "B": "Pankreastan insülin salınımı artar.",
+        "C": "Endokrin bezlerde ağırlık kaybı gözlenir.",
+        "D": "Endokrin bezlerde atrofi gözlenir.",
+        "E": "Östrojen ve testosteron azalır."
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Endokrin bezlerde atrofi gözlenir."
+    },
+    {
+      "soru_no": 1,
+      "soru": "\"İnsanların yaşadığı çevre olarak değerlendirildiğinde sağlığı olumsuz yönde etkileyen/etkileyecek çevre ve çevresel ögelerin önüne geçilmeli, olumlu örnekler oluşturulmalı, gerekli iyileştirmelerin yapılması sağlanmalıdır.\" ifadesi sağlığın geliştirilmesi için belirlenen aşağıdaki eylemlerden hangisinin kapsamında yer alır?",
+      "secenekler": {
+        "A": "Sağlıklı kamu politikaları oluşturmak",
+        "B": "Destekleyici çevreler yaratmak",
+        "C": "Toplum eylemini güçlendirmek",
+        "D": "Sağlık hizmetlerini yeniden düzenlemek",
+        "E": "Kişisel beceriler geliştirmek"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Sağlık hizmetlerini yeniden düzenlemek"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Sağlığın, hekimlerce belirlenen güncel ve yenilenen bilimsel ölçütlere göre normal olarak tanımlanan değerlerin içinde olması, yani anormallik, patolojik durum, sapma saptanmaması durumuna ne ad verilir?",
+      "secenekler": {
+        "A": "Objektif sağlık",
+        "B": "Subjektif sağlık",
+        "C": "Rahatsızlık",
+        "D": "Malnütrisyon",
+        "E": "Homeostasis"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Malnütrisyon"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi primordiyal korunmayı tanımlar?",
+      "secenekler": {
+        "A": "Hastalıklarda rol oynayan etmenlerin etkisinin azaltılması/yok edilmesi",
+        "B": "Potansiyel hastalığın erken evrelerde teşhis edilmesi",
+        "C": "Hastalık ciddiyetini azaltmaya yönelik müdahale edilmesi",
+        "D": "Hastalığın oluşum sürecinin geçilip klinik bulgu ve belirtilerinin ortaya çıkmasından sonra hastalığın tedavi edilmesi",
+        "E": "Görme kusuru olan bir kişinin gözlük kullanması"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Görme kusuru olan bir kişinin gözlük kullanması"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi bireyin sosyal yönden iyilik haline katkıda bulunur?",
+      "secenekler": {
+        "A": "Aşılanması",
+        "B": "Tek başına koşuya çıkması",
+        "C": "Yeterli su içmesi",
+        "D": "Kişinin çalışması",
+        "E": "Dengeli beslenmesi HASTALIK BİLGİSİ"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Aşılanması"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdaki örneklerden hangisi bedende homeostasisin bozulmasına sebep olmaz?",
+      "secenekler": {
+        "A": "Dengeli beslenme",
+        "B": "Dehidratasyon",
+        "C": "Bradikardi",
+        "D": "Malnütrisyon",
+        "E": "Su toksikasyonu"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Malnütrisyon"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerin hangisi vitaminlerin başlıca görev aldığı alanlardan birideğildir?",
+      "secenekler": {
+        "A": "Enerji metabolizması",
+        "B": "Kan üretimi",
+        "C": "Kemik oluşumu",
+        "D": "Hücre hasarı tamiri",
+        "E": "Oksijen taşınmasında"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Enerji metabolizması"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Bedenin yaklaşık %16’sını oluştururlar. Hücrenin, hücre zarının, bedenin temel yapı taşı olup sağlıklı yaşam için gereklidir. Yapı taşları amino asitlerdir. Yukarıda özellikleri verilen besin maddesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yağ",
+        "B": "Karbonhidrat",
+        "C": "Mukopolisakkarit",
+        "D": "Protein",
+        "E": "Mineral"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Mukopolisakkarit"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Egzersiz ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Egzersiz sonucu yaşlanmanın etkileri daha fazla görülür.",
+        "B": "Düzenli egzersizin kişilerin kilo kontrolünde rolü yoktur.",
+        "C": "Egzersiz sonucu yaşlanma süreçleri hızlanır.",
+        "D": "Ne kadar erken yaşta egzersize başlanırsa o kadar iyidir.",
+        "E": "Egzersiz strese sebep olarak intihar, depresyon gibi durumları tetikler. 2023 GÜZ ARA - B"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Egzersiz sonucu yaşlanma süreçleri hızlanır."
+    },
+    {
+      "soru_no": 9,
+      "soru": "Isınma egzersizleri olarak da bilinen ve eklemlerin hareket yeteneklerini geliştiren egzersiz türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Dayanıklılık egzersizi",
+        "B": "Kuvvet egzersizi",
+        "C": "Denge egzersizi",
+        "D": "Yüksek şiddette egzersiz",
+        "E": "Esneklik egzersizi"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Yüksek şiddette egzersiz"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdaki kişilerden hangisi kesinlikle hekim kontrolünde egzersize başlamalıdır?",
+      "secenekler": {
+        "A": "Uzun süredir düzenli egzersiz yapanlar",
+        "B": "Konjenital kalp hastalığı olanlar",
+        "C": "40 yaşın altındakiler",
+        "D": "Bilinen herhangi bir rahatsızlığı olmayanlar",
+        "E": "Sağlık öyküsü olumlu olanlar"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "40 yaşın altındakiler"
+    },
+    {
+      "soru_no": 11,
+      "soru": "Kalbin doku ve organlara ihtiyaçlarını karşılayacak düzeyde kanı pompalayarak gönderememesi şeklinde gerçekleşen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Diyabet",
+        "B": "Hipertansiyon",
+        "C": "Kalp yetmezliği",
+        "D": "Aritmi",
+        "E": "Hipotansiyon"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Aritmi"
+    },
+    {
+      "soru_no": 12,
+      "soru": "21 yaşındaki üniversite öğrencisi Fatma peşpeşe hapşırma, seröz bir burun akıntısı ve göz yaşarması gibi şikayetlerle hastaneye başvurmuştur. Hastanın öyküsü alındığında hemen hemen her yıl dışarıya bahar aylarında çıktığında ağaç ve çiçek tozları ile karşılaştığında bu durumla karşılaştığını söylemiştir. Buna göre, Fatma'nın hastalığı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "A": "Farenjit",
+        "B": "Larenjit",
+        "C": "Alerjik rinit",
+        "D": "Sinüsitis",
+        "E": "Pnömoni"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Farenjit"
+    },
+    {
+      "soru_no": 13,
+      "soru": "\"Anal fissür\"ün tanımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Anal bölgedeki venlerin genişlemesidir.",
+        "B": "Anal mukozada çatlak olmasıdır.",
+        "C": "Anal kanalla anüs etrafındaki cilt arasında oluşan ince borucuk şeklinde bir yoldur.",
+        "D": "Kolon mukozasının da zayıflaması sonucu o bölgede cepleşme veya keseleşme olmasıdır.",
+        "E": "Kalın barsağın enflamasyonuna denir."
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Kolon mukozasının da zayıflaması sonucu o bölgede cepleşme veya keseleşme olmasıdır."
+    },
+    {
+      "soru_no": 14,
+      "soru": "At nalı böbrek ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Yapışık böbrek demektir.",
+        "B": "Böbreğin alt veya üst kısımlarından birleşme olur.",
+        "C": "Yapısal olarak böbreklerin normal yapıda ancak boyutlarının daha küçük ve nefron sayısının az olduğu böbrektir.",
+        "D": "Belirti vermez (asemptomatiktir).",
+        "E": "Kardiyovasküler veya sinir sistemindeki bazı doğumsal sorunlarla birlikte olabilir."
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Belirti vermez (asemptomatiktir)."
+    },
+    {
+      "soru_no": 15,
+      "soru": "- Toplumda “ince hastalık” olarak anılır. - Özellikle sosyoekonomik düzeyi düşük ve yaşam koşullarının kötü olduğu yerlerde yaşayanlarda görülür. - Günümüzde azalmakla birlikte bu hastalık için risk grubu tozlu işlerde çalışanlar ile HIV / AIDS olgularında sıklığı artmaktadır. - İlk belirtileri açıklanamayan kilo kaybı, gece terlemesi, kronik ve balgamlı öksürük, hemoptizidir. Yukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Pnömoni",
+        "B": "Tüberküloz",
+        "C": "Akciğer embolisi",
+        "D": "Astım",
+        "E": "KOAH"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "KOAH"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Takvim yaşı olarak nitellendirilen ve bireyin dünyaya geldiği tarihten bulunduğumuz zaman dilimine kadar geçen süreyi ifade eden terim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Biyolojik yaşlanma",
+        "B": "Direkt yaşlanma",
+        "C": "Psikolojik yaşlanma",
+        "D": "Sosyal yaşlanma",
+        "E": "Kronolojik yaşlanma 2023 GÜZ ARA - B"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Sosyal yaşlanma"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Yaşlılıkta mortalite ve morbiditenin en sık karşılaşılan nedeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kardiyovasküler hastalıklar",
+        "B": "Böbrek hastalıkları",
+        "C": "Sinir sistemi hastalıkları",
+        "D": "Solunum sistemi hastalıkları",
+        "E": "Endokrin sistem hastalıkları"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Böbrek hastalıkları"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Endokrin bezlerin hormon salgılamalarındaki düzensizliklerinin yaşlanmayı harekete geçirdiğini savunan teori aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Otoimmun",
+        "B": "Serbest radikal",
+        "C": "Hormon",
+        "D": "Genetik yaşlanma",
+        "E": "İmmünite"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "İmmünite"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Yaşlılıkta endokrin sistem ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Östrojen ve testosteron azalır.",
+        "B": "Pankreastan insülin salınımı artar.",
+        "C": "Endokrin bezlerde atrofi gözlenir.",
+        "D": "İnsülin duyarlılığı artar.",
+        "E": "Endokrin bezlerde ağırlık kaybı gözlenir."
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Endokrin bezlerde ağırlık kaybı gözlenir."
+    },
+    {
+      "soru_no": 20,
+      "soru": "Yaşlılıkta karşılaşılan kas iskelet sistemi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Kas çevresinde yağ birikiminde azalma olur.",
+        "B": "Kas dokusunda bir artma olur.",
+        "C": "Eklem ve kıkırdak dokusunda artma olur.",
+        "D": "Mineral depolanması artar.",
+        "E": "Kemik yoğunluğunda azalma olur."
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Kas çevresinde yağ birikiminde azalma olur."
+    }
+  ]
+}

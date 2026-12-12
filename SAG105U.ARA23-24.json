@@ -1,0 +1,261 @@
+{
+  "ders_kodu": "SAG105U",
+  "ders_adi": "TEMEL SAĞLIK VE HASTALIK BİLGİSİ",
+  "sinav": "2023-2024 Güz Dönemi Ara Sınavı",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Dünya Sağlık Örgütünün sağlık tanımına göre aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Sağlık, sadece fiziksel konuları ilgilendirir.",
+        "B": "Sağlık, psikosomatik sorunları ele almaz.",
+        "C": "Sağlık, birey olarak kişinin bedeni ile sınırlıdır.",
+        "D": "Sağlık, sadece hastalığın yokluğunu ifade eder.",
+        "E": "Sağlık, öznel veya deneyimlenen iyi olma hâlidir."
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Sağlık, sadece hastalığın yokluğunu ifade eder."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Beden kitle indeksinin yetişkinlerde 30-34 arasında olması aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "A": "Fazla kilolu",
+        "B": "Morbid obezite",
+        "C": "Hafif obez",
+        "D": "Aşırı zayıflık",
+        "E": "Normal kilo"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Normal kilo"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdaki örneklerden hangisi bedende homeostasisin bozulmasına sebep olmaz?",
+      "secenekler": {
+        "A": "Dehidratasyon",
+        "B": "Malnütrisyon",
+        "C": "Su toksikasyonu",
+        "D": "Bradikardi",
+        "E": "Dengeli beslenme"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Bradikardi"
+    },
+    {
+      "soru_no": 4,
+      "soru": "\"Ah sen kime çektin, kime benziyorsun, ailende böyle bir hastalık var mıydı daha önceleri başkasında vb.\" sorular sağlığı etkileyen hangi faktörü ilgilendirir?",
+      "secenekler": {
+        "A": "Din",
+        "B": "Yaş",
+        "C": "Cinsiyet",
+        "D": "Genetik",
+        "E": "Fiziksel aktivite"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Cinsiyet"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi, toplumu oluşturan bireylerin sağlığının olumsuz etkilenmesi ve bozulması durumunda yapılması gereken önemli müdahalelerden biri değildir?",
+      "secenekler": {
+        "A": "Etkin tedavi yöntemlerini uygulamak",
+        "B": "Hastalığa ya da diğer etkenlere bağlı ortaya çıkan tıbbi ya da sosyal engellilik oluşursa kişiye yönelik olarak kişileri rehabilite etmek",
+        "C": "Olumsuzluğu erken dönemde tespit etmek",
+        "D": "Kişilerin ekonomik durumlarına destek vermek",
+        "E": "Tespit edilir edilmez gerekli müdahalelerde bulunmak HASTALIK BİLGİSİ"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Tespit edilir edilmez gerekli müdahalelerde bulunmak HASTALIK BİLGİSİ"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Temel enerji kaynağıdırlar. İçerdikleri şeker molekülü sayısına göre basit ve kompleks şekerler olarak isimlendirilirler. Normalden fazla miktarda alındıklarında glikojen olarak depolanırlar. Yukarıda açıklanan besin ögesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Protein",
+        "B": "Karbonhidrat",
+        "C": "Vitamin",
+        "D": "Mineral",
+        "E": "Yağ"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Yağ"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Besin maddelerinin en küçük yapı taşlarına ayrılması olayına ne ad verilir?",
+      "secenekler": {
+        "A": "Metabolizma",
+        "B": "Katobolizma",
+        "C": "Anabolizma",
+        "D": "Homeostasis",
+        "E": "Yetersiz beslenme"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Metabolizma"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşırı kilo ve obezite ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Temel nedeni, enerji harcamasının enerji alımından çok olmasıdır.",
+        "B": "Küresel olarak doymuş yağ, tuz ve şeker oranı yüksek, enerjisi yoğun gıdaların alımı kilo alımını azaltmaktadır.",
+        "C": "Meyve, sebze, süt ürünleri, kepekli tahıllar ve yağlı balık tüketmek kötü beslenmeye bağlı sağlık tehditlerinin etkisini daha da artırmaktadır.",
+        "D": "Yaşamın her alanında giderek artan teknoloji kullanımı ile daha az hareket etmek obeziteyi sorun olmaktan çıkarmaktadır.",
+        "E": "Aşırı kilo ve obezite, tip 2 diyabet, kardiyovasküler hastalıklar, kas-iskelet sistemi bozuklukları ve bazı kanserler dâhil kronik hastalıklar; yaşam için başlıca risk faktörleridir."
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Küresel olarak doymuş yağ, tuz ve şeker oranı yüksek, enerjisi yoğun gıdaların alımı kilo alımını azaltmaktadır."
+    },
+    {
+      "soru_no": 9,
+      "soru": "Aşağıdakilerden hangisi denge egzersizlerine örnektir?",
+      "secenekler": {
+        "A": "Bisiklete binmek",
+        "B": "Ayak yanlarına uzanmak",
+        "C": "Ağırlık kaldırmak",
+        "D": "Şınav çekmek",
+        "E": "Tek ayak üzerinde çömelip kalkmak 2023-2024 GÜZ ARA - A"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Ayak yanlarına uzanmak"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Egzersiz ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Ne kadar erken yaşta egzersize başlanırsa okadar iyidir.",
+        "B": "Egzersiz strese sebep olarak intihar, depresyon gibi durumları tetikler.",
+        "C": "Egzersiz sonucu yaşlanma süreçleri hızlanır.",
+        "D": "Egzersiz sonucu yaşlanmanın etkileri daha fazla görülür.",
+        "E": "Düzenli egzersizin kişilerin kilo kontrolünde rolü yoktur."
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Egzersiz strese sebep olarak intihar, depresyon gibi durumları tetikler."
+    },
+    {
+      "soru_no": 11,
+      "soru": "- Toplumda “ince hastalık” olarak anılır. - Özellikle sosyoekonomik düzeyi düşük ve yaşam koşullarının kötü olduğu yerlerde yaşayanlarda görülür. - Günümüzde azalmakla birlikte bu hastalık için risk grubu tozlu işlerde çalışanlar ile HIV / AIDS olgularında sıklığı artmaktadır. - İlk belirtileri açıklanamayan kilo kaybı, gece terlemesi, kronik ve balgamlı öksürük, hemoptizidir. Yukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Astım",
+        "B": "Pnömoni",
+        "C": "Tüberküloz",
+        "D": "KOAH",
+        "E": "Akciğer embolisi"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Astım"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Su, gıda ve solunumla alınan kimyasal (ağır metal, biyosidal maddeler vb.) toksik (vücutta olmaması gereken veya olması gerekenin oldukça yüksek düzeyde o madde/bileşiğin oluşturduğu akut veya kronik zehirlenme) maddeler ile kullanılan bazı ilaçlara bağlı gelişen böbrek hasarı şeklinde tanımlanan hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sistit",
+        "B": "Renal arter stenozu",
+        "C": "Glomerulonefrit",
+        "D": "Toksik nefropatiler",
+        "E": "Nefrolitiazis"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Nefrolitiazis"
+    },
+    {
+      "soru_no": 13,
+      "soru": "21 yaşındaki üniversite öğrencisi Fatma peşpeşe hapşırma, seröz bir burun akıntısı ve göz yaşarması gibi şikayetlerle hastaneye başvurmuştur. Hastanın öyküsü alındığında hemen hemen her yıl dışarıya bahar aylarında çıktığında ağaç ve çiçek tozları ile karşılaştığında bu durumla karşılaştığını söylemiştir. Buna göre, Fatma'nın hastalığı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "A": "Pnömoni",
+        "B": "Sinüsitis",
+        "C": "Alerjik rinit",
+        "D": "Farenjit",
+        "E": "Larenjit"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Larenjit"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Erişkin bir insanda sistolik kan basıncının 90 mmHg ve/veya diyastolik kan basıncının 60 mmHg altına düşmesine ne ad verilir?",
+      "secenekler": {
+        "A": "Hipotansiyon",
+        "B": "Hipertansiyon",
+        "C": "Damar tıkanıklığı",
+        "D": "Kalp yetmezliği",
+        "E": "Diyabet"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Damar tıkanıklığı"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Kalbin doku ve organlara ihtiyaçlarını karşılayacak düzeyde kanı pompalayarak gönderememesi şeklinde gerçekleşen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Diyabet",
+        "B": "Kalp yetmezliği",
+        "C": "Hipertansiyon",
+        "D": "Aritmi",
+        "E": "Hipotansiyon"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Hipotansiyon"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Bu soru iptal edilmiştir.",
+      "secenekler": {},
+      "dogru_cevap": "İPTAL",
+      "dogru_secenek_metni": null
+    },
+    {
+      "soru_no": 17,
+      "soru": "Kasların harekete ya da yüke karşı güç oluşturmasını gerektiren egzersizlere ne ad verilir?",
+      "secenekler": {
+        "A": "Germe egzersizi",
+        "B": "Aerobik egzersiz",
+        "C": "Denge egzersizi",
+        "D": "Progresif dirençli egzersiz",
+        "E": "Fleksibilite egzersizi"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Aerobik egzersiz"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Takvim yaşı olarak nitellendirilen ve bireyin dünyaya geldiği tarihten bulunduğumuz zaman dilimine kadar geçen süreyi ifade eden terim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Biyolojik yaşlanma",
+        "B": "Kronolojik yaşlanma",
+        "C": "Psikolojik yaşlanma",
+        "D": "Sosyal yaşlanma",
+        "E": "Direkt yaşlanma"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Biyolojik yaşlanma"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Dünya Sağlık Örgütüne göre yaşlılık kaç yaşında başlamaktadır?",
+      "secenekler": {
+        "A": "55",
+        "B": "60",
+        "C": "65",
+        "D": "75",
+        "E": "82"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "82"
+    },
+    {
+      "soru_no": 20,
+      "soru": "Yaşlılıkta karşılaşılan kas iskelet sistemi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Kemik yoğunluğunda azalma olur.",
+        "B": "Eklem ve kıkırdak dokusunda artma olur.",
+        "C": "Mineral depolanması artar.",
+        "D": "Kas dokusunda bir artma olur.",
+        "E": "Kas çevresinde yağ birikiminde azalma olur."
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Kas çevresinde yağ birikiminde azalma olur."
+    }
+  ]
+}

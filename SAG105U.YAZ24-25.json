@@ -1,0 +1,252 @@
+{
+  "exam": {
+    "institution": "Anadolu Üniversitesi - Açıköğretim Sistemi",
+    "term": "2024-2025 Öğretim Yılı Yaz Okulu Sınavı",
+    "course": "TEMEL SAĞLIK VE HASTALIK BİLGİSİ",
+    "code": "SAG105U.YAZ24-25",
+    "group": "A",
+    "total_questions": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "İnsanların temel ihtiyaçlarını karşılayacak güvenli barınma imkânları, ev sağlığı, güvenli ve sağlıklı su temini, temiz hava, gıda güvenliği, fiziksel-sosyal-sağlıklı yaşam alanlarının ve çevrenin geliştirilmesi gibi hizmetler aşağıdakilerden hangisinin kapsamında yer alır?",
+      "options": {
+        "A": "Çevreye yönelik koruyucu sağlık hizmetleri",
+        "B": "İnsana yönelik koruyucu sağlık hizmetleri",
+        "C": "Tedavi edici sağlık hizmetleri",
+        "D": "Rehabilitasyon hizmetleri",
+        "E": "Birinci basamak sağlık hizmetleri"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "question": "Sağlıklı bir beslenme düzeninde aşağıdakilerden hangisi önerilmez?",
+      "options": {
+        "A": "Lif açısından zengin besinlerin tüketilmesi",
+        "B": "Günlük su tüketimine dikkat edilmesi",
+        "C": "Dengeli protein alımı",
+        "D": "Şekerli ve işlenmiş gıdaların tüketilmesi",
+        "E": "Taze sebze ve meyve tüketimi"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "question": "\"Ah sen kime çektin, kime benziyorsun, ailende böyle bir hastalık var mıydı daha önceleri başkasında vb.\" sorular sağlığı etkileyen hangi faktörü ilgilendirir?",
+      "options": {
+        "A": "Cinsiyet",
+        "B": "Genetik",
+        "C": "Din",
+        "D": "Fiziksel aktivite",
+        "E": "Yaş"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdakilerden hangisi egzersiz yaparken dikkat edilmesi gereken hususlardan biri değildir?",
+      "options": {
+        "A": "Egzersiz sırasında yeterli sıvı almak",
+        "B": "Egzersizi kişisel özelliklere uygun planlamak",
+        "C": "Egzersiz öncesi ve sonrası ısınma ve soğuma hareketleri yapmak",
+        "D": "Egzersiz sırasında tok olmak",
+        "E": "Egzersiz sonrası kasları dinlendirmek"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdakilerden hangisi kilo kaybı olan, her ne yapıyorsa kilo kaybeden kişiler için verilecek tavsiyelerden biri değildir?",
+      "options": {
+        "A": "Aşırı yağlı ya da şekerli besinleri tüketmekten kaçınmalı",
+        "B": "Karnını tok hissetse bile öğününü atlamamalı",
+        "C": "Düzenli-dengeli-sağlıklı beslenmeye çalışmalı",
+        "D": "Aralıklı oruç uygulamalı",
+        "E": "Yemek öğünleri arasında fındık, badem, ceviz, antep fıstığı tüketmeli"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdakilerden hangisi egzersiz olarak sayılabilir?",
+      "options": {
+        "A": "Temizlik yapmak",
+        "B": "Alışveriş yapmak",
+        "C": "3 km koşmak",
+        "D": "Araba yıkamak",
+        "E": "Çiçek dikmek"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "question": "Aşağıdakilerden hangisi solunum sisteminin hastalıklarından biri değildir?",
+      "options": {
+        "A": "Tonsillit",
+        "B": "Sinüsitis",
+        "C": "Akalazya",
+        "D": "Rinit",
+        "E": "Pnömoni"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "question": "• Besin ögelerini, suyu, oksijeni ve hormonları hücre, doku ve organlara taşımak\n• Karbondioksiti hücre, doku ve organlardan uzaklaştırarak akciğerlere taşımak\n• Hücre, doku ve organlarda metabolizma sonucu oluşan bazı atıkları onlardan uzaklaştırarak karaciğere ve böbreklere taşımak\nYukarıda görevleri verilen vücut sistemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Boşaltım sistemi",
+        "B": "Hematopoetik sistem",
+        "C": "Dolaşım sistemi",
+        "D": "Gastrointestinal sistem",
+        "E": "Üreme sistemi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdakilerden hangisi yaşlılık döneminde kalp ve dolaşım sisteminde meydana gelen değişikliklerden biri değildir?",
+      "options": {
+        "A": "Kalp kapakçıklarında kalsifikasyon",
+        "B": "Sol ventrikül kitlesinde azalma",
+        "C": "Koroner arter hastalığı sıklığının artması",
+        "D": "Damarlarda sertlik ve kıvrıntı oluşumu",
+        "E": "Kan basıncında düşüş"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 10,
+      "question": "Eklemin tüm hareket genişliği boyunca hareket etme kapasitesini artırmak için kasları uzatan tai chi, yoga gibi egzersizlere ne ad verilir?",
+      "options": {
+        "A": "Aerobik egzersiz",
+        "B": "Denge egzersizi",
+        "C": "Yaşam tarzının modifikasyonu",
+        "D": "Progresif dirençli egzersiz",
+        "E": "Fleksibilite veya germe egzersizi"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 11,
+      "question": "Hijyenik el yıkama işlemi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Ellere antiseptikli solüsyon dökülmesi gerekmez.",
+        "B": "Antibakteriyel etkili sabun kullanılmalıdır.",
+        "C": "Eller en az 20 saniye süre ile yıkanır.",
+        "D": "Sosyal el yıkama tekniğindeki gibi yıkanır.",
+        "E": "Eller önce ıslatılır."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "question": "I. Göz hekimine göz muayenesi yaptırmak\nII. Gözleri temiz suyla yıkamak\nIII. Gözleri tahriş edebilecek kimyasal maddelerin temasını engellemek\nIV. Günde bir kez steril göz damlası ile temizlemek\nYukarıdakilerden hangileri kişinin göz hijyeni için bireysel olarak yapması gerekenler arasında yer alır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "question": "Dizanteri hangi yolla bulaşan bir hastalıktır?",
+      "options": {
+        "A": "Solunum",
+        "B": "Sindirim",
+        "C": "Vektörler",
+        "D": "Transplasental",
+        "E": "Temas"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "question": "Etkeni Salmonella typhi bakterisidir. Gelişmiş ülkelerde nadiren görülür ve kirlenmiş su veya yiyeceklerle yayılır. Yukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Covid",
+        "B": "Tifo",
+        "C": "Mers",
+        "D": "Kolera",
+        "E": "Difteri"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "question": "Aşağıdakilerden hangisi solunum yolu ile bulaşan hastalıklardan biridir?",
+      "options": {
+        "A": "Kolera",
+        "B": "Tetanos",
+        "C": "Paratifo",
+        "D": "Lepra",
+        "E": "Sars"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 16,
+      "question": "Aşağıdakilerden hangisi kronik hastalıklarda risk faktörleri arasından \"yatkınlığı artıran\" risk faktörlerinden biridir?",
+      "options": {
+        "A": "Stres",
+        "B": "Yaşlılık",
+        "C": "Hareketsiz yaşam",
+        "D": "Sağlıksız beslenme",
+        "E": "Çarpık kentleşme"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "question": "• Konuşmada ve başkalarının ne dediğini anlamada zorlanma\n• Yüz, kol veya bacakta ani uyuşma, hâlsizlik, yürümede zorlanma\n• Bilinç değişikliği\n• Koordinasyon kaybı\nYukarıda belirtileri verilen serebrovasküler hastalık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kanser",
+        "B": "Miyokard infarktüsü",
+        "C": "Serebral palsi",
+        "D": "İnme",
+        "E": "KOAH"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "question": "Bir organ veya dokudaki hücrelerde meydana gelen DNA hasarı sonucu hücrelerin düzensiz olarak bölünüp çoğalmasıyla beliren kompleks bir hastalıktır. Sosyoekonomik durumu düşük bireylerde temel risklerinin daha fazla görülmesi ve sağlık hizmetlerine ulaşım imkanının daha az olması nedeniyle bu hastalığın görülme oranı artar. Yukarıda açıklanan hastalık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Fibromiyalji",
+        "B": "Romatoid artrit",
+        "C": "Diyabet",
+        "D": "Gut",
+        "E": "Kanser"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 19,
+      "question": "Gıda-ilaç etkileşimlerine örnek olarak brokoli, lahana, ıspanak, brüksel lahanası ile ------- ilacının kullanımı sonucu trombolitik komplikasyonlar (kafa içi kanaması, sistemik kanama, immünolojik komplikasyonlar, hipotansiyon, miyokard rüptürü) oluşabilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "varfarin",
+        "B": "penisilin",
+        "C": "greyfurt suyu",
+        "D": "antidiyabetikler",
+        "E": "insülin"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdakilerden hangisi teratojenik etkili ilaçlardan biridir?",
+      "options": {
+        "A": "Karbamazepin",
+        "B": "Levotiroksin",
+        "C": "Parasetamol",
+        "D": "C vitamini",
+        "E": "Amoksisilin"
+      },
+      "answer": "A"
+    }
+  ]
+}

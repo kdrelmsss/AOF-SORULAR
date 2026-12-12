@@ -1,0 +1,249 @@
+{
+  "ders_kodu": "SAK101U",
+  "ders_adi": "Tıbbi Belgeleme",
+  "kaynak_dosya": "SAK101U.ARA24-25.pdf",
+  "donem": "2024 - 2025 Güz Dönemi Ara Sınav",
+  "grup": "A",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi Hastane Bilgi Sistemine ihtiyaç duyulmasının nedenlerinden biri değildir?",
+      "secenekler": {
+        "A": "Yenilikçi yönetim yaklaşımı sunma",
+        "B": "Veri miktarının işlenmesi",
+        "C": "Günlük iş ve işlemlerin yönetimi",
+        "D": "Rekabet edebilme stratejilerini planlama",
+        "E": "Hastane müdürünün atanması"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Kayıt sınıflamada bilinen birkaç yöntemden biri olan nümerik tanımlama ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hasta ismine göre yapılan bir sınıflandırma yöntemdir.",
+        "B": "Sürdürülebilirliği zor bir sistemdir.",
+        "C": "Sistemin avantajı bilgilerin doğrudan hastadan temin edilmesidir.",
+        "D": "Hasta kayıtlarını tanımlamada numaralardan yararlanma temeline dayanır.",
+        "E": "Alfabetik tanımlama sisteminin alternatifi değildir."
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi merkezi hasta dosyaları arşiv sisteminin uygulanmasının faydalarından biri değildir?",
+      "secenekler": {
+        "A": "Daha az personelle daha etkin bir hizmetin sunulmasını sağlaması",
+        "B": "Tıbbi kayıtlar ve hasta dosyalarının daha düzenli tutulması",
+        "C": "Hastane maliyetlerini arttırması",
+        "D": "Hastanenin diğer resmi ve özel kurumlara karşı saygınlık kazanmasına yardımcı olması",
+        "E": "Hastanın önceki sağlık durumu ile ilgili bilgilere kolayca ulaşılacağından gereksiz tetkik yapılmasının önlenmesi"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi sosyoekonomik verilerden biri değildir?",
+      "secenekler": {
+        "A": "Etnik köken",
+        "B": "Meslek",
+        "C": "Eğitim",
+        "D": "Evlilik durumu",
+        "E": "Doktor istemleri"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi hasta dosyaları arşivlerinin kodlama ve istatistik bölümünde yapılan işlerden biridir?",
+      "secenekler": {
+        "A": "İstenilen hasta dosyasını ilgili raflardan bularak ilgililere zimmet karşılığında teslim etmek.",
+        "B": "Hastalık ve ameliyat indekslerine göre hastalık ve ameliyatlara ilişkin bilgilerin istatistikleri tutarak ilgili kurum veya kişilere sunmak.",
+        "C": "Kurum içi ve kurum dışına gönderilen dosyaların yerine vekil dosyalar düzenlemek",
+        "D": "Elle yazılmış veya diktafonlara dikte edilmiş çıkış özeti, ameliyat notu ve sağlık raporu gibi, hasta ile ilgili çeşitli belgeleri ve özel formları yazmak",
+        "E": "Teslim alınan bu dosyaları inceleyerek varsa dosyadaki eksik belgelerin tamamlanmasını sağlamak."
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi etkin bir arşiv hizmeti sunabilmek için gerekli olan genel özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Arşivde çalışma yerleri güney-güneybatı yönünde, depolar kuzey-kuzeydoğu yönünde inşa edilmelidir.",
+        "B": "Arşivin girişi, kontrollü geçiş ve güvenliği sağlayıcı teknik özelliklere sahip olmalıdır.",
+        "C": "Arşivdeki rutubet %50-60 arasında tutulmalıdır.",
+        "D": "Arşivin duvarları açık yeşil renkle boyalı olmalıdır.",
+        "E": "Yılda en az bir defa mikroorganizmalara karşı arşiv depoları dezenfekte edilmelidir."
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi bir belgenin “arşiv belgesi” olabilmesi için gerekli olan özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Araştırmacılar tarafından kullanılmayacak olması",
+        "B": "Söz konusu belgeye daha sonra ihtiyaç duyulacak olması",
+        "C": "Herhangi bir alanda (bilimsel araştırmalarda, adli davalarda vb.) değer taşıması",
+        "D": "Oluşturulduğu alanda bilgi içeren tek veya önemli bir kaynak özelliği taşıması",
+        "E": "Önemli karar ya da işlemler için belirli sınıflama sistemine bağlı kalınarak bir sıra ve düzen içerisinde saklanması"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi tıbbi kayıtların kişisel kullanımına bir örnektir?",
+      "secenekler": {
+        "A": "Bilimsel araştırmalar",
+        "B": "Halk sağlığı",
+        "C": "Hastanın sigorta ödemeleri ile ilgili itirazları",
+        "D": "Kalite izleme değerlendirme",
+        "E": "Planlama ve pazarlama"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Aşağıdaki bilgilerden hangisi hastaindeksi kartında bulunmalıdır?",
+      "secenekler": {
+        "A": "Dosya numarası",
+        "B": "Meslek",
+        "C": "Kan grubu",
+        "D": "Medeni durum",
+        "E": "Aylık kazanç"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+      "secenekler": {
+        "A": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+        "B": "Arşiv malzemesini tekrar yararlanmaya sunmak.",
+        "C": "Arşiv malzemesini belirlemek ve ayırmak.",
+        "D": "Arşiv tesisat bakımını yapmak.",
+        "E": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak."
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 11,
+      "soru": "Aşağıdakilerden hangisi elektronik hasta kayıt sisteminin zayıf yönlerinden biridir?",
+      "secenekler": {
+        "A": "Arşiv olarak kullanılacak fiziksel alanda çok büyük ölçüde kazanç sağlanması",
+        "B": "İlk yatırım maliyetlerinin yüksek olması",
+        "C": "Ayni dokümana birden fazla kullanıcının aynı anda ulaşabilmesi",
+        "D": "Verilerin birleştirilmesini kolaylaştırması",
+        "E": "Hasta kayıtlarına çok daha hızlı bir şekilde ulaşılabilmesi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Aşağıdakilerden hangisi hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalardan biri değildir?",
+      "secenekler": {
+        "A": "Sır saklama yükümlülüğüne aykırılık nedeniyle tazminat",
+        "B": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+        "C": "Gereksiz ameliyat ve tedavi nedeniyle tazminat",
+        "D": "Gereksiz tedavi masrafları yaptırılması ve aşırı ücret alınması nedeniyle tazminat",
+        "E": "Ağır yaralıyı veya hastayı hızla müdahale eden hastane yönetimine karşı maddi ve manevi tazminat"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Bazı durumlarda kişisel bilgilerin açıklanması sır saklama yükümlüğünü yerine getirmeme olarak anlaşılmaz. Aşağıdakilerden hangisi bu durumlar kapsamında değildir?",
+      "secenekler": {
+        "A": "Sosyal Güvenlik Kurumları’nın hizmet verdikleri kişilerin tıbbi kayıtlarını kendilerini ilgilendiren kısımlarını talep edebilir.",
+        "B": "Özel sigortalar bazı durumlarda sigortalılarının kayıtlarını alma hakkına sahiptirler.",
+        "C": "Valilik kişinin tıbbi kayıtlarına ulaşma hakkına sahiptir.",
+        "D": "Sağlık Bakanlığı’nın tıbbi istatistikleri oluşturmak için tıbbi kayıtları öğrenme hakkı vardır.",
+        "E": "Özel hizmet sözleşmesine dayanarak işverenler, çalıştırdıkları kişinin tıbbi kayıtlarından kendisini ilgilendiren kısmını isteyebilir."
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 14,
+      "soru": "I. Hasta kabul kâğıdı II. Derece kâğıdı III. Hasta tabelası IV.Hasta Hakları Yönetmeliğinin 24 üncü maddesi uyarınca alınmış rızayı gösteren muvafakat formu V. Ameliyat kâğıdı Yukarıdakilerden hangisi/hangileri Sağlık Bakanlığına Bağlı Hastanelerde hasta dosyasında bulunması gereken formlar arasında sayılır?",
+      "secenekler": {
+        "A": "I, II, III ve IV",
+        "B": "I, II, III ve V",
+        "C": "II, III ve IV",
+        "D": "II, III, IV ve V",
+        "E": "III, IV ve V"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 15,
+      "soru": "I. Hastanın hastaneye her gelişinde yeni bir dosya açılır. II. Hasta hastaneye ilk gelişinde bir numara verilerek dosya açılır. III. Hastanın her bir dosyası arşivde sıralanırken, sahip olduğu dosya numarasına göre farklı bir rafta sıraya dizilir. IV.Hastanın hastanede tek bir dosyası bulunur. Yukarıda verilen ifadelerden hangisi/hangileri ünite numaralama sisteminin özelliklerinden biridir?",
+      "secenekler": {
+        "A": "I, III",
+        "B": "I, IV",
+        "C": "II, III",
+        "D": "II, IV",
+        "E": "II, III, IV"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerden hangisi hasta dosyasının hasta açısından önemini ifade eder?",
+      "secenekler": {
+        "A": "Hastanenin hizmet kalitesini değerlendirilmesinde katkı sağlaması",
+        "B": "Hastaya etkili tedavinin yapılmasına katkı sağlaması",
+        "C": "Sigorta kurumları ile hastane arasındaki anlaşmazlıkları minimize edilecek olması",
+        "D": "Olası tazminat riskleri ile karşılaşılmayacak olması",
+        "E": "Hastanenin kendi kalite sistemine katkı sağlaması"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 17,
+      "soru": "“Hastanın, mahremiyetine saygı gösterilmesi esastır. Ölüm olayı, mahremiyetin bozulması hakkını vermez.” hükmü aşağıdaki hangi yasa/yönetmelik de yer alır?",
+      "secenekler": {
+        "A": "Hasta Hakları Yönetmeliği",
+        "B": "Türk Medeni Kanunu",
+        "C": "Türk Ceza Kanunu",
+        "D": "Elektronik Haberleşme Kanunu",
+        "E": "Bilgi Edinme Hakkı Kanunu"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Mesleki ilişki nedeni ile öğrenilen hasta bilgileri aşağıdaki durumların hangisinde kullanılabilir?",
+      "secenekler": {
+        "A": "Toplantı ve yayınlarda kullanılabilir.",
+        "B": "Hastanın ismi kullanılmadan kişisel verileri paylaşılabilir.",
+        "C": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir.",
+        "D": "Ticari ilişkiler doğrultusunda üçüncü şahıslarla paylaşılabilir.",
+        "E": "Tıbbi amaçlı olması durumunda üçüncü şahıslarla paylaşılabilir."
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evrakının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında forma uygun renkli şeritler bulunan kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Hasta dosyası",
+        "B": "Tıbbi kayıt",
+        "C": "Yardımcı dosya",
+        "D": "Vekil dosya",
+        "E": "Taşınır fiş"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 20,
+      "soru": "Tıp Fakültesi Hastanelerinde hasta dosyaları kurum arşivlerinde kaçyıl süre ile saklanmalıdır?",
+      "secenekler": {
+        "A": "10 yıl",
+        "B": "20 yıl",
+        "C": "25 yıl",
+        "D": "50 yıl",
+        "E": "100 yıl"
+      },
+      "dogru_cevap": "E"
+    }
+  ]
+}

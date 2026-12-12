@@ -1,0 +1,267 @@
+{
+  "ders_kodu": "SAG105U",
+  "ders_adi": "TEMEL SAĞLIK VE HASTALIK BİLGİSİ",
+  "sinav": "2024-2025 Güz Dönemi Ara Sınavı",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdaki örneklerden hangisi bedende homeostasisin bozulmasına sebep olmaz?",
+      "secenekler": {
+        "A": "Dehidratasyon",
+        "B": "Malnütrisyon",
+        "C": "Su toksikasyonu",
+        "D": "Bradikardi",
+        "E": "Dengeli beslenme"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Su toksikasyonu"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi bireyin sosyal yönden iyilik haline katkıda bulunur?",
+      "secenekler": {
+        "A": "Kişinin çalışması",
+        "B": "Dengeli beslenmesi",
+        "C": "Aşılanması",
+        "D": "Tek başına koşuya çıkması",
+        "E": "Yeterli su içmesi"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Yeterli su içmesi"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi üreme sağlığının temel amaçlarından biridir?",
+      "secenekler": {
+        "A": "Cinsiyet ayrımcılığına sebep olmak",
+        "B": "Toplumun değer yargılarını önemseyip bu konuların gizliliğini teşvik etmek",
+        "C": "Üreme sağlığı ve aile planlaması ile ilgili erkeğin daha çok sorumlu olmasını sağlamak",
+        "D": "Gebelik takiplerinin düzenli olarak yapılmasını sağlayarak riskli gebeliklerin saptanması ve izlenmesini sağlamak",
+        "E": "Erken yaştaki gebeliği teşvik etmek"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Üreme sağlığı ve aile planlaması ile ilgili erkeğin daha çok sorumlu olmasını sağlamak"
+    },
+    {
+      "soru_no": 4,
+      "soru": "“Herkesin, kendisinin ve ailesinin sağlık ve iyilik hali, gıda, giyim, konut ve tıbbi bakım ve gerekli sosyal hizmetler dâhil olmak üzere yeterli bir yaşam standardı hakkına sahip olduğu” maddesi temel sağlık hizmetlerinin herkes için sağlık temelindeki hangi ilkeye aittir?",
+      "secenekler": {
+        "A": "En az bakım",
+        "B": "Sosyal eşitlik",
+        "C": "Öz sorumluluk",
+        "D": "Değişim",
+        "E": "Uluslararası dayanışma HASTALIK BİLGİSİ"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Uluslararası dayanışma HASTALIK BİLGİSİ"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi Türkiye'de Ulusal Neonatal (Yenidoğan) Tarama Programı kapsamında yapılan testlerden biri değildir?",
+      "secenekler": {
+        "A": "Ense kalınlığı testi",
+        "B": "Biyotidinaz eksikliği",
+        "C": "Kistik fibrozis",
+        "D": "Fenilketonüri",
+        "E": "Konjenital hipotiroidi"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Konjenital hipotiroidi"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdaki kişilerden hangisi kesinlikle hekim kontrolünde egzersize başlamalıdır?",
+      "secenekler": {
+        "A": "Konjenital kalp hastalığı olanlar",
+        "B": "Bilinen herhangi bir rahatsızlığı olmayanlar",
+        "C": "40 yaşın altındakiler",
+        "D": "Uzun süredir düzenli egzersiz yapanlar",
+        "E": "Sağlık öyküsü olumlu olanlar"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Sağlık öyküsü olumlu olanlar"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Temel enerji kaynağıdırlar. İçerdikleri şeker molekülü sayısına göre basit ve kompleks şekerler olarak isimlendirilirler. Normalden fazla miktarda alındıklarında glikojen olarak depolanırlar. Yukarıda açıklanan besin ögesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Protein",
+        "B": "Karbonhidrat",
+        "C": "Vitamin",
+        "D": "Mineral",
+        "E": "Yağ"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Vitamin"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Dayanma, karşı koyma egzersizleri olarak da ele alınır.Canlı bedeninin uzun süren ağır yüklenmelere fiziksel ve zihinsel olarak karşı koyabildiği oksijen kullanılan egzersiz tipidir. Yukarıda açıklanan egzersiz tipi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Soğuma",
+        "B": "Denge",
+        "C": "Kuvvet",
+        "D": "Esneklik",
+        "E": "Dayanıklılık 2024-2025 GÜZ ARA - A"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Kuvvet"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Aşırı zayıflık ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Aşırı zayıflıkta kişilerin hastalıklara direnci artar.",
+        "B": "Yaşama aktif katılmaları fazladır.",
+        "C": "Kişiler herhangi bir fiziksel aktivitede çok zor yorulur.",
+        "D": "Ölüm riski azalır.",
+        "E": "Organ fonksiyonlarında bozulmalar ve yetersizlikler ortaya çıkar."
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Kişiler herhangi bir fiziksel aktivitede çok zor yorulur."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Düzenli egzersiz ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Egzersizden beklentiler ve egzersizin çeşidi, süresi, sıklığı ve yoğunluğu herkes için aynıdır.",
+        "B": "Bütün hareketlere hızlı tempoyla başlanmalı, tempoyu zaman içinde yorgunluğa sevk etmemek için azaltmalıdır.",
+        "C": "Yetersiz fiziksel aktivite yapmak yerine aşırı fiziksel aktivite yapmak tercih edilmelidir.",
+        "D": "Düzenli egzersiz yapmak hastalıklara yakalanma, sık sık doktora gitme, hastaneye yatma, ilaç kullanma durumlarını arttırır.",
+        "E": "Artrit, kalp hastalıkları, tip 2 diyabet, obezite, yüksek tansiyon gibi durumların ve kronik hastalıkların oluşmasını önler."
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Egzersizden beklentiler ve egzersizin çeşidi, süresi, sıklığı ve yoğunluğu herkes için aynıdır."
+    },
+    {
+      "soru_no": 11,
+      "soru": "Aşağıdakilerden hangisi arter hastalıklarından biridir?",
+      "secenekler": {
+        "A": "Varis",
+        "B": "Tromboflebit",
+        "C": "Ateroskleroz",
+        "D": "Miyokardit",
+        "E": "Endokardit"
+      },
+      "dogru_cevap": "A",
+      "dogru_secenek_metni": "Varis"
+    },
+    {
+      "soru_no": 12,
+      "soru": "- Toplumda “ince hastalık” olarak anılır. - Özellikle sosyoekonomik düzeyi düşük ve yaşam koşullarının kötü olduğu yerlerde yaşayanlarda görülür. - Günümüzde azalmakla birlikte bu hastalık için risk grubu tozlu işlerde çalışanlar ile HIV / AIDS olgularında sıklığı artmaktadır. - İlk belirtileri açıklanamayan kilo kaybı, gece terlemesi, kronik ve balgamlı öksürük, hemoptizidir. Yukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Astım",
+        "B": "Pnömoni",
+        "C": "Tüberküloz",
+        "D": "KOAH",
+        "E": "Akciğer embolisi"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "Pnömoni"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Kalbin stetoskop adı verilen kulakla dinleme araçları veya boyun, dirsek içi, bilek, diz arkasındaki arterlerden (atardamarlar) atımın hissedilmesine ne ad verilir?",
+      "secenekler": {
+        "A": "Sistol",
+        "B": "Tansiyon",
+        "C": "Nabız",
+        "D": "Taşikardi",
+        "E": "Diastol"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Diastol"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Aşağıdakilerden hangisi hipertansiyonu olumsuz yönde etkileyen risk faktörlerinden biri değildir?",
+      "secenekler": {
+        "A": "İleri yaş",
+        "B": "Sebzegibi lifli gıdalarla beslenme",
+        "C": "Annede hipertansiyon olması",
+        "D": "Stresli bir işte çalışma",
+        "E": "Diyabet hastası olma"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Diyabet hastası olma"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Kalbin doku ve organlara ihtiyaçlarını karşılayacak düzeyde kanı pompalayarak gönderememesi şeklinde gerçekleşen hastalık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Diyabet",
+        "B": "Hipotansiyon",
+        "C": "Aritmi",
+        "D": "Kalp yetmezliği",
+        "E": "Hipertansiyon 2024-2025 GÜZ ARA - A"
+      },
+      "dogru_cevap": "C",
+      "dogru_secenek_metni": "Aritmi"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Dünya Sağlık Örgütüne göre yaşlılık kaç yaşında başlamaktadır?",
+      "secenekler": {
+        "A": "55",
+        "B": "60",
+        "C": "65",
+        "D": "75",
+        "E": "82"
+      },
+      "dogru_cevap": "B",
+      "dogru_secenek_metni": "60"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Bireylerin vücutlarında organların işlevlerini yerine getirme durumuna göre tanımlanan yaşlanma tipi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kronolojik yaşlanma",
+        "B": "Biyolojik yaşlanma",
+        "C": "Sosyal yaşlanma",
+        "D": "Psikolojik yaşlanma",
+        "E": "Patolojik yaşlanma"
+      },
+      "dogru_cevap": "D",
+      "dogru_secenek_metni": "Psikolojik yaşlanma"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıdakilerden hangisi yaşlanma ile birlikte görme ve işitme ile ilgili meydana gelen değişikliklerden biridir?",
+      "secenekler": {
+        "A": "Lenselastikiyetinin artması",
+        "B": "Kulak zarının esnekliğinin artması",
+        "C": "Gözyaşı üretiminin artması",
+        "D": "İrisin renginin kaybolması",
+        "E": "Kornea duyarlılığının artması"
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Kornea duyarlılığının artması"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Yaşlılıkta karşılaşılan kas iskelet sistemi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Kas dokusunda bir artma olur.",
+        "B": "Kas çevresinde yağ birikiminde azalma olur.",
+        "C": "Mineral depolanması artar.",
+        "D": "Kemik yoğunluğunda azalma olur.",
+        "E": "Eklem ve kıkırdak dokusunda artma olur."
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Eklem ve kıkırdak dokusunda artma olur."
+    },
+    {
+      "soru_no": 20,
+      "soru": "Yaşlılıkta egzersizin faydaları ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Fonksiyonel yeteneklerin geliştirilmesine olanak sağlar.",
+        "B": "Mortalitede artış görülebilir.",
+        "C": "Hastalıkların artmasına sebep olabilir.",
+        "D": "Fiziksel ve fizyolojik faktörlerin gerilemesine sebep olur.",
+        "E": "Düşme ve düşmeye bağlı yaralanmaların artmasına sebep olur."
+      },
+      "dogru_cevap": "E",
+      "dogru_secenek_metni": "Düşme ve düşmeye bağlı yaralanmaların artmasına sebep olur."
+    }
+  ]
+}

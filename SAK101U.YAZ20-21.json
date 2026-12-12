@@ -1,0 +1,248 @@
+{
+  "dosya": "SAK101U.YAZ20-21.pdf",
+  "ders": "TIBBİ BELGELEME",
+  "donem": "2021 YAZ OKULU",
+  "grup": "A",
+  "sorular": [
+    {
+      "no": 1,
+      "soru": "Aşağıdakilerden hangisi hastanın sosyo-ekonomik verilerinden biri değildir?",
+      "secenekler": {
+        "A": "Cinsiyet",
+        "B": "Adres",
+        "C": "Doğum tarihi",
+        "D": "Evlilik durumu",
+        "E": "Ameliyat raporları"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "no": 2,
+      "soru": "Tıbbi sekreter Ayşe hanım muayenehaneye gelen hastanın sosyoekonomik verilerini ve hasta kimlik verilerini dosyaya kaydederek aşağıdaki sorulardan hangisinin cevabını karşılamıştır?",
+      "secenekler": {
+        "A": "Hizmet ne zaman sunulmuştur?",
+        "B": "Sunulan hizmetin çıktısı ne olmuştur?",
+        "C": "Hizmet nerede sunulmuştur?",
+        "D": "Hasta kimdir?",
+        "E": "Hastaya sunulan hizmetin maliyeti ne kadardır?"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 3,
+      "soru": "Aşağıdakilerden hangisi elektronik hasta kayıt sisteminin güçlü yönlerinden biridir?",
+      "secenekler": {
+        "A": "Elektronik ortamda güvenlik risklerinin olması",
+        "B": "Dosyaların yükleme ve indirme zamanlarının uzun olması",
+        "C": "Verilerin birleştirilmesini kolaylaştırması",
+        "D": "İlk yatırım maliyetlerinin yüksek olması",
+        "E": "Kullanıcıların çoğunlukla verileri kâğıt üzerinde görme eğiliminde olması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 4,
+      "soru": "Yataklı tedavi kurumlarına müracaat eden hastaların, muayene, teşhis ve tedavi evraklarının muhafaza edildiği; A4 kâğıdı boyutlarında, kenarlarında renkli şeritler bulunan, kartondan imal edilmiş ve iki kapaktan oluşan telli saklama aracına ne ad verilir?",
+      "secenekler": {
+        "A": "İlaç formu",
+        "B": "Vekil dosyası",
+        "C": "Hasta dosyası",
+        "D": "Hasta giriş formu",
+        "E": "Derece kâğıdı"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 5,
+      "soru": "Her doktor için ayrı ayrı oluşturularak o doktorun tedavi ettiği hastalarla ilgili bilgilerin yazıldığı indekslerdir. Bu indeks, doktorun kendisine, hastane yönetimine ve tıbbi komitelere önemli bir bilgi kaynağı oluşturur. Doktor, bu indeks aracılığıyla kendi uygulamalarını araştırarak kendi kendini değerlendirebilir. Hastane yönetimi ise, doktorların performansını değerlendirebilir. Bu indekslerdeki bilgiler kişiseldir. Yukarıda sözü edilen belge aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Hastalık indeksi",
+        "B": "Doktor indeksi",
+        "C": "Hasta indeksi",
+        "D": null,
+        "E": "Ameliyat indeksi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "no": 6,
+      "soru": "İnsan ve toplum sağlığını ilgilendiren konularda yapılan çalışmalardan elde edilen bilgileri düzenli bir biçimde kapsamına alan belgelere ...... adı verilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "reçete",
+        "B": "hasta dosyası",
+        "C": "tıbbi belge",
+        "D": "sağlık raporu",
+        "E": "hasta raporu"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 7,
+      "soru": "Sağlık kayıtlarının gizliliği, güvenliği ve mahremiyeti ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Kayıtların saklandığı bilgi sistemlerinde güvenliğin sağlanması gerekmektedir.",
+        "B": "Yetkisiz sağlık çalışanları hastanın sağlık kayıtlarına erişemez.",
+        "C": "Hasta sağlık bilgileri ticari amaçlarla kullanılamaz.",
+        "D": "Hasta kayıtlarının fiziksel olarak korunaklı mekânlarda saklanması gerekmektedir.",
+        "E": "Hasta dosyasının bir kopyası hastaya verilemez."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "no": 8,
+      "soru": "Kayıtları tutmakla yükümlü sağlık çalışanının kayıtlarda yanlışlık yapması sonucu hastaya yanlış dozda ilaç verilmesi aşağıdaki kişisel kusur türlerinden hangisine girer?",
+      "secenekler": {
+        "A": "Bilgilendirilme sorumluluğu",
+        "B": "Sır saklama yükümlülüğü açısından sorumluluk",
+        "C": "Kayıtların yanlışlığından doğan sorumluluk",
+        "D": "İyi bir hizmet verme sorumluluğu",
+        "E": "Kayıtların eksikliğinden doğan sorumluluk"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 9,
+      "soru": "Özellikle bilgisayar destekli hasta kaydı için oluşturulmuştur. Bu nedenle hasta kaydı ile ilgili tüm terimlere ulaşabilmeyi hedefler. Sınıflandırma hiyerarşik bir yapıya ve 5 basamaklı kodlamaya sahiptir. Yukarıda sözü edilen hastalık sınıflandırma sistemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Read Klinik Sınıflandırması",
+        "B": "Uluslararası Hastalık Sınıflandırması",
+        "C": "Uluslararası Temel Sağlık Hizmetleri Sınıflandırması",
+        "D": "Evrensel Medikal Dil Sistemi",
+        "E": "Uluslararası Onkoloji Hastalık Sınıflandırması"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "no": 10,
+      "soru": "I. Çok kişiyi hastalandırması ve sakat bırakması II. Toplumda çok kişinin ölümüne sebep olması III. Sosyal medyada çok tartışılması IV. Çok fazla iş gücü ve ekonomik kayıplara sebep olması Yukarıdakilerden hangileri bir sağlık olayının halk sağlığı sorunu olarak kabul edilmesi için gerekli kıstaslar arasında yer alır?",
+      "secenekler": {
+        "A": "I ve III",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, II ve IV",
+        "E": "I, III ve IV"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 11,
+      "soru": "Hastalıkların uluslararası sınıflandırmasından sorumlu olan uluslararası örgüt aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Uluslararası Hekimler Birliği",
+        "B": "Dünya Sağlık Örgütü",
+        "C": "Pan Amerikan Sağlık Örgütü",
+        "D": "Dünya Aile Hekimleri Birliği",
+        "E": "Birleşmiş Milletler"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "no": 12,
+      "soru": "Aşağıdakilerden hangisi tıbbi raporlarda, resmi yazışmaların başlık bölümünde yer alması gereken unsurlardan biridir?",
+      "secenekler": {
+        "A": "İmza",
+        "B": "Tarih",
+        "C": "Koordinasyon",
+        "D": "Paraf",
+        "E": "Onay"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "no": 13,
+      "soru": "Tıbbi raporlarda resmî yazışma kuralları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "En az iki nüsha olarak düzenlenir.",
+        "B": "Yazılar kâğıdın bir yüzüne yazılmalıdır.",
+        "C": "Yazılarda silinti, kazıntı ve karalama olmamalıdır.",
+        "D": "Bilgisayarla yazılan yazılar 12 karakter boyutu ile yazılmalıdır.",
+        "E": "Yazı alanının üst kısmının ortasına sayfa numarası verilir."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "no": 14,
+      "soru": "Bir isteği, durumu bildirmek amacıyla özel ya da kamu kurum ve kuruluşlarına yazılan; başlık, metin ve son bölüm olmak üzere üç bölümden oluşan yazılara ne ad verilir?",
+      "secenekler": {
+        "A": "Dilekçe",
+        "B": "Belge",
+        "C": "Makale",
+        "D": "Talep yazısı",
+        "E": "Özgeçmiş"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "no": 15,
+      "soru": "Sağlık hizmetlerinde yapılan bir işin ilk seferinde ve her seferinde istendik koşullarda yapılmasına ne ad verilir?",
+      "secenekler": {
+        "A": "İhtiyaç",
+        "B": "Eğitim",
+        "C": "Bilgi",
+        "D": "Kalite",
+        "E": "Yönetim"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 16,
+      "soru": "Aşağıdakilerden hangisi Tıbbi dokümantasyonun amaçlarından biri değildir?",
+      "secenekler": {
+        "A": "Ortaya çıkabilecek hukuki durumlara karşı önlem almak",
+        "B": "Hasta, hasta yakını ve üçüncü kişilerin bilmesi gerekenleri onlara aktarmak",
+        "C": "Sistemde meydana gelen değişikliklere uyum sağlamak, sistemi güncel tutmak",
+        "D": "Öncelikle bürokratik bir işi yerine getirmek",
+        "E": "Yasal düzenlemeler ile getirilen zorunlulukları yerine getirmek"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 17,
+      "soru": "Aşağıdakilerden hangisi koruyucu sağlık hizmetleri içinde birincil önlemlerinden biri değildir?",
+      "secenekler": {
+        "A": "Erken tanı",
+        "B": "Kişisel hijyen",
+        "C": "Hiç sigara içmeme",
+        "D": "Aşılama",
+        "E": "İyi beslenme"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "no": 18,
+      "soru": "Bu hizmetler esas olarak yataksız sağlık kuruluşlarında ve koruyucu hizmetlerle bir arada verilir. Türkiye'de aile sağlığı merkezi (ASM), toplum sağlığı merkezi (TSM), toplum sağlığı merkezine bağlı birimler, halk sağlığı laboratuvarı ve 112 acil sağlık hizmetleri bu hizmetleri veren kuruluşlardır. Yukarıda sözü edilen tedavi edici sağlık hizmeti aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Birinci Basamak Tedavi Hizmetleri",
+        "B": "İkinci Basamak Tedavi Hizmetleri",
+        "C": "Üçüncü Basamak Tedavi Hizmetleri",
+        "D": "Çevreye Yönelik Koruyucu Sağlık Hizmetleri",
+        "E": "Kişiye Yönelik Koruyucu Sağlık Hizmetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "no": 19,
+      "soru": "Cinsel yolla bulaşan hastalıkların yayılmasını önlemek ve bu konuda gerekli tedbirleri almakla görevli toplum sağlığı merkezine bağlı birim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Verem Savaş Dispanseri (VSD) Birimi",
+        "B": "Sıtma ile Mücadele Birimi",
+        "C": "Hemoglobinopati Tanı Birimi",
+        "D": "Diyabet ve Obezite Birimi",
+        "E": "Deri ve Zührevi Hastalıklar Birimi"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "no": 20,
+      "soru": "Aşağıdakilerden hangisi tıbbi belgelerin niceliksel analizinin bileşenlerinden biri değildir?",
+      "secenekler": {
+        "A": "Zayıf belgeleme modellerinin ortaya çıkması",
+        "B": "Hastanın tanımlamasının her formun üstünde olması",
+        "C": "Gerekli tüm raporların bulunması",
+        "D": "Tüm girdilerde gerekli girdi yapan kişinin imzasının bulunması",
+        "E": "İyi kayıt pratikleri"
+      },
+      "dogru_cevap": "A"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Hücrede genetik bilgiyi taşıyan ve hücrenin kontrol bölgesi olarak işlev gören yapı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Mitokondri",
+      "B": "Ribozom",
+      "C": "Çekirdek",
+      "D": "Lizozom",
+      "E": "Golgi cisimciği"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 2,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "\"Osteomalacia\" teriminin anlamı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Göz ağrısı",
+      "B": "Kemik yumuşaması",
+      "C": "Kulak kanaması",
+      "D": "Böbrek iltihabı",
+      "E": "Göğüs ağrısı"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 3,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "\"hyper-\" önekinin tıbbi terminolojideki anlamı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Diğer, farklı",
+      "B": "Tümü, tamamı",
+      "C": "Az, yetersiz",
+      "D": "Aşırı, anormal derecede yüksek",
+      "E": "Doğru, iyi, normal"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 4,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "\"Yeme, yutma\" anlamına gelen kök aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Trop",
+      "B": "Plas",
+      "C": "Phag/o",
+      "D": "Blast/o",
+      "E": "Troph/o"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 5,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Vücudun iç stabilite durumunu korumak için sistemlerin birlikte çalışma durumuna ne ad verilir?",
+    "siklar": {
+      "A": "Homeostaz",
+      "B": "Anabolizma",
+      "C": "Sentez",
+      "D": "Katabolizma",
+      "E": "Metabolizma"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 6,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Dokular arasında kalan sıvının kana geri döndürülmesi, ince bağırsaklardan yağ asitlerinin, gliserolün ve yağda eriyen vitaminlerin emiliminin sağlanması, vücudun patojenlere ve diğer yabancı maddelere karşı korunması gibi görevleri olan sistem aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Lenfatik sistem",
+      "B": "Üriner sistem",
+      "C": "İmmün sistem",
+      "D": "Endokrin sistem",
+      "E": "Portal sistem"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 7,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Kandaki kalsiyum düzeyiyle ilişkili olarak kalsitonin ile zıt etkiler gösteren ve D vitaminini aktive eden hormon aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kortizol",
+      "B": "Luteinleyici hormon",
+      "C": "Somatostatin",
+      "D": "Paratiroit hormon",
+      "E": "Antidiüretik hormon"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 8,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Retinaya gelen ışık miktarını düzenleyen ve gözün renkli kısmını oluşturan yapı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kornea",
+      "B": "Sklera",
+      "C": "Koroid",
+      "D": "Lens",
+      "E": "İris"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 9,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "\"Kalbin sol kulakçığı\" anlamına gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Valva mitralis",
+      "B": "Ventriculus dexter",
+      "C": "Atrium sinistrum",
+      "D": "Septum interatriale",
+      "E": "Tunica intima"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 10,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Temel dürtülerde, duyguların açığa vurulmasında, duygusal öğrenme ve bellekte rol oynayan, temporal lobun medial kısmında bulunan nukleus topluluğu aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Amigdala",
+      "B": "Hipokampus",
+      "C": "Corpus callosum",
+      "D": "Auricula",
+      "E": "Epithalamus"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 11,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Ağrılı döküntülerle karakterize, virüs kaynaklı deri sistemi enfeksiyon hastalığı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Zona",
+      "B": "Ekimoz",
+      "C": "Bası ülseri",
+      "D": "Egzama",
+      "E": "Psoriasis"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 12,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Bağışıklık sisteminin anormal tepkisinden kaynaklanan, glutene duyarlı enteropati olarak da bilinen hastalık aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Von Willebrand hastalığı",
+      "B": "Çölyak hastalığı",
+      "C": "Crohn hastalığı",
+      "D": "Sedef hastalığı",
+      "E": "Orak hücre hastalığı"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 13,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Genellikle bağırsak hareketi sırasında zorlanma, hamilelik ve uzun süre ayakta kalma gibi karın basıncından kaynaklanan ve anal kanaldaki damar yastıklarının anormal şişmesi durumuna ne ad verilir?",
+    "siklar": {
+      "A": "Divertikülit",
+      "B": "Bağırsak tıkanıklığı",
+      "C": "Gastroözofageal reflü",
+      "D": "Peptik ülser",
+      "E": "Hemoroid"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 14,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Epidermisin bazal tabakasının aşırı gelişmesi sonucu oluşan, kalın, kuru, gümüşi, yapışık pullarla kaplı sınırlı kırmızı lezyonlarla karakterize kronik deri hastalığı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Rosacea (Gül hastalığı)",
+      "B": "Psoriasis (Sedef hastalığı)",
+      "C": "Egzama",
+      "D": "Akne vulgaris",
+      "E": "Ürtiker (Kurdeşen)"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 15,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Alveollerin esnekliğinin azalması ile karakterize edilen ve havanın alveolde sıkışıp kalmasına neden olan hastalık aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kistik fibroz",
+      "B": "Kronik bronşit",
+      "C": "Amfizem",
+      "D": "Astım",
+      "E": "Pnömoni"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 16,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Solunum yolu problemleri ile akciğerlerde var olan patolojileri endoskopik olarak görüntülemeye yarayan yöntem aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kolonoskopi",
+      "B": "Anjiyografi",
+      "C": "Elektrokardiyografi",
+      "D": "Bronkoskopi",
+      "E": "Sistoskopi"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 17,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Sinirin seyri boyunca hissedilen ağrıyı ifade eden terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Tendinit",
+      "B": "Bursit",
+      "C": "Akromegali",
+      "D": "Nevralji",
+      "E": "Mediyastin"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 18,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Aşağıdaki tıp bölümlerinden hangisinin temel alanlarından biri skolyoz tedavisidir?",
+    "siklar": {
+      "A": "Ortopedi ve Travmatoloji",
+      "B": "Cerrahi Onkoloji",
+      "C": "Kadın Hastalıkları ve Doğum",
+      "D": "İmmünoloji ve Alerji Hastalıkları",
+      "E": "Deri ve Zührevi Hastalıklar"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 19,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Hastanın tıbbi öyküsü anlamına gelen, hastanın kullandığı ilaçlar, aile öyküsü ve şikayetlerine dair soruların yanıtlarını içeren kavram aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Konsültasyon",
+      "B": "Anamnez",
+      "C": "Prognoz",
+      "D": "Biyopsi",
+      "E": "Patogenez"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 20,
+    "donem": "2025-2026 Güz Ara",
+    "soru": "Hukuka aykırı durumlarda bir bilirkişi olarak hazır bulunup suç sonucu gerçekleşen vakalarda biyolojik kanıt toplama, neden-sonuç ilişkisi kurma ve raporlama gibi eylemlerden sorumlu olan uzmanlık alanı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Tıbbi Genetik",
+      "B": "Acil Tıp",
+      "C": "Tıbbi Patoloji",
+      "D": "Halk Sağlığı",
+      "E": "Adli Tıp"
+    },
+    "dogru_cevap": "E"
+  }
+]

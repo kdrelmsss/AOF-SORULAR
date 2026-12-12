@@ -1,0 +1,248 @@
+{
+  "dosya": "SAK101U.YAZ22-23.pdf",
+  "ders": "TIBBİ BELGELEME",
+  "donem": "2023 YAZ OKULU",
+  "grup": "A",
+  "sorular": [
+    {
+      "no": 1,
+      "soru": "Aşağıdakilerden hangisi Hastane Bilgi Sistemine ihtiyaç duyulmasının nedenlerinden biri değildir?",
+      "secenekler": {
+        "A": "Günlük iş ve işlemlerin yönetimi",
+        "B": "Veri miktarının işlenmesi",
+        "C": "Rekabet edebilme stratejilerini planlama",
+        "D": "Hastane müdürünün atanması",
+        "E": "Yenilikçi yönetim yaklaşımı sunma"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 2,
+      "soru": "Aşağıdakilerden hangisi kâğıda dayalı hasta kayıtlarının güçlü yönlerinden biridir?",
+      "secenekler": {
+        "A": "Çok kolay şekilde düzeninin bozulabilmesi",
+        "B": "Sadece bir yerde bir kayıt girilebilmesi",
+        "C": "Laboratuvar ve radyoloji gibi bölümlerden gelen bilgilerde kayıp olabilmesi",
+        "D": "Çok kolay şekilde dağılabilmesi",
+        "E": "Gizlilik ve mahremiyetinin kolay gerçekleşmesi"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "no": 3,
+      "soru": "Aşağıdakilerden hangisi sosyoekonomik verilerden biri değildir?",
+      "secenekler": {
+        "A": "Evlilik durumu",
+        "B": "Meslek",
+        "C": "Eğitim",
+        "D": "Etnik köken",
+        "E": null
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 4,
+      "soru": "Aşağıdakilerden hangisi hasta dosyasının, hasta açısından önemini ifade etmektedir?",
+      "secenekler": {
+        "A": "Hastanenin kendi kalite sistemini ve hizmet kalitesini değerlendirmesi",
+        "B": "Hastaya kısa zamanda kesin tanı konulmasına yardımcı olması",
+        "C": "Hastane hakkında detaylı istatistiki bilgiye ulaşılabilmesi",
+        "D": "Sağlık profesyonellerin yaptıkları işlemler ve bunların uygunluğunun denetlenmesi",
+        "E": "Hastanedeki ilaç ve malzeme yönetimi gibi konuların araştırılmasına yardımcı olması"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "no": 5,
+      "soru": "Aşağıdakilerden hangisi arşivlerin fonksiyonlarından biri değildir?",
+      "secenekler": {
+        "A": "Arşiv malzemesini belirlemek ve ayırmak.",
+        "B": "Arşiv malzemesinin kayıp olmasını ve zarar görmesini engellemek.",
+        "C": "Arşiv malzemesini gerekli şartlarda saklamak ve korumak.",
+        "D": "Arşiv malzemesini tekrar yararlanmaya sunmak.",
+        "E": "Arşiv tesisat bakımını yapmak."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "no": 6,
+      "soru": "Aşağıdakilerden hangisi hasta dosyaları arşiv sisteminin etkin ve verimli çalışabilmesi için gerek kurulması aşamasında gerekse kurulduktan sonra sahip olması gereken temel özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Gerekli malzeme ve cihazların varlığı",
+        "B": "Personelin nitelik ve nicelik olarak yeterliliği",
+        "C": "Hastane satın alma komisyonunun varlığı",
+        "D": "Hasta dosyaları arşiv komitesinin varlığı",
+        "E": "Hastane içerisindeki merkezi konumu"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 7,
+      "soru": "Mesleki ilişki nedeni ile öğrenilen hasta bilgileri aşağıdaki durumların hangisinde kullanılabilir?",
+      "secenekler": {
+        "A": "Hastanın, kimlik bilgileri hiçbir surette anlaşılmayacak şekilde bilimsel amaçlı kullanılabilir.",
+        "B": "Hastanın ismi kullanılmadan kişisel verileri paylaşılabilir.",
+        "C": "Tıbbi amaçlı olması durumunda üçüncü şahıslarla paylaşılabilir.",
+        "D": "Ticari ilişkiler doğrultusunda üçüncü şahıslarla paylaşılabilir.",
+        "E": "Toplantı ve yayınlarda kullanılabilir."
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "no": 8,
+      "soru": "Hekimlerin ve hastanelerin sorumlulukları çerçevesinde, hukuka aykırı eylem ve işlemlerden kaynaklanan zararlar nedeniyle açılabilecek davalar aşağıdakilerden hangisi değildir?",
+      "secenekler": {
+        "A": "Yanlış tanı ve tedavi yüzünden uğranılan zararlar için maddi ve manevi tazminat",
+        "B": "Ölüm nedeniyle maddi ve manevi tazminat",
+        "C": "Hastanın sağlığı için onamı alınarak, bilgisi dahilinde gerçekleştirilen ameliyat ve tedavi nedeniyle tazminat",
+        "D": "Geçici veya kalıcı bedensel zararlar nedeniyle maddi ve manevi tazminat",
+        "E": "Tedavinin olağandan fazla ve gereksiz yere uzatılması nedeniyle tazminat"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 9,
+      "soru": "Günümüzde sağlık alanında en yaygın olarak kullanılan sınıflandırma sistemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Uluslararası Temel Sağlık Hizmetleri Sınıflandırması",
+        "B": "Evrensel Medikal Dil Sistemi",
+        "C": "Read Klinik Sınıflandırması",
+        "D": "Uluslararası Hastalık Sınıflandırması",
+        "E": "Tıp ve Veteriner Hekimlikte Sistematik Terminoloji"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 10,
+      "soru": "Ağız boşluğu ve ilişkili dokularda oluşan hastalıkların kodlanması amacıyla doğrudan ICD 10'dan geliştirilmiş sınıflandırma sistemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Evrensel Medikal Dil Sistemi",
+        "B": "Read Klinik Sınıflandırması",
+        "C": "Diş Hekimliği ve Stomatoloji",
+        "D": "Tıp ve Veteriner Hekimlikte Sistematik Terminoloji",
+        "E": "Uluslararası Onkoloji Hastalık Sınıflandırması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 11,
+      "soru": "Aşağıdakilerden hangisi hastalığın etiyolojisini ya da altta yatan nedeni açıklayan kodu ifade eder?",
+      "secenekler": {
+        "A": "Parantezler",
+        "B": "Kama simgesi",
+        "C": "Nokta tire",
+        "D": "Köşeli parantezler",
+        "E": "Yıldız simgesi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "no": 12,
+      "soru": "Aşağıdakilerden hangisi Tıbbi-İdari Raporlar arasında sayılır?",
+      "secenekler": {
+        "A": "Hastalık raporları",
+        "B": "Patoloji raporları",
+        "C": "Elektrokardiyografi raporları",
+        "D": "Adli raporlar",
+        "E": "Radyoloji raporları"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 13,
+      "soru": "Aşağıdaki bölümlerden hangisi resmi yazışmalarda başlık kısmında yer alır?",
+      "secenekler": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null,
+        "E": "Ekler"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "no": 14,
+      "soru": "Epikriz raporları ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hastanın istemesi durumunda epikriz vermek hastane açısından kanuni bir zorunluluktur.",
+        "B": "Hastanın kimlik bilgileri bulunmaz.",
+        "C": "Hastanede ayakta tedavi olan hastalara verilir.",
+        "D": "Konsültasyon istenen bölümler ve sonuçlarına yer verilmez.",
+        "E": "Hastanın anamnezine yer verilmez."
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "no": 15,
+      "soru": "Aşağıdakilerden hangisi Tıbbi dokümantasyonun amaçlarından biri değildir?",
+      "secenekler": {
+        "A": "Sistemde meydana gelen değişikliklere uyum sağlamak, sistemi güncel tutmak",
+        "B": "Öncelikle bürokratik bir işi yerine getirmek",
+        "C": "Hasta, hasta yakını ve üçüncü kişilerin bilmesi gerekenleri onlara aktarmak",
+        "D": "Yasal düzenlemeler ile getirilen zorunlulukları yerine getirmek",
+        "E": "Ortaya çıkabilecek hukuki durumlara karşı önlem almak"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "no": 16,
+      "soru": "Aşağıdakilerden hangisi tıbbi dokümanların niteliksel analizinin bileşenlerinden biridir?",
+      "secenekler": {
+        "A": "Gerekli tüm raporların bulunması",
+        "B": "Tüm girdilerde gerekli girdi yapan kişinin imzası",
+        "C": "Hastaneye yatışın uygunluğunun değerlendirilmesi",
+        "D": "İyi kayıt pratikleri",
+        "E": "Hastanın adı soyadının her formun üstünde olması"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "no": 17,
+      "soru": "Bir hastaneye başvuran hastaya tanı ve tedavi sürecinde yapılan tüm işlemlerin, uygulanan tedavi yöntemlerinin, kullanılan ilaç ve malzemelerin takibinin yapıldığı parametre aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Hizmet tanımı ve izlenebilirliği",
+        "B": "Dokuman tamamlama",
+        "C": "Belgeleme",
+        "D": "Dosya tamamlama",
+        "E": "Tıbbi dokuman tamamlama"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "no": 18,
+      "soru": "Aşağıdakilerden hangisi Toplum Sağlığı Merkezine bağlı birimlerden biri değildir?",
+      "secenekler": {
+        "A": "Verem Savaş Dispanseri (VSD) Birimi",
+        "B": "Ana Çocuk Sağlığı ve Aile Planlaması (AÇS-AP) Birimi",
+        "C": "Toplum Sağlığı Merkezi İş Sağlığı ve Güvenliği (İSG) Birimi",
+        "D": "Deri ve Zührevi Hastalıklar Birimi",
+        "E": "112 Acil Sağlık Hizmetleri"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "no": 19,
+      "soru": "Aşağıdakilerden hangisi çevreye yönelik koruyucu sağlık hizmetleri kapsamındadır?",
+      "secenekler": {
+        "A": "İlaçla koruma",
+        "B": "Kişisel hijyen",
+        "C": "Sağlık eğitimi",
+        "D": "Vektörlerle (haşerelerle) mücadele",
+        "E": "Aile planlaması"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "no": 20,
+      "soru": "Aile hekimi ve/veya aile sağlığı elemanının, müdürlükçe tespit edilen uzak mahalle, belde, köy, mezra gibi yerleşim birimlerine, Türkiye Halk Sağlığı Kurumunca belirlenen usul ve esaslara göre giderek mahallinde verilen sağlık hizmeti aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Rehabilitasyon merkezi",
+        "B": "Yerinde sağlık hizmeti",
+        "C": "Aile sağlığı merkezi",
+        "D": "Aile hekimliği birimi",
+        "E": "Gezici sağlık hizmeti"
+      },
+      "dogru_cevap": "E"
+    }
+  ]
+}
