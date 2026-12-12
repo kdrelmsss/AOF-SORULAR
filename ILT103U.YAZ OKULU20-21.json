@@ -1,0 +1,252 @@
+{
+  "exam": {
+    "institution": "Anadolu Üniversitesi - Açıköğretim Sistemi",
+    "term": "2020-2021 Öğretim Yılı Yaz Okulu Sınavı",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "code": "ILT103U.YAZ20-21",
+    "group": "A",
+    "total_questions": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi gerçek uyma davranışı olarak belirtilebilir?",
+      "options": {
+        "A": "Önemseme",
+        "B": "Yargılama",
+        "C": "İletişim",
+        "D": "Benimseme",
+        "E": "Etkilenme"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "question": "Aşağıdakilerden hangisi kaynak birimin gönderdiği mesaja karşılık hedef birimin verdiği yanıttır?",
+      "options": {
+        "A": "Etki",
+        "B": "Bozucu etki",
+        "C": "Geribildirim",
+        "D": "Algısal eğilim",
+        "E": "Besleme"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "question": "Aşağıdakilerden hangisi bir şeye inanma, ondan emin olma ve bunu eyleme dönüştürme sürecinin karşılığıdır?",
+      "options": {
+        "A": "İnanç",
+        "B": "Cazibe",
+        "C": "Beğeni",
+        "D": "Güven",
+        "E": "Hoşlanım"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "question": "İletişim sürecinde, sohbet ederken bütün konuları ve anlatımları birleştirerek yorumlamak aşağıdakilerden hangisini temsil eder?",
+      "options": {
+        "A": "Senteze gitme",
+        "B": "Analize gitme",
+        "C": "Yoruma gitme",
+        "D": "Ayrıştırma yapma",
+        "E": "Etkin dinleme"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "question": "Kişisel ilişkilere olumsuz değerle değil olumlu değer yargılarıyla yaklaşma sanatı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Çekicilik",
+        "B": "Canayakınlık",
+        "C": "Gülümsemek",
+        "D": "İlgileri paylaşmak",
+        "E": "İsimleri hatırda tutmak"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdakilerden hangisi bireyin kendisini doğru olarak görme biçimidir?",
+      "options": {
+        "A": "Benlik duruşu",
+        "B": "Benlik saygısı",
+        "C": "Benlik gelişimi",
+        "D": "Benlik kurulumu",
+        "E": "Benlik kavramı"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 7,
+      "question": "Aşağıdakilerden hangisi iletişim sürecini etkileyen ve çalıştıran unsurlardan biri değildir?",
+      "options": {
+        "A": "İlişkili olma",
+        "B": "Mesaj",
+        "C": "Geribildirim",
+        "D": "Önyargı",
+        "E": "Bildirim"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "question": "Kaynağını ve hedefini insanların oluşturduğu iletişime ne ad verilir?",
+      "options": {
+        "A": "Siyasal iletişim",
+        "B": "Örgütsel iletişim",
+        "C": "Kurumsal iletişim",
+        "D": "Kitle iletişimi",
+        "E": "Kişilerarası iletişim"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 9,
+      "question": "Halkla ilişkilerde toplumsal duyarlık neden gereklidir?",
+      "options": {
+        "A": "Toplumsal bilinç ve bağlılık için",
+        "B": "Sosyalleşme ve zenginlik için",
+        "C": "Gelişim ve öğrenme için",
+        "D": "Toplumsal güven için",
+        "E": "Saygı ve sevgi için"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "question": "Halkla ilişkiler sürecinin temel işlevleri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Araştırma, planlama, uygulama, yöneltme",
+        "B": "Araştırma, çözümleme, yönelim, bilgi",
+        "C": "Araştırma, kuram, değerlendirme, yönelim",
+        "D": "Araştırma, planlama, uygulama, değerlendirme",
+        "E": "Araştırma, planlama, teori, kuram"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdakilerden hangisi bireyin davranış veya inançlarını açık bir istek olmadan diğer kişilere göre değiştirmesidir?",
+      "options": {
+        "A": "Etki",
+        "B": "Bilgilenme",
+        "C": "İletişim",
+        "D": "Sosyalleşme",
+        "E": "Uyma"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 12,
+      "question": "İşlerin rahatça konuşulduğu, resmi ilişkilerin sürdürüldüğü ilişkisel alan aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mahrem alan",
+        "B": "Sosyal alan",
+        "C": "Kişilerarası alan",
+        "D": "Yasak alan",
+        "E": "Kişisel alan"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "question": "Bireyin karşısındaki kişiyle duygu ve düşünce bakımından tam bir örtüşme haline ne ad verilir?",
+      "options": {
+        "A": "Sempati",
+        "B": "Empati",
+        "C": "Özdeşleşme",
+        "D": "Etik",
+        "E": "Semantik"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "question": "Aşağıdakilerden hangisi klasik çalışma sisteminin aksine, kişilerin daha verimli olabilecekleri saatlerde çalışmalarını öngören sistemdir?",
+      "options": {
+        "A": "Rutin çalışma sistemi",
+        "B": "Koşullu çalışma sistemi",
+        "C": "Esnek çalışma sistemi",
+        "D": "Eş zamanlı çalışma sistemi",
+        "E": "Aralıklı çalışma sistemi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "question": "Bireyin bir işi yapabilme yeteneğine ne ad verilir?",
+      "options": {
+        "A": "Bilinç",
+        "B": "Güncellik",
+        "C": "Güven",
+        "D": "Yenilik",
+        "E": "Yeterlik"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 16,
+      "question": "Bireyin gereksinimlerini tatmin etmesi için ortam yaratarak, etkileyerek ve isteklendirerek onu harekete geçirme sürecine ne ad verilir?",
+      "options": {
+        "A": "Beklenti",
+        "B": "Doyum",
+        "C": "Motivasyon",
+        "D": "Güdüleme",
+        "E": "Sosyalizasyon"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdakilerden hangisi iletişim sürecinde diğerlerine göre etkilidir?",
+      "options": {
+        "A": "Beden dili",
+        "B": "Disleksi",
+        "C": "Konuşma biçimi",
+        "D": "Diksiyon",
+        "E": "Kelimeler"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "question": "Bir kişi hakkındaki genel görüşün, o kişinin diğer özellikleri hakkındaki beklentileri ve yargıları yönlendirmesine ne ad verilir?",
+      "options": {
+        "A": "Taklit",
+        "B": "Halo etkisi",
+        "C": "İçtenlik",
+        "D": "Özdeşim",
+        "E": "Canayakınlık"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "question": "Aşağıdakilerden hangisi empati kavramıyla aynı anlamda kullanılır?",
+      "options": {
+        "A": "Etkileme",
+        "B": "Uyma",
+        "C": "Sosyal duyarlılık",
+        "D": "Algılama",
+        "E": "Benimseme"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "question": "İkna sürecinde kabul görmesi gereken en önemli etken aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kaynağın merkezi",
+        "B": "Kaynağın güvenirliği",
+        "C": "Kaynağın haberi",
+        "D": "Kaynağın yakınlığı",
+        "E": "Kaynağın geçerliliği"
+      },
+      "answer": "B"
+    }
+  ]
+}
