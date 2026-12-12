@@ -1,0 +1,261 @@
+{
+  "ders": "HALKLA İLİŞKİLER VE İLETİŞİM",
+  "sinav_donemi": "2023-2024 GÜZ ARA - A",
+  "kurum": "Anadolu Üniversitesi Açıköğretim Sistemi",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "İlk defa iş başvurusuna giden bir kişinin kıyafeti konusunda özen göstererek siyah bir takım giymeye özen göstermesi iletişimin hangi beceri etkinliği ile açıklanabilir?",
+      "secenekler": {
+        "A": "İmaj",
+        "B": "Bilgi yayma",
+        "C": "Yüz ifadeleri",
+        "D": "Yüz yüze konuşma",
+        "E": "Jest ve mimikler"
+      },
+      "dogru_cevap": "A",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "İletişim ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "İki kedinin karşılıklı miyavlamaları onların iletişim içinde olduğunun göstergesidir.",
+        "B": "İletişim sadece insana özgü bir faaliyet değildir.",
+        "C": "Karşılıklı satranç oynayan iki bilgisayardan her biri, bir iletişim birimidir.",
+        "D": "Kaynak birim, mesaj gönderen birimken hedef birim ise, mesajın gönderildiği birimdir.",
+        "E": "İletişimdeki birim kavramı somut bir nitelik taşır."
+      },
+      "dogru_cevap": "E",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Bireyler kurdukları iletişim yoluyla yalnızlık, gerginlik ve soyutlanmışlık duygularını azaltmakta, sağladıkları paylaşımlarla da çaresizliklerini gidermektedirler. İletişim kurma ve ------- yeteneğinin doğuştan gelen bir özellik olduğu düşünüldüğünde bunun insan için ne denli önemli olduğu bir gerçektir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "ihtiyaçları giderme",
+        "B": "etkileme",
+        "C": "ilişkileri geliştirme",
+        "D": "bilgi edinme",
+        "E": "kişilik geliştirme"
+      },
+      "dogru_cevap": "C",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Karşıdaki kişiyle iletişim kurulmak istenmiyorsa, ona hangi şans tanınmamıştır?",
+      "secenekler": {
+        "A": "Yeterli alan",
+        "B": "Birbiriyle ilişkili içerik",
+        "C": "Mesaj aktarma",
+        "D": "Geribildirimde bulunma",
+        "E": "Seçim sürecinden geçirilmiş içerik"
+      },
+      "dogru_cevap": "D",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi iletişim süreçleri arasında yer almaz?",
+      "secenekler": {
+        "A": "Kod",
+        "B": "Yorumlama",
+        "C": "Kod açma",
+        "D": "Kodlama",
+        "E": "Tekrarlama"
+      },
+      "dogru_cevap": "E",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "-------, kişinin uyarana karşı verdiği tepkinin yüze yansımasıdır ki genellikle bu ifadeler gizlenemez veya saklanamaz. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "Gelenek veya görenekler",
+        "B": "Jest veya mimikler",
+        "C": "Tebessüm veya gerginlikler",
+        "D": "Yalan veya gerçek",
+        "E": "Vücut veya beden dili"
+      },
+      "dogru_cevap": "B",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Aşağıdakilerden hangisi bir iletişimin kişilerarası iletişim olarak kabul edilmesi için gerekli özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Stres",
+        "B": "Süreç",
+        "C": "Roller",
+        "D": "Anlam",
+        "E": "İki Yönlü"
+      },
+      "dogru_cevap": "A",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Tarafların genellikle kendiliğinden ve teklifsizce, nöbetleşe gönderici ve alıcı olduğu, jest veya mimiklerin de gizlenemediği, geri bildirimlerle birbirlerinin doğru algılandığı ortam aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Toplu ortam",
+        "B": "Arkadaş ortamı",
+        "C": "Dijital ortam",
+        "D": "Aile ortamı",
+        "E": "Yüz yüze ortam"
+      },
+      "dogru_cevap": "E",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Aşağıdakilerden hangisi beden diliyle gönderilen \"beni rahatsız etme\" mesajının arkasındaki açıklamalardan biri değildir?",
+      "secenekler": {
+        "A": "Fiziksel olarak insandan kaçınma",
+        "B": "Yüzdeki ifadesiz görüntü",
+        "C": "Duygusal olarak uzaklık",
+        "D": "Çekingen karakter",
+        "E": "Göz temasından kaçınan karakter"
+      },
+      "dogru_cevap": "C",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Bireyler arasında tekyönlü mesaj varsa, sadece bilgi verilip yarattığı etki üzerinde durulmuyorsa aşağıdakilerden hangisinden bahsedilebilir?",
+      "secenekler": {
+        "A": "Diyalog",
+        "B": "Monolog",
+        "C": "Çok yönlülük",
+        "D": "Çok seslilik",
+        "E": "Sessizlik"
+      },
+      "dogru_cevap": "B",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Bu soru iptal edilmiştir.",
+      "secenekler": {},
+      "dogru_cevap": "İptal",
+      "durum": "İptal"
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "\"Başkaları ne der\" düşüncesinden uzaklaşmakta zorlanan bir toplum olsak da kişinin kendi hakkındaki yargısı, başkalarının olumlu ya da olumsuz değerlendirmesinden çok daha önemlidir. Bu durum, aşağıdakilerden hangisiyle ilişkilendirilebilir?",
+      "secenekler": {
+        "A": "Diğerlerini sevebilmek için",
+        "B": "Kendi özgüvenimizi törpülemek adına",
+        "C": "Kendi içimize dönebilmek için",
+        "D": "Kendi psikolojik dengemizi korumak adına",
+        "E": "Başkalarından saygı görebilmek adına"
+      },
+      "dogru_cevap": "D",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdaki kavramlardan hangisi hataları, yanlışları ve eksiklikleri giderme fırsatı verir?",
+      "secenekler": {
+        "A": "Bilgi akışı",
+        "B": "İlgilerin paylaşımı",
+        "C": "Süreç kontrolü",
+        "D": "Beyin jimnastiği",
+        "E": "Geribildirim"
+      },
+      "dogru_cevap": "E",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "-------, kişinin kendi özünü algılama biçimidir. Yeni bir işe veya ilişkiye başlarken, kendimiz hakkında birtakım kuşkulara kapılırız. Başarı konusunda, kendimizi ikna çabasına gireriz. Kendimize biçtiğimiz değer, kendimize güven düzeyimiz, bu duyguları ne kadar sıklıkla ve ne düzeyde hissettiğimize bağlıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "Benlik",
+        "B": "Kimlik",
+        "C": "Algı",
+        "D": "Genetik",
+        "E": "Kişilik"
+      },
+      "dogru_cevap": "A",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "\"Yetenekli olduğumu düşünüyorum ve bu yeteneklerim benim için önemli\" diyen bir kişi için, insan davranışları üzerinde etkili ve belirleyici olan kavram aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Savunmacılık",
+        "B": "Gerçeklik",
+        "C": "Benlik tasarımı",
+        "D": "İç ses",
+        "E": "Kimlik"
+      },
+      "dogru_cevap": "C",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "İletişim kurabilme becerisine sahip olan öğretmen aşağıdakilerden hangisini dikkate almaz?",
+      "secenekler": {
+        "A": "Öğrencilere karşı yargılayıcı davranmaz.",
+        "B": "İfadelerinde doğrudan öğrenciyi temel alır.",
+        "C": "Öğrencilerin iç dünyalarını tanıyarak ona göre iletişimde bulunur.",
+        "D": "Zamanında ve etkili bir biçimde konuşur.",
+        "E": "Bireysel ayrılıkları iletişim kurmada dikkate alır."
+      },
+      "dogru_cevap": "B",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Sağlıklı insanlar yetiştirebilmek için, gelişen ekonominin yanında ------- de ön planda tutan, insanı makine gibi görmeyen, insana değer veren bir sosyal yapının da geliştirilmesi gerekmektedir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "secenekler": {
+        "A": "çevresel faktörleri",
+        "B": "fiziki yapıları",
+        "C": "zaman ve mekan farklılıklarını",
+        "D": "insani değerleri",
+        "E": "para harcama alışkanlıklarını"
+      },
+      "dogru_cevap": "D",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Bireylerin yaşama biçimi din, millet, devlet ve özgürlük konusunda sahip oldukları tutum, onların kimliklerini ortaya çıkarır. “Ben buyum işte”, “benim inancım bu” demelerini kolaylaştıran tutum aşağıdakilerden hangi işlevi tanımlar?",
+      "secenekler": {
+        "A": "İçsel Değerlerin İfade Edilme İşlevi",
+        "B": "Anlama ve Bilgi İşlevi",
+        "C": "Benliği Koruma İşlevi",
+        "D": "Davranışsal Boyut İşlevi",
+        "E": "İhtiyaçların Karşılanması İşlevi"
+      },
+      "dogru_cevap": "A",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Küresel nitelik kazanan akımlara rağmen insanlar düşünce, inanç, duygu, davranış ve algı olarak farklılaşmaktadır. Aşırı bireyselleşme ve uzmanlaşma sorunlarının temelinde de anlaşım ve uzlaşma ihtiyacı yatmaktadır. Bu ihtiyacın gerçekleşebilmesi için, bireyler bazında aşağıdaki güdülerden hangisinin desteklenmesi gerekir?",
+      "secenekler": {
+        "A": "Duygusal yaratıcılık",
+        "B": "Kişisel beceriler",
+        "C": "İnsani ihtiyaçlar",
+        "D": "Toplumsal duyarlık",
+        "E": "Bireysel içgüdüler"
+      },
+      "dogru_cevap": "D",
+      "durum": "Aktif"
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Bireyin çevresine uyumunu kolaylaştıran bir sistem oluşturmasının yanında, davranışları da yönlendiren \"gizli bir güce\" sahip olduğu düşünülen kavram aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Düşünceler",
+        "B": "Tutumlar",
+        "C": "Alışkanlıklar",
+        "D": "Önyargılar",
+        "E": "Çıkarımlar"
+      },
+      "dogru_cevap": "B",
+      "durum": "Aktif"
+    }
+  ]
+}
