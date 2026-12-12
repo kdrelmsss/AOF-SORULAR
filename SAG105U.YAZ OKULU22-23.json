@@ -1,0 +1,252 @@
+{
+  "exam": {
+    "institution": "Anadolu Üniversitesi - Açıköğretim Sistemi",
+    "term": "2022-2023 Öğretim Yılı Yaz Okulu Sınavı",
+    "course": "TEMEL SAĞLIK VE HASTALIK BİLGİSİ",
+    "code": "SAG105U.YAZ22-23",
+    "group": "A",
+    "total_questions": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdaki örneklerden hangisi bedende homeostasisin bozulmasına sebep olmaz?",
+      "options": {
+        "A": "Dehidratasyon",
+        "B": "Malnütrisyon",
+        "C": "Su toksikasyonu",
+        "D": "Bradikardi",
+        "E": "Dengeli beslenme"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 2,
+      "question": "Aşağıdakilerden hangisi primordiyal korunmayı tanımlar?",
+      "options": {
+        "A": "Potansiyel hastalığın erken evrelerde teşhis edilmesi",
+        "B": "Görme kusuru olan bir kişinin gözlük kullanması",
+        "C": "Hastalığın oluşum sürecinin geçilip klinik bulgu ve belirtilerinin ortaya çıkmasından sonra hastalığın tedavi edilmesi",
+        "D": "Hastalıklarda rol oynayan etmenlerin etkisinin azaltılması/yok edilmesi",
+        "E": "Hastalık ciddiyetini azaltmaya yönelik müdahale edilmesi"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "question": "Gebelikten korunma ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Hamile ya da gebe kalmak için en uygun tarih aralığı kadınlarda menstrüel kanama tarihleridir.",
+        "B": "Gebelik önleyici iğne kadınlara yönelik kalıcı bir korunma yöntemidir.",
+        "C": "Kondom-prezervatif-kılıf kullanımı sadece kadınlara yönelik kalıcı korunma yöntemidir.",
+        "D": "Erkeklerde sperm kanallarının bağlanması yani vazektomi geçici bir korunma yöntemidir.",
+        "E": "Geri çekme, takvim yöntemi ve cinsel organların yıkanması geleneksel korunma yöntemleridir."
+      },
+      "answer": "E"
+    },
+    {
+      "id": 4,
+      "question": "Aşırı kilo ve obezite ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Aşırı kilo ve obezite, tip 2 diyabet, kardiyovasküler hastalıklar, kas-iskelet sistemi bozuklukları ve bazı kanserler dâhil kronik hastalıklar; yaşam için başlıca risk faktörleridir.",
+        "B": "Temel nedeni, enerji harcamasının enerji alımından çok olmasıdır.",
+        "C": "Meyve, sebze, süt ürünleri, kepekli tahıllar ve yağlı balık tüketmek kötü beslenmeye bağlı sağlık tehditlerinin etkisini daha da artırmaktadır.",
+        "D": "Küresel olarak doymuş yağ, tuz ve şeker oranı yüksek, enerjisi yoğun gıdaların alımı kilo alımını azaltmaktadır.",
+        "E": "Yaşamın her alanında giderek artan teknoloji kullanımı ile daha az hareket etmek obeziteyi sorun olmaktan çıkarmaktadır."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "question": "Bedenin yaklaşık %16'sını oluştururlar. Hücrenin, hücre zarının, bedenin temel yapı taşı olup sağlıklı yaşam için gereklidir. Yapı taşları amino asitlerdir. Yukarıda özellikleri verilen besin maddesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mineral",
+        "B": "Karbonhidrat",
+        "C": "Mukopolisakkarit",
+        "D": "Protein",
+        "E": "Yağ"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "question": "Egzersiz ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Kişisel özellikler dikkate alınarak uzmanlarca programlanmış egzersizler çok daha yararlı ve güvenlidir.",
+        "B": "Sedanter bir yaşam içinde kişinin uzun süredir fiziksel aktivitesi düşükse egzersize üst seviyelerden başlayıp, süresini ve sıklığını giderek azaltmalıdır.",
+        "C": "Düzenli egzersiz yapmak bağışıklık sistemini düşürüp hastalıklara yakalanmayı arttırır.",
+        "D": "Bütün hareketlere hızlı tempoyla başlanmalı, tempo zaman içinde solunum ve kalp hızını azaltacak şekilde düşürülmelidir.",
+        "E": "Düzenli egzersizler kalp hastalıklarına yatkınlığı arttırır."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "question": "• Toplumda \"ince hastalık\" olarak anılır.\n• Özellikle sosyoekonomik düzeyi düşük ve yaşam koşullarının kötü olduğu yerlerde yaşayanlarda görülür.\n• Günümüzde azalmakla birlikte bu hastalık için risk grubu tozlu işlerde çalışanlar ile HIV / AIDS olgularında sıklığı artmaktadır.\n• İlk belirtileri açıklanamayan kilo kaybı, gece terlemesi, kronik ve balgamlı öksürük, hemoptizidir.\nYukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Astım",
+        "B": "Pnömoni",
+        "C": "Tüberküloz",
+        "D": "KOAH",
+        "E": "Akciğer embolisi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "question": "Akalazya'nın tanımı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Özofagusun mideye yakın alt bölümlerindeki venlerinin genişlemesidir.",
+        "B": "İnce bağırsağın enflamasyonudur.",
+        "C": "Yutma sırasında peristaltik hareketlerin az olması veya hiç olmaması sonucu yutma güçlüğünün olmasıdır.",
+        "D": "Herpes simpleks türü virüslerin neden olduğu dudak ve ağız içi mukozada görülen yaralardır.",
+        "E": "Yemek yedikten bir süre sonra veya yemek sonrası hemen yatma sonucu kimüsün mideden özofagusa geri kaçmasıdır."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 9,
+      "question": "Yaşlılıkta beslenme ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Yaşlılıkta posalı yiyecekler yenmemesi tavsiye edilir.",
+        "B": "Yaşlılıkla birlikte vücut ağırlığının kilogram başına 1 gram protein tüketilmesi tavsiye edilmektedir.",
+        "C": "Yaşlılık döneminde yağ tüketiminin toplam alınan enerjinin %8'inden fazla olması gerekir.",
+        "D": "Karbonhidratlar yaşlılık döneminde asla tüketilmemesi gereken bir besin grubudur.",
+        "E": "Yaşlı bireyler günde en fazla 1 litre su tüketmelidir."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "question": "Yaşlılıkta karşılaşılan kas iskelet sistemi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Kas dokusunda bir artma olur.",
+        "B": "Kemik yoğunluğunda azalma olur.",
+        "C": "Mineral depolanması artar.",
+        "D": "Eklem ve kıkırdak dokusunda artma olur.",
+        "E": "Kas çevresinde yağ birikiminde azalma olur."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 11,
+      "question": "Kir, pas, leke, toz gibi istenmeyen etmenlerin ortadan kaldırılması olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hijyen",
+        "B": "Hıfzıssıhha",
+        "C": "Sanitasyon",
+        "D": "Temizlik",
+        "E": "Dezenfeksiyon"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 12,
+      "question": "El hijyeni ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Toplu yaşam alanlarında kurutma materyali olarak çoğunlukla bez havlular tercih edilirken, evlerde kağıt havlular kullanılmaktadır.",
+        "B": "Antibakteriyel etkisi olan kimyasal maddelerle ellerin yıkanmasına sosyal el yıkama denir.",
+        "C": "Kontaminasyon riskine karşı sıvı sabunlar yerine katı sabunlar tercih edilmelidir.",
+        "D": "Kurutma için bez havlu kullanılıyorsa herkesin özel havlusu olmalıdır.",
+        "E": "Sosyal el yıkama ile kalıcı flora uzaklaştırılır."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "question": "Aşağıdakilerden hangisi bulaşıcı hastalıkların kontrolü için birincil korunmada yapılacaklar arasında yer alır?",
+      "options": {
+        "A": "Hijyen kurallarına dikkat edilmesi",
+        "B": "Vaka tespiti ve kontrolü",
+        "C": "Dezenfeksiyon",
+        "D": "Taşıyıcının tespiti ve tedavisi",
+        "E": "Sanitasyon ve izolasyon"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "question": "Aşağıdakilerden hangisi solunum yolu ile bulaşan hastalıklardan biridir?",
+      "options": {
+        "A": "Hepatit A",
+        "B": "Kolera",
+        "C": "Sars",
+        "D": "Tetanos",
+        "E": "Paratifo"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 15,
+      "question": "• Kirli su yoluyla yayılan hastalığa bir bakteri sebep olmaktadır.\n• Hastalık şiddetli ishal ve dehidrasyon ile karakterizedir.\n• Dehidrasyon sebebi ile saatler içinde ölüm gerçekleşebilir.\n• İlk olarak Hindistan'da ortaya çıkmıştır.\nYukarıda özellikleri verilen hastalık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bruselloz",
+        "B": "Botilismus",
+        "C": "Hepatit A",
+        "D": "Poliomyelitis",
+        "E": "Kolera"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 16,
+      "question": "65 yaşındaki erkek hasta. Yüz, kol veya bacakta ani uyuşma, hâlsizlik, yürümede zorlanma, aniden bir gözde bulanık görme şikayetiyle hastaneye başvurmuştur. Hekim hastaya gülümsemesini söyleyip yüzün bir tarafı farklı mı diye kontrol etmiştir. Ardından her iki kolunu da kaldırmasını söyleyip kollardan biri tam kalkıyor mu diye kontrol etmiştir. Buna göre hekim aşağıdaki durumların hangisinden şüpheleniyordur?",
+      "options": {
+        "A": "İnme",
+        "B": "Hipertansif kriz",
+        "C": "Astım",
+        "D": "Kalp krizi",
+        "E": "Gut"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "question": "Hayatı boyunca tedavi için vücuduna insülin enjekte etmek zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Osteoporoz",
+        "B": "Diabetes mellitus",
+        "C": "Addison hastalığı",
+        "D": "Anksiyete",
+        "E": "Parkinson"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "question": "\"Bir ilacın bir hastalığın profilaksisi, teşhisi veya tedavisi için kullanıldığı dozlarda meydana gelen, ilacın farmakolojik özellikleri ile ilgili ve genellikle öngörülen istenmeyen etkileri\" şeklinde tanımlanan kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ters ilaç reaksiyonları",
+        "B": "Toksik ilaç reaksiyonları",
+        "C": "İlaç yan etkileri",
+        "D": "Advers ilaç etkileri",
+        "E": "İstenmeyen ilaç etkileri"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "question": "Gıda-ilaç etkileşimlerine örnek olarak brokoli, lahana, ıspanak, brüksel lahanası ile ------- ilacının kullanımı sonucu trombolitik komplikasyonlar (kafa içi kanaması, sistemik kanama, immünolojik komplikasyonlar, hipotansiyon, miyokard rüptürü) oluşabilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "insülin",
+        "B": "penisilin",
+        "C": "greyfurt suyu",
+        "D": "antidiyabetikler",
+        "E": "varfarin"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdakilerden hangisi teratojenik etkili ilaçlardan biridir?",
+      "options": {
+        "A": "C vitamini",
+        "B": "Karbamazepin",
+        "C": "Parasetamol",
+        "D": "Levotiroksin",
+        "E": "Amoksisilin"
+      },
+      "answer": "B"
+    }
+  ]
+}

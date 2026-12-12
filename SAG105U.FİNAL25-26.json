@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "soru_no": 1,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi üreme sağlığının temel amaçlarından biridir?",
+    "secenekler": {
+      "A": "Toplumun değer yargılarını önemseyip bu konuların gizliliğini teşvik etmek",
+      "B": "Cinsiyet ayrımcılığına sebep olmak",
+      "C": "Üreme sağlığı ve aile planlaması ile ilgili erkeğin daha çok sorumlu olmasını sağlamak",
+      "D": "Erken yaştaki gebeliği teşvik etmek",
+      "E": "Gebelik takiplerinin düzenli olarak yapılmasını sağlayarak riskli gebeliklerin saptanması ve izlenmesini sağlamak"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 2,
+    "soru_no": 2,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Egzersizin yararları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "Düzenli egzersiz; solunum, dolaşım gibi yaşamsal fonksiyonların kapasitelerinde ve bireyin yaşama etkin katılımında azalmaya yol açar.",
+      "B": "Düzenli egzersiz yapan kişilerde yaşlanma süreçleri yavaşlayacak, yaşlanmanın etkilerinden daha hafif etkilenecektir.",
+      "C": "Yaşam sürelerinin ve yaşam kalitesinin artışını sağlar.",
+      "D": "Çalıştığı iş ortamında hareketlilik aktiflik söz konusu ise denge yeteneğini artırarak işe uyumunu kolaylaştırır.",
+      "E": "Sağlıklı-düzenli-dengeli beslenen ve egzersiz yapan kişiler benzer bireysel özellikte olup egzersiz yapmayan kişilere göre daha sağlıklı olmaktadır."
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 3,
+    "soru_no": 3,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi arter hastalıklarından biridir?",
+    "secenekler": {
+      "A": "Miyokardit",
+      "B": "Tromboflebit",
+      "C": "Varis",
+      "D": "Endokardit",
+      "E": "Ateroskleroz"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 4,
+    "soru_no": 4,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Bu teori yaşlanmanın bağışıklık sisteminin, hücreleri tanıyamaz duruma gelmesi ve bunun neticesinde kendi hücrelerini yok etmesi sonucu başladığını ifade etmektedir. Buna göre, yukarıda açıklanan yaşlanma teorisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Hormon teorisi",
+      "B": "Genetik yaşlanma teorisi",
+      "C": "Serbest radikaller teorisi",
+      "D": "Otoimmün teori",
+      "E": "İmmünite teorisi"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 5,
+    "soru_no": 5,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Sağlık kuruluşlarında oluşan kullanılmış enjektör, bistüri gibi kesici-delici atıklar ile kan ve vücut sıvılarıyla kontamine olmuş materyallerin girdiği atık kategorisi ve toplandıkları torba rengi aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+    "secenekler": {
+      "A": "Evsel Atık - Siyah Torba",
+      "B": "Radyoaktif Atık - Özel Kurşun Kaplar",
+      "C": "Tıbbi Atık - Kırmızı Torba",
+      "D": "Tehlikeli Atık - Siyah Torba",
+      "E": "Ambalaj Atığı - Mavi Torba"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 6,
+    "soru_no": 6,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Ağız hijyeni ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Günde en fazla bir kez dişler fırçalanmalıdır.",
+      "B": "Günde bir kez diş ipi ile dişlerin temizlenmesi gereklidir.",
+      "C": "Diş fırçalarının senede bir değiştirilmesi yeterlidir.",
+      "D": "İki yılda bir kez diş hekimine muayene olunmalıdır.",
+      "E": "Ağız içi temizliği için diğer faaliyetlere ek olarak gargara kullanılması zararlıdır."
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 7,
+    "soru_no": 7,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Doğumla birlikte oluşan, derinin iç katmanlarında ve kıl foliküllerinde bulunan, sosyal el yıkama ile kolayca uzaklaştırılamayan ve normalde hastalığa neden olmayan mikroorganizma topluluğuna ne ad verilir?",
+    "secenekler": {
+      "A": "Patojen flora",
+      "B": "Saprofit flora",
+      "C": "Fırsatçı flora",
+      "D": "Kalıcı flora",
+      "E": "Geçici flora"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 8,
+    "soru_no": 8,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi \"Sosyal el yıkama\" tekniğinde yer alan adımlardan biri değildir ?",
+    "secenekler": {
+      "A": "Ellerin en az 20 saniye süreyle antiseptikli solüsyonla ovuşturulması",
+      "B": "Sabunun avuç içinde köpürtülerek parmak araları, elin üstü ve tırnak uçlarının ovulması",
+      "C": "Durulama sonrası tek kullanımlık kâğıt havlu ile ellerin kurulanması",
+      "D": "Musluğun, kurulamada kullanılan kâğıt havlu ile kapatılması",
+      "E": "Yıkama işlemine başlamadan önce takıların çıkarılması"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 9,
+    "soru_no": 9,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Bulaşmasında Anofel cinsi sivrisineklerin vektör (ara taşıyıcı) olarak rol oynadığı hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Kuduz",
+      "B": "Veba",
+      "C": "Kırım Kongo Kanamalı Ateşi",
+      "D": "Tüberküloz",
+      "E": "Sıtma"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 10,
+    "soru_no": 10,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Kolera hastalığının etkeni aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Vibrio cholera",
+      "B": "Salmonella typhi",
+      "C": "Salmonella paratyphi",
+      "D": "Shigella",
+      "E": "Picornavirüs"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 11,
+    "soru_no": 11,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Evde konserve hazırlarken yeterli hijyen ve sterilizasyon koşullarına uyulmaması sonucu, oksijensiz ortamda üreyen Clostridium botulinum bakterisinin ürettiği toksinlerin neden olduğu, yutma-konuşma güçlüğü ve felç gibi ciddi belirtilere yol açan besin zehirlenmesi türü aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Bruselloz",
+      "B": "Botulismus",
+      "C": "Tifo",
+      "D": "Dizanteri",
+      "E": "Kolera"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 12,
+    "soru_no": 12,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Bir hastalığın belirli bir alanda, belirli bir grup insan arasında ve belirli bir süre boyunca beklenenden daha fazla vaka ile görülmesi durumuna ne ad verilir?",
+    "secenekler": {
+      "A": "Pandemik",
+      "B": "Endemik",
+      "C": "Salgın",
+      "D": "Morbidite",
+      "E": "Sporadik"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 13,
+    "soru_no": 13,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Kişinin ruh hâlinde ani ve aşırı yükselişler (mani) ile çöküşlerin (depresyon) bir arada görüldüğü, bu ruh hâli değişimlerinin kişinin günlük hayatını devam ettirmesini zorlaştırdığı depresyon çeşidi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Majör Depresyon",
+      "B": "Doğum Sonrası Depresyon",
+      "C": "Psikotik Depresyon",
+      "D": "Bipolar Bozukluk",
+      "E": "Mevsimsel Duygusal Durum Bozukluğu"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 14,
+    "soru_no": 14,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "I. Yüz, kol veya bacakta ani uyuşma ve güçsüzlük II. Ani ve şiddetli baş ağrısı III. Konuşma ve anlamada zorlanma IV.Yüksek ateş ve öksürük Yukarıdakilerden hangileri inme (felç) geçiren bir kişide gözlemlenebilecek tipik belirtiler arasında yer alır?",
+    "secenekler": {
+      "A": "I ve IV",
+      "B": "II ve III",
+      "C": "I, II ve III",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 15,
+    "soru_no": 15,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "45 yaşında bir erkek hasta, gece aniden başlayan, ayak başparmağında şiddetli ağrı, kızarıklık, şişlik ve hassasiyet şikayetiyle acil servise başvuruyor. Hastanın öyküsünde bol miktarda et ürünü ve alkol tükettiği öğreniliyor. Buna göre, kişideki en olası romatizmal hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Gut Hastalığı",
+      "B": "Skleroderma",
+      "C": "Behçet Hastalığı",
+      "D": "Romatoid Artrit",
+      "E": "Fibromiyalji"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 16,
+    "soru_no": 16,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Hayatı boyunca tedavi için vücuduna insülin enjekte etmek zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Addison hastalığı",
+      "B": "Diabetes mellitus",
+      "C": "Parkinson",
+      "D": "Osteoporoz",
+      "E": "Anksiyete"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 17,
+    "soru_no": 17,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Atorvastatin ile eritromisin, klaritromisinin birlikte kullanılması sonucu meydana gelen miyopati ve rabdomiyoliz hangi etkileşim türüne örnektir?",
+    "secenekler": {
+      "A": "Hastalık-İlaç",
+      "B": "Gıda-İlaç",
+      "C": "Bitki-İlaç",
+      "D": "Çevre-İlaç",
+      "E": "İlaç-İlaç"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 18,
+    "soru_no": 18,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Bir ilacın, hastalığın önlenmesi, teşhisi veya tedavisi için normalde kullanılan dozlarda ortaya çıkan, zararlı ve beklenmedik etkisine ne ad verilir?",
+    "secenekler": {
+      "A": "Yan etki",
+      "B": "Plasebo etkisi",
+      "C": "Ters ilaç reaksiyonu",
+      "D": "Terapötik etki",
+      "E": "Toksik etki"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 19,
+    "soru_no": 19,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "Bu soru iptal edilmiştir.",
+    "secenekler": {
+      "A": "-",
+      "B": "-",
+      "C": "-",
+      "D": "-",
+      "E": "-"
+    },
+    "dogru_cevap": "İptal"
+  },
+  {
+    "id": 20,
+    "soru_no": 20,
+    "kitapcik": "A",
+    "donem": "2025-2026",
+    "soru": "İlaçların piyasaya sürüldükten sonra istenmeyen etkilerinin veya ilaçlarla ilgili diğer olası sorunların saptanması, değerlendirilmesi, anlaşılması ve önlenmesi ile ilgili bilimsel çalışmalar olarak tanımlanan ve Dünya Sağlık Örgütü tarafından desteklenen programa ne ad verilir?",
+    "secenekler": {
+      "A": "Toksikoloji",
+      "B": "Klinik Araştırmalar",
+      "C": "Biyoyararlanım Çalışmaları",
+      "D": "Farmakovijilans",
+      "E": "Farmakogenetik"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 21,
+    "soru_no": 1,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi üreme sağlığının temel amaçlarından biridir?",
+    "secenekler": {
+      "A": "Gebelik takiplerinin düzenli olarak yapılmasını sağlayarak riskli gebeliklerin saptanması ve izlenmesini sağlamak",
+      "B": "Erken yaştaki gebeliği teşvik etmek",
+      "C": "Cinsiyet ayrımcılığına sebep olmak",
+      "D": "Üreme sağlığı ve aile planlaması ile ilgili erkeğin daha çok sorumlu olmasını sağlamak",
+      "E": "Toplumun değer yargılarını önemseyip bu konuların gizliliğini teşvik etmek"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 22,
+    "soru_no": 2,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Egzersizin yararları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "Çalıştığı iş ortamında hareketlilik aktiflik söz konusu ise denge yeteneğini artırarak işe uyumunu kolaylaştırır.",
+      "B": "Yaşam sürelerinin ve yaşam kalitesinin artışını sağlar.",
+      "C": "Düzenli egzersiz; solunum, dolaşım gibi yaşamsal fonksiyonların kapasitelerinde ve bireyin yaşama etkin katılımında azalmaya yol açar.",
+      "D": "Düzenli egzersiz yapan kişilerde yaşlanma süreçleri yavaşlayacak, yaşlanmanın etkilerinden daha hafif etkilenecektir.",
+      "E": "Sağlıklı-düzenli-dengeli beslenen ve egzersiz yapan kişiler benzer bireysel özellikte olup egzersiz yapmayan kişilere göre daha sağlıklı olmaktadır."
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 23,
+    "soru_no": 3,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi arter hastalıklarından biridir?",
+    "secenekler": {
+      "A": "Varis",
+      "B": "Endokardit",
+      "C": "Miyokardit",
+      "D": "Ateroskleroz",
+      "E": "Tromboflebit"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 24,
+    "soru_no": 4,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Bu teori yaşlanmanın bağışıklık sisteminin, hücreleri tanıyamaz duruma gelmesi ve bunun neticesinde kendi hücrelerini yok etmesi sonucu başladığını ifade etmektedir. Buna göre, yukarıda açıklanan yaşlanma teorisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "İmmünite teorisi",
+      "B": "Genetik yaşlanma teorisi",
+      "C": "Otoimmün teori",
+      "D": "Serbest radikaller teorisi",
+      "E": "Hormon teorisi"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 25,
+    "soru_no": 5,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Sağlık kuruluşlarında oluşan kullanılmış enjektör, bistüri gibi kesici-delici atıklar ile kan ve vücut sıvılarıyla kontamine olmuş materyallerin girdiği atık kategorisi ve toplandıkları torba rengi aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+    "secenekler": {
+      "A": "Tehlikeli Atık - Siyah Torba",
+      "B": "Evsel Atık - Siyah Torba",
+      "C": "Radyoaktif Atık - Özel Kurşun Kaplar",
+      "D": "Ambalaj Atığı - Mavi Torba",
+      "E": "Tıbbi Atık - Kırmızı Torba"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 26,
+    "soru_no": 6,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Ağız hijyeni ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Günde en fazla bir kez dişler fırçalanmalıdır.",
+      "B": "Günde bir kez diş ipi ile dişlerin temizlenmesi gereklidir.",
+      "C": "Diş fırçalarının senede bir değiştirilmesi yeterlidir.",
+      "D": "İki yılda bir kez diş hekimine muayene olunmalıdır.",
+      "E": "Ağız içi temizliği için diğer faaliyetlere ek olarak gargara kullanılması zararlıdır."
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 27,
+    "soru_no": 7,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi \"Sosyal el yıkama\" tekniğinde yer alan adımlardan biri değildir ?",
+    "secenekler": {
+      "A": "Durulama sonrası tek kullanımlık kâğıt havlu ile ellerin kurulanması",
+      "B": "Sabunun avuç içinde köpürtülerek parmak araları, elin üstü ve tırnak uçlarının ovulması",
+      "C": "Musluğun, kurulamada kullanılan kâğıt havlu ile kapatılması",
+      "D": "Ellerin en az 20 saniye süreyle antiseptikli solüsyonla ovuşturulması",
+      "E": "Yıkama işlemine başlamadan önce takıların çıkarılması"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 28,
+    "soru_no": 8,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Doğumla birlikte oluşan, derinin iç katmanlarında ve kıl foliküllerinde bulunan, sosyal el yıkama ile kolayca uzaklaştırılamayan ve normalde hastalığa neden olmayan mikroorganizma topluluğuna ne ad verilir?",
+    "secenekler": {
+      "A": "Patojen flora",
+      "B": "Geçici flora",
+      "C": "Saprofit flora",
+      "D": "Fırsatçı flora",
+      "E": "Kalıcı flora"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 29,
+    "soru_no": 9,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Bir hastalığın belirli bir alanda, belirli bir grup insan arasında ve belirli bir süre boyunca beklenenden daha fazla vaka ile görülmesi durumuna ne ad verilir?",
+    "secenekler": {
+      "A": "Endemik",
+      "B": "Morbidite",
+      "C": "Sporadik",
+      "D": "Pandemik",
+      "E": "Salgın"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 30,
+    "soru_no": 10,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Evde konserve hazırlarken yeterli hijyen ve sterilizasyon koşullarına uyulmaması sonucu, oksijensiz ortamda üreyen Clostridium botulinum bakterisinin ürettiği toksinlerin neden olduğu, yutma-konuşma güçlüğü ve felç gibi ciddi belirtilere yol açan besin zehirlenmesi türü aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Bruselloz",
+      "B": "Kolera",
+      "C": "Dizanteri",
+      "D": "Botulismus",
+      "E": "Tifo"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 31,
+    "soru_no": 11,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Bulaşmasında Anofel cinsi sivrisineklerin vektör (ara taşıyıcı) olarak rol oynadığı hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Kırım Kongo Kanamalı Ateşi",
+      "B": "Veba",
+      "C": "Tüberküloz",
+      "D": "Sıtma",
+      "E": "Kuduz"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 32,
+    "soru_no": 12,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Kolera hastalığının etkeni aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Vibrio cholera",
+      "B": "Picornavirüs",
+      "C": "Salmonella typhi",
+      "D": "Shigella",
+      "E": "Salmonella paratyphi"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 33,
+    "soru_no": 13,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "45 yaşında bir erkek hasta, gece aniden başlayan, ayak başparmağında şiddetli ağrı, kızarıklık, şişlik ve hassasiyet şikayetiyle acil servise başvuruyor. Hastanın öyküsünde bol miktarda et ürünü ve alkol tükettiği öğreniliyor. Buna göre, kişideki en olası romatizmal hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Behçet Hastalığı",
+      "B": "Fibromiyalji",
+      "C": "Gut Hastalığı",
+      "D": "Romatoid Artrit",
+      "E": "Skleroderma"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 34,
+    "soru_no": 14,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Hayatı boyunca tedavi için vücuduna insülin enjekte etmek zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Osteoporoz",
+      "B": "Diabetes mellitus",
+      "C": "Addison hastalığı",
+      "D": "Anksiyete",
+      "E": "Parkinson"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 35,
+    "soru_no": 15,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "I. Yüz, kol veya bacakta ani uyuşma ve güçsüzlük II. Ani ve şiddetli baş ağrısı III. Konuşma ve anlamada zorlanma IV.Yüksek ateş ve öksürük Yukarıdakilerden hangileri inme (felç) geçiren bir kişide gözlemlenebilecek tipik belirtiler arasında yer alır?",
+    "secenekler": {
+      "A": "I ve IV",
+      "B": "II ve III",
+      "C": "I, II ve III",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 36,
+    "soru_no": 16,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Kişinin ruh hâlinde ani ve aşırı yükselişler (mani) ile çöküşlerin (depresyon) bir arada görüldüğü, bu ruh hâli değişimlerinin kişinin günlük hayatını devam ettirmesini zorlaştırdığı depresyon çeşidi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Doğum Sonrası Depresyon",
+      "B": "Mevsimsel Duygusal Durum Bozukluğu",
+      "C": "Majör Depresyon",
+      "D": "Psikotik Depresyon",
+      "E": "Bipolar Bozukluk"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 37,
+    "soru_no": 17,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Bu soru iptal edilmiştir.",
+    "secenekler": {
+      "A": "-",
+      "B": "-",
+      "C": "-",
+      "D": "-",
+      "E": "-"
+    },
+    "dogru_cevap": "İptal"
+  },
+  {
+    "id": 38,
+    "soru_no": 18,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Atorvastatin ile eritromisin, klaritromisinin birlikte kullanılması sonucu meydana gelen miyopati ve rabdomiyoliz hangi etkileşim türüne örnektir?",
+    "secenekler": {
+      "A": "İlaç-İlaç",
+      "B": "Gıda-İlaç",
+      "C": "Bitki-İlaç",
+      "D": "Çevre-İlaç",
+      "E": "Hastalık-İlaç"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 39,
+    "soru_no": 19,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "İlaçların piyasaya sürüldükten sonra istenmeyen etkilerinin veya ilaçlarla ilgili diğer olası sorunların saptanması, değerlendirilmesi, anlaşılması ve önlenmesi ile ilgili bilimsel çalışmalar olarak tanımlanan ve Dünya Sağlık Örgütü tarafından desteklenen programa ne ad verilir?",
+    "secenekler": {
+      "A": "Farmakovijilans",
+      "B": "Biyoyararlanım Çalışmaları",
+      "C": "Klinik Araştırmalar",
+      "D": "Farmakogenetik",
+      "E": "Toksikoloji"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 40,
+    "soru_no": 20,
+    "kitapcik": "B",
+    "donem": "2025-2026",
+    "soru": "Bir ilacın, hastalığın önlenmesi, teşhisi veya tedavisi için normalde kullanılan dozlarda ortaya çıkan, zararlı ve beklenmedik etkisine ne ad verilir?",
+    "secenekler": {
+      "A": "Plasebo etkisi",
+      "B": "Ters ilaç reaksiyonu",
+      "C": "Toksik etki",
+      "D": "Terapötik etki",
+      "E": "Yan etki"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 41,
+    "soru_no": 1,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi üreme sağlığının temel amaçlarından biridir?",
+    "secenekler": {
+      "A": "Cinsiyet ayrımcılığına sebep olmak",
+      "B": "Erken yaştaki gebeliği teşvik etmek",
+      "C": "Gebelik takiplerinin düzenli olarak yapılmasını sağlayarak riskli gebeliklerin saptanması ve izlenmesini sağlamak",
+      "D": "Üreme sağlığı ve aile planlaması ile ilgili erkeğin daha çok sorumlu olmasını sağlamak",
+      "E": "Toplumun değer yargılarını önemseyip bu konuların gizliliğini teşvik etmek"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 42,
+    "soru_no": 2,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Egzersizin yararları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "Düzenli egzersiz yapan kişilerde yaşlanma süreçleri yavaşlayacak, yaşlanmanın etkilerinden daha hafif etkilenecektir.",
+      "B": "Sağlıklı-düzenli-dengeli beslenen ve egzersiz yapan kişiler benzer bireysel özellikte olup egzersiz yapmayan kişilere göre daha sağlıklı olmaktadır.",
+      "C": "Çalıştığı iş ortamında hareketlilik aktiflik söz konusu ise denge yeteneğini artırarak işe uyumunu kolaylaştırır.",
+      "D": "Yaşam sürelerinin ve yaşam kalitesinin artışını sağlar.",
+      "E": "Düzenli egzersiz; solunum, dolaşım gibi yaşamsal fonksiyonların kapasitelerinde ve bireyin yaşama etkin katılımında azalmaya yol açar."
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 43,
+    "soru_no": 3,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi arter hastalıklarından biridir?",
+    "secenekler": {
+      "A": "Endokardit",
+      "B": "Miyokardit",
+      "C": "Varis",
+      "D": "Ateroskleroz",
+      "E": "Tromboflebit"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 44,
+    "soru_no": 4,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Bu teori yaşlanmanın bağışıklık sisteminin, hücreleri tanıyamaz duruma gelmesi ve bunun neticesinde kendi hücrelerini yok etmesi sonucu başladığını ifade etmektedir. Buna göre, yukarıda açıklanan yaşlanma teorisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "İmmünite teorisi",
+      "B": "Genetik yaşlanma teorisi",
+      "C": "Hormon teorisi",
+      "D": "Otoimmün teori",
+      "E": "Serbest radikaller teorisi"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 45,
+    "soru_no": 5,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Ağız hijyeni ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Günde en fazla bir kez dişler fırçalanmalıdır.",
+      "B": "Günde bir kez diş ipi ile dişlerin temizlenmesi gereklidir.",
+      "C": "Diş fırçalarının senede bir değiştirilmesi yeterlidir.",
+      "D": "İki yılda bir kez diş hekimine muayene olunmalıdır.",
+      "E": "Ağız içi temizliği için diğer faaliyetlere ek olarak gargara kullanılması zararlıdır."
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 46,
+    "soru_no": 6,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi \"Sosyal el yıkama\" tekniğinde yer alan adımlardan biri değildir ?",
+    "secenekler": {
+      "A": "Yıkama işlemine başlamadan önce takıların çıkarılması",
+      "B": "Ellerin en az 20 saniye süreyle antiseptikli solüsyonla ovuşturulması",
+      "C": "Sabunun avuç içinde köpürtülerek parmak araları, elin üstü ve tırnak uçlarının ovulması",
+      "D": "Durulama sonrası tek kullanımlık kâğıt havlu ile ellerin kurulanması",
+      "E": "Musluğun, kurulamada kullanılan kâğıt havlu ile kapatılması"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 47,
+    "soru_no": 7,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Sağlık kuruluşlarında oluşan kullanılmış enjektör, bistüri gibi kesici-delici atıklar ile kan ve vücut sıvılarıyla kontamine olmuş materyallerin girdiği atık kategorisi ve toplandıkları torba rengi aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+    "secenekler": {
+      "A": "Tehlikeli Atık - Siyah Torba",
+      "B": "Evsel Atık - Siyah Torba",
+      "C": "Ambalaj Atığı - Mavi Torba",
+      "D": "Radyoaktif Atık - Özel Kurşun Kaplar",
+      "E": "Tıbbi Atık - Kırmızı Torba"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 48,
+    "soru_no": 8,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Doğumla birlikte oluşan, derinin iç katmanlarında ve kıl foliküllerinde bulunan, sosyal el yıkama ile kolayca uzaklaştırılamayan ve normalde hastalığa neden olmayan mikroorganizma topluluğuna ne ad verilir?",
+    "secenekler": {
+      "A": "Geçici flora",
+      "B": "Saprofit flora",
+      "C": "Kalıcı flora",
+      "D": "Fırsatçı flora",
+      "E": "Patojen flora"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 49,
+    "soru_no": 9,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Kolera hastalığının etkeni aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Vibrio cholera",
+      "B": "Salmonella typhi",
+      "C": "Salmonella paratyphi",
+      "D": "Shigella",
+      "E": "Picornavirüs"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 50,
+    "soru_no": 10,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Evde konserve hazırlarken yeterli hijyen ve sterilizasyon koşullarına uyulmaması sonucu, oksijensiz ortamda üreyen Clostridium botulinum bakterisinin ürettiği toksinlerin neden olduğu, yutma-konuşma güçlüğü ve felç gibi ciddi belirtilere yol açan besin zehirlenmesi türü aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Dizanteri",
+      "B": "Botulismus",
+      "C": "Kolera",
+      "D": "Bruselloz",
+      "E": "Tifo"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 51,
+    "soru_no": 11,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Bulaşmasında Anofel cinsi sivrisineklerin vektör (ara taşıyıcı) olarak rol oynadığı hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Tüberküloz",
+      "B": "Veba",
+      "C": "Sıtma",
+      "D": "Kuduz",
+      "E": "Kırım Kongo Kanamalı Ateşi"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 52,
+    "soru_no": 12,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Bir hastalığın belirli bir alanda, belirli bir grup insan arasında ve belirli bir süre boyunca beklenenden daha fazla vaka ile görülmesi durumuna ne ad verilir?",
+    "secenekler": {
+      "A": "Salgın",
+      "B": "Endemik",
+      "C": "Pandemik",
+      "D": "Sporadik",
+      "E": "Morbidite"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 53,
+    "soru_no": 13,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "45 yaşında bir erkek hasta, gece aniden başlayan, ayak başparmağında şiddetli ağrı, kızarıklık, şişlik ve hassasiyet şikayetiyle acil servise başvuruyor. Hastanın öyküsünde bol miktarda et ürünü ve alkol tükettiği öğreniliyor. Buna göre, kişideki en olası romatizmal hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Skleroderma",
+      "B": "Behçet Hastalığı",
+      "C": "Romatoid Artrit",
+      "D": "Gut Hastalığı",
+      "E": "Fibromiyalji"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 54,
+    "soru_no": 14,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "I. Yüz, kol veya bacakta ani uyuşma ve güçsüzlük II. Ani ve şiddetli baş ağrısı III. Konuşma ve anlamada zorlanma IV.Yüksek ateş ve öksürük Yukarıdakilerden hangileri inme (felç) geçiren bir kişide gözlemlenebilecek tipik belirtiler arasında yer alır?",
+    "secenekler": {
+      "A": "I ve IV",
+      "B": "II ve III",
+      "C": "I, II ve III",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 55,
+    "soru_no": 15,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Kişinin ruh hâlinde ani ve aşırı yükselişler (mani) ile çöküşlerin (depresyon) bir arada görüldüğü, bu ruh hâli değişimlerinin kişinin günlük hayatını devam ettirmesini zorlaştırdığı depresyon çeşidi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Doğum Sonrası Depresyon",
+      "B": "Mevsimsel Duygusal Durum Bozukluğu",
+      "C": "Psikotik Depresyon",
+      "D": "Bipolar Bozukluk",
+      "E": "Majör Depresyon"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 56,
+    "soru_no": 16,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Hayatı boyunca tedavi için vücuduna insülin enjekte etmek zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Diabetes mellitus",
+      "B": "Parkinson",
+      "C": "Osteoporoz",
+      "D": "Anksiyete",
+      "E": "Addison hastalığı"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 57,
+    "soru_no": 17,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Bu soru iptal edilmiştir.",
+    "secenekler": {
+      "A": "-",
+      "B": "-",
+      "C": "-",
+      "D": "-",
+      "E": "-"
+    },
+    "dogru_cevap": "İptal"
+  },
+  {
+    "id": 58,
+    "soru_no": 18,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Atorvastatin ile eritromisin, klaritromisinin birlikte kullanılması sonucu meydana gelen miyopati ve rabdomiyoliz hangi etkileşim türüne örnektir?",
+    "secenekler": {
+      "A": "İlaç-İlaç",
+      "B": "Gıda-İlaç",
+      "C": "Bitki-İlaç",
+      "D": "Çevre-İlaç",
+      "E": "Hastalık-İlaç"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 59,
+    "soru_no": 19,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "Bir ilacın, hastalığın önlenmesi, teşhisi veya tedavisi için normalde kullanılan dozlarda ortaya çıkan, zararlı ve beklenmedik etkisine ne ad verilir?",
+    "secenekler": {
+      "A": "Yan etki",
+      "B": "Plasebo etkisi",
+      "C": "Toksik etki",
+      "D": "Terapötik etki",
+      "E": "Ters ilaç reaksiyonu"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 60,
+    "soru_no": 20,
+    "kitapcik": "C",
+    "donem": "2025-2026",
+    "soru": "İlaçların piyasaya sürüldükten sonra istenmeyen etkilerinin veya ilaçlarla ilgili diğer olası sorunların saptanması, değerlendirilmesi, anlaşılması ve önlenmesi ile ilgili bilimsel çalışmalar olarak tanımlanan ve Dünya Sağlık Örgütü tarafından desteklenen programa ne ad verilir?",
+    "secenekler": {
+      "A": "Klinik Araştırmalar",
+      "B": "Farmakogenetik",
+      "C": "Toksikoloji",
+      "D": "Biyoyararlanım Çalışmaları",
+      "E": "Farmakovijilans"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 61,
+    "soru_no": 1,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi üreme sağlığının temel amaçlarından biridir?",
+    "secenekler": {
+      "A": "Erken yaştaki gebeliği teşvik etmek",
+      "B": "Üreme sağlığı ve aile planlaması ile ilgili erkeğin daha çok sorumlu olmasını sağlamak",
+      "C": "Cinsiyet ayrımcılığına sebep olmak",
+      "D": "Toplumun değer yargılarını önemseyip bu konuların gizliliğini teşvik etmek",
+      "E": "Gebelik takiplerinin düzenli olarak yapılmasını sağlayarak riskli gebeliklerin saptanması ve izlenmesini sağlamak"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 62,
+    "soru_no": 2,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Egzersizin yararları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "Düzenli egzersiz yapan kişilerde yaşlanma süreçleri yavaşlayacak, yaşlanmanın etkilerinden daha hafif etkilenecektir.",
+      "B": "Yaşam sürelerinin ve yaşam kalitesinin artışını sağlar.",
+      "C": "Sağlıklı-düzenli-dengeli beslenen ve egzersiz yapan kişiler benzer bireysel özellikte olup egzersiz yapmayan kişilere göre daha sağlıklı olmaktadır.",
+      "D": "Düzenli egzersiz; solunum, dolaşım gibi yaşamsal fonksiyonların kapasitelerinde ve bireyin yaşama etkin katılımında azalmaya yol açar.",
+      "E": "Çalıştığı iş ortamında hareketlilik aktiflik söz konusu ise denge yeteneğini artırarak işe uyumunu kolaylaştırır."
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 63,
+    "soru_no": 3,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi arter hastalıklarından biridir?",
+    "secenekler": {
+      "A": "Miyokardit",
+      "B": "Varis",
+      "C": "Endokardit",
+      "D": "Ateroskleroz",
+      "E": "Tromboflebit"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 64,
+    "soru_no": 4,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Bu teori yaşlanmanın bağışıklık sisteminin, hücreleri tanıyamaz duruma gelmesi ve bunun neticesinde kendi hücrelerini yok etmesi sonucu başladığını ifade etmektedir. Buna göre, yukarıda açıklanan yaşlanma teorisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Serbest radikaller teorisi",
+      "B": "Genetik yaşlanma teorisi",
+      "C": "İmmünite teorisi",
+      "D": "Hormon teorisi",
+      "E": "Otoimmün teori"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 65,
+    "soru_no": 5,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Ağız hijyeni ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Günde en fazla bir kez dişler fırçalanmalıdır.",
+      "B": "İki yılda bir kez diş hekimine muayene olunmalıdır.",
+      "C": "Diş fırçalarının senede bir değiştirilmesi yeterlidir.",
+      "D": "Günde bir kez diş ipi ile dişlerin temizlenmesi gereklidir.",
+      "E": "Ağız içi temizliği için diğer faaliyetlere ek olarak gargara kullanılması zararlıdır."
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 66,
+    "soru_no": 6,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Aşağıdakilerden hangisi \"Sosyal el yıkama\" tekniğinde yer alan adımlardan biri değildir ?",
+    "secenekler": {
+      "A": "Ellerin en az 20 saniye süreyle antiseptikli solüsyonla ovuşturulması",
+      "B": "Yıkama işlemine başlamadan önce takıların çıkarılması",
+      "C": "Sabunun avuç içinde köpürtülerek parmak araları, elin üstü ve tırnak uçlarının ovulması",
+      "D": "Durulama sonrası tek kullanımlık kâğıt havlu ile ellerin kurulanması",
+      "E": "Musluğun, kurulamada kullanılan kâğıt havlu ile kapatılması"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 67,
+    "soru_no": 7,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Doğumla birlikte oluşan, derinin iç katmanlarında ve kıl foliküllerinde bulunan, sosyal el yıkama ile kolayca uzaklaştırılamayan ve normalde hastalığa neden olmayan mikroorganizma topluluğuna ne ad verilir?",
+    "secenekler": {
+      "A": "Saprofit flora",
+      "B": "Kalıcı flora",
+      "C": "Geçici flora",
+      "D": "Patojen flora",
+      "E": "Fırsatçı flora"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 68,
+    "soru_no": 8,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Sağlık kuruluşlarında oluşan kullanılmış enjektör, bistüri gibi kesici-delici atıklar ile kan ve vücut sıvılarıyla kontamine olmuş materyallerin girdiği atık kategorisi ve toplandıkları torba rengi aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+    "secenekler": {
+      "A": "Tehlikeli Atık - Siyah Torba",
+      "B": "Evsel Atık - Siyah Torba",
+      "C": "Radyoaktif Atık - Özel Kurşun Kaplar",
+      "D": "Tıbbi Atık - Kırmızı Torba",
+      "E": "Ambalaj Atığı - Mavi Torba"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 69,
+    "soru_no": 9,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Bulaşmasında Anofel cinsi sivrisineklerin vektör (ara taşıyıcı) olarak rol oynadığı hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Kuduz",
+      "B": "Veba",
+      "C": "Sıtma",
+      "D": "Tüberküloz",
+      "E": "Kırım Kongo Kanamalı Ateşi"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 70,
+    "soru_no": 10,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Bir hastalığın belirli bir alanda, belirli bir grup insan arasında ve belirli bir süre boyunca beklenenden daha fazla vaka ile görülmesi durumuna ne ad verilir?",
+    "secenekler": {
+      "A": "Salgın",
+      "B": "Morbidite",
+      "C": "Endemik",
+      "D": "Pandemik",
+      "E": "Sporadik"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 71,
+    "soru_no": 11,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Kolera hastalığının etkeni aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Vibrio cholera",
+      "B": "Salmonella typhi",
+      "C": "Salmonella paratyphi",
+      "D": "Shigella",
+      "E": "Picornavirüs"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 72,
+    "soru_no": 12,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Evde konserve hazırlarken yeterli hijyen ve sterilizasyon koşullarına uyulmaması sonucu, oksijensiz ortamda üreyen Clostridium botulinum bakterisinin ürettiği toksinlerin neden olduğu, yutma-konuşma güçlüğü ve felç gibi ciddi belirtilere yol açan besin zehirlenmesi türü aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Dizanteri",
+      "B": "Botulismus",
+      "C": "Kolera",
+      "D": "Bruselloz",
+      "E": "Tifo"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 73,
+    "soru_no": 13,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "45 yaşında bir erkek hasta, gece aniden başlayan, ayak başparmağında şiddetli ağrı, kızarıklık, şişlik ve hassasiyet şikayetiyle acil servise başvuruyor. Hastanın öyküsünde bol miktarda et ürünü ve alkol tükettiği öğreniliyor. Buna göre, kişideki en olası romatizmal hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Behçet Hastalığı",
+      "B": "Fibromiyalji",
+      "C": "Skleroderma",
+      "D": "Romatoid Artrit",
+      "E": "Gut Hastalığı"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 74,
+    "soru_no": 14,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "I. Yüz, kol veya bacakta ani uyuşma ve güçsüzlük II. Ani ve şiddetli baş ağrısı III. Konuşma ve anlamada zorlanma IV.Yüksek ateş ve öksürük Yukarıdakilerden hangileri inme (felç) geçiren bir kişide gözlemlenebilecek tipik belirtiler arasında yer alır?",
+    "secenekler": {
+      "A": "I ve IV",
+      "B": "II ve III",
+      "C": "I, II ve III",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 75,
+    "soru_no": 15,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Hayatı boyunca tedavi için vücuduna insülin enjekte etmek zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Diabetes mellitus",
+      "B": "Osteoporoz",
+      "C": "Addison hastalığı",
+      "D": "Anksiyete",
+      "E": "Parkinson"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 76,
+    "soru_no": 16,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Kişinin ruh hâlinde ani ve aşırı yükselişler (mani) ile çöküşlerin (depresyon) bir arada görüldüğü, bu ruh hâli değişimlerinin kişinin günlük hayatını devam ettirmesini zorlaştırdığı depresyon çeşidi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Psikotik Depresyon",
+      "B": "Majör Depresyon",
+      "C": "Bipolar Bozukluk",
+      "D": "Doğum Sonrası Depresyon",
+      "E": "Mevsimsel Duygusal Durum Bozukluğu"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 77,
+    "soru_no": 17,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "İlaçların piyasaya sürüldükten sonra istenmeyen etkilerinin veya ilaçlarla ilgili diğer olası sorunların saptanması, değerlendirilmesi, anlaşılması ve önlenmesi ile ilgili bilimsel çalışmalar olarak tanımlanan ve Dünya Sağlık Örgütü tarafından desteklenen programa ne ad verilir?",
+    "secenekler": {
+      "A": "Klinik Araştırmalar",
+      "B": "Farmakovijilans",
+      "C": "Toksikoloji",
+      "D": "Biyoyararlanım Çalışmaları",
+      "E": "Farmakogenetik"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 78,
+    "soru_no": 18,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Bir ilacın, hastalığın önlenmesi, teşhisi veya tedavisi için normalde kullanılan dozlarda ortaya çıkan, zararlı ve beklenmedik etkisine ne ad verilir?",
+    "secenekler": {
+      "A": "Terapötik etki",
+      "B": "Plasebo etkisi",
+      "C": "Ters ilaç reaksiyonu",
+      "D": "Yan etki",
+      "E": "Toksik etki"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 79,
+    "soru_no": 19,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Bu soru iptal edilmiştir.",
+    "secenekler": {
+      "A": "-",
+      "B": "-",
+      "C": "-",
+      "D": "-",
+      "E": "-"
+    },
+    "dogru_cevap": "İptal"
+  },
+  {
+    "id": 80,
+    "soru_no": 20,
+    "kitapcik": "D",
+    "donem": "2025-2026",
+    "soru": "Atorvastatin ile eritromisin, klaritromisinin birlikte kullanılması sonucu meydana gelen miyopati ve rabdomiyoliz hangi etkileşim türüne örnektir?",
+    "secenekler": {
+      "A": "Hastalık-İlaç",
+      "B": "Çevre-İlaç",
+      "C": "Bitki-İlaç",
+      "D": "Gıda-İlaç",
+      "E": "İlaç-İlaç"
+    },
+    "dogru_cevap": "E"
+  }
+]

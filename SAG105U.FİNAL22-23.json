@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "soru_no": 1,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi, toplumu oluşturan bireylerin sağlığının olumsuz etkilenmesi ve bozulması durumunda yapılması gereken önemli müdahalelerden biri değildir?",
+    "secenekler": {
+      "A": "Kişilerin ekonomik durumlarına destek vermek",
+      "B": "Hastalığa ya da diğer etkenlere bağlı ortaya çıkan tıbbi ya da sosyal engellilik oluşursa kişiye yönelik olarak kişileri rehabilite etmek",
+      "C": "Etkin tedavi yöntemlerini uygulamak",
+      "D": "Tespit edilir edilmez gerekli müdahalelerde bulunmak",
+      "E": "Olumsuzluğu erken dönemde tespit etmek"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 2,
+    "soru_no": 2,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Egzersiz ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Egzersiz yapmak bir disiplin gerektirmez.",
+      "B": "Sedanter bir yaşamiçinde ve uzun süredir fiziksel aktiviteniz düşükse egzersize yoğun bir biçimde başlanmalıdır.",
+      "C": "Günlük fiziksel aktiviteler de egzersiz sayılır.",
+      "D": "Kalp hastalıkları, obezite, yüksek tansiyon gibi hastalıkların oluşmasının önlenmesine yardımcı olur.",
+      "E": "Egzersizden beklentiler ve egzersizin çeşidi, süresi, sıklığı ve yoğunluğu kadın ve erkek için aynıdır."
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 3,
+    "soru_no": 3,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "I. Ritmik kalp atımı II. Dakikada 60 dan az atım III. Dakikada 100 den fazla atım IV. Sinüs düğümünün düzenli uyarı çıkaramaması Bir hastanın sinüs taşikardisi olduğunu söylemek için yukarıdaki bulgulardan hangisi/ hangileri gereklidir?",
+    "secenekler": {
+      "A": "I ve II",
+      "B": "I ve III",
+      "C": "II ve IV",
+      "D": "III ve IV",
+      "E": "II, III ve IV"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 4,
+    "soru_no": 4,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Dünya Sağlık Örgütüne göre yaşlılık kaç yaşında başlamaktadır?",
+    "secenekler": {
+      "A": "55",
+      "B": "60",
+      "C": "65",
+      "D": "75",
+      "E": "82"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 5,
+    "soru_no": 5,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Ağız sağlığını korumak için dikkat edilmesi gereken hususlar ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Diş fırçalarının 12 ayda bir değiştirilmesi gereklidir.",
+      "B": "Günde en az bir kez usulüne uygun olarak dişler fırçalanmalıdır.",
+      "C": "Sert ve kabuklu yemişler ağızda açılmalıdır.",
+      "D": "Aşırı sıcak veya soğuk gıdalar tüketilmelidir.",
+      "E": "Kullanılacak diş macunun diş taşı önleyici özellikte olması gereklidir."
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 6,
+    "soru_no": 6,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi ağız hijyeni için verilen tavsiyelerden biridir?",
+    "secenekler": {
+      "A": "Fırçalama işleminin günde en az bir kez yapılması",
+      "B": "Elektirikli diş fırçaları yerine manuel diş fırçalarının kullanılması gerektiği",
+      "C": "Fırçalama esnasında dil köküne dokunmayıp sadece dişlerin fırçalanması",
+      "D": "Yemekten sonra 20-30 dakika boyunca şekersiz sakız çiğnenmesi",
+      "E": "Diş fırçasının sert kıl yapısına sahip olması"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 7,
+    "soru_no": 7,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "El yıkama ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Sosyal el yıkama ile kalıcı flora uzaklaştırılır.",
+      "B": "Sıvı sabunlar yerine katı sabunlar tercih edilmelidir.",
+      "C": "Toplu yaşam alanlarında kurutma materyali olarak çoğunlukla bez havlular tercih edilirken, evlerde kağıt havlular kullanılmaktadır.",
+      "D": "Kurutma için bez havlu kullanılıyorsa herkesin özel havlusu olmalıdır.",
+      "E": "Antibakteriyel etkisi olan kimyasal maddelerle ellerin yıkanmasına sosyal el yıkama denir."
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 8,
+    "soru_no": 8,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Sanitasyonda temel prensip aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Mikroorganizma sporlarının öldürülmesi",
+      "B": "Suyun arıtılıp hijyeninin sağlanması",
+      "C": "Gıdalarda özellikle mikrobiyal temizliğin sağlanması",
+      "D": "İşletmelerin yönetmeliğe göre dezenfekte edilmesi",
+      "E": "Çevre, işletme, insan sağlığı ve gıdaların korunması"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 9,
+    "soru_no": 9,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Bir popülasyonda ölenlerin, hastalananlara oranını ifade eden terim aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Vektör",
+      "B": "Virulens",
+      "C": "Morbidite",
+      "D": "Mortalite",
+      "E": "Letalite"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 10,
+    "soru_no": 10,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Dizanteri hangi yolla bulaşan bir hastalıktır?",
+    "secenekler": {
+      "A": "Transplasental",
+      "B": "Solunum",
+      "C": "Sindirim",
+      "D": "Vektörler",
+      "E": "Temas"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 11,
+    "soru_no": 11,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi solunum yolu ile bulaşan hastalıklardan biridir?",
+    "secenekler": {
+      "A": "Sars",
+      "B": "Paratifo",
+      "C": "Tetanos",
+      "D": "Lepra",
+      "E": "Kolera"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 12,
+    "soru_no": 12,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "-Kirli su yoluyla yayılan hastalığa bir bakteri sebepolmaktadır. -Hastalık şiddetli ishal ve dehidrasyon ile karakterizedir. -Dehidrasyon sebebi ile saatler içinde ölüm gerçekleşebilir. -İlk olarak Hindistan'da ortaya çıkmıştır. Yukarıda özelli kleri verilen hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Botilismus",
+      "B": "Kolera",
+      "C": "Bruselloz",
+      "D": "Poliomyelitis",
+      "E": "Tifo"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 13,
+    "soru_no": 13,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "65 yaşındaki erkek hasta. Yüz, kol veya bacakta ani uyuşma, hâlsizlik, yürümede zorlanma, aniden bir gözde bulanık görme şikayetiyle hastaneye başvurmuştur.Hekim hastaya gülümsemesini söyleyip yüzün bir tarafı farklı mı diye kontrol etmiştir. Ardından her iki kolunu da kaldırmasını söyleyip kollardan biri tam kalkıyor mu diye kontrol etmiştir. Buna göre he kim aşağıdaki durumların hangisinden şüpheleniyordur?",
+    "secenekler": {
+      "A": "Gut",
+      "B": "Kalp krizi",
+      "C": "İnme",
+      "D": "Astım",
+      "E": "Hipertansif kriz"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 14,
+    "soru_no": 14,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Hayatı boyunca tedavi için insülin kullanmak zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Osteoporoz",
+      "B": "Diabetes mellitus",
+      "C": "Addison hastalığı",
+      "D": "Anksiyete",
+      "E": "Parkinson"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 15,
+    "soru_no": 15,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Vücutta aşırı miktarda yağ dokusu birikimi sonucu ortaya çıkan çok ciddi bir hastalıktır. Varlığında diyabet, kalp hastalığı, yüksek tansiyon ve bazı kanser türlerinin görülme riski artmaktadır. Kalıtsal, fizyolojik ve çevresel faktörlerin sağlıksız diyet ve yetersiz fiziksel aktivite ile birleştiği durumlarda ortaya çıkar. Tanıda beden kitle indeksi skalası kullanılmaktadır. Yukarıda özellikleri verilen kronik hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Serebral palsi",
+      "B": "Hiperkolestrolemi",
+      "C": "Gut",
+      "D": "Obezite",
+      "E": "Hipertansiyon"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 16,
+    "soru_no": 16,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi Türkiye'de 2020 yılı verilerine göre ensık rastlanan 5 kanser türünden biri değildir?",
+    "secenekler": {
+      "A": "Akciğer",
+      "B": "Tiroid",
+      "C": "Deri",
+      "D": "Kolorektal",
+      "E": "Meme"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 17,
+    "soru_no": 17,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "\"Bir ilacın bir hastalığın profilaksisi, teşhisi veya tedavisi için kullanıldığı dozlarda meydana gelen, ilacın farmakolojik özellikleri ile ilgili ve genellikle öngörülen istenmeyen etkileri\" şeklinde tanımlanan kavram aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "İlaç yan etkileri",
+      "B": "Advers ilaç etkileri",
+      "C": "Ters ilaç reaksiyonları",
+      "D": "İstenmeyen ilaç etkileri",
+      "E": "Toksik ilaç reaksiyonları"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 18,
+    "soru_no": 18,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi teratojenik etkili ilaçlardan biridir?",
+    "secenekler": {
+      "A": "A vitamini",
+      "B": "C vitamini",
+      "C": "Parasetamol",
+      "D": "Amoksisilin",
+      "E": "Levotiroksin"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 19,
+    "soru_no": 19,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "\"Hayvan çalışmalarında fetüste herhangi bir olumsuz etki gözlenmemiştir, ancak insanlarda kontrollü ve yeterli çalışma bulunmamaktadır.\" şeklinde tanımlanan hamilelik risk kategorisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "X"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 20,
+    "soru_no": 20,
+    "kitapcik": "A",
+    "donem": "2022-2023",
+    "soru": "Atorvastatin ile eritromisin, klaritromisinin birlikte kullanılması sonucu meydana gelen miyopati ve rabdomiyoliz hangi etkileşim türüne örnektir?",
+    "secenekler": {
+      "A": "Çevre-İlaç",
+      "B": "Gıda-İlaç",
+      "C": "Bitki-İlaç",
+      "D": "Hastalık-İlaç",
+      "E": "İlaç-İlaç"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 21,
+    "soru_no": 1,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi, toplumu oluşturan bireylerin sağlığının olumsuz etkilenmesi ve bozulması durumunda yapılması gereken önemli müdahalelerden biri değildir?",
+    "secenekler": {
+      "A": "Olumsuzluğu erken dönemde tespit etmek",
+      "B": "Hastalığa ya da diğer etkenlere bağlı ortaya çıkan tıbbi ya da sosyal engellilik oluşursa kişiye yönelik olarak kişileri rehabilite etmek",
+      "C": "Kişilerin ekonomik durumlarına destek vermek",
+      "D": "Tespit edilir edilmez gerekli müdahalelerde bulunmak",
+      "E": "Etkin tedavi yöntemlerini uygulamak"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 22,
+    "soru_no": 2,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Egzersiz ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Günlük fiziksel aktiviteler de egzersiz sayılır.",
+      "B": "Sedanter bir yaşamiçinde ve uzun süredir fiziksel aktiviteniz düşükse egzersize yoğun bir biçimde başlanmalıdır.",
+      "C": "Kalp hastalıkları, obezite, yüksek tansiyon gibi hastalıkların oluşmasının önlenmesine yardımcı olur.",
+      "D": "Egzersizden beklentiler ve egzersizin çeşidi, süresi, sıklığı ve yoğunluğu kadın ve erkek için aynıdır.",
+      "E": "Egzersiz yapmak bir disiplin gerektirmez."
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 23,
+    "soru_no": 3,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "I. Ritmik kalp atımı II. Dakikada 60 dan az atım III. Dakikada 100 den fazla atım IV. Sinüs düğümünün düzenli uyarı çıkaramaması Bir hastanın sinüs taşikardisi olduğunu söylemek için yukarıdaki bulgulardan hangisi/ hangileri gereklidir?",
+    "secenekler": {
+      "A": "I ve II",
+      "B": "I ve III",
+      "C": "II ve IV",
+      "D": "III ve IV",
+      "E": "II, III ve IV"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 24,
+    "soru_no": 4,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Dünya Sağlık Örgütüne göre yaşlılık kaç yaşında başlamaktadır?",
+    "secenekler": {
+      "A": "55",
+      "B": "60",
+      "C": "65",
+      "D": "75",
+      "E": "82"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 25,
+    "soru_no": 5,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Ağız sağlığını korumak için dikkat edilmesi gereken hususlar ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Günde en az bir kez usulüne uygun olarak dişler fırçalanmalıdır.",
+      "B": "Sert ve kabuklu yemişler ağızda açılmalıdır.",
+      "C": "Aşırı sıcak veya soğuk gıdalar tüketilmelidir.",
+      "D": "Kullanılacak diş macunun diş taşı önleyici özellikte olması gereklidir.",
+      "E": "Diş fırçalarının 12 ayda bir değiştirilmesi gereklidir."
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 26,
+    "soru_no": 6,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi ağız hijyeni için verilen tavsiyelerden biridir?",
+    "secenekler": {
+      "A": "Fırçalama esnasında dil köküne dokunmayıp sadece dişlerin fırçalanması",
+      "B": "Elektirikli diş fırçaları yerine manuel diş fırçalarının kullanılması gerektiği",
+      "C": "Yemekten sonra 20-30 dakika boyunca şekersiz sakız çiğnenmesi",
+      "D": "Fırçalama işleminin günde en az bir kez yapılması",
+      "E": "Diş fırçasının sert kıl yapısına sahip olması"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 27,
+    "soru_no": 7,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Sanitasyonda temel prensip aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Çevre, işletme, insan sağlığı ve gıdaların korunması",
+      "B": "Mikroorganizma sporlarının öldürülmesi",
+      "C": "Gıdalarda özellikle mikrobiyal temizliğin sağlanması",
+      "D": "Suyun arıtılıp hijyeninin sağlanması",
+      "E": "İşletmelerin yönetmeliğe göre dezenfekte edilmesi"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 28,
+    "soru_no": 8,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "El yıkama ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "secenekler": {
+      "A": "Toplu yaşam alanlarında kurutma materyali olarak çoğunlukla bez havlular tercih edilirken, evlerde kağıt havlular kullanılmaktadır.",
+      "B": "Sıvı sabunlar yerine katı sabunlar tercih edilmelidir.",
+      "C": "Sosyal el yıkama ile kalıcı flora uzaklaştırılır.",
+      "D": "Kurutma için bez havlu kullanılıyorsa herkesin özel havlusu olmalıdır.",
+      "E": "Antibakteriyel etkisi olan kimyasal maddelerle ellerin yıkanmasına sosyal el yıkama denir."
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 29,
+    "soru_no": 9,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Bir popülasyonda ölenlerin, hastalananlara oranını ifade eden terim aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Vektör",
+      "B": "Virulens",
+      "C": "Morbidite",
+      "D": "Mortalite",
+      "E": "Letalite"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 30,
+    "soru_no": 10,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "-Kirli su yoluyla yayılan hastalığa bir bakteri sebepolmaktadır. -Hastalık şiddetli ishal ve dehidrasyon ile karakterizedir. -Dehidrasyon sebebi ile saatler içinde ölüm gerçekleşebilir. -İlk olarak Hindistan'da ortaya çıkmıştır. Yukarıda özelli kleri verilen hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Kolera",
+      "B": "Bruselloz",
+      "C": "Poliomyelitis",
+      "D": "Tifo",
+      "E": "Botilismus"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 31,
+    "soru_no": 11,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Dizanteri hangi yolla bulaşan bir hastalıktır?",
+    "secenekler": {
+      "A": "Sindirim",
+      "B": "Solunum",
+      "C": "Transplasental",
+      "D": "Vektörler",
+      "E": "Temas"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 32,
+    "soru_no": 12,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi solunum yolu ile bulaşan hastalıklardan biridir?",
+    "secenekler": {
+      "A": "Kolera",
+      "B": "Paratifo",
+      "C": "Tetanos",
+      "D": "Sars",
+      "E": "Lepra"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 33,
+    "soru_no": 13,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Hayatı boyunca tedavi için insülin kullanmak zorunda kalan bir hastanın hastalığı aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Osteoporoz",
+      "B": "Parkinson",
+      "C": "Addison hastalığı",
+      "D": "Anksiyete",
+      "E": "Diabetes mellitus"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 34,
+    "soru_no": 14,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Vücutta aşırı miktarda yağ dokusu birikimi sonucu ortaya çıkan çok ciddi bir hastalıktır. Varlığında diyabet, kalp hastalığı, yüksek tansiyon ve bazı kanser türlerinin görülme riski artmaktadır. Kalıtsal, fizyolojik ve çevresel faktörlerin sağlıksız diyet ve yetersiz fiziksel aktivite ile birleştiği durumlarda ortaya çıkar. Tanıda beden kitle indeksi skalası kullanılmaktadır. Yukarıda özellikleri verilen kronik hastalık aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Hipertansiyon",
+      "B": "Obezite",
+      "C": "Serebral palsi",
+      "D": "Hiperkolestrolemi",
+      "E": "Gut"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 35,
+    "soru_no": 15,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi Türkiye'de 2020 yılı verilerine göre ensık rastlanan 5 kanser türünden biri değildir?",
+    "secenekler": {
+      "A": "Akciğer",
+      "B": "Tiroid",
+      "C": "Meme",
+      "D": "Kolorektal",
+      "E": "Deri"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 36,
+    "soru_no": 16,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "65 yaşındaki erkek hasta. Yüz, kol veya bacakta ani uyuşma, hâlsizlik, yürümede zorlanma, aniden bir gözde bulanık görme şikayetiyle hastaneye başvurmuştur.Hekim hastaya gülümsemesini söyleyip yüzün bir tarafı farklı mı diye kontrol etmiştir. Ardından her iki kolunu da kaldırmasını söyleyip kollardan biri tam kalkıyor mu diye kontrol etmiştir. Buna göre he kim aşağıdaki durumların hangisinden şüpheleniyordur?",
+    "secenekler": {
+      "A": "Gut",
+      "B": "Kalp krizi",
+      "C": "Astım",
+      "D": "İnme",
+      "E": "Hipertansif kriz"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 37,
+    "soru_no": 17,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Atorvastatin ile eritromisin, klaritromisinin birlikte kullanılması sonucu meydana gelen miyopati ve rabdomiyoliz hangi etkileşim türüne örnektir?",
+    "secenekler": {
+      "A": "İlaç-İlaç",
+      "B": "Gıda-İlaç",
+      "C": "Bitki-İlaç",
+      "D": "Çevre-İlaç",
+      "E": "Hastalık-İlaç"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 38,
+    "soru_no": 18,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "\"Bir ilacın bir hastalığın profilaksisi, teşhisi veya tedavisi için kullanıldığı dozlarda meydana gelen, ilacın farmakolojik özellikleri ile ilgili ve genellikle öngörülen istenmeyen etkileri\" şeklinde tanımlanan kavram aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Ters ilaç reaksiyonları",
+      "B": "İlaç yan etkileri",
+      "C": "İstenmeyen ilaç etkileri",
+      "D": "Advers ilaç etkileri",
+      "E": "Toksik ilaç reaksiyonları"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 39,
+    "soru_no": 19,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "\"Hayvan çalışmalarında fetüste herhangi bir olumsuz etki gözlenmemiştir, ancak insanlarda kontrollü ve yeterli çalışma bulunmamaktadır.\" şeklinde tanımlanan hamilelik risk kategorisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "X"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 40,
+    "soru_no": 20,
+    "kitapcik": "B",
+    "donem": "2022-2023",
+    "soru": "Aşağıdakilerden hangisi teratojenik etkili ilaçlardan biridir?",
+    "secenekler": {
+      "A": "Parasetamol",
+      "B": "C vitamini",
+      "C": "Levotiroksin",
+      "D": "Amoksisilin",
+      "E": "A vitamini"
+    },
+    "dogru_cevap": "E"
+  }
+]
