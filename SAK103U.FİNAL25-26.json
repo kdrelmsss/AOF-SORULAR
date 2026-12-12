@@ -1,0 +1,256 @@
+[
+  {
+    "id": 1,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "\"Cytogenesis\" teriminin kökünün anlamı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Salgı bezi",
+      "B": "Vücut",
+      "C": "Hücre",
+      "D": "Çekirdek",
+      "E": "Doku"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 2,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "\"İlerletici hareket; yiyecekleri ilerletmek için sindirim duvarı düz kaslarının sıralı ve birbirini izleyen kasılma ve gevşeme dalgaları\" anlamına gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kimus",
+      "B": "Segmentasyon",
+      "C": "Peristaltizm",
+      "D": "Sekresyon",
+      "E": "Defekasyon"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 3,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Omuriliğin motor nöronlarının dejenerasyonu tablosudur. Hastada kas seğirmesi ve kol veya bacakta güçsüzlük, yutma güçlüğü veya zor konuşmayla başlayan klinik tablo, hareket etme, konuşma, yemek yeme ve nefes alma için gerekli kasların kontrolünde eksiklikler ile ilerlemektedir. Yukarıda açıklanan hastalık aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Trombotik trombositopenik purpura",
+      "B": "Serebral palsi",
+      "C": "Amyotrofik lateral skleroz",
+      "D": "Bell felci",
+      "E": "Osteitis deformans"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 4,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Mide veya duodenal ülser hastasının tedavisi aşağıdaki uzmanlıklardan hangisinin alanına girer?",
+    "siklar": {
+      "A": "Radyolog",
+      "B": "Gastroenterolog",
+      "C": "Oftalmolog",
+      "D": "Romatolog",
+      "E": "Nefrolog"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 5,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Bu soru iptal edilmiştir.",
+    "siklar": {},
+    "dogru_cevap": null
+  },
+  {
+    "id": 6,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Bir hastalığın beklenen sonucunu, seyrini, tedaviye yanıtını ve iyileşme olasılığını belirten terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Patoloji",
+      "B": "Prognoz",
+      "C": "Anamnez",
+      "D": "Tanı",
+      "E": "Semptom"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 7,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Aşağıdaki son eklerden hangisi \"eksiklik\" anlamına gelir?",
+    "siklar": {
+      "A": "-penia",
+      "B": "-megali",
+      "C": "-pati",
+      "D": "-sel",
+      "E": "-oma"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 8,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Aşağıdakilerden hangisi kulak, burun ve boğaz cerrahisine ait terimlerden biridir?",
+    "siklar": {
+      "A": "Artrotomi",
+      "B": "Timpanektomi",
+      "C": "Mikrodiskektomi",
+      "D": "Kifoplasti",
+      "E": "Mitral valvotomi"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 9,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Bir ilacın biyotransformasyon sonucu daha az etkili veya tamamen etkisiz hale gelmesine ne ad verilir?",
+    "siklar": {
+      "A": "Biyoinaktivasyon",
+      "B": "Otoindüksiyon",
+      "C": "Mikrozomal enzim inhibisyonu",
+      "D": "Konjugasyon",
+      "E": "Biyoaktivasyon"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 10,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Eczacı tarafından hekimin reçete ettiği formüle göre hazırlanan ilaçlara ne ad verilir?",
+    "siklar": {
+      "A": "Ofisinal ilaç",
+      "B": "Müstahzar ilaç",
+      "C": "Jenerik ilaç",
+      "D": "Majistral ilaç",
+      "E": "Biyoteknolojik ilaç"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 11,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Çeşitli sebeplere bağlı olarak ortaya çıkan bulantı ve kusmanın tedavisinde kullanılan ilaçlara karşılık gelen terim aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Antispazmodik",
+      "B": "Antimanik",
+      "C": "Oksitosik",
+      "D": "Antiemetik",
+      "E": "Antiasit"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 12,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "İlaçların dilin alt bölgesindeki kapiller damarlar tarafından emilmek ve sistemik etki oluşturmak üzere dilaltına yerleştirilmesine ne ad verilir?",
+    "siklar": {
+      "A": "Oral uygulama",
+      "B": "Sublingual uygulama",
+      "C": "Rektal uygulama",
+      "D": "Transdermal uygulama",
+      "E": "Bukkal uygulama"
+    },
+    "dogru_cevap": "B"
+  },
+  {
+    "id": 13,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Dokuları yakmaya ya da yakarak kesmeye yarayan ve bu sayede kansız şekilde ameliyatın ilerlemesini sağlayan tıbbi cihaz aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Sistoskop",
+      "B": "Cerrahi aspiratör",
+      "C": "Elektrokoter",
+      "D": "Otoklav",
+      "E": "Negatoskop"
+    },
+    "dogru_cevap": "C"
+  },
+  {
+    "id": 14,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Advers reaksiyonların ve ilaçla ilgili diğer sorunların tespit edilmesi, değerlendirilmesi, anlaşılması ve önlenmesine yönelik yürütülen faaliyetler ve bilimsel çalışmalara ne ad verilir?",
+    "siklar": {
+      "A": "Terapötik etki",
+      "B": "Standardizasyon",
+      "C": "Variolasyon",
+      "D": "Biyoyararlanım",
+      "E": "Farmakovijilans"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 15,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Herhangi bir farmakolojik etkisi olmadığı halde etkin ve diğer maddeleri taşıyan, farmasötik şeklin hazırlanmasına katkıda bulunan ve hacmini genişleten maddelerin geneline ne ad verilir?",
+    "siklar": {
+      "A": "Terapötik",
+      "B": "Heterojen",
+      "C": "Polimer",
+      "D": "Granül",
+      "E": "Eksipiyan"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 16,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Birbiriyle karışmayan iki sıvıdan oluşan, formülasyonuna yüzey aktif madde eklenerek hazırlanan ve yapısındaki damlacıkların boyutuna göre sınıflandırılan iki fazlı sisteme ne ad verilir?",
+    "siklar": {
+      "A": "Çözelti",
+      "B": "Şurup",
+      "C": "Süspansiyon",
+      "D": "Aerosol",
+      "E": "Emülsiyon"
+    },
+    "dogru_cevap": "E"
+  },
+  {
+    "id": 17,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Aşağıdakilerden hangisi klinisyenlerin laboratuvar testi istemesinin başlıca nedenlerinden biri değildir?",
+    "siklar": {
+      "A": "Tanı koymak",
+      "B": "Tedavinin etkililiğini izlemek",
+      "C": "Hastalığın patofizyolojisini anlamak için araştırma yapmak",
+      "D": "Hastanın yaşam tarzı alışkanlıklarını belirlemek",
+      "E": "Hastalıklar için tarama yapmak"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 18,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Önceki 6-8 haftadaki ortalama kan glukoz düzeyini gösterdiği için diyabet tedavi ve takibinde önemli bir parametre olan test aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Oral glukoz tolerans testi (OGTT)",
+      "B": "Fruktozamin",
+      "C": "Açlık kan glukozu",
+      "D": "Glukozillenmiş hemoglobin (HbA1c)",
+      "E": "Postprandial kan glukozu"
+    },
+    "dogru_cevap": "D"
+  },
+  {
+    "id": 19,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Tıbbi hikâye, fiziksel, laboratuvar ve görüntüleme incelemeleri sonunda benzer hastalıkların elenmesiyle hastaya kesin teşhis koyma yöntemine ne ad verilir?",
+    "siklar": {
+      "A": "Ayırıcı tanı",
+      "B": "Serolojik tanı",
+      "C": "Patolojik tanı",
+      "D": "Laboratuvar tanı",
+      "E": "Fiziksel tanı"
+    },
+    "dogru_cevap": "A"
+  },
+  {
+    "id": 20,
+    "donem": "2025-2026 Güz Dönem Sonu",
+    "soru": "Organ nakli sonrası organ reddini engellemek için hastaya uygulanan tedavi yöntemi aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "İdame tedavisi",
+      "B": "İkame tedavi",
+      "C": "İnhalasyon tedavisi",
+      "D": "Teleradyum tedavisi",
+      "E": "İmmünsupresif tedavi"
+    },
+    "dogru_cevap": "E"
+  }
+]
