@@ -1,0 +1,382 @@
+[
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 1,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi hukuksal yaptırımlardan biridir?",
+    "secenekler": {
+      "A": "Ayıplanma",
+      "B": "Günahkâr sayılma",
+      "C": "Dışlanma",
+      "D": "Geçersiz sayılma",
+      "E": "Görgüsüz sayılma"
+    },
+    "dogru_cevap": "D",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 2,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi devletin kendi unsurlarından bağımsız bir tüzel kişiliğe sahip olmasının sonuçlarından biri değildir?",
+    "secenekler": {
+      "A": "Hukuki işlem yapabilmek",
+      "B": "Mal varlığı edinebilmek",
+      "C": "Mahkemelerde davacı olabilmek",
+      "D": "Hükûmet değişikliğinde borçları reddedebilmek",
+      "E": "Mahkemelerde davalı olabilmek"
+    },
+    "dogru_cevap": "D",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 3,
+    "unite": null,
+    "soru": "Cebrî icranın yerine getirilmesinde kural olarak yetkili otorite aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Sulh Ceza Hakimliği",
+      "B": "İcra daireleri",
+      "C": "İdare mahkemeleri",
+      "D": "Noter",
+      "E": "Sulh hukuk mahkemeleri"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Bu konuda kural olarak yetkili olan otoriteler, icra daireleridir. İcra dairelerinin, özel hukuktan kaynaklı bir hakkın sağlanabilmesi için sahip olduğu yetkiler zorlayıcı (cebri) niteliktedir."
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 4,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi hukuk kurallarının niteliklerinden biri değildir?",
+    "secenekler": {
+      "A": "Normatiflik",
+      "B": "Belirsizlik",
+      "C": "Genellik",
+      "D": "Soyutluk",
+      "E": "Süreklilik"
+    },
+    "dogru_cevap": "B",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 5,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi kural olarak çekişmesiz yargı işinin bir özelliğidir?",
+    "secenekler": {
+      "A": "Uyuşmazlığın bulunması",
+      "B": "Yargılamada karşılıklı iki tarafın bulunması",
+      "C": "Hâkimin kendiliğinden harekete geçmesi",
+      "D": "Talep edenin subjektif hakkının varlığı",
+      "E": "Asliye hukuk mahkemesinin görevli olması"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Açıkça belirtilmiş, hakimin resen harekete geçmesi çekişmesi z yargının bir özelliğidir."
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 6,
+    "unite": null,
+    "soru": "Yazılı bir hukuk kuralının anlamı tespit edilirken, dil bilgisi kaidelerinden yararlanarak hükmün ifade şeklini, kelimelerin sözlük anlamlarını, metin içerisindeki yerleri, cümlelerin yapısı gibi hususları esas alan yorum yöntemine ne ad verilir?",
+    "secenekler": {
+      "A": "Yasama yorumu",
+      "B": "Bilimsel yorum",
+      "C": "Sistematik yorum",
+      "D": "Lafzi yorum",
+      "E": "Tamamlayıcı yorum"
+    },
+    "dogru_cevap": "D",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 7,
+    "unite": null,
+    "soru": "Gerçek kişiliğin ölüm dışında sona erme hâli aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Akıl sağlığını yitirme",
+      "B": "İflas etme",
+      "C": "Alkol ya da uyuşturucu madde bağımlılığı",
+      "D": "Gaiplik",
+      "E": "Müebbet hapse mahkûm olma"
+    },
+    "dogru_cevap": "D",
+    "aciklama": "Hukukumuzda gerçek kişilik iki şekilde sona erer: Ölüm ya da gaiplik. Gerçekleşme biçimi ve hukuken değerlendirilmesi itibarıyla bunlardan ilkinin olağan sona erme hâli, ikincisinin olağanüstü bir sona erme hâli olduğu söylenebilir."
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 8,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi hukuk boşluğunun söz konusu olduğu bir durumda, hukuki uyuşmazlığın, benzeri bir durum için konulmuş hukuk kuralının uygulanması suretiyle çözümlenmesini ifade eder?",
+    "secenekler": {
+      "A": "Hüküm içi boşluk",
+      "B": "Hâkimin takdir yetkisi",
+      "C": "İçtihadı birleştirme kararı",
+      "D": "Yasama yorumu",
+      "E": "Kıyas"
+    },
+    "dogru_cevap": "E",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 9,
+    "unite": null,
+    "soru": "Türk vatandaşı T, Belçika’da Avusturya vatandaşı A’yı öldürür ve Türkiye’ye kaçar. T, işlediği bu suçtan dolayı Türkiye’de yargılanır. T’nin Türkiye’de yargılanması aşağıdaki ilkelerden hangisinin bir sonucudur?",
+    "secenekler": {
+      "A": "Faile Göre Şahsilik İlkesi",
+      "B": "Mağdura Göre Şahsilik İlkesi",
+      "C": "Mülkilik İlkesi",
+      "D": "Geçmişe Yürüme İlkesi",
+      "E": "İleriye Yürüme İlkesi"
+    },
+    "dogru_cevap": "A",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 10,
+    "unite": null,
+    "soru": "Üç Unsur Teorisi ilk defa aşağıdakilerden hangisi tarafından dile getirilmiştir?",
+    "secenekler": {
+      "A": "Machiavelli",
+      "B": "Thomas Hobbes",
+      "C": "John Locke",
+      "D": "J. J. Rousseau",
+      "E": "George Jellinek"
+    },
+    "dogru_cevap": "E",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 11,
+    "unite": null,
+    "soru": "1982 Anayasası’na göre aşağıdakilerden hangisi mülkiyet hakkının sınırlandırılmasının sebeplerinden biridir?",
+    "secenekler": {
+      "A": "Millî güvenlik",
+      "B": "Kamu düzeni",
+      "C": "Kamu yararı",
+      "D": "Suç işlenmesinin önlenmesi",
+      "E": "Genel ahlakın korunması"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Mülkiyet hakkı, Anayasa m.35 ve Avrupa İnsan Hakları Sözleşmesi’nin 1. Ek Protokolü’nün 1. maddesi ile güvence alınmıştır. Anayasa m.35’e göre, “Herkes, mülkiyet ve miras haklarına sahiptir. Bu haklar, ancak kamu yararı amacıyla, kanunla sınırlanabilir."
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 12,
+    "unite": null,
+    "soru": "Hâkimin takdir yetkisi ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "secenekler": {
+      "A": "Hâkim dilerse takdir yetkisini kullanmayarak uyuşmazlığı çözmekten kaçınabilir.",
+      "B": "Hâkimin takdir yetkisini kullanabilmesi için, somut olaya uygulanacak hükümde bu yetkinin kendisine tanınmış olması gerekir.",
+      "C": "Takdir yetkisini kullanmak hâkim için aynı zamanda bir görev niteliği de taşımaktadır.",
+      "D": "Hâkim takdir yetkisini kullanırken serbest olmayıp hukuka ve hakkaniyete uygun davranmakla yükümlüdür.",
+      "E": "Hâkim, takdir yetkisini kullanırken somut olayın özelliklerini ve hükmün amacını araştırarak hukuki güvenlik ve eşitlik ilkelerine dayalı en uygun çözümü bulmaya çalışmalıdır."
+    },
+    "dogru_cevap": "A",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 13,
+    "unite": null,
+    "soru": "Yürürlüğe gireceği tarih metninde açıkça belirtilmeyen bir kanun aşağıdaki durumlardan hangisinde yürürlüğe girer?",
+    "secenekler": {
+      "A": "Resmî Gazete’de yayımı tarihinde yürürlüğe girer.",
+      "B": "Resmî Gazete’de yayımlanmasını takip eden günden itibaren otuz beşinci günün sonunda yürürlüğe girer.",
+      "C": "Resmî Gazete’de yayımlanmasını takip eden günden itibaren otuzuncu günün sonunda yürürlüğe girer.",
+      "D": "Resmî Gazete’de yayımlandığı günden hesaplanmak üzere altmış gün içinde yürürlüğe girer.",
+      "E": "Resmî Gazete’de yayımlandığı günden hesaplanmak üzere on beş gün içinde yürürlüğe girer."
+    },
+    "dogru_cevap": "Iptal",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 14,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi mal varlığı haklarının özelliklerinden biri değildir?",
+    "secenekler": {
+      "A": "Aktif ve pasiften oluşurlar.",
+      "B": "Aktif kısma para ile ölçülebilen her şey dâhildir.",
+      "C": "Pasif kısma ise borçlar dâhildir.",
+      "D": "Mal varlığı hakları miras yoluyla geçebilirler.",
+      "E": "Mal varlığı hakları sağlar arasında devredilemezler."
+    },
+    "dogru_cevap": "E",
+    "aciklama": "Malvarlığı hakları başlığı altında yer almaktadır."
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 15,
+    "unite": null,
+    "soru": "Belirli bir zamanda, belirli bir toplumdaki ilişkileri düzenleyen tüm hukuk kurallarına ne ad verilir?",
+    "secenekler": {
+      "A": "Müspet hukuk",
+      "B": "Mevzu hukuk",
+      "C": "Tarihî hukuk",
+      "D": "İdeal hukuk",
+      "E": "Doğal hukuk"
+    },
+    "dogru_cevap": "A",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 16,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi nesebin reddi davasının dâhil olduğu dava türüdür?",
+    "secenekler": {
+      "A": "Menfi tespit davası",
+      "B": "Kısmi dava",
+      "C": "Geçmişe etkili inşai dava",
+      "D": "Geleceğe etkili inşai dava",
+      "E": "Seçimlik dava"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Nesebin reddi davası babalık davası gibi aynı özelliğe sahip olduğundan geçmişe etkilidir"
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 17,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi mal topluluğu niteliğinde bir tüzel kişidir?",
+    "secenekler": {
+      "A": "Sendika",
+      "B": "Üniversite",
+      "C": "Dernek",
+      "D": "Kooperatif",
+      "E": "Şirket"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Kişi topluluklarına; kooperatifler, şirketler, dernekler, sendikalar, siyasi partiler, belediyeler, köyler, avukatlık ortaklığı, devlet örnek verilebilir. Vakıf, Türk Medeni Kanunu'nda düzenlenmiş bir mal topluluğudur. Üniversiteler, TRT (Türkiye Radyo Televizyon Kurumu), YÖK (Yükseköğretim Kurulu) gibi kurumlar da mal topluluklarıdır."
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 18,
+    "unite": null,
+    "soru": "Aşağıdakilerden hangisi Hukuk Devleti İlkesi'nin gereklerinden biri sayılamaz?",
+    "secenekler": {
+      "A": "Temel hak ve özgürlüklerin güvenceye alınması",
+      "B": "Yargı bağımsızlığının sağlanması",
+      "C": "Anayasanın üstünlüğünün sağlanması",
+      "D": "İdarenin yargısal denetiminin sağlanması",
+      "E": "Meclis üstünlüğünün sağlanması"
+    },
+    "dogru_cevap": "E",
+    "aciklama": ""
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 19,
+    "unite": null,
+    "soru": "Bir hukuki işlemin kurucu şartları sağlaması ancak geçerlilik koşullarını bünyesinde bulundurmaması aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Yokluk",
+      "B": "Cebrî icra",
+      "C": "Butlan",
+      "D": "Müsadere",
+      "E": "İmkânsızlık"
+    },
+    "dogru_cevap": "C",
+    "aciklama": "Butlan Bir hukuki işlemin kurucu şartları sağlaması ancak geçerlilik koşullarını bünyesinde bulundurmaması demektir."
+  },
+  {
+    "ders_kodu": "HUK101",
+    "ders_adi": "Hukukun Temel Kavramları",
+    "donem": "2019-2020",
+    "sinav_turu": "Bütünleme",
+    "kaynak_dosya": "HUK101.BÜTÜNLEME19-20.pdf",
+    "soru_no": 20,
+    "unite": null,
+    "soru": "Objektif millet anlayışı aşağıdakilerden hangisiyle de ifade edilir?",
+    "secenekler": {
+      "A": "Öznel yaklaşım",
+      "B": "Alman ırk anlayışı",
+      "C": "ABD ekolü",
+      "D": "Ülkü birliği",
+      "E": "İngiliz milletler topluluğu"
+    },
+    "dogru_cevap": "B",
+    "aciklama": "Objektif millet anlayışının en etkili örneğini Nazi Almanya’sı gösterdiği için buna Alman ırk anlayışı da denilmektedir. Bu anlayışta din, dil ve ırk gibi objektif unsurlardan birinin veya birden fazlasının bir araya gelmesiyle milletin oluştuğu düşünülmektedir."
+  }
+]
