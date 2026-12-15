@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Bir kanun teklifinin TBMM'de kanun olarak kabul edilebilmesi için aranan kabul yeter sayısı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "151",
+        "B": "200",
+        "C": "184",
+        "D": "301",
+        "E": "139"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Ancak kabul yeter sayısı hiçbir şekilde TBMM üye tam sayısının dörtte birinin bir fazlasından (600/4+1=151) az olamaz (AY m.96/1)."
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Aşağıdakilerden hangisi bölge idare mahkemesinin görevlerinden biri değildir?",
+      "secenekler": {
+        "A": "İlk derece mahkemelerinde verilen ve istinaf yolu açık olan nihai kararlara karşı yapılan istinaf başvurularını incelemek",
+        "B": "İlk derece mahkemelerinin yürütmenin durdurulmasına ilişkin verdiği kararlara karşı yapılan itirazları incelemek",
+        "C": "İçtihatların birleştirilmesine karar vermek",
+        "D": "Vergi ve idare mahkemeleri arasındaki yetki uyuşmazlıklarını çözmek",
+        "E": "Vergi ve idare mahkemeleri arasındaki görev uyuşmazlıklarını çözmek"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Bölge İdare Mahkemeleri başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Cumhurbaşkanlığı kararnameleri, yayımdan sonraki bir tarih belirlenmemişse ne zaman yürürlüğe girer?",
+      "secenekler": {
+        "A": "TBMM'de kabul edildiği tarihte",
+        "B": "Cumhurbaşkanlığı sözcüsü tarafından kamuoyuna duyurulduğu tarihte",
+        "C": "Resmî Gazete'de yayımlanmasının ertesi gününden itibaren kırk beşinci günün sona ermesi ile",
+        "D": "Resmî Gazete'de yayımlanmasının üzerinden 30 gün geçince",
+        "E": "Resmî Gazete'de yayımlandıkları gün"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Cumhurbaşkanlığı kararnameleri ve Cumhurbaşkanı tarafından çıkarılan yönetmelikler, yayımdan sonraki bir tarih belirlenmemişse, Resmi Gazete'de yayımlandıkları gün yürürlüğe girer."
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Ceza yargısı aşağıdaki yargı yollarından (kollarından) hangisinin içine girmektedir?",
+      "secenekler": {
+        "A": "İdari Yargı",
+        "B": "Uyuşmazlık Yargısı",
+        "C": "Adli Yargı",
+        "D": "Medeni Yargı",
+        "E": "Anayasa Yargısı"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Adli yargı yolu, iki alt yargı yoluna ayrılır. Bunlar medeni yargı ve ceza yargısıdır."
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi tek taraflı bir hukuki işlem değildir?",
+      "secenekler": {
+        "A": "Mirasın reddi",
+        "B": "Vasiyetname",
+        "C": "Vakıf kurma",
+        "D": "Sözleşme",
+        "E": "Tanıma"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "I. Tek bir anayasası vardır.\nII. Basit yapılı devlet şeklinde de adlandırılır.\nIII. Tek bir yasama, yürütme ve yargı organına sahiptir.\nÖzellikleri verilen devlet şekli aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Federal Devlet",
+        "B": "Bölgeli Devlet",
+        "C": "Üniter Devlet",
+        "D": "Monarşik Devlet",
+        "E": "Federe Devlet"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "\"Tek yapılı\", \"basit yapılı\" veya \"tekil devlet\" şeklinde de adlandırılan üniter devlet, güçlü bir merkezi otoriteye sahip ve bütün yetkilerin başkent teşkilatında tutulduğu devlet şeklidir. Tek bir yasama, yürütme ve yargı organı ve tek bir anayasası vardır."
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Aşağıdakilerden hangisi hukukun temel ilkelerinde biri değildir?",
+      "secenekler": {
+        "A": "Hukuk devleti ilkesi",
+        "B": "Yargı bağımsızlığı ilkesi",
+        "C": "Eşitlik ilkesi",
+        "D": "Kanunilik ilkesi",
+        "E": "Yargı kararlarının gerekçeli olması ilkesi"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Yargı kararlarının gerekçeli olması ilkesi hukukun temel ilkeleri arasında yer almamaktadır."
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Aşağıdakilerden hangisi ayırt etme gücünü olağan olarak ortadan kaldıran sebeplerden biri değildir?",
+      "secenekler": {
+        "A": "Soğuk algınlığı",
+        "B": "Sarhoşluk",
+        "C": "Akıl hastalığı",
+        "D": "Yaş küçüklüğü",
+        "E": "Akıl zayıflığı"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Bir kanun hükmünün, bir olaya uygulanabilmesi için gerekli tüm unsurları içinde barındırmayıp, hâkime bir araştırma ve değerlendirmede bulunmak suretiyle hükmün unsurlarını tamamlama görevini verdiği hâllere ne ad verilir?",
+      "secenekler": {
+        "A": "Gerçek olmayan boşluk",
+        "B": "Hukuk boşluğu",
+        "C": "Hüküm içi boşluk",
+        "D": "Örtülü boşluk",
+        "E": "Kanun boşluğu"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Kanunda yer alan bazı hükümler kolaylıkla somut meseleye uygulanabilir niteliktedir. Ancak bazı hükümler örf ve âdete veya ahlaka atıf yapmakta, başka bir kanun hükmünün kıyasen uygulanması gerektiğini belirtmekte ya da hâkime takdir yetkisi vermektedir. İşte bu şekilde bir kanun hükmünün, bir olaya uygulanabilmesi için gerekli tüm unsurları içinde barındırmayıp, hâkime bir araştırma ve değerlendirmede bulunmak suretiyle hükmün unsurlarını tamamlama yetkisi verdiği hâllerde hüküm içi boşluk (bilinçli boşluk) söz konusu olur."
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "17 yaşında veli veya vasi onayı olmadan evlenen bir kişinin evliliği hukuki olarak aşağıdakilerden hangisiyle adlandırılır?",
+      "secenekler": {
+        "A": "Mutlak butlan",
+        "B": "İmkânsızlık",
+        "C": "Yokluk",
+        "D": "Nispi butlan",
+        "E": "Hükümsüzlük"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Türk Medeni Kanunu'na göre 17 yaşında bir kimsenin evlenmesi için veli ya da vasinin izni gerekmektedir. İşte 17 yaşında bir kimsenin veli ya da vasisinin izni olmadan evlenmesi durumunda evlilik nispi butlanla sakat olacaktır. Ancak burada hâkim evliliğin geçersizliğine karar verinceye kadar evlilik geçerli sayılacaktır. Ayrıca evliliğin devamı esnasında veli ya da vasi onay verirse evlilik baştan itibaren geçerli sayılacaktır."
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "I. Kullanma\nII. Yararlanma\nIII. Tasarrufta bulunma\nMülkiyet hakkı yukarıdakilerden hangisi ya da hangilerini kapsamaktadır?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "Yalnız I",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Mülkiyet hakkı, sahibine en geniş yetkiyi sağlayan bir haktır. Kişi, mülkiyetinde bulunan eşyayı hukuk düzeninin çizdiği sınırlar içinde dilediği gibi kullanabilir, yararlanabilir ve ondan tasarruf etme hakkı da söz konusudur. Çünkü mülkiyet hakkı, Roma Hukukundan itibaren, \"kullanma (usus), tasarruf (abusus) ve yararlanma (fructus)\" yetkilerini içerir."
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Hukuk Muhakemeleri Kanunu'na göre aksine bir düzenleme bulunmadıkça dava konusunun değer ve miktarına bakılmaksızın mal varlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İcra Ceza Mahkemesi",
+        "B": "Bölge İdare Mahkemesi",
+        "C": "Anayasa Mahkemesi",
+        "D": "Asliye Hukuk Mahkemesi",
+        "E": "Uyuşmazlık Mahkemesi"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "HMK m.2/1'e göre, 'dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir'."
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdakilerden hangisi Jellinek'in klasikleşen temel hak ve özgürlükler ayrımına göre \"aktif statü haklar\" sınıfına girmektedir?",
+      "secenekler": {
+        "A": "Konut dokunulmazlığı",
+        "B": "Dilekçe hakkı",
+        "C": "Sosyal güvenlik hakkı",
+        "D": "Mülkiyet hakkı",
+        "E": "Çalışma hakkı"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Dilekçe hakkı, aktif statü hakları arasında sayılmaktadır."
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Aşağıdakilerden hangisi bir uyuşmazlığın ilk olarak incelendiği ve karara bağlandığı mahkemeyi göstermektedir?",
+      "secenekler": {
+        "A": "Temyiz mahkemesi",
+        "B": "Arabulucu",
+        "C": "İstinaf mahkemesi",
+        "D": "İlk derece mahkemesi",
+        "E": "Karar düzeltme mahkemesi"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Aşağıdakilerden hangisi KİT (Kamu İktisadi Teşebbüsleri) için söylenemez?",
+      "secenekler": {
+        "A": "Tacir sayılır.",
+        "B": "Sermayesinin tamamı devlete aittir.",
+        "C": "Özel hukuk hükümlerine tabidir.",
+        "D": "Kanunla kurulur.",
+        "E": "Karma nitelikli tüzel kişiler olarak sınıflandırılabilir."
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "KİT'lerin sermayesinin tamamının devlete ait olması gibi bir zorunluluk söz konusu değildir. KİT adıyla tanınan kamu iktisadi teşebbüsleri sermayesinin yarısından fazlası devlete ait olan ve kanunla kurulan ekonomik alanda faaliyet gösteren tüzel kişilerdir."
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Haklara ilişkin olarak negatif statü, pozitif statü ve aktif statü hakları şeklindeki sınıflandırmayı aşağıdakilerden hangisi yapmıştır?",
+      "secenekler": {
+        "A": "John Rawls",
+        "B": "Friedrich A. von Hayek",
+        "C": "Joseph Raz",
+        "D": "Hans Kelsen",
+        "E": "Georg Jellinek"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Kamu hakları konusunda en malum ve meşhur sınıflandırma ünlü Alman hukukçu Georg Jellinek tarafından yapılan üçlü sınıflandırmadır. Jellinek, devlet ile birey arasındaki ilişkinin durumuna göre, temel hak ve hürriyetleri negatif statü hakları, pozitif statü hakları ve aktif statü hakları olmak üzere üçe ayırmaktadır."
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Soruşturma evresinde tutuklama kararı aşağıdaki mercilerden hangisi tarafından verilir?",
+      "secenekler": {
+        "A": "Sulh ceza hâkimliği",
+        "B": "Asliye ceza mahkemesi",
+        "C": "Ağır ceza mahkemesi",
+        "D": "Sulh hukuk mahkemesi",
+        "E": "Cumhuriyet başsavcılığı"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Soruşturma evresinde tutuklama kararı sulh ceza hâkimliği tarafından verilir."
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisi nispi hakların özelliklerinden biridir?",
+      "secenekler": {
+        "A": "Miras hukukunda da nispi haklar söz konusu değildir.",
+        "B": "Alacak haklarından bazılarını tapuya şerh verdirilerek güçlendirilmeleri mümkündür.",
+        "C": "Alacak hakları nispi haklardan değildir.",
+        "D": "Alacak haklarının kaynaklarını taraflar kendileri belirler.",
+        "E": "Herkese karşı ileri sürülemezler."
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "cevap E olmuştur"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "1982 Anayasası'nda yer alan ve \"Hiç kimse kanunen tabi olduğu merci dışında bir mahkemece yargılanamaz.\" şeklinde ifade edilen anayasa hükmü aşağıdaki ilkelerden hangisinin sonucudur?",
+      "secenekler": {
+        "A": "Doğal Hâkim İlkesi",
+        "B": "İyi Niyet İlkesi",
+        "C": "Suçta ve Cezada Kanunilik İlkesi",
+        "D": "Masumiyet Karinesi",
+        "E": "Yargı Bağımsızlığı İlkesi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Yaz tatilinde Almanya'dan Keşan'daki yazlığına aracıyla gitmekte olan Türk vatandaşı A, kendisine kasten çarpan K'nın sebebiyet verdiği kazada Sofya'da hayatını kaybetmiştir. Olayın faili olan K'nın Türkiye'de yargılanma olasılığı, aşağıdaki ilkelerden hangisine dayanmaktadır?",
+      "secenekler": {
+        "A": "Kusur ilkesi",
+        "B": "Mağdura göre şahsilik ilkesi",
+        "C": "Mülkilik ilkesi",
+        "D": "Evrensellik ilkesi",
+        "E": "Faile göre şahsilik ilkesi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Türk Ceza Hukuku'nun yer bakımından uygulama açısından kabul ettiği temel ilke aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Koruma İlkesi",
+        "B": "Mağdura Göre Şahsilik İlkesi",
+        "C": "Mülkilik İlkesi",
+        "D": "Evrensellik İlkesi",
+        "E": "Faile Göre Şahsilik İlkesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Devleti kendiliğinden meydana gelen ve diğer canlılar gibi doğan, büyüyen ve nihayet varlığını kaybeden büyük bir organizma şeklinde kabul eden teori aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Biyolojik Teori",
+        "B": "Ekonomik Teori",
+        "C": "İlahî Hukuk Teorisi",
+        "D": "Aile Teorisi",
+        "E": "Sosyal Sözleşme Teorisi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Bir kimse kendi hakkını bir başkasına devrederse devreden kişi hakkını kaybetmiş, karşı taraf hak kazanmış olur. Cümlede bahsedilen hak kaybına ne ad verilir?",
+      "secenekler": {
+        "A": "İyi niyetle kayıp",
+        "B": "Nispi kayıp",
+        "C": "Mutlak kayıp",
+        "D": "Varsayımsal kayıp",
+        "E": "Dönüşümlü kayıp"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Aşağıdakilerden hangisinde tüzel kişinin unsurlarından birine yer verilmiştir?",
+      "secenekler": {
+        "A": "Kazanç paylaşmayı hedefleme",
+        "B": "Ticari işletme işletilmesi",
+        "C": "Sicile kayıt",
+        "D": "Örgütlenme",
+        "E": "Kamuya yararlılık"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi tüm hukuki işlemlerde aranan geçerlilik unsurlarından biri değildir?",
+      "secenekler": {
+        "A": "Genel ahlaka aykırı olmama",
+        "B": "Kamu düzenine aykırı olmama",
+        "C": "Kişilik haklarına aykırı olmama",
+        "D": "Kişinin ehliyetli olması",
+        "E": "Geçerlilik şekline uygunluk"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Cumhurbaşkanlığı kararnameleri, yayımdan sonraki bir tarih belirlenmemişse ne zaman yürürlüğe girer?",
+      "secenekler": {
+        "A": "TBMM'de kabul edildiği tarihte",
+        "B": "Resmî Gazete'de yayımlanmasının üzerinden 30 gün geçince",
+        "C": "Resmî Gazete'de yayımlanmasının ertesi gününden itibaren kırk beşinci günün sona ermesi ile",
+        "D": "Resmî Gazete'de yayımlandıkları gün",
+        "E": "Cumhurbaşkanlığı sözcüsü tarafından kamuoyuna duyurulduğu tarihte"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "20 Mayıs 2018 tarihli ve 7302 sayılı Kanun ile 3 ay süresince buğday ithalatı yasaklanmış ve bu yasağa uymayanların adli para cezası ile cezalandırılacağı öngörülmüştür. A, 30 Mayıs 2018 tarihinde buğday ithal etmiş ve 14 Kasım 2018 tarihli yargılama sonucunda 7302 sayılı Kanun'a muhalefetten hakkında adli para cezasına hükmedilmiştir. Paragraftaki olay aşağıdaki ilkelerden hangisi ile ilişkilendirilebilir?",
+      "secenekler": {
+        "A": "Koruma İlkesi",
+        "B": "Derhâl Uygulama İlkesi",
+        "C": "İleriye Yürüme İlkesi",
+        "D": "Geçmişe Yürüme İlkesi",
+        "E": "Evrensellik İlkesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "İrade Teorisi'ne göre hak kavramı aşağıdakilerden hangisinde tam ve doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Hukuk düzeni tarafından korunan ve faydalanılması sahibinin iradesine bağlı bulunan menfaattir.",
+        "B": "Kişilere hukuk düzeni tarafından tanınan ve korunan bir irade kudretidir.",
+        "C": "Hukukça korunan menfaattir.",
+        "D": "Kişilere hukuk düzeni tarafından tanınan bir menfaat ve irade kudretidir.",
+        "E": "Hukuk düzeni tarafından korunan çıkardır."
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Aşağıdakilerden hangisi Uyuşmazlık Mahkemesi'nin görevlerinden biridir?",
+      "secenekler": {
+        "A": "Çekişmesiz yargı işlerini görmek",
+        "B": "Temyiz incelemesini yapmak",
+        "C": "Olumlu görev uyuşmazlığını incelemek",
+        "D": "Hakem kararlarına karşı iptal davalarına bakmak",
+        "E": "İstinaf incelemesi yapmak"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "I. Lafzi yorum\nII. Bilimsel yorum\nIII. Sistematik yorum\nIV. Yasama yorumu\nYukarıdakilerden hangisi ya da hangileri hukuk kurallarının yorumlanmasında kullanılan yorum yöntemleri arasında yer alır?",
+      "secenekler": {
+        "A": "I ve III",
+        "B": "Yalnız IV",
+        "C": "II ve IV",
+        "D": "Yalnız II",
+        "E": "III ve IV"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Aşağıdakilerden hangisi tapu kütüğüne şerh verilmekle etkisi güçlendirilmiş alacak haklarından biri değildir?",
+      "secenekler": {
+        "A": "Ön alım hakkı",
+        "B": "Taşınmaz satış vaadinden doğan hak",
+        "C": "Ürün kirası hakkı",
+        "D": "Rehinde boş dereceye ilerleme",
+        "E": "Menkul satım sözleşmesinden doğan hak"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Adli yargı yolunda ilk derece mahkemelerinin istinaf incelemesini yapmaya yetkili mahkeme aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Cumhuriyet Başsavcılığı",
+        "B": "Bölge İdare Mahkemesi",
+        "C": "Bölge Adliye Mahkemesi",
+        "D": "Yargıtay",
+        "E": "Uyuşmazlık Mahkemesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Taraf ehliyetinin eksikliği durumunda mahkeme aşağıdaki kararlardan hangisini vermelidir?",
+      "secenekler": {
+        "A": "Davanın usulden reddine karar vermelidir.",
+        "B": "Davanın açılmamış sayılmasına karar vermelidir.",
+        "C": "Davanın taraf ehliyeti eksikliğinin giderilmesine karar vermelidir.",
+        "D": "Davayı olduğu gibi görüp karara bağlamalıdır.",
+        "E": "Davanın esastan reddine karar vermelidir."
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Kayakçı (N) spor yapmak amacıyla İsviçre Alplerine gitmiştir. (N)'nin, kardeşi (H)'ye gönderdiği kartpostalın üstünden aylar geçmiş ve kendisinden bir daha haber alınamamıştır. En son kaldığı otelden çıkış yapıp kaymak için dağa gittiği anlaşılmış ancak sonrasına dair herhangi bir bilgi de bulunamamıştır. Yukarıdaki bilgiler ışığında, (N) için ailesi ne zaman gaiplik kararı aldırılabilir?",
+      "secenekler": {
+        "A": "Son haber alınma tarihinden itibaren 20 yıl geçtikten sonra süreç başlatılabilir.",
+        "B": "Son haber alınma tarihinden itibaren 5 yıl geçtikten sonra süreç başlatılabilir.",
+        "C": "Son haber alınma tarihinden itibaren 10 yıl geçtikten sonra süreç başlatılabilir.",
+        "D": "Son haber alınma tarihinden itibaren 6 ay geçtikten sonra süreç başlatılabilir.",
+        "E": "Son haber alınma tarihinden itibaren 3 ay geçtikten sonra süreç başlatılabilir."
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Gerçek kişiliğin başlangıcı aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Mahkeme kararı",
+        "B": "Evlenme",
+        "C": "Reşit olma",
+        "D": "Tam ve sağ olarak doğma",
+        "E": "Ayırt etme gücünü kazanma"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Aşağıdaki durumların hangisinde ceza davası duruşmaları kapalı görülür?",
+      "secenekler": {
+        "A": "Sanığın 15 yaşını doldurmamış olmasında",
+        "B": "Sanığın 18 yaşını doldurmamış olmasında",
+        "C": "Sanığın 12 yaşını doldurmamış olmasında",
+        "D": "Sanığın 16 yaşını doldurmamış olmasında",
+        "E": "Sanığın 20 yaşını doldurmamış olmasında"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Aşağıdakilerden hangisi bedensel zarar durumunda talep edilebilecek giderlerden biri değildir?",
+      "secenekler": {
+        "A": "Yaralananın desteğinden yoksun kalan kişilerin bu sebeple uğradıkları kayıplar",
+        "B": "Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar",
+        "C": "Ekonomik geleceğin sarsılmasından doğan kayıplar",
+        "D": "Kazanç kaybı",
+        "E": "Tedavi giderleri"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisi Anayasa'nın 15. maddesinde bahsedilen çekirdek haklardan değildir?",
+      "secenekler": {
+        "A": "Kişinin maddi ve manevi varlığının bütünlüğüne dokunulamaz.",
+        "B": "Suçluluğu mahkeme kararıyla saptanıncaya kadar kimse suçlu sayılamaz.",
+        "C": "Kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz.",
+        "D": "Suç ve cezalar geçmişe yürütülemez.",
+        "E": "Kimse seçme ve seçilme haklarını kullanmaktan alıkoyulamaz."
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "1982 Anayasası'na göre suç ve cezalarla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Hiç kimse yalnızca sözleşmeden doğan bir yükümlülüğü yerine getirmemesinden dolayı özgürlüğünden yoksun bırakılamaz.",
+        "B": "Kimse işlendiği zaman yürürlükte bulunan kanunun suç saymadığı bir fiilden dolayı cezalandırılamaz.",
+        "C": "Ceza sorumluluğu şahsidir.",
+        "D": "Ceza ve ceza yerine geçen tedbirler tüzük veya yönetmelikle düzenlenebilir.",
+        "E": "Suçluluğu hükmen sabit oluncaya kadar kimse suçlu sayılamaz."
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Bir mahkemede görülmekte olan davada uygulanacak hukuk kuralının taraflarca Anayasa'ya aykırılığının iddia edilmesi ve bunun mahkeme tarafından ciddiye alınması veya mahkeme tarafından uygulanacak normun Anayasa'ya aykırı olduğunun düşünülmesi durumunda bu iddianın mahkeme tarafından Anayasa Mahkemesi'ne \"itiraz\" olarak götürülmesi yoluna ne ad verilir?",
+      "secenekler": {
+        "A": "Bireysel başvuru",
+        "B": "Soyut norm denetimi",
+        "C": "Yüce divan yargılaması",
+        "D": "İstinaf",
+        "E": "Somut norm denetimi"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    }
+  ]
+}
