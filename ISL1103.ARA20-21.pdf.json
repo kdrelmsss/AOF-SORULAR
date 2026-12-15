@@ -1,0 +1,241 @@
+{
+  "dosya_adi": "ISL1103.ARA20-21.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 18,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "4721 sayılı Türk Medeni Kanunu m.1028 ile, 743 sayılı Türk Kanunu Medenisi yürürlükten kaldırılmıştır. Bu yürürlükten kaldırma aşağıdakilerden hangisinin bir örneğidir?",
+      "secenekler": {
+        "A": "Örtülü ilga",
+        "B": "Kendiliğinden yürürlükten kalkma",
+        "C": "Mahkeme tarafından iptal edilme",
+        "D": "Zımni ilga",
+        "E": "Açık ilga"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru": "Hukukun bir hukuki işlemin var olması için öngördüğü kurucu unsurlarındaki eksiklik aşağıdakilerden hangisi ile ifade edilir?",
+      "secenekler": {
+        "A": "İptal kabiliyeti",
+        "B": "Tek taraflı bağlamazlık",
+        "C": "Askıda hükümsüzlük",
+        "D": "Yokluk",
+        "E": "Topal muamele"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yokluk: Hukukun bir hukuki işlemin var olması için öngördüğü kurucu unsurlarında eksikliktir. Bu durumda hukuki işlem varlık kazanamaz ve hukuki ilişki kurulmaz, yani o işlem hukuk hayatında hiç yapılmamış, doğmamış sayılır."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Hak ehliyeti açısından aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Hak ehliyetinin pasif tarafı haklara sahip olmayı, aktif tarafı ise borçlara sahip olmayı ifade eder.",
+        "B": "Her insan hak ehliyetine sahiptir ve bu durum genellik ilkesi olarak da nitelenir.",
+        "C": "Hak ehliyeti açısından eşitlik ilkesi de geçerlidir. Bu ilkeye göre herkes eşit şekilde hak ehliyetine sahiptir. Ancak bu ilke mutlak değildir.",
+        "D": "Hak ehliyetine sahip olmak için tam ve sağ doğmak yeterlidir.",
+        "E": "Hak ehliyeti haklara ve borçlara sahip olabilme iktidarını ifade eder."
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru": "Hiçbir devlete hukuki bağla bağlı olmayan kişilere ne ad verilir?",
+      "secenekler": {
+        "A": "Çifte vatandaş",
+        "B": "Persona non grata",
+        "C": "Vatansız (Haymatlos)",
+        "D": "Serf",
+        "E": "Pleb"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Birden fazla vatandaşlık söz konusu olduğu gibi, herhangi bir devletin vatandaşlığına sahip olamama durumu da söz konusu olabilir. Hiçbir devlete hukuki bağla bağlı olmayan kişilere vatansız, yani Heimatlos (Haymatlos) denilmektedir. mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Devletin yetkili organları tarafından konulmuş olan yazılı hukuk kuralları aşağıdakilerden hangisi ile ifade edilir?",
+      "secenekler": {
+        "A": "İlahi hukuk",
+        "B": "Mevzu Hukuk",
+        "C": "Tabii hukuk",
+        "D": "İçtihat",
+        "E": "Doktrin"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Asli kaynaklar, devletin yetkili organları tarafından konulmuş olan yazılı hukuk kurallarından oluşur. Bunlara “mevzu hukuk” veya kısaca “mevzuat” denir."
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi bir hukuki fiildir?",
+      "secenekler": {
+        "A": "Sınıfta kalan öğrencinin, hocasının arabasının camını kırması",
+        "B": "Balıkçı Ali’nin teknesinin fırtınada alabora olması",
+        "C": "Aziz’in yıldırım çarpması sonucu ölmesi",
+        "D": "Bir kadının kocasının ölümüyle dul kalması",
+        "E": "Bir kişinin 18 yaşını doldurması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kendilerine hukuki sonuç bağlanmış olan insan fiilleri birer hukuki olay oluşturup bunlara hukuki fiil denilir. O hâlde geniş anlamda hukuki olay deyimi hukuki fiili de kapsamaktadır. Ancak diğer olaylardan farklı olarak insanların kendi iradeleri ile gerçekleştirdikleri ve kendilerine hukuki sonuç bağlanmış davranışlarına hukuki fiil adı verilir. Hukuki fiiller, hukuka uygun veya hukuka aykırı olabilirler."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi KİT (Kamu İktisadi Teşebbüsleri) için söylenemez?",
+      "secenekler": {
+        "A": "Sermayesinin tamamı devlete aittir.",
+        "B": "Kanunla kurulurlar.",
+        "C": "Özel hukuk hükümlerine tabidirler.",
+        "D": "Tacir sayılırlar.",
+        "E": "Karma nitelikli tüzel kişiler olarak sınıflandırılabilirler."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "KİT’lerin sermayesinin tamamının devlete ait olması gibi bir zorunluluk söz konusu değildir. KİT adıyla tanınan kamu iktisadi teşebbüsleri sermayesinin yarısından fazlası devlete ait olan ve kanunla kurulan ekonomik alanda faaliyet gösteren tüzel kişilerdir."
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi örf ve âdet hukuku kurallarının işlevlerinden biri değildir?",
+      "secenekler": {
+        "A": "Tamamlayıcı işlev",
+        "B": "Belirtici işlev",
+        "C": "Yorumlayıcı işlev",
+        "D": "Zorlayıcı işlev",
+        "E": "Genişletici işlev"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru": "Gerçek kişiliğin ölüm dışında sona erme hâli aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Akıl sağlığını yitirme",
+        "B": "İflas etme",
+        "C": "Gaiplik",
+        "D": "Alkol ya da uyuşturucu madde bağımlılığı",
+        "E": "Müebbet hapse mahkûm olma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Hukukumuzda gerçek kişilik iki şekilde sona erer: Ölüm ya da gaiplik. Gerçekleşme biçimi ve hukuken değerlendirilmesi itibarıyla bunlardan ilkinin olağan sona erme hâli, ikincisinin olağanüstü bir sona erme hâli olduğu söylenebilir."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Eşlerden birinin boşanma talebiyle açtığı davada, hâkim eşlerin yeniden bir araya gelme olasılığını görmüş ve boşanma yerine sadece ayrılığa hükmetmiştir. Bu olayla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hâkim, Kanun’un kendisine tanıdığı takdir yetkisini kullanmıştır, diğer koşullara da uygunsa bu karar geçerlidir.",
+        "B": "Bu olayda takdir yetkisini kullanan hâkim, tamamen serbest olup hiçbir ilkeyle bağlı değildir.",
+        "C": "Hâkim, bu kararında tamamen keyfi davranmıştır, karar bu nedenle hukuka aykırıdır.",
+        "D": "Hâkimin bu olayda takdir yetkisini kullanabilmesi, dava taraflarının onayına bağlıdır.",
+        "E": "Hâkim, eşlerin yeniden bir araya gelmelerinin mümkün olmadığını tespit etseydi dahi, boşanma yerine sadece ayrılığa hükmedebilirdi."
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru": "Bir devletin, çıkarlarını ihlal eden fiilleri, söz konusu fiil o devlette işlenmese veya suçun faili çıkarları ihlal edilen devletin vatandaşı olmasa bile yargılama yetkisine sahip olmasını ifade eden ilke aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kanunilik",
+        "B": "Şahsilik",
+        "C": "Belirlilik",
+        "D": "Koruma",
+        "E": "Objektiflik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Koruma ilkesi, bir devletin, çıkarlarını ihlal eden fiilleri, söz konusu fiil o devlette işlenmese veya suçun faili çıkarları ihlal edilen devletin vatandaşı olmasa bile yargılama yetkisine sahip olmasını ifade eder. Koruma ilkesi büyük ölçüde ceza hukuku alanıyla ilgili bir ilkedir. İlke gereğince, devletler çıkarları aleyhine başka ülkelerde kendi vatandaşı olmayan kişilerce işlenen suçlar üzerinde de yargılama yetkisi kazanmaktadır. Bu ilkeye hukukumuzda, Türk Ceza Kanunu’ nun (TCK) 10, 12 ve 13. maddelerinde yer verilmiştir."
+    },
+    {
+      "soru_no": 12,
+      "soru": "Medeni Kanun'a göre gerçek kişilik ne zaman başlar?",
+      "secenekler": {
+        "A": "Çocuğun sağ olarak tamamıyla doğduğu anda",
+        "B": "Nüfus siciline kaydettirildiği anda",
+        "C": "Geçerli bir resmî kimlik belgesine sahip olduğunda",
+        "D": "18 yaşını doldurduğunda",
+        "E": "Ayırt etme gücüne sahip olduğunda"
+      },
+      "dogru_cevap": "Iptal",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru": "John Locke ve onun Sosyal Sözleşme Teorisi'ne dayanan devlet anlayışı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Liberal devlet",
+        "B": "Sosyal devlet",
+        "C": "Sosyalist devlet",
+        "D": "Faşist devlet",
+        "E": "Refah devleti"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru": "Aşağıdakilerden hangisi bir hukuki işlem değildir?",
+      "secenekler": {
+        "A": "Ev sahibinin evini kiraya vermesi",
+        "B": "Bir şahsın diğerini öldürmesi",
+        "C": "Bir kişinin eşeğini başka birine bağışlaması",
+        "D": "Bir kişinin vasiyetname düzenlemesi",
+        "E": "Öğretmenin öğrenciye ücretli özel ders vermesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Hukuki işlem, belirli bir hukuki sonucu doğurmaya yönelmiş irade açıklaması veya irade açıklamalarıdır. Bir şahsın diğerini öldürmesi bir irade açıklaması değil bir hukuki fiildir."
+    },
+    {
+      "soru_no": 15,
+      "soru": "Kapalı bir mekânda sadece sigara içmenin yasaklanmış olmasına karşın, burada nargile, puro ya da pipo gibi tüm tütün mamullerini içmenin de yasak olduğu sonucuna varılabiliyorsa aşağıdakilerden hangisi söz konusu olur?",
+      "secenekler": {
+        "A": "Hüküm içi boşluk",
+        "B": "Daraltıcı yorum",
+        "C": "Açıklayıcı yorum",
+        "D": "Hâkimin takdir yetkisi",
+        "E": "Kıyas"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kapalı yerlerde sigara içilmesinin yasaklanmasına karşın, nargile, puro veya pipo ya da alkol içmenin yasaklanmadığını varsayalım. Sigara içme yasağının varlık sebebi, içerisindeki tütünün yakılmasıyla oluşan dumanın, çevrede bulunan diğer kişileri etkileyerek sağlıklarının bozulmasına sebebiyet vermesidir. Bu nedenle sigara içmeye yönelik bu yasak ile hakkında hüküm bulunmadığını varsaydığımız, tütün ve tütün mamulleri içeren; nargile, puro ve pipo arasında bir amaç benzerliği vardır. Bu sebeple sigaraya yönelik bir yasak, diğer koşulların da varlığı hâl inde, kıyas yoluyla puro, pipo ve nargileye de uygulanarak bunlara ilişkin hukuk boşluğu doldurulabilir."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Sermayesinin tamamı devlete ait, iktisadi alanda ticari esaslara göre faaliyet göstermek üzere kurulan, kamu iktisadi teşebbüsü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kamu İktisadi Kuruluşu",
+        "B": "İktisadi Devlet Teşekkülü",
+        "C": "Kamuya Yararlı Dernek",
+        "D": "Anonim Şirket",
+        "E": "Kooperatif"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İktisadi devlet teşekkülü, sermayesinin tamamı devlete ait, iktisadi alanda ticari esaslara göre faaliyet göstermek üzere kurulan, kamu iktisadi teşebbüsüdür."
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisinin amacı kazanç paylaşmadır?",
+      "secenekler": {
+        "A": "Dernek",
+        "B": "Siyasi parti",
+        "C": "Komandit şirket",
+        "D": "Sendika",
+        "E": "Vakıf"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türk Ticaret Kanunu’nda düzenlenen kolektif, komandit, limited ve anonim şirketler ortakları arasında kazanç paylaşma amacı güderler. Dernek, vakıf, siyasi parti ve sendika gibi tüzel kişiler ise bir kazanç elde edip onu paylaşmak amacıyla kurulmazlar; amaçları bambaşka, esas itibarıyla ideal bir amaçtır."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Yedek hukuk kurallarının bazıları, yapılmış bir sözleşmedeki bir boşluğu doldurucu rol oynar. Bu tür hukuk kurallarına verilen isim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Emredici hukuk kuralı",
+        "B": "Yorumlayıcı hukuk kuralı",
+        "C": "Tanımlayıcı hukuk kuralı",
+        "D": "Tamamlayıcı hukuk kuralı",
+        "E": "Açıklayıcı hukuk kuralı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yedek hukuk kurallarının bazıları, tarafların yaptıkları bir sözleşmede düzenlemedikleri bir konuyu tamamlayıcı, yani sözleşmedeki bir boşluğu doldurucu bir rol oynarlar ve bunlara tamamlayıcı hukuk kuralları denir. CEVAP AN"
+    }
+  ]
+}

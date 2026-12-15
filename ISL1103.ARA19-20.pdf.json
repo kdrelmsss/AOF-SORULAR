@@ -1,0 +1,254 @@
+{
+  "dosya_adi": "ISL1103.ARA19-20.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 19,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi hukuki bir olay değildir?",
+      "secenekler": {
+        "A": "Başkasına ait bir malı işleme",
+        "B": "Nişanlanma",
+        "C": "Zina yapan eşi affettiğini açıklama",
+        "D": "Borçluya temerrüt ihtarı gönderme",
+        "E": "Boş bir araziye yıldırım düşmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi hukuki işlemlerin hükümsüzlük türlerinden biri değildir?",
+      "secenekler": {
+        "A": "Yokluk",
+        "B": "Hapis cezası",
+        "C": "Kesin hükümsüzlük",
+        "D": "İptal edilebilirlik",
+        "E": "Nispi etkisizlik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru": "Tek zorunlu organının yönetim organı olduğu medeni hukuk tüzel kişisi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Dernek",
+        "B": "Devlet",
+        "C": "Anonim şirket",
+        "D": "Vakıf",
+        "E": "Üniversite"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi hukuki işlemin iptalini gerektiren sebeplerden biridir?",
+      "secenekler": {
+        "A": "Bir sözleşmede bir tarafın irade açıklamasının yanılma nedeniyle sakatlanmış olması",
+        "B": "İrade açıklamasında bulunan kişinin tam ehliyetsiz olması",
+        "C": "Hukuki işlemin konusunun emredici hukuk kurallarına, kamu düzenine, genel ahlaka, kişilik haklarına aykırı veya imkânsız olması",
+        "D": "Hukuki işlemin geçerlilik şekline uyularak yapılmamış olması",
+        "E": "Sebebe bağlı tasarruf işlemlerinde, buna temel teşkil eden geçerli bir borçlandırıcı işlemin bulunmaması"
+      },
+      "dogru_cevap": "Iptal",
+      "aciklama": "mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Tüzel kişilerin ehliyetleri ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Tüzel kişiler, gerçek kişilerin aksine, fiil ehliyetine sahip değildir.",
+        "B": "Tüzel kişilerin hak ehliyeti yoktur; organların hak ehliyeti vardır.",
+        "C": "Tüzel kişiler de hak ve fiil ehliyetine sahiptir.",
+        "D": "Bir topluluğun hak ehliyetine sahip olmasına, tüzel kişilik kazanıldıktan sonra, ilgili kamu kurumu tarafından karar verilir.",
+        "E": "Tüzel kişilerin hak ehliyeti vardır fakat fiil ehliyetleri yoktur."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kişi ve mal toplulukları tüzel kişilik kazanmakla birlikte hak ehliyetine sahip olurlar. Tüzel kişiler, kanuna ve kuruluş belgelerine göre gerekli organlara sahip olmakla, fiil ehliyetini de kazanırlar."
+    },
+    {
+      "soru_no": 6,
+      "soru": "Bir tüzel kişinin ehliyetinin amacı ile sınırlı olması ilkesi aşağıdakilerden hangisiyle adlandırılır?",
+      "secenekler": {
+        "A": "Yerleşim yeri",
+        "B": "Fiil ehliyeti",
+        "C": "Ultra vires",
+        "D": "Normatif sistem",
+        "E": "Özgüleme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru": "Bütçe Kanunu'na ilişkin olarak aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Kendiliğinden yürürlükten kalkmaz.",
+        "B": "Süreli bir normdur.",
+        "C": "Bütçe kanunu geçmişe yürüme ilkesinin tipik bir örneğidir.",
+        "D": "Bütçe Kanunu kural olarak zımni ilga yöntemi ile yürürlükten kalkar.",
+        "E": "Bütçe kanunları Resmî Gazete’de yayım tarihinden itibaren altmış gün sonra yürürlüğe girer."
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi bir hukuki fiildir?",
+      "secenekler": {
+        "A": "Sınıfta kalan öğrencinin, hocasının arabasının camını kırması",
+        "B": "Balıkçı Ali’nin teknesinin fırtınada alabora olması",
+        "C": "Aziz’in yıldırım çarpması sonucu ölmesi",
+        "D": "Bir kadının kocasının ölümüyle dul kalması",
+        "E": "Bir kişinin 18 yaşını doldurması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kendilerine hukuki sonuç bağlanmış olan insan fiilleri birer hukuki olay oluşturup bunlara hukuki fiil denilir. O hâlde geniş anlamda hukuki olay deyimi hukuki fiili de kapsamaktadır. Ancak diğer olaylardan farklı olarak insanların kendi iradeleri ile gerçekleştirdikleri ve kendilerine hukuki sonuç bağlanmış davranışlarına hukuki fiil adı verilir. Hukuki fiiller, hukuka uygun veya hukuka aykırı olabilirler."
+    },
+    {
+      "soru_no": 9,
+      "soru": "Barolar ve Türk Tabipler Birliği gibi oluşumlar aşağıdaki tüzel kişilerden hangisini oluşturur?",
+      "secenekler": {
+        "A": "Özel hukuk tüzel kişisi",
+        "B": "Kamu kurumu niteliğindeki meslek kuruluşu",
+        "C": "Kamu idaresi",
+        "D": "Kamu kurumu",
+        "E": "Kamu iktisadi teşebbüsü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru": "Kişinin kişi olarak hak ve borçlara sahip olabilme iktidarına ne ad verilir?",
+      "secenekler": {
+        "A": "Hak ehliyeti",
+        "B": "Haksız fiil ehliyeti",
+        "C": "Hukuki işlem ehliyeti",
+        "D": "Fiil ehliyeti",
+        "E": "Aktif ehliyet"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Hak ehliyeti açısından geçerli olan ilkeler başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 11,
+      "soru": "I. Takas II. Mirasın reddi III. Kira sözleşmesi IV. Ortaklık sözleşmesi Yukarıdakilerden hangisi ya da hangileri tek taraflı hukuki işlem niteliğinde değildir?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "Yalnız IV",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "dogru_cevap": "Iptal",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru": "Aynı amaca yönelik, bir dizi toplumsal ilişkiyi düzenleyen hukuk kurallarının oluşturduğu kümeye ne ad verilir?",
+      "secenekler": {
+        "A": "Hukuki fiil",
+        "B": "Hukuki kurum",
+        "C": "Hukuki olgu",
+        "D": "Hukuki yaptırım",
+        "E": "Hukuki sonuç"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Aynı amaca yönelik, bir dizi toplumsal ilişkiyi düzenleyen hukuk kurallarının oluşturduğu gruba hukuki kurum adı verilir."
+    },
+    {
+      "soru_no": 13,
+      "soru": "\"Yerleşim yeri bir kimsenin sürekli kalma niyetiyle oturduğu yerdir.\" hükmünün niteliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Tamamlayıcı hukuk kuralı",
+        "B": "Emredici olmayan hukuk kuralı",
+        "C": "Yedek hukuk kuralı",
+        "D": "Tanımlayıcı hukuk kuralı",
+        "E": "Yorumlayıcı hukuk kuralı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bir hukuki kurumun veya kavramın tanımını yapan, bu kurumun veya kavramın unsurlarını belirleyen hukuk kurallarına tanımlayıcı hukuk kuralları denir."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Uzun zamandan beri sürekli şekilde tekrarlanan ve toplumun kendilerine uyulmasını zorunlu saydığı sosyal davranış kuralları aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Ahlak kuralları",
+        "B": "Din kuralları",
+        "C": "Görgü kuralları",
+        "D": "Örf ve âdet kuralları",
+        "E": "Hukuk kuralları"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru": "Aşağıdaki hukuk dallarından hangisinde hâkimin hukuk yaratması söz konusu olamaz?",
+      "secenekler": {
+        "A": "Medeni hukuk",
+        "B": "Ticaret hukuku",
+        "C": "İş hukuku",
+        "D": "Ceza hukuku",
+        "E": "Borçlar hukuku"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ceza yargılamasında hâkim, hukuk yaratamaz. Zira ceza hukukunda “kanunsuz suç ve ceza olmaz ilkesi” (TCK m.2) geçerlidir. AY m.38/1’e göre, “Kimse, işlediği zaman yürürlükte bulunan kanunun suç saymadığı bir fiilden dolayı cezalandırılamaz”. Mali hukuk ve anayasa hukuku alanında da hâkim kanun koyucu gibi hareket ederek hukuk yaratamaz. Zira “ergi, resim, harç ve benzeri mali yükümlülükler kanunla konulur, değiştirilir veya kaldırılır” (AY m.73/3)."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerden hangisi üst-soy alt-soy kan hısımlığı örneğidir?",
+      "secenekler": {
+        "A": "Yaşça büyük kardeş ile yaşça küçük kardeş arasındaki hısımlık ilişkisi",
+        "B": "Eşlerden biri ile diğerinin babası arasındaki hısımlık ilişkisi",
+        "C": "Büyükbaba ile torunu arasındaki hısımlık ilişkisi",
+        "D": "Yeğen ile amca arasındaki hısımlık ilişkisi",
+        "E": "Kuzenler arasındaki hısımlık ilişkisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kan hısımlığı birbirinden üreyen veya ortak bir asıldan üreyenlerin aralarındaki bağı ifade eder. TMK m.17 bu anlamda iki tür kan hısımlığını ayırmaktadır: Biri diğerinden gelen altsoy ile üstsoydaki kişiler arasında üstsoy- altsoy hısımlığı (mesela anne baba ile çocuk, büyükanne ve büyükbaba ile torun),"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Hukuk kuralının anlamının belirlenmesinde kuralın amacını dikkate alan yorum yöntemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Söze göre yorum",
+        "B": "Gai yorum",
+        "C": "Sistematik yorum",
+        "D": "Bilimsel yorum",
+        "E": "Tamamlayıcı yorum"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Hukuk kuralının anlamının belirlenmesinde normun amacını dikkate almayarak, sadece kuralın lafzını dikkate alan lafzi yorum metodu, her zaman adil ve doğru sonuç vermez. Hukuk kuralının anlamının belirlenmesinde kuralın amacını dikkate alan yoruma amaca göre (gai) yorum adı verilir."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Gerçek kişiliğin sona ermesi bakımından aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Gerçek kişiliğin olağan sona erme hâli ölümdür.",
+        "B": "Kişinin, hayat tecrübelerine göre ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedin bulunamamış olması durumunda ölüm karinesi geçerli olur.",
+        "C": "Birden fazla kişiden hangisinin önce veya sonra öldüğü belirsiz ise, bunların aynı anda öldüklerinin kabul edilmesine birlikte ölüm karinesi denir.",
+        "D": "Gaipliğine karar verilen kişi için ölmüş gibi işlem yapılır.",
+        "E": "Gaiplik kararının alınabilmesi için bir kişiden iki yıldır haber alınamaması tek başına yeterli olur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru": "Anayasa'ya göre yüce divana sevk edilen Cumhurbaşkanı'nın yargılanmasının ek süre dâhil azami ne kadar sürede tamamlanması gerekir?",
+      "secenekler": {
+        "A": "3 ay",
+        "B": "6 ay",
+        "C": "1 yıl",
+        "D": "18 ay",
+        "E": "3 yıl"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yüce Divan yargılaması Anayasa Mahkemesi tarafından yapılır ve üç ay içinde tamamlanır. Yargılama bu sürede tamamlanamazsa üç aylık ek süre verilir. Yargılamanın bu süre içerisinde bitirilmesi zorunludur. CEVAP AN"
+    }
+  ]
+}

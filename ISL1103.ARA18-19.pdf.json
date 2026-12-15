@@ -1,0 +1,267 @@
+{
+  "dosya_adi": "ISL1103.ARA18-19.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi mal topluluğu niteliğinde bir tüzel kişidir?",
+      "secenekler": {
+        "A": "Üniversite",
+        "B": "Sendika",
+        "C": "Dernek",
+        "D": "Kooperatif",
+        "E": "Şirket"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kişi topluluklarına; kooperatifler, şirketler, dernekler, sendikalar, siyasi partiler, belediyeler, köyler, avukatlık ortaklığı, devlet örnek verilebilir. Vakıf, Türk Medeni Kanunu'nda düzenlenmiş bir mal topluluğudur. Üniversiteler, TRT (Türkiye Radyo Televizyon Kurumu), YÖK (Yükseköğretim Kurulu) gibi kurumlar da mal topluluklarıdır."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Kişilerin kesin olarak uymak zorunda oldukları, taraflarca aksinin kararlaştırılmasına izin verilmeyen kurallara ne ad verilir?",
+      "secenekler": {
+        "A": "Açıklayıcı hukuk kuralları",
+        "B": "Yorumlayıcı hukuk kuralları",
+        "C": "Emredici hukuk kuralları",
+        "D": "Tanımlayıcı hukuk kuralları",
+        "E": "Tamamlayıcı hukuk kuralları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kişilerin kesin olarak uymak zorunda oldukları, taraflarca aksinin kararlaştırılmasına izin verilmeyen kurallara emredici hukuk kuralları adı verilir."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisinin tüzel kişiliği yoktur?",
+      "secenekler": {
+        "A": "Köy",
+        "B": "Mahalle",
+        "C": "İl özel idaresi",
+        "D": "Belediye",
+        "E": "Devlet"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Devletin kendisi de kamu idaresi içinde yer alır ve tüzel kişiliğe sahiptir. İl özel idarelerinin de tüzel kişiliği vardır. Belediyeler tüzel kişiliğe sahiptir. Köylerin tüzel kişiliği vardır fakat mahallelerin tüzel kişiliği yoktur. mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisinin amacı kazanç paylaşmadır?",
+      "secenekler": {
+        "A": "Dernek",
+        "B": "Siyasi parti",
+        "C": "Komandit şirket",
+        "D": "Sendika",
+        "E": "Vakıf"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türk Ticaret Kanunu’nda düzenlenen kolektif, komandit, limited ve anonim şirketler ortakları arasında kazanç paylaşma amacı güderler. Dernek, vakıf, siyasi parti ve sendika gibi tüzel kişiler ise bir kazanç elde edip onu paylaşmak amacıyla kurulmazlar; amaçları bambaşka, esas itibarıyla ideal bir amaçtır."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisinde bir sözleşme söz konusu değildir?",
+      "secenekler": {
+        "A": "Nilüfer’in bir çocuğu evlat edinmesi",
+        "B": "Can’ın, kendisini temsil etmesi için Avukat Aslı’ya yetki vermesi",
+        "C": "Muharrem’in vasiyetname yapması",
+        "D": "Öğrencinin, öğretmenine hediye etmek için çiçek satın alması",
+        "E": "İş adamının yeni iş yeri için depo kiralaması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Arzu edilen hukuk sonucun meydana gelmesi için iki tarafın karşılıklı ve birbirine uygun irade açıklamalarına sözleşme denir. İki taraflı hukuki işlemler, diğer bir deyişle sözleşmeler arzu edilen hukuki sonucun meydana gelebilmesi için iki tarafın karşılıklı ve birbirine uygun irade açıklamalarında bulunmalarının gerekli olduğu hukuki işlemlerdir. Vasiyetname yapma (TMK m.514 vd.) tek taraflı hukuki işlemdir."
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi kendisine bırakılan mirasta hak sahibi olamaz?",
+      "secenekler": {
+        "A": "20 yaşındaki akıl hastası Dilaver",
+        "B": "Annesinden ölü doğmuş çocuk",
+        "C": "Ömür boyu hapisle cezalandırılan Cenk",
+        "D": "Bitkisel hayata girmiş olan Burhan",
+        "E": "Anne ve babası ölmüş olan üç yaşındaki Hakkı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TMK m.28/1’e göre, kişilik, çocuğun sağ olarak tamamıyla doğduğu anda başlar ve ölümle sona erer. Kanundaki ifadeyi, çocuğun tam ve sağ olarak doğması şeklinde anlamak gerekir. Ölü olarak doğan çocuk hukuken kişilik kazanmaz. Sağ doğumdan birkaç saniye sonra ölmesi, kişiliğin başlangıcı açısından önemsizdir. Tam ve sağ doğan çocuk, bu şekilde gerçek kişi olarak hukuken varlık kazandığından, mirasçı olabilir. Kendisine daha önce şartlı bağışlama yapılmış ise bunları kazanır vs. Tam ve sağ doğan çocuk, hemen sonrasında ölür ise bu sefer de miras bırakan olur. Buna karşılık ölü olarak doğsaydı mirasçı olamayacak, sağ doğmuş olsaydı ona düşecek miras da çocuk hiç dikkate alınmadan miras bırakanın diğer mirasçılarına geçecektir."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Bir kanun hükmünün somut olaya uygulanmasına yönelik olarak TBMM’ye verilen yasama yorumu yapma yetkisi aşağıdakilerden hangisi ile kaldırılmıştır?",
+      "secenekler": {
+        "A": "1909 Kanun-i Esasi değişikliği",
+        "B": "1921 Teşkilat-ı Esasiye Kanunu",
+        "C": "1924 Anayasası",
+        "D": "1961 Anayasası",
+        "E": "1982 Anayasası"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1924 tarihli Türkiye Cumhuriyeti Anayasası’nda, yasama yorumunun ilk türü olan, bir kanun hükmünün somut olaya uygulanmasına yönelik olarak TBMM’ ye yasama yorumu yapma yetkisi verilmiş, Meclis de bu yetkisini tefsir kararları ile kullanmıştır. Bu yetki, erkler ayrılığı ilkesine uygun olmadığı gerekçesiyle 1961 Anayasası ile birlikte kaldırılmıştır."
+    },
+    {
+      "soru_no": 8,
+      "soru": "Anayasa'ya göre yüce divana sevk edilen Cumhurbaşkanı'nın yargılanmasının ek süre dâhil azami ne kadar sürede tamamlanması gerekir?",
+      "secenekler": {
+        "A": "3 ay",
+        "B": "6 ay",
+        "C": "1 yıl",
+        "D": "18 ay",
+        "E": "3 yıl"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yüce Divan yargılaması Anayasa Mahkemesi tarafından yapılır ve üç ay içinde tamamlanır. Yargılama bu sürede tamamlanamazsa üç aylık ek süre verilir. Yargılamanın bu süre içerisinde bitirilmesi zorunludur."
+    },
+    {
+      "soru_no": 9,
+      "soru": "Bir kanun hükmünün, bir olaya uygulanabilmesi için gerekli tüm unsurları içinde barındırmayıp hâkime bir araştırma ve değerlendirmede bulunmak suretiyle hükmün unsurlarını tamamlama yetkisi verdiği hâllerde aşağıdakilerden hangisi söz konusu olur?",
+      "secenekler": {
+        "A": "Lafzi (söze göre) yorum",
+        "B": "Zıt anlam yöntemi",
+        "C": "Amaca göre (gai) yorum",
+        "D": "Tanımlayıcı hukuk kuralı",
+        "E": "Hüküm içi (bilinçli) boşluk"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kanunda yer alan bazı hükümler kolaylıkla somut meseleye uygulanabilir niteliktedir. Ancak bazı hükümler örf ve âdete veya ahlaka atıf yapmakta, başka bir kanun hükmünün kıyasen uygulanması gerektiğini belirtmekte ya da hâkime takdir yetkisi vermektedir. İşte bu şekilde bir kanun hükmünün, bir olaya uygulanabilmesi için gerekli tüm unsurları içinde barındırmayıp, hâkime bir araştırma ve değerlendirmede bulunmak suretiyle hükmün unsurlarını tamamlama yetkisi verdiği hâllerde hüküm içi boşluk (bilinçli boşluk) söz konusu olur."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Hukukun bir hukuki işlemin var olması için öngördüğü kurucu unsurlarındaki eksiklik aşağıdakilerden hangisi ile ifade edilir?",
+      "secenekler": {
+        "A": "İptal kabiliyeti",
+        "B": "Tek taraflı bağlamazlık",
+        "C": "Askıda hükümsüzlük",
+        "D": "Yokluk",
+        "E": "Topal muamele"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yokluk: Hukukun bir hukuki işlemin var olması için öngördüğü kurucu unsurlarında eksikliktir. Bu durumda hukuki işlem varlık kazanamaz ve hukuki ilişki kurulmaz, yani o işlem hukuk hayatında hiç yapılmamış, doğmamış sayılır."
+    },
+    {
+      "soru_no": 11,
+      "soru": "Medeni Kanun’a göre evlatlık ilişkisi, şartlarının sağlanması hâlinde aşağıdakilerden hangisi ile kurulur?",
+      "secenekler": {
+        "A": "Vasiyetname",
+        "B": "Evlenme yolu",
+        "C": "Miras sözleşmesi",
+        "D": "Süt emzirme",
+        "E": "Mahkeme kararı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Evlatlık ilişkisi ancak bazı sıkı koşulların sağlanması hâlinde mahkeme kararı ile kurulabilir (TMK m.315 vd.)"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Bir hukuk kuralının yürürlükten kalktıktan sonra da uygulanabilmesi aşağıdakilerden hangisi ile ifade edilir?",
+      "secenekler": {
+        "A": "Geçmişe etki",
+        "B": "İleriye yürüme",
+        "C": "Hükümsüzlük",
+        "D": "Derhâl uygulama",
+        "E": "Zaman aşımı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İleriye yürüme, bir hukuk kuralının yürürlükten kalktıktan sonra da uygulanabilmesini ifade eder. Dolayısıyla ileriye yürüme ilkesi, bir hukuki uyuşmazlığın çözümünden önce yürürlükten kalkarak hukuki geçerliliğini yitirmiş olan hukuk kuralının, bu uyuşmazlığa uygulanması suretiyle çözümlenmesine imkân verir. Bu sebeple ilke, hukuk kuralının uygulama alanını, yürürlükten kalktıktan sonra da geleceğe etkili olarak genişletme imkânı veren bir etkiye sahiptir. Türk hukukunda hukuk kurallarının yürürlükten kalktıktan sonra da ileriye etkili bir biçimde uygulanması, süreli veya geçici hukuk kuralları açısından kabul edilmektedir."
+    },
+    {
+      "soru_no": 13,
+      "soru": "Aşağıdakilerden hangisi federal devletlerde alt katmandaki devletlerin verildiği isimlerden biri değildir?",
+      "secenekler": {
+        "A": "Feodal yönetim",
+        "B": "Devlet (State)",
+        "C": "Memleket (Land)",
+        "D": "Kanton",
+        "E": "Eyalet (province)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Federal devletlerde iki katmanlı devlet yapısı söz konusudur. Her katmandaki yapı devlet statüsünü korumaya devam eder. Alt katmandaki devletler ABD’de devlet (state), Almanya’da memleket (land), İsviçre’de kanton, Kanada’da eyalet (province) şeklinde isimlendirilmektedir."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Medeni Kanun'a göre gerçek kişilik ne zaman başlar?",
+      "secenekler": {
+        "A": "Geçerli bir resmî kimlik belgesine sahip olduğunda",
+        "B": "Nüfus siciline kaydettirildiği anda",
+        "C": "Çocuğun sağ olarak tamamıyla doğduğu anda",
+        "D": "18 yaşını doldurduğunda",
+        "E": "Ayırt etme gücüne sahip olduğunda"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TMK m.28/1’e göre, gerçek kişilik, çocuğun sağ olarak tamamıyla doğduğu anda başlar."
+    },
+    {
+      "soru_no": 15,
+      "soru": "Vakıf en az kaç kişi tarafından kurulabilir?",
+      "secenekler": {
+        "A": "15",
+        "B": "10",
+        "C": "7",
+        "D": "3",
+        "E": "1"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Bir mal topluluğu oluşturan vakıf tek kişi tarafından kurulabilir. Vakfeden; vakfı kuran kişidir, vakıf kurucusudur. Vakıflar hem gerçek hem de tüzel kişiler tarafından kurulabilir. Kanun buna izin vermektedir (TMK m.101/1)."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerden hangisi bir hukuk kuralının anlam, kapsam ve sınırlarının belirlenmesine yönelik fikri faaliyeti ifade eder?",
+      "secenekler": {
+        "A": "Yorum",
+        "B": "Kıyas",
+        "C": "İcma",
+        "D": "İçtihat",
+        "E": "Mütalaa"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Hâkim, yazılı hukuk kurallarını sözü ve özüyle ilgili oldukları tüm konulara uygular. Bu ise söz konusu hukuk kuralının anlam, kapsam ve sınırlarını belirleyecek şekilde yorumlanmasını gerektirir. Dolayısıyla yorum, bir hukuk kuralının anlam, kapsam ve sınırlarının belirlenmesine yönelik fikri faaliyeti ifade eder."
+    },
+    {
+      "soru_no": 17,
+      "soru": "5320 sayılı Kanun'un 18. maddesine göre; 1 Haziran 2005 tarihi itibarıyla 1929 tarihli Ceza Muhakemeleri Usulü Kanunu bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır. Bu örnekte Kanun'un yürürlükten kalkması aşağıdaki yollardan hangisi ile gerçekleşmiştir?",
+      "secenekler": {
+        "A": "Zımnî ilga yolu ile",
+        "B": "Örtülü yürürlükten kaldırma yolu ile",
+        "C": "Önceki kanunda öngörülen yürürlük süresinin dolması ile",
+        "D": "Açık ilga yolu ile",
+        "E": "Anayasa Mahkemesinin iptal kararı ile"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yürürlükteki bir kanunun tümü veya bazı hükümleri, yeni bir kanun hükmü ile açık olarak yürürlükten kaldırılabilir (açık ilga). Örneğin, TMK m.1028/1 uyarınca “17 Şubat 1926 tarihli ve 743 sayılı Türk Kanunu Medenisi yürürlükten kaldırılmıştır” düzenlemesiyle Türk Kanunu Medenisi açık olarak yürürlükten kaldırılmıştır."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Hukuk kurallarının yorumlanması ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Hukuk kuralının hukuki uyuşmazlığı çözümlemekle görevli makam tarafından yorumlanmasına yargı yorumu denir.",
+        "B": "Bilimsel yorum bağlayıcı değil, yol gösterici mahiyettedir.",
+        "C": "Yargıtay’ın bir hukuk kuralına yönelik içtihadı birleştirme kararında yapılan yorum, alt dereceli mahkemeleri bağlar.",
+        "D": "Hâkim yorum yaparken, mahkeme içtihatlarından ve bilimsel görüşlerden de yararlanır.",
+        "E": "İstisna hükümlerinin geniş yorumlanması temel bir hukuk kuralıdır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sınırlama, yasaklama getiren ya da kuraldan ayrılarak istisna getiren kanun hükümlerinin uygulama alanı yorum yoluyla genişletilemez. Yani bu tür hükümlerin dar yorumlanması temel bir hukuk kuralıdır."
+    },
+    {
+      "soru_no": 19,
+      "soru": "Aşağıdakilerden hangisi bir hukuki fiildir?",
+      "secenekler": {
+        "A": "Sınıfta kalan öğrencinin, hocasının arabasının camını kırması",
+        "B": "Balıkçı Ali’nin teknesinin fırtınada alabora olması",
+        "C": "Aziz’in yıldırım çarpması sonucu ölmesi",
+        "D": "Bir kadının kocasının ölümüyle dul kalması",
+        "E": "Bir kişinin 18 yaşını doldurması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kendilerine hukuki sonuç bağlanmış olan insan fiilleri birer hukuki olay oluşturup bunlara hukuki fiil denilir. O hâlde geniş anlamda hukuki olay deyimi hukuki fiili de kapsamaktadır. Ancak diğer olaylardan farklı olarak insanların kendi iradeleri ile gerçekleştirdikleri ve kendilerine hukuki sonuç bağlanmış davranışlarına hukuki fiil adı verilir. Hukuki fiiller, hukuka uygun veya hukuka aykırı olabilirler."
+    },
+    {
+      "soru_no": 20,
+      "soru": "Devletin faaliyet alanının savunma, güvenlik ve adalet hizmetleriyle sınırlı olmasını, diğer alanlara devletin müdahale etmemesini ve bunların piyasanın kendi koşullarıyla şekillenmesini savunan devlet anlayışı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Mülk devlet",
+        "B": "Sosyal devlet",
+        "C": "Faşist devlet",
+        "D": "Jandarma devlet",
+        "E": "Polis devleti"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Devletin faaliyet alanı savunma, güvenlik ve adalet hizmetleriyle sınırlı olmalı, bunların dışında kalan diğer alanlara devlet müdahale etmemeli ve bunlar piyasanın kendi koşullarıyla şekillenmelidir. Bu tür devlete jandarma devlet ismi de verilmektedir. CEVAP AN"
+    }
+  ]
+}
