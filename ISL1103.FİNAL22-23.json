@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "I. Bu hakları sosyal, ekonomik ve kültürel haklar oluşturmaktadır.\nII. Tarihsel süreç içerisinde en son ortaya çıkan haklardır.\nIII. Bu haklar işçi sınıfı ile sermaye sınıfının çatışmasına dayanır.\nYukarıdakilerden hangisi ya da hangileri ikinci kuşak haklar için söylenebilir?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "I ve III. Öncülde ikinci kuşak haklarına ilişkin bilgiler verilmiştir. II. öncüldeki bilgi üçüncü kuşak hakları IV. öncüldeki bilgi birinci kuşak haklarına ilişkindir."
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Aşağıdakilerden hangisi çekişmesiz bir yargı işi değildir?",
+      "secenekler": {
+        "A": "Mirasçılık belgesi alma talebine ilişkin yargılama faaliyeti",
+        "B": "Yabancı mahkeme kararlarının tanınması ve tenfizi",
+        "C": "İsmin değiştirilmesi",
+        "D": "Gaiplik kararı verilmesi",
+        "E": "Terk eden eşin eve davet edilmesi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Yabancı mahkeme kararlarının tanınması ve tenfizi çekişmesiz yargı işi değildir."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "1982 Anayasası'nda yer alan ve \"Hiç kimse kanunen tabi olduğu merci dışında bir mahkemece yargılanamaz.\" şeklinde ifade edilen anayasa hükmü aşağıdaki ilkelerden hangisinin sonucudur?",
+      "secenekler": {
+        "A": "Doğal Hâkim İlkesi",
+        "B": "Masumiyet Karinesi",
+        "C": "Suçta ve Cezada Kanunilik İlkesi",
+        "D": "İyi Niyet İlkesi",
+        "E": "Yargı Bağımsızlığı İlkesi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında düşüncesini bildirmek aşağıdakilerden hangisinin idari görevidir?",
+      "secenekler": {
+        "A": "Anayasa Mahkemesi",
+        "B": "Danıştay",
+        "C": "Kamu Başdenetçiliği",
+        "D": "Sayıştay",
+        "E": "Hâkimler ve Savcılar Kurulu"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Danıştay'ın idari görevi, kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında düşüncesini bildirmektir."
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi bir görgü kuralıdır?",
+      "secenekler": {
+        "A": "Hasta ziyaretinde bulunma",
+        "B": "Namaz kılmak",
+        "C": "Vergi vermek",
+        "D": "Motorlu araçların yolun sağından gitmesi",
+        "E": "Hırsızlık yapmamak"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Hasta ziyaretinde bulunma bir görgü kuralıdır."
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Aşağıdakilerden hangisi bağımlı haklardandır?",
+      "secenekler": {
+        "A": "İpotek hakkı",
+        "B": "Mülkiyet hakkı",
+        "C": "Sağlık hakkı",
+        "D": "Alacağın temliki hakkı",
+        "E": "İbra"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Bağımlı haklar Bağımsız haklara bağlılığı bulunan haklardır. Asıl hak bulunmaksızın mevcut olmayan haklardır. Bunlar, fer'i ve yan haklardır. Bağımlı hakların amacı, asıl hakların amacına ulaşmasına yardımcı olma (alacaklının kefile karşı olan hakkı) bu hakları güçlendirmek (ipotek hakkı), güvence vermek veya bu hakları genişletmektir (sözleşmeden doğan faiz talepleri). Bağımlı hakların kaderi asıl hak olan bağımsız hakka bağlıdır. Bağımsız haklar sona erdiğinde bağımlı haklar da kendiliğinden kanundan dolayı sona erer. Aynı şekilde bağımlı hak, asıl hak olan bağımsız hakkın devrinde de devralan kişiye geçer"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Daha önce bir kimsenin sahip olduğu hakkın hukuki işlem veya miras yoluyla bir başka kişiye aktarımının sağlanmasına ne ad verilir?",
+      "secenekler": {
+        "A": "Devren kazanma",
+        "B": "Aslen kazanma",
+        "C": "Tesisen kazanma",
+        "D": "Kişilik hakkı",
+        "E": "Velayet hakkı"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Soruda devren kazanmanın tanımı verilmiştir."
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Aşağıdakilerden hangisi menfi tespit davalarında özellikle ispat edilmesi gereken bir dava şartıdır?",
+      "secenekler": {
+        "A": "Hukuki yarar",
+        "B": "Derdestlik",
+        "C": "Kesin hüküm",
+        "D": "İki tarafın bulunması",
+        "E": "Geçerli vekalet"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Ceza Hukuku'ndaki yaptırım türleri aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Hapis- adli para cezası- güvenlik tedbiri",
+        "B": "Hapis- güvenlik tedbiri- idari para cezası",
+        "C": "Hapis- adli para cezası idari para cezası",
+        "D": "Hapis- disiplin cezası- tazminat sorumluluğu",
+        "E": "Adli para cezası- idari para cezası- tazminat sorumluluğu"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Yaptırım, hukuk kurallarında ceza hukuku alanında hapis, adli para cezası, güvenlik tedbirleri şeklinde; idare hukuku alanında idari yaptırım, disiplin cezası şeklinde; özel hukukta ise tazminat sorumluluğu şeklinde kendisini göstermektedir. Çalışmamız bu sistematik üzerinden kendisini göstermektedir."
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "I. Tek bir anayasası vardır.\nII. Basit yapılı devlet şeklinde de adlandırılır.\nIII. Tek bir yasama, yürütme ve yargı organına sahiptir.\nÖzellikleri verilen devlet şekli aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Bölgeli Devlet",
+        "B": "Federal Devlet",
+        "C": "Üniter Devlet",
+        "D": "Federe Devlet",
+        "E": "Monarşik Devlet"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "\"Tek yapılı\", \"basit yapılı\" veya \"tekil devlet\" şeklinde de adlandırılan üniter devlet, güçlü bir merkezi otoriteye sahip ve bütün yetkilerin başkent teşkilatında tutulduğu devlet şeklidir. Tek bir yasama, yürütme ve yargı organı ve tek bir anayasası vardır."
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Aşağıdakilerden hangisi hukuki bir olay değildir?",
+      "secenekler": {
+        "A": "Başkasına ait bir malı işleme",
+        "B": "Nişanlanma",
+        "C": "Zina yapan eşi affettiğini açıklama",
+        "D": "Borçluya temerrüt ihtarı gönderme",
+        "E": "Boş bir araziye yıldırım düşmesi"
+      },
+      "dogru_cevap": "Iptal",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Yazılı bir hukuk kuralının anlamı tespit edilirken dil bilgisi kaidelerinden yararlanarak hükmün ifade şeklini, kelimelerin sözlük anlamlarını, metin içerisindeki yerleri, cümlelerin yapısı gibi hususları esas alan yorum yöntemine ne ad verilir?",
+      "secenekler": {
+        "A": "Yasama yorumu",
+        "B": "Bilimsel yorum",
+        "C": "Lafzi yorum",
+        "D": "Sistematik yorum",
+        "E": "Tamamlayıcı yorum"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdakilerden hangisinde tüzel kişilerin kurulmasına ilişkin üç temel sisteme yer verilmiştir?",
+      "secenekler": {
+        "A": "İzin sistemi-denetim sistemi-serbest kuruluş sistemi",
+        "B": "İzin sistemi-denetim sistemi-normatif sistem",
+        "C": "İzin sistemi-serbest kuruluş sistemi-normatif sistem",
+        "D": "Serbest kuruluş sistemi-normatif sistem-onay sistemi",
+        "E": "Serbest kuruluş sistemi-onay sistemi-izin sistemi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "4721 sayılı Türk Medeni Kanunu m.1028 ile 743 sayılı Türk Kanunu Medenisi yürürlükten kaldırılmıştır. Bu yürürlükten kaldırma aşağıdakilerden hangisinin bir örneğidir?",
+      "secenekler": {
+        "A": "Örtülü ilga",
+        "B": "Kendiliğinden yürürlükten kalkma",
+        "C": "Mahkeme tarafından iptal edilme",
+        "D": "Zımni ilga",
+        "E": "Açık ilga"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "1982 Anayasası'na göre aşağıdakilerden hangisi mülkiyet hakkının sınırlandırılmasının sebeplerinden biridir?",
+      "secenekler": {
+        "A": "Millî güvenlik",
+        "B": "Kamu düzeni",
+        "C": "Kamu yararı",
+        "D": "Suç işlenmesinin önlenmesi",
+        "E": "Genel ahlakın korunması"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Mülkiyet hakkı, Anayasa m.35 ve Avrupa İnsan Hakları Sözleşmesi'nin 1. Ek Protokolü'nün 1. maddesi ile güvence alınmıştır. Anayasa m.35'e göre, \"Herkes, mülkiyet ve miras haklarına sahiptir. Bu haklar, ancak kamu yararı amacıyla, kanunla sınırlanabilir."
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Aşağıdakilerden hangisinde tüzel kişiler hakkında hükmedilebilecek güvenlik tedbirleri bir arada verilmiştir?",
+      "secenekler": {
+        "A": "Adli para cezası-müsadere",
+        "B": "Belli hakları kullanmaktan yoksun bırakma-iznin iptali",
+        "C": "Müsadere-iznin iptali",
+        "D": "Sınır dışı etme-müsadere",
+        "E": "Sınır dışı etme-belli hakları kullanmaktan yoksun bırakma"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Aynı davanın, daha önceden açılmış ve hâlen görülmekte olmasına ne ad verilir?",
+      "secenekler": {
+        "A": "Karşı dava",
+        "B": "Kanun yolu",
+        "C": "Derdestlik",
+        "D": "Usuli müktesep hak",
+        "E": "Yazılı delil başlangıcı"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Derdestlik, aynı taraflar arasında sebebi ve konusu aynı olan bir dava hâlihazırda görülmekte iken aynı davanın yeniden açılamayacağını ifade eder. Bu nedenle görülmekte olan bir dava varken, aynı davanın tekrardan açılmasına derdestlik engeldir."
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "I. Bir iradenin diğer irade üzerindeki hukuk düzeni tarafından tanınan ve korunan üstünlüğüdür.\nII. Hukuk düzeni tarafından korunan ve faydalanılması sahibinin iradesine bağlı bulunan menfaatlerdir.\nIII. Kişilerin hukuk düzeni tarafından korunan menfaatleridir.\n\"Halk\" kavramı ile ilgili yapılan tanımlar sırasıyla aşağıdaki teorilerden hangisine aittir?",
+      "secenekler": {
+        "A": "İrade Teorisi-Karma Teori-Menfaat Teorisi",
+        "B": "Menfaat Teorisi-İrade Teorisi-Karma Teori",
+        "C": "Menfaat Teorisi-Karma Teori-İrade Teorisi",
+        "D": "İrade Teorisi-Menfaat Teorisi-Karma Teori",
+        "E": "Karma Teori-Menfaat Teorisi-İrade Teorisi"
+      },
+      "dogru_cevap": "Iptal",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Aşağıdakilerden hangisi medeni yargı kolunda genel mahkemedir?",
+      "secenekler": {
+        "A": "Asliye hukuk mahkemesi",
+        "B": "Sulh hukuk mahkemesi",
+        "C": "Asliye ticaret mahkemesi",
+        "D": "Tüketici mahkemesi",
+        "E": "İcra mahkemesi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Genel mahkemeler başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Hısımlık ilişkileri açısından aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Eşlerden biri ile diğer eşin kan hısımları arasındaki hısımlığa kan hısımlığı denir.",
+        "B": "Evlat edinme yoluyla kurulan hısımlığa yapma veya yapay hısımlık da denilmektedir.",
+        "C": "Soy bağını ifade eden hısımlık kan hısımlığıdır.",
+        "D": "Biri diğerinden gelen altsoy ile üstsoydaki kişiler arasındaki hısımlığa üstsoy-altsoy kan hısımlığı denir.",
+        "E": "Biri diğerinden gelmeyip de ortak bir kökten gelen kişiler arasındaki hısımlığa yansoy kan hısımlığı denir."
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "I. Kullanma\nII. Yararlanma\nIII. Tasarrufta bulunma\nMülkiyet hakkı yukarıdakilerden hangisi ya da hangilerini kapsamaktadır?",
+      "secenekler": {
+        "A": "I ve III",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Yazılı bir hukuk kuralının anlamı tespit edilirken dil bilgisi kaidelerinden yararlanarak hükmün ifade şeklini, kelimelerin sözlük anlamlarını, metin içerisindeki yerleri, cümlelerin yapısı gibi hususları esas alan yorum yöntemine ne ad verilir?",
+      "secenekler": {
+        "A": "Sistematik yorum",
+        "B": "Yasama yorumu",
+        "C": "Bilimsel yorum",
+        "D": "Tamamlayıcı yorum",
+        "E": "Lafzi yorum"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Aynı cinsten iki kişinin evliliğine hukukun bağladığı sonuç aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Nispi butlan",
+        "B": "Adli para cezası",
+        "C": "Yokluk",
+        "D": "Mutlak butlan",
+        "E": "İdari yaptırım"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Aşağıdakilerden hangisi ilk itirazlardan biridir?",
+      "secenekler": {
+        "A": "Mahkemenin görevli olması",
+        "B": "Kesin yetki",
+        "C": "Kesin hüküm olmaması",
+        "D": "Derdestlik",
+        "E": "Tahkim itirazı"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "\"Türkiye'de işlenen suçlar hakkında Türk kanunları uygulanır.\" şeklindeki kanun hükmü, kanunların yer bakımından uygulanması konusunda aşağıdaki ilkelerden hangisinin benimsendiğini gösterir?",
+      "secenekler": {
+        "A": "Mülkilik",
+        "B": "Koruma",
+        "C": "Faile göre şahsilik",
+        "D": "Evrensellik",
+        "E": "Mağdura göre şahsilik"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Hukuki sözleşmelerin, sadece taraflar arasında hak ve borç doğurması aşağıdakilerden hangisiyle ifade edilir?",
+      "secenekler": {
+        "A": "Sözleşme özgürlüğü",
+        "B": "Borçların nisbiliği ilkesi",
+        "C": "Dürüstlük ilkesi",
+        "D": "Mülkiyet hakkı",
+        "E": "Hak arama hürriyeti"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümlemeye yetkili mercii aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yargıtay",
+        "B": "Anayasa Mahkemesi",
+        "C": "Bölge İdare Mahkemesi",
+        "D": "Uyuşmazlık Mahkemesi",
+        "E": "Danıştay"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Aşağıdakilerden hangisi negatif statü haklarından biri değildir?",
+      "secenekler": {
+        "A": "Özel hayatın gizliliği",
+        "B": "Sağlık hakkı",
+        "C": "Kişi dokunulmazlığı",
+        "D": "Konut dokunulmazlığı",
+        "E": "Din ve vicdan özgürlüğü"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Aşağıdakilerden hangisi objektif bir ahlak kuralı değildir?",
+      "secenekler": {
+        "A": "Yalan söylememek",
+        "B": "Emaneti korumak",
+        "C": "Yoksullara yardım etmek",
+        "D": "Dürüst olmak",
+        "E": "Verilen sözü tutmak"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Bir tüzel kişinin ehliyetinin amacı ile sınırlı olması ilkesi aşağıdakilerden hangisiyle adlandırılır?",
+      "secenekler": {
+        "A": "Normatif sistem",
+        "B": "Yerleşim yeri",
+        "C": "Fiil ehliyeti",
+        "D": "Özgüleme",
+        "E": "Ultra vires"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Aşağıdakilerden hangisi üçüncü kuşak haklardan biri değildir?",
+      "secenekler": {
+        "A": "Kamu hizmetine girme hakkı",
+        "B": "Çevre hakkı",
+        "C": "Herkesin insanlığın ortak mal varlığından yararlanma hakkı",
+        "D": "Gelişme hakkı",
+        "E": "Barış hakkı"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Devletin ekonomik piyasaya müdahale etmemesini savunan devlet anlayışı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sosyal devlet",
+        "B": "Monarşist devlet",
+        "C": "Sosyalist devlet",
+        "D": "Liberal devlet",
+        "E": "Nasyonal sosyalist devlet"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdakilerden hangisi ceza soruşturması evresinde şüphelinin tutuklanmasına karar veren mercidir?",
+      "secenekler": {
+        "A": "Yargıtay",
+        "B": "Cumhuriyet başsavcılığı",
+        "C": "Asliye ceza mahkemesi",
+        "D": "Ağır ceza mahkemesi",
+        "E": "Sulh ceza hâkimliği"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "İntifa ve sükna (oturma) hakları ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Bağımsız haklardır.",
+        "B": "Kurulduktan sonra kural olarak üçüncü şahıslara devredilemez.",
+        "C": "Bu haklar mirasçılara geçer.",
+        "D": "Herhangi bir hakka bağlı olmayan haklardır.",
+        "E": "Hak sahibinin kişiliğine bağlı olarak kurulur."
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Zarar görenin kişilik değerlerinde kendi istemi dışında meydana gelen eksilme nedeniyle çekilen manevi üzüntülerin, ıstırap, acı ve kederlerin dindirilmesi amacıyla zarar veren tarafından ödenmesi gereken bedeli ifade eden özel hukuk yaptırımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Manevi tazminat",
+        "B": "Geçersizlik",
+        "C": "Maddi tazminat",
+        "D": "Butlan",
+        "E": "Yokluk"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Bir kişi topluluğunda hukuki bir sonucu gerçekleştirmek üzere yeterli sayıda kişinin iradelerini aynı yönde açıklamalarıyla oluşan hukuki işlemlere ne ad verilir?",
+      "secenekler": {
+        "A": "İki taraflı hukuki işlemler",
+        "B": "Sözleşmeler",
+        "C": "Kararlar",
+        "D": "Tek taraflı hukuki işlemler",
+        "E": "Müşterek hukuki işlemler"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Hayat tecrübelerine göre kişinin ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedinin bulunamamış olması hâlinde aşağıdakilerin hangisinden söz edilir?",
+      "secenekler": {
+        "A": "Birlikte ölüm karinesi",
+        "B": "Ölüm karinesi",
+        "C": "Gaiplik",
+        "D": "Ölüm",
+        "E": "Kişiliğin feshi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisi bir uyuşmazlığın ilk olarak incelendiği ve karara bağlandığı mahkemeyi göstermektedir?",
+      "secenekler": {
+        "A": "Temyiz mahkemesi",
+        "B": "İstinaf mahkemesi",
+        "C": "İlk derece mahkemesi",
+        "D": "Arabulucu",
+        "E": "Karar düzeltme mahkemesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Aşağıdakilerden hangisi Anayasa Mahkemesi'nin Yüce Divan sıfatıyla yargılayabileceği kişilerden biri değildir?",
+      "secenekler": {
+        "A": "Bölge adliye mahkemesi üyesi",
+        "B": "TBMM Başkanı",
+        "C": "Anayasa Mahkemesi üyesi",
+        "D": "Hava Kuvvetleri Komutanı",
+        "E": "Sayıştay üyesi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Aşağıdakilerden hangisi bir dava şartı değildir?",
+      "secenekler": {
+        "A": "Görev",
+        "B": "Tahkim ilk itirazı",
+        "C": "Gider avansı",
+        "D": "Dava ehliyeti",
+        "E": "Hukuki yarar"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    }
+  ]
+}

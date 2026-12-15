@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Aşağıdakilerin hangisinde tüzel kişinin unsurlarından birine yer verilmiştir?",
+      "secenekler": {
+        "A": "Sicile kayıt",
+        "B": "Kazanç paylaşmayı hedefleme",
+        "C": "Kamuya yararlılık",
+        "D": "Ticari işletme işletilmesi",
+        "E": "Örgütlenme"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Ceza yargısı aşağıdaki yargı yollarından (kollarından) hangisinin içine girmektedir?",
+      "secenekler": {
+        "A": "Anayasa Yargısı",
+        "B": "Medeni Yargı",
+        "C": "Adli Yargı",
+        "D": "Uyuşmazlık Yargısı",
+        "E": "İdari Yargı"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Özel teşebbüsün söz konusu olmadığı, üretim araçlarının özel mülkiyetine izin verilmediği, ekonominin, planlama komitelerinin oluşturduğu çalışma ağları tarafından idare edilen merkezî bir planlama çerçevesinde şekillendirildiği devlet şekli aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sosyal devlet",
+        "B": "Liberal devlet",
+        "C": "Hukuk devleti",
+        "D": "Polis devleti",
+        "E": "Sosyalist devlet"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Kamu alacağının tahsil edilmesinden kaynaklanan uyuşmazlıklar aşağıdaki dava türlerinden hangisinin konusunu oluşturur?",
+      "secenekler": {
+        "A": "Ceza davası",
+        "B": "Vergi davası",
+        "C": "İptal davası",
+        "D": "İdari sözleşmelerden kaynaklanan dava",
+        "E": "Tam yargı davası"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümlemeye yetkili mercii aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Danıştay",
+        "B": "Anayasa Mahkemesi",
+        "C": "Bölge İdare Mahkemesi",
+        "D": "Uyuşmazlık Mahkemesi",
+        "E": "Yargıtay"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Yazılı bir hukuk kuralının anlamı tespit edilirken dil bilgisi kaidelerinden yararlanarak hükmün ifade şeklini, kelimelerin sözlük anlamlarını, metin içerisindeki yerleri, cümlelerin yapısı gibi hususları esas alan yorum yöntemine ne ad verilir?",
+      "secenekler": {
+        "A": "Bilimsel yorum",
+        "B": "Yasama yorumu",
+        "C": "Lafzi yorum",
+        "D": "Sistematik yorum",
+        "E": "Tamamlayıcı yorum"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Tarihî gelişim süreçleri dikkate alınarak yapılan hak sınıflandırması aşağıdakilerin hangisinde doğru verilmiştir?",
+      "secenekler": {
+        "A": "Koruyucu haklar-isteme hakları-katılma hakları",
+        "B": "Gölge etmeme hakları-Yeni Haklar",
+        "C": "Pozitif statü hakları-negatif statü hakları-aktif statü hakları",
+        "D": "Kamu hakları-özel haklar",
+        "E": "Birinci kuşak haklar-ikinci kuşak Haklar-üçüncü kuşak haklar"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Aşağıdakilerden hangisi Anayasa Mahkemesinin görevlerinden biri değildir?",
+      "secenekler": {
+        "A": "Anayasa'ya aykırılık iddiasına dayanan bireysel başvuruları incelemek",
+        "B": "Yüce divan sıfatıyla yargılama yapmak",
+        "C": "Mahkemelerin uygulayacakları kanun hükmü hakkında Anayasa'ya aykırılık itirazlarını incelemek",
+        "D": "Dernekleri ve vakıfları denetlemek",
+        "E": "Cumhurbaşkanlığı kararnamelerinin Anayasa'ya esas ve şekil bakımından uygunluğunu denetlemek"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Bir idari işlem ve eyleme karşı yargı yolunu kapalı tutmak aşağıdakilerden hangisini ihlal eder?",
+      "secenekler": {
+        "A": "Tabi hâkim ilkesi",
+        "B": "Yargı makamının bağımsızlığı ilkesi",
+        "C": "Eşitlik ilkesi",
+        "D": "Masumiyet karinesi",
+        "E": "Hak arama hürriyeti"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Geçerli bir şekle uyulmadan yapılmış olan bir taşınmaz satımı sözleşmesinin tabi olduğu hukuki sonuç aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İptal edilebilirlik",
+        "B": "Kesin hükümsüzlük",
+        "C": "Eksiklik",
+        "D": "Yokluk",
+        "E": "Kısmi hükümsüzlük"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "I. İntifa (yararlanma) hakkı\nII. Sükna (oturma) hakkı\nIII. Mülkiyet hakkı\nYukarıdakilerden hangisi ya da hangileri devredilemeyen haklara örnek olarak gösterilebilir?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "Yalnız I",
+        "D": "Yalnız III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Hâkime takdir yetkisi veren boşluk türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Mevzuat boşluğu",
+        "B": "Tüzük boşluğu",
+        "C": "Hukuk boşluğu",
+        "D": "Hüküm içi boşluk",
+        "E": "Kanun boşluğu"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Hayat tecrübelerine göre kişinin ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedinin bulunamamış olması hâlinde aşağıdakilerin hangisinden söz edilir?",
+      "secenekler": {
+        "A": "Gaiplik",
+        "B": "Ölüm karinesi",
+        "C": "Ölüm",
+        "D": "Birlikte ölüm karinesi",
+        "E": "Kişiliğin feshi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Aşağıdakilerden hangisi vergi mahkemeleri için kural olarak davanın açılacağı süreyi gösterir?",
+      "secenekler": {
+        "A": "30 gün",
+        "B": "10 gün",
+        "C": "120 gün",
+        "D": "60 gün",
+        "E": "90 gün"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Zarar veren kişinin, araç yerine zararı parasal olarak defaten veya kısım kısım tazmin etmesi yolu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sözleşmesel tazminat",
+        "B": "Haksız fiil ifası",
+        "C": "Nakden tazmin",
+        "D": "Manevi tazminat",
+        "E": "Aynen tazmin"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "İşlemi yapan kişinin mal varlığının pasifini çoğaltan hukuki işlem türüne ne ad verilir?",
+      "secenekler": {
+        "A": "Borçlandırıcı işlem",
+        "B": "Kişiliği ilgilendiren hukuki işlem",
+        "C": "Tek taraflı hukuki işlem",
+        "D": "Yöneltilmesi gerekmeyen irade beyanına dayanan hukuki işlem",
+        "E": "Kazandırıcı işlem"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "25.08.2025 günü B'yi rızasına aykırı biçimde bir bağ evine kilitleyen A, 01.09.2025 günü B'yi serbest bırakmıştır. Bu olaya ilişkin değerlendirmelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Suç, 01.09.2025 tarihinde sona ermiştir.",
+        "B": "Fail hakkında uygulanacak olan kanun hükmü, 5237 sayılı Türk Ceza Kanunu'dur.",
+        "C": "Suç şikâyete tabi bir suç olsaydı, şikâyet süresi 01.09.2025 tarihinde başlardı.",
+        "D": "Suçun işlenme anı, 25.08.2025 tarihidir.",
+        "E": "Kişi hürriyetinden yoksun kılma suçuna ilişkin olarak 28.08.2025 tarihinde bir yasal değişiklik yapılsa ve suçun cezası artırılsaydı, fail hakkında yeni ceza miktarı uygulanırdı."
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aynı amaca yönelik, bir dizi toplumsal ilişkiyi düzenleyen hukuk kurallarının oluşturduğu kümeye ne ad verilir?",
+      "secenekler": {
+        "A": "Hukuki kurum",
+        "B": "Hukuki olgu",
+        "C": "Hukuki sonuç",
+        "D": "Hukuki fiil",
+        "E": "Hukuki yaptırım"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Hukukun bir hukuki işlemin var olması için öngördüğü kurucu unsurlarındaki eksiklik aşağıdakilerden hangisi ile ifade edilir?",
+      "secenekler": {
+        "A": "Topal muamele",
+        "B": "İptal kabiliyeti",
+        "C": "Yokluk",
+        "D": "Askıda hükümsüzlük",
+        "E": "Tek taraflı bağlamazlık"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Türkiye Anayasa Mahkemesine bireysel başvuru hakkını ne zaman tanımıştır?",
+      "secenekler": {
+        "A": "1960",
+        "B": "2012",
+        "C": "2010",
+        "D": "1982",
+        "E": "1925"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    }
+  ]
+}

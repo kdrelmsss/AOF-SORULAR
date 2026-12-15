@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Aşağıdakilerden hangisi hakların kaybına sebebiyet vermez?",
+      "secenekler": {
+        "A": "Kayıp",
+        "B": "Terk",
+        "C": "Devir",
+        "D": "Zaman aşımı",
+        "E": "Aslen kazanma"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 9 HAKLARIN KAYBI başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Aşağıdakilerden hangisi kural olarak çekişmesiz yargı işinin bir özelliğidir?",
+      "secenekler": {
+        "A": "Yargılamada karşılıklı iki tarafın bulunması",
+        "B": "Asliye hukuk mahkemesinin görevli olması",
+        "C": "Hâkimin kendiliğinden harekete geçmesi",
+        "D": "Uyuşmazlığın bulunması",
+        "E": "Talep edenin subjektif hakkının varlığı"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 13 Açıkça belirtilmiş, hakimin resen harekete geçmesi çekişmesiz yargının bir özelliğidir."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Özgürlüğün \"başkalarına zarar vermeyen her şeyi yapabilmek\" şeklinde ilk defa tanımlandığı belge aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Mecelle-i Ahkâm-ı Adliye",
+        "B": "İnsan Hakları Evrensel Beyannamesi",
+        "C": "Avrupa İnsan Hakları Sözleşmesi",
+        "D": "Sened-i İttifak",
+        "E": "Fransız İnsan ve Yurttaş Hakları Bildirisi"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 8 1789 Fransız İnsan ve Yurttaş Hakları Bildirisinde yapılan tanıma göre özgürlük, \"başkalarına zarar vermeyen her şeyi yapabilmektir.\""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Bir hukuk kuralının yürürlüğe girdikten sonra, yürürlükten kalkana kadar kapsamına giren olaylara uygulanması kuralına ne ad verilir?",
+      "secenekler": {
+        "A": "Hukuk kurallarının zaman bakımından uygulanması",
+        "B": "Hukuk kurallarının kanun bakımından uygulanması",
+        "C": "Hukuk kurallarının mahkeme bakımından uygulanması",
+        "D": "Hukuk kurallarının yer bakımından uygulanması",
+        "E": "Hukuk kurallarının ülke bakımından uygulanması"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 2 Hukuk kurallarının zaman bakımından uygulanmasında ana kural, bir hukuk kuralının yürürlüğe girdikten sonra, yürürlükten kalkana kadar kapsamına giren olaylara uygulanmasıdır."
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi kendisine bırakılan mirasta hak sahibi olamaz?",
+      "secenekler": {
+        "A": "Anne ve babası ölmüş olan üç yaşındaki kişi",
+        "B": "Ömür boyu hapisle cezalandırılan kişi",
+        "C": "20 yaşındaki akıl hastası kişi",
+        "D": "Annesinden ölü doğmuş çocuk",
+        "E": "Bitkisel hayata girmiş olan kişi"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Aşağıdakilerden hangisi devletlerin barışçıl yollarla kurulmasının bir örneğidir?",
+      "secenekler": {
+        "A": "Bosna Hersek",
+        "B": "Çekya",
+        "C": "Kosova",
+        "D": "Türkiye",
+        "E": "Sırbistan"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Bir mahkemede görülmekte olan davada uygulanacak hukuk kuralının taraflarca Anayasa'ya aykırılığının iddia edilmesi ve bunun mahkeme tarafından ciddiye alınması veya mahkeme tarafından uygulanacak normun Anayasa'ya aykırı olduğunun düşünülmesi durumunda, bu iddianın mahkeme tarafından Anayasa Mahkemesi'ne 'itiraz' olarak götürülmesi yoluna ne ad verilir?",
+      "secenekler": {
+        "A": "Bireysel başvuru",
+        "B": "Somut norm denetimi",
+        "C": "Yüce divan yargılaması",
+        "D": "Soyut norm denetimi",
+        "E": "İstinaf"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Cumhurbaşkanlığı kararnameleri, yayımdan sonraki bir tarih belirlenmemişse ne zaman yürürlüğe girer?",
+      "secenekler": {
+        "A": "Resmî Gazete'de yayımının üzerinden 30 gün geçince",
+        "B": "TBMM'de kabul edildiği tarihte",
+        "C": "Resmî Gazete'de yayımlanmasının ertesi gününden itibaren kırk beşinci günün sona ermesi ile",
+        "D": "Cumhurbaşkanlığı sözcüsü tarafından kamuoyuna duyurulduğu tarihte",
+        "E": "Resmî Gazete'de yayımlandıkları gün"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 1 Cumhurbaşkanlığı kararnameleri ve Cumhurbaşkanı tarafından çıkarılan yönetmelikler, yayımdan sonraki bir tarih belirlenmemişse, Resmî Gazete'de yayımlandıkları gün yürürlüğe girer."
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Aşağıda verilen adlî yargı alanındaki mahkemelerden hangisi özel mahkemeler kategorisinde yer almaz?",
+      "secenekler": {
+        "A": "İş mahkemesi",
+        "B": "Ticaret mahkemesi",
+        "C": "Asliye hukuk mahkemesi",
+        "D": "Tüketici mahkemesi",
+        "E": "İcra mahkemesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 13 Genel mahkemeler çözümlenen uyuşmazlığın belirli kişi veya kişilerle sınırlanmadığı, mal varlığı ve şahıs varlığı davaları bakımından genel olarak görevli olduğu kabul edilen mahkemelerdir. Bu mahkemeler, hukukumuzda asliye hukuk mahkemeleridir."
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "I. Sınırlayıcı yenilik doğuran haklar\nII. Değiştirici yenilik doğuran haklar\nIII. Bozucu yenilik doğuran haklar\nIV. Kurucu yenilik doğuran haklar\nYukarıdakilerden hangisi ya da hangileri yenilik doğuran haklar kategorisinde yer almaz?",
+      "secenekler": {
+        "A": "III ve IV",
+        "B": "Yalnız II",
+        "C": "Yalnız I",
+        "D": "II ve III",
+        "E": "Yalnız IV"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Dava ehliyetinin eksikliği durumunda mahkeme, aşağıdaki kararlardan hangisini verecektir?",
+      "secenekler": {
+        "A": "Davanın açılmamış sayılmasına",
+        "B": "Davanın ertelenmesine",
+        "C": "Davanın usulden reddine",
+        "D": "Davanın esastan reddine",
+        "E": "Eksikliğin giderilmesine"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 11 Dava ehliyeti dava şartlarındandır. Dava şartlarının varlığı durumunda mahkeme açılan davayı incelemek ve görmek zorundadır. Dava şartlarının mevcut olmadığı durumda ise, mahkeme davanın usulden reddine karar verecektir."
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "İdari yargı yolundaki ilk derece mahkemeleri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İdare ve Vergi Mahkemeleri",
+        "B": "Danıştay'ın İlgili Hukuk Daireleri",
+        "C": "Sulh Hukuk Mahkemeleri",
+        "D": "Asliye Hukuk Mahkemeleri",
+        "E": "Bölge İdare Mahkemeleri"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 12 İdari yargı yolundaki ilk derece mahkemeleri idare ve vergi mahkemeleridir. İdari uyuşmazlığın niteliğine bağlı olarak uyuşmazlıklar ilk olarak bu mahkemelerde çözümlenir."
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdakilerden hangisi bir derneğin üyelerinin menfaatlerinin korunması amacıyla açılan davadır?",
+      "secenekler": {
+        "A": "Tespit davası",
+        "B": "Seçimlik dava",
+        "C": "Belirsiz alacak davası",
+        "D": "Topluluk davası",
+        "E": "Tam yargı davası"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 11 Paragrafta açıkça dernekten bahsetmektedir."
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Aşağıdakilerden hangisi hiçbir organ, makam, merci veya kişinin, yargı yetkisinin kullanılmasında hâkimlere veya mahkemelere emir ve talimat veremeyeceğini, genelge gönderemeyeceğini, tavsiye ve telkinde bulunamayacağını, bu tür bir yetkinin kullanılmasına izin veren yasal düzenlemelerin yürürlüğe konulamayacağını ifade etmektedir?",
+      "secenekler": {
+        "A": "Yargısal emir",
+        "B": "Yargı vesayeti",
+        "C": "Kuvvetler ayrılığı",
+        "D": "Yargının üstünlüğü",
+        "E": "Yargı bağımsızlığı"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Bir hukuki işlemin kurucu şartları sağlaması ancak geçerlilik koşullarını bünyesinde bulundurmaması aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yokluk",
+        "B": "Müsadere",
+        "C": "İmkânsızlık",
+        "D": "Butlan",
+        "E": "Cebrî icra"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 10 Butlan Bir hukuki işlemin kurucu şartları sağlaması ancak geçerlilik koşullarını bünyesinde bulundurmaması demektir."
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Sanığın, işlediği iddia olunan suç anında görevli ve yetkili olan hâkimi ve mahkemesi kim ve neresi ise, o hâkim ve mahkemenin huzuruna çıkartılması anlamına gelen hukuk kuralı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Eşitlik ilkesi",
+        "B": "Hakimin bağımsızlığı ilkesi",
+        "C": "Ölçülülük ilkesi",
+        "D": "Tabii hakim ilkesi",
+        "E": "Hakimin tarafsızlığı ilkesi"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Bir olay için konulmuş hukuk kuralının, hakkında hüküm konulmamış bir olaya uygulanması suretiyle doldurulmasına ne ad verilir?",
+      "secenekler": {
+        "A": "Sistematik yorum",
+        "B": "Kıyas",
+        "C": "Hâkimin takdir yetkisi",
+        "D": "Hâkimin hüküm kurması",
+        "E": "Hâkimin hukuk yaratması"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 3 Bir olay için konulmuş hukuk kuralının hakkında hüküm konulmamış bir olaya uygulanması suretiyle doldurulmasına Kıyas denir."
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisi tek taraflı bir hukuki işlemdir?",
+      "secenekler": {
+        "A": "Vakıf Kurma",
+        "B": "Şirket Sözleşmesi yapma",
+        "C": "Evlilik Sözleşmesi yapma",
+        "D": "Miras Paylaşma Sözleşmesi yapma",
+        "E": "Kira Sözleşmesi yapma"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 7 Arzu edilen hukuki sonucun gerçekleşmesi için bir tek şahsın irade beyanının yeterli olduğu hukuki işlemlere tek taraflı hukuki işlem denir. Örneğin vakıf kurma"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Hapis cezalarını bünyesinde barındıran hukuk yaptırımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Özel hukuk yaptırımları",
+        "B": "Cezai yaptırımlar",
+        "C": "Güvenlik tedbirleri",
+        "D": "Cebri icra",
+        "E": "İdari yaptırımlar"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 10 Cezai yaptırımlar, hürriyeti bağlayıcı nitelikte olabilir. Hapis cezalarının ana özelliği, kişiyi özgürlüğünden mahrum bırakıcı nitelikte olmasıdır. İdari yaptırımlar ise, kişiyi hürriyetinden mahrum bırakamaz. İdareler, hapis cezası veremezler."
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Aşağıdakilerden hangisi hukuken bir vakıf türü değildir?",
+      "secenekler": {
+        "A": "Sanatkârlar vakfı",
+        "B": "Cemaat vakfı",
+        "C": "Esnaf vakfı",
+        "D": "Mülhak vakıf",
+        "E": "Mazbut vakıf"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 6 Vakıflar kanunu'nda sanatkarlar vakfı diye bir vakıf türüne yer verilmemiştir."
+    }
+  ]
+}

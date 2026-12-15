@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Aşağıdakilerden hangisi kural olarak çekişmesiz yargı işinin bir özelliğidir?",
+      "secenekler": {
+        "A": "Uyuşmazlığın bulunması",
+        "B": "Yargılamada karşılıklı iki tarafın bulunması",
+        "C": "Hâkimin kendiliğinden harekete geçmesi",
+        "D": "Talep edenin subjektif hakkının varlığı",
+        "E": "Asliye hukuk mahkemesinin görevli olması"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 13 Açıkça belirtilmiş, hakimin resen harekete geçmesi çekişmesiz yargının bir özelliğidir."
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Cebrî icranın yerine getirilmesinde kural olarak yetkili otorite aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sulh Ceza Hakimliği",
+        "B": "İcra daireleri",
+        "C": "İdare mahkemeleri",
+        "D": "Noter",
+        "E": "Sulh hukuk mahkemeleri"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 10 Bu konuda kural olarak yetkili olan otoriteler, icra daireleridir. İcra dairelerinin, özel hukuktan kaynaklı bir hakkın sağlanabilmesi için sahip olduğu yetkiler zorlayıcı (cebri) niteliktedir."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Kişilerin haklarını zor kullanarak elde etmelerine ne ad verilir?",
+      "secenekler": {
+        "A": "İhkak-ı hak",
+        "B": "Temyiz",
+        "C": "Tahkim",
+        "D": "İstinaf",
+        "E": "İstinkâf"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 11 İlkel ataerkil toplumlarda aile, klan, aşiret gücü gibi dayanaklarla kişinin hakkını kendisinin zorla koruması ve alması makul görülürken, devletin var olması ve toplumsal barışı sağlayan gücün kendisi olması ile kişilerin haklarını zor kullanarak elde etmeleri (ihkak-ı hak) yasaklandı."
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Bir hukuk kuralının yorumlanması ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Yorumda ilk başvurulacak dayanak noktası kuralın lafzıdır.",
+        "B": "Yorumda başvurulacak araçlardan biri de hükmün amacıdır.",
+        "C": "Yorum yapılırken kuralın mevzuatta bulunduğu yer ve diğer hükümlerle olan ilişkisi de nazara alınmalıdır.",
+        "D": "Yorumda yorumun yapıldığı zamandaki şartlar ve ihtiyaçlar da nazara alınmalıdır.",
+        "E": "Hâkim yorumu bizzat yapmak zorunda olduğundan diğer mahkemelerin içtihatlarından yararlanamaz."
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 3 Hâkim yorum yaparken, mahkeme içtihatlarından da yararlanır (TMK m.1/3)"
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Davacının talep sonucu, bir hakkın mevcut olup olmadığı, bir hukuki ilişkinin varlığı veya yokluğu yahut da bir belgenin sahte olup olmadığına ilişkin ise, o dava ne tür bir davadır?",
+      "secenekler": {
+        "A": "Grup davası",
+        "B": "Eda davası",
+        "C": "Belirsiz alacak davası",
+        "D": "Mukabil dava",
+        "E": "Tespit davası"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 11 Davacının talep sonucu, bir hakkın mevcut olup olmadığı, bir hukuki ilişkinin varlığı veya yokluğu yahut da bir belgenin sahte olup olmadığına ilişkin ise, o dava bir tespit davasıdır."
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Aşağıdakilerden hangisi nesebin reddi davasının dâhil olduğu dava türüdür?",
+      "secenekler": {
+        "A": "Menfi tespit davası",
+        "B": "Kısmi dava",
+        "C": "Geçmişe etkili inşai dava",
+        "D": "Geleceğe etkili inşai dava",
+        "E": "Seçimlik dava"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 11 Nesebin reddi davası babalık davası gibi aynı özelliğe sahip olduğundan geçmişe etkilidir"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Aşağıdakilerden hangisi mal varlığı haklarının özelliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Aktif ve pasiften oluşurlar.",
+        "B": "Aktif kısma para ile ölçülebilen her şey dâhildir.",
+        "C": "Pasif kısma ise borçlar dâhildir.",
+        "D": "Mal varlığı hakları miras yoluyla geçebilirler.",
+        "E": "Mal varlığı hakları sağlar arasında devredilemezler."
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 9 Malvarlığı hakları başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Bir hukuki işlemin kurucu şartları sağlaması ancak geçerlilik koşullarını bünyesinde bulundurmaması aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yokluk",
+        "B": "Cebrî icra",
+        "C": "Butlan",
+        "D": "Müsadere",
+        "E": "İmkânsızlık"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 10 Butlan Bir hukuki işlemin kurucu şartları sağlaması ancak geçerlilik koşullarını bünyesinde bulundurmaması demektir."
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Tek zorunlu organının yönetim organı olduğu medeni hukuk tüzel kişisi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Dernek",
+        "B": "Devlet",
+        "C": "Anonim şirket",
+        "D": "Vakıf",
+        "E": "Üniversite"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 6"
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Aşağıdakilerden hangisi Hukuk Devleti İlkesi'nin gereklerinden biri sayılamaz?",
+      "secenekler": {
+        "A": "Temel hak ve özgürlüklerin güvenceye alınması",
+        "B": "Yargı bağımsızlığının sağlanması",
+        "C": "Anayasanın üstünlüğünün sağlanması",
+        "D": "İdarenin yargısal denetiminin sağlanması",
+        "E": "Meclis üstünlüğünün sağlanması"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 14"
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Bir kimse kendi hakkını bir başkasına devrederse devreden kişi hakkını kaybetmiş, karşı taraf hak kazanmış olur. Cümlede bahsedilen hak kaybına ne ad verilir?",
+      "secenekler": {
+        "A": "Mutlak kayıp",
+        "B": "Nispi kayıp",
+        "C": "Dönüşümlü kayıp",
+        "D": "Varsayımsal kayıp",
+        "E": "İyi niyetle kayıp"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 9 Bir kimse kendi hakkını bir başkasına devrederse, devreden kişi hakkını kaybetmiş karşı taraf hak kazanmış olur. Bu tür hak kaybına \"nispi kayıp\" adı verilir."
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Hukuk Muhakemeleri Kanunu'na göre, aksine bir düzenleme bulunmadıkça, dava konusunun değer ve miktarına bakılmaksızın mal varlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Uyuşmazlık Mahkemesi",
+        "B": "Anayasa Mahkemesi",
+        "C": "Bölge İdare Mahkemesi",
+        "D": "İcra Ceza Mahkemesi",
+        "E": "Asliye Hukuk Mahkemesi"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 13 HMK m.2/1'e göre, 'dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir'."
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aynı amaca yönelik, bir dizi toplumsal ilişkiyi düzenleyen hukuk kurallarının oluşturduğu kümeye ne ad verilir?",
+      "secenekler": {
+        "A": "Hukuki fiil",
+        "B": "Hukuki kurum",
+        "C": "Hukuki olgu",
+        "D": "Hukuki yaptırım",
+        "E": "Hukuki sonuç"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 1 Aynı amaca yönelik, bir dizi toplumsal ilişkiyi düzenleyen hukuk kurallarının oluşturduğu gruba hukuki kurum adı verilir."
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "1982 Anayasası'na göre aşağıdakilerden hangisi mülkiyet hakkının sınırlandırılmasının sebeplerinden biridir?",
+      "secenekler": {
+        "A": "Millî güvenlik",
+        "B": "Kamu düzeni",
+        "C": "Kamu yararı",
+        "D": "Suç işlenmesinin önlenmesi",
+        "E": "Genel ahlakın korunması"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 14 Mülkiyet hakkı, Anayasa m.35 ve Avrupa İnsan Hakları Sözleşmesi'nin 1. Ek Protokolü'nün 1. maddesi ile güvence alınmıştır. Anayasa m.35'e göre, \"Herkes, mülkiyet ve miras haklarına sahiptir. Bu haklar, ancak kamu yararı amacıyla, kanunla sınırlanabilir."
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Aşağıdakilerden hangisi hukuki işlemlerin hükümsüzlük türlerinden biri değildir?",
+      "secenekler": {
+        "A": "Yokluk",
+        "B": "Hapis cezası",
+        "C": "Kesin hükümsüzlük",
+        "D": "İptal edilebilirlik",
+        "E": "Nispi etkisizlik"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 7"
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Anayasa'ya göre yüce divana sevk edilen Cumhurbaşkanı'nın yargılanmasının ek süre dâhil azami ne kadar sürede tamamlanması gerekir?",
+      "secenekler": {
+        "A": "3 ay",
+        "B": "6 ay",
+        "C": "1 yıl",
+        "D": "18 ay",
+        "E": "3 yıl"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 2 Yüce Divan yargılaması Anayasa Mahkemesi tarafından yapılır ve üç ay içinde tamamlanır. Yargılama bu sürede tamamlanamazsa üç aylık ek süre verilir. Yargılamanın bu süre içerisinde bitirilmesi zorunludur."
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Tarihte bilinen ilk devletler aşağıdakilerden hangisinde ortaya çıkmıştır?",
+      "secenekler": {
+        "A": "Avrupa",
+        "B": "Mezopotamya",
+        "C": "Güney Amerika",
+        "D": "Mississippi Vadisi",
+        "E": "Britanya Adası"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisi negatif statü haklarını belirtmek için kullanılır?",
+      "secenekler": {
+        "A": "Özel haklar",
+        "B": "İsteme hakları",
+        "C": "Katılma hakları",
+        "D": "Koruyucu haklar",
+        "E": "Ekonomik haklar"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 8 Koruyucu haklar adı da verilen negatif statü hakları, kişinin devlet tarafından aşılamayacak ve dokunulamayacak özel alanının sınırlarını çizen hak ve özgürlüklerdir."
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Gerçek kişiliğin sona ermesi bakımından aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Gerçek kişiliğin olağan sona erme hâli ölümdür.",
+        "B": "Kişinin, hayat tecrübelerine göre ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedin bulunamamış olması durumunda ölüm karinesi geçerli olur.",
+        "C": "Birden fazla kişiden hangisinin önce veya sonra öldüğü belirsiz ise, bunların aynı anda öldüklerinin kabul edilmesine birlikte ölüm karinesi denir.",
+        "D": "Gaipliğine karar verilen kişi için ölmüş gibi işlem yapılır.",
+        "E": "Gaiplik kararının alınabilmesi için bir kişiden iki yıldır haber alınamaması tek başına yeterli olur."
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 5"
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Özgürlüğün \"başkalarına zarar vermeyen her şeyi yapabilmek\" şeklinde ilk defa tanımlandığı belge aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Sened-i İttifak",
+        "B": "Avrupa İnsan Hakları Sözleşmesi",
+        "C": "Fransız İnsan ve Yurttaş Hakları Bildirisi",
+        "D": "Mecelle-i Ahkâm-ı Adliye",
+        "E": "İnsan Hakları Evrensel Beyannamesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 8 1789 Fransız İnsan ve Yurttaş Hakları Bildirisinde yapılan tanıma göre özgürlük, \"başkalarına zarar vermeyen her şeyi yapabilmektir.\""
+    }
+  ]
+}

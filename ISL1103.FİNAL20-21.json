@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Aşağıdakilerden hangisi kişilik haklarının özellikleri arasında yer alır?",
+      "secenekler": {
+        "A": "Miras yoluyla geçebilir.",
+        "B": "Parasal bir değerleri yoktur.",
+        "C": "Ölümle sona ermez.",
+        "D": "Maddi menfaatlere ilişkin haklardır.",
+        "E": "Kişinin mal varlığına dâhil olan haklardır."
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 9 Kişilik hakları başlığı altında yer alırlar"
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Aşağıdakilerden hangisi bağımsız hak olmasına rağmen başkalarına devredilemez?",
+      "secenekler": {
+        "A": "Mülkiyet hakkı",
+        "B": "Alacak hakkı",
+        "C": "Kaynak hakkı",
+        "D": "Üst hakkı",
+        "E": "İntifa hakkı"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 9 İntifa (yararlanma) ve sükna (oturma) hakkı kişiye özel olarak kurulurlar. Bu haklar üçüncü kişilere devredilemezler. Miras yoluyla da mirasçılara geçmezler."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Uzun zamandan beri sürekli şekilde tekrarlanan ve toplumun kendilerine uyulmasını zorunlu saydığı sosyal davranış kuralları aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Ahlak kuralları",
+        "B": "Din kuralları",
+        "C": "Görgü kuralları",
+        "D": "Örf ve âdet kuralları",
+        "E": "Hukuk kuralları"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Bir fiilin suç sayılabilmesi ve bu nedenle suç işleyene ceza verilebilmesi için mutlaka kanun koyucu tarafından o fiilin kanunla suç olarak düzenlenmiş ve karşılığında cezasının ne olduğunun da yine kanunla belirlenmiş olması mecburiyetine ne ad verilir?",
+      "secenekler": {
+        "A": "Haklı beklenti",
+        "B": "Kazanılmış hak",
+        "C": "Kusursuz sorumluluk",
+        "D": "Suçta ve cezada kanunilik",
+        "E": "Usulde paralellik"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 14 Bir fiilin suç sayılabilmesi ve bu nedenle suç işleyene ceza verilebilmesi için mutlaka kanun koyucu tarafından o fiilin kanunla suç olarak düzenlenmiş ve karşılığında cezasının ne olduğunun da yine kanunla belirlenmiş olması mecburiyetine suçta ve cezada kanunilik ilkesi denir."
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi bedensel zarar durumunda talep edilebilecek giderlerden biri değildir?",
+      "secenekler": {
+        "A": "Tedavi giderleri",
+        "B": "Kazanç kaybı",
+        "C": "Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar",
+        "D": "Ekonomik geleceğin sarsılmasından doğan kayıplar",
+        "E": "Yaralananın desteğinden yoksun kalan kişilerin bu sebeple uğradıkları kayıplar"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 10 Maddi zarar kapsamında: Ölüm hâlinde talep edilebilecek giderler; Cenaze giderleri, Ölüm hemen gerçekleşmemişse tedavi giderleri ile çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar, Ölenin desteğinden yoksun kalan kişilerin bu sebeple uğradıkları kayıplar. Bedensel zarar durumunda talep edilecek giderler; Tedavi giderleri, Kazanç kaybı, Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar, Ekonomik geleceğin sarsılmasından doğan kayıplar talep edilebilir."
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Aşağıdakilerden hangisi Türk Hukuku'nda geçmişe yürüme ilkesinin kabul edildiği durumlardan biridir?",
+      "secenekler": {
+        "A": "Failin lehine olan ceza kanunlarının geçmişe yürümesi",
+        "B": "Davalının lehine olan sözleşme hükümlerinin geçmişe yürümesi",
+        "C": "Muhakeme hukuku kurallarının geçmişe yürümesi",
+        "D": "İdarenin genel düzenleyici işlemlerinin geçmişe yürümesi",
+        "E": "Süreli veya geçici kanunların geçmişe yürümesi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 2"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Yüce Divan sıfatıyla belirli kişileri görevleriyle ilgili suçlardan dolayı yargılama görevi aşağıdakilerden hangisine verilmiştir?",
+      "secenekler": {
+        "A": "Ağır Ceza Mahkemesi",
+        "B": "Bölge Adliye Mahkemesi",
+        "C": "Yargıtay Ceza Genel Kurulu",
+        "D": "Anayasa Mahkemesi",
+        "E": "Avrupa İnsan Hakları Mahkemesi"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 12 Anayasa Mahkemesi'nin diğer bir görevi, Yüce Divan sıfatıyla belirli kişileri görevleriyle ilgili suçlardan dolayı yargılamasıdır."
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Aşağıdakilerden hangisi üçüncü kuşak haklardan biri değildir?",
+      "secenekler": {
+        "A": "Barış hakkı",
+        "B": "Gelişme hakkı",
+        "C": "Kamu hizmetine girme hakkı",
+        "D": "Çevre hakkı",
+        "E": "Herkesin insanlığın ortak mal varlığından yararlanma hakkı"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 8 Çevre hakkı, barış hakkı, gelişme hakkı, insanlığın ortak mal varlığına saygı hakkı üçüncü kuşak haklar arasında sayılmaktadır. Kamu hizmetine girme hakkı ise üçüncü kuşak haklar arasında yer almamaktadır."
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Aşağıdakilerden hangisi hukukun işlevlerinden biri olarak değerlendirilemez?",
+      "secenekler": {
+        "A": "Adaleti sağlama",
+        "B": "Hukuki güvenliği sağlama",
+        "C": "Refahı sağlama",
+        "D": "Eşitliği sağlama",
+        "E": "Toplumsal düzen ve barışı sağlama"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Aşağıdakilerden hangisi bir idari yaptırım değildir?",
+      "secenekler": {
+        "A": "Kaçak binayı yıkım kararı",
+        "B": "Şoförün sürücü belgesinin geri alınması",
+        "C": "Kopya çeken öğrenciye uzaklaştırma cezası verilmesi",
+        "D": "Avukatın barodan kaydının silinmesi",
+        "E": "Adli para cezasına hükmedilmesi"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 10 İDARE HUKUKU YAPTIRIMLARI başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Aşağıdakilerden hangisi hiçbir organ, makam, merci veya kişinin, yargı yetkisinin kullanılmasında hâkimlere veya mahkemelere emir ve talimat veremeyeceğini, genelge gönderemeyeceğini, tavsiye ve telkinde bulunamayacağını, bu tür bir yetkinin kullanılmasına izin veren yasal düzenlemelerin yürürlüğe konulamayacağını ifade etmektedir?",
+      "secenekler": {
+        "A": "Yargının üstünlüğü",
+        "B": "Yargı bağımsızlığı",
+        "C": "Kuvvetler ayrılığı",
+        "D": "Yargısal emir",
+        "E": "Yargı vesayeti"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 14 Yargı bağımsızlığı, hiçbir organ, makam, merci veya kişinin, yargı yetkisinin kullanılmasında hâkimlere veya mahkemelere emir ve talimat veremeyeceği, genelge gönderemeyeceği, tavsiye ve telkinde bulunamayacağı, bu tür bir yetkinin kullanılmasına izin veren yasal düzenlemelerin yürürlüğe konulamayacağını ifade etmektedir."
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Aşağıdakilerden hangisi federal devletlerde alt katmandaki devletlerin verildiği isimlerden biri değildir?",
+      "secenekler": {
+        "A": "Feodal yönetim",
+        "B": "Devlet (State)",
+        "C": "Memleket (Land)",
+        "D": "Kanton",
+        "E": "Eyalet (Province)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 4 Federal devletlerde iki katmanlı devlet yapısı söz konusudur. Her katmandaki yapı devlet statüsünü korumaya devam eder. Alt katmandaki devletler ABD'de devlet (state), Almanya'da memleket (land), İsviçre'de kanton, Kanada'da eyalet (province) şeklinde isimlendirilmektedir."
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdakilerden hangisi bir derneğin üyelerinin menfaatlerinin korunması amacıyla açılan davadır?",
+      "secenekler": {
+        "A": "Topluluk davası",
+        "B": "Seçimlik dava",
+        "C": "Belirsiz alacak davası",
+        "D": "Tespit davası",
+        "E": "Tam yargı davası"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 11 Paragrafta açıkça dernekten bahsetmektedir."
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "I. Ehliyetsizlik\nII. Şekle aykırılık\nIII. Hukuka aykırılık\nIV. Ahlaka aykırılık\nYukarıdakilerden hangisi ya da hangileri kesin hükümsüzlük sebepleri arasında yer alır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I, II ve III",
+        "D": "II, IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 7"
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "I. Bir şeyi yapma veya yapmama, belli şekilde davranıp davranmama erki\nII. Kişilerin devlet karşısındaki, devlet ve toplumla ilişkilerini düzenleyen haklar\nIII. Kişilerin hukuk düzeni tarafından tanınan ve korunan menfaatleri\nTanımları verilen kavramlar aşağıdakilerin hangisinde doğru sıralanmıştır?",
+      "secenekler": {
+        "A": "Kamu hakları-hak-hürriyet",
+        "B": "Hak-hürriyet-kamu hakları",
+        "C": "Hürriyet-hak-kamu hakları",
+        "D": "Kamu hakları-hürriyet-hak",
+        "E": "Hürriyet-kamu hakları-hak"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 8 I. Bir şeyi yapma veya yapmama, belli şekilde davranıp davranmama erki - hürriyet II. Kişilerin devlet karşısındaki, devlet ve toplumla ilişkilerini düzenleyen haklar - kamu hakları III. Kişilerin hukuk düzeni tarafından tanınan ve korunan menfaatleri - hak Ünitenin bütününü kapsıyor"
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Hukuk kurallarının yorumlanması ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Hukuk kuralının hukuki uyuşmazlığı çözümlemekle görevli makam tarafından yorumlanmasına \"yargı yorumu\" denir.",
+        "B": "Bilimsel yorum bağlayıcı değil, yol gösterici mahiyettedir.",
+        "C": "Yargıtayın bir hukuk kuralına yönelik içtihadı birleştirme kararında yapılan yorum, alt dereceli mahkemeleri bağlar.",
+        "D": "Hâkim yorum yaparken mahkeme içtihatlarından ve bilimsel görüşlerden de yararlanır.",
+        "E": "İstisna hükümlerinin geniş yorumlanması temel bir hukuk kuralıdır."
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 3 Sınırlama, yasaklama getiren ya da kuraldan ayrılarak istisna getiren kanun hükümlerinin uygulama alanı yorum yoluyla genişletilemez. Yani bu tür hükümlerin dar yorumlanması temel bir hukuk kuralıdır."
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Aşağıdakilerden hangisi tek taraflı bir hukuki işlem değildir?",
+      "secenekler": {
+        "A": "Sözleşme",
+        "B": "Vasiyetname",
+        "C": "Mirasın reddi",
+        "D": "Tanıma",
+        "E": "Vakıf kurma"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 7"
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisinde tüzel kişinin unsurlarından birine yer verilmiştir?",
+      "secenekler": {
+        "A": "Sicile kayıt",
+        "B": "Örgütlenme",
+        "C": "Kazanç paylaşmayı hedefleme",
+        "D": "Kamuya yararlılık",
+        "E": "Ticari işletme işletilmesi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 6"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Sınırlı ehliyetsizler açısından aşağıdakilerden hangisi geçerli değildir?",
+      "secenekler": {
+        "A": "Kural olarak tek başlarına borç altına giremezler.",
+        "B": "Haksız fiil ehliyetleri kural olarak yoktur.",
+        "C": "Mutlak anlamda kişiye sıkı sıkıya bağlı hakları normalde kendi başlarına kullanabilirler.",
+        "D": "Fiil ehliyetinin genişlediği durumlarda kural olarak bütün işlemleri tek başlarına yapabilirler.",
+        "E": "Yasak işlemleri ne kendileri ne de yasal temsilcileri tek başına yapabilir, bunları ikisi birden de yapamazlar."
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 5"
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Görev uyuşmazlığı çıkarıldığı durumda Uyuşmazlık Mahkemesi kararının bekleme süresi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "1 ay",
+        "B": "2 ay",
+        "C": "3 ay",
+        "D": "6 ay",
+        "E": "12 ay"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 13 Paragrafta açıkça 6 ay kadar Uyuşmazlık mahkemesi kararının bekleneceği yazılmaktadır."
+    }
+  ]
+}

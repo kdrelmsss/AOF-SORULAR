@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Aşağıdakilerden hangisi devredilemeyen haklardandır?",
+      "secenekler": {
+        "A": "Taşınmaz mülkiyetinin devri",
+        "B": "Sükna (oturma) -İntifa (yararlanma) hakkı",
+        "C": "Geçit hakkı",
+        "D": "Kaynak hakkı",
+        "E": "Üst hakkı"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 9 Bağımsız haklar Bağımsız haklar, herhangi bir hakka bağlı olmayan haklardır. Mülkiyet hakkı, alacak hakkı, fikri haklar bağımsız haklar arasındadır. Bu haklar, hak sahibinin doğrudan doğruya sahip olduğu haklardır. Bağımsız haklar, başkalarına devredilebilir. Hatta miras yoluyla da mirasçılara intikal edebilir. Söz konusu bu haklar, hem mirasçılara geçer hem de sahibi tarafından üçüncü kişilere devredilebilirler. Bunların yanı sıra ancak bazı bağımsız haklar başkalarına devredilemez. Bunlar intifa hakkı ve sükna (oturma) haklarıdır. Söz konusu haklar, hak sahibinin kişiliğine bağlı olarak kurulurlar. Kurulduktan sonra kural olarak üçüncü şahıslara devredilemezler."
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Güçlü bir merkezî otoriteye sahip ve bütün yetkilerin başkent teşkilatında tutulduğu devlet şekli aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Federal devlet",
+        "B": "Üniter devlet",
+        "C": "Bölgeli devlet",
+        "D": "Konfederal devlet",
+        "E": "Uluslararası örgüt"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Hayat tecrübelerine göre kişinin ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedinin bulunamamış olması hâlinde aşağıdakilerin hangisinden söz edilir?",
+      "secenekler": {
+        "A": "Ölüm karinesi",
+        "B": "Birlikte ölüm karinesi",
+        "C": "Gaiplik",
+        "D": "Ölüm",
+        "E": "Kişiliğin feshi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 5 TMK madde 31 gereği, hayat tecrübelerine göre ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedin bulunamamış olması halinde ölüm karinesinden söz edilir."
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Olağan dönemde temel hak ve hürriyetlerin sınırlandırılmasıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Sınırlama kanunla olmalıdır.",
+        "B": "Sınırlama temel hak ve hürriyetlerin özüne dokunmamalıdır.",
+        "C": "Sınırlama ölçülülük ilkesine uygun olmalıdır.",
+        "D": "Sınırlama ancak savaş veya seferberlik durumunda mümkündür.",
+        "E": "Sınırlama Anayasa'nın sözüne ve ruhuna uygun olmalıdır."
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 8 Olağan dönemde temel hak ve özgürlüklerin sınırlandırılabilmesi için mutlaka savaş veya seferberlik durumlarından birinin varlığını gerekmez."
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi cevap dilekçesi ile iddia edilmek zorundadır?",
+      "secenekler": {
+        "A": "Gider avansı",
+        "B": "Tahkim itirazı",
+        "C": "Derdestlik itirazı",
+        "D": "Hukuki yarar",
+        "E": "Dava ehliyeti"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 11"
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Aşağıdakilerden hangisi güvenlik tedbirleri ile yoksun bırakılabilecek haklardan biri değildir?",
+      "secenekler": {
+        "A": "Sürekli, süreli veya geçici bir kamu görevinden men",
+        "B": "Seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan men",
+        "C": "Velayet hakkından, vesayet veya kayyımlığa ait bir hizmette bulunmaktan men",
+        "D": "İzne tabi bir meslek veya sanatı icra etmekten men",
+        "E": "Eğitim öğretim hakkından men"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 10 Güvenlik Tedbirleri Güvenlik tedbirlerinin asıl amacı suç işleyerek tehlikeliliklerini ortaya koyan kişilerin toplumdan uzaklaştırılma veya topluma yeniden kazandırılmaları yoluyla toplumu korumaktır. Amaç, suç işlenmesinin önlenmesidir. Güvenlik tedbirlerinin türleri şunlardır; Belli hakları kullanmaktan yoksun bırakılma: Sürekli, süreli veya geçici bir kamu görevinden men. Seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan men. Velayet hakkından, vesayet veya kayyımlığa ait bir hizmette bulunmaktan men. Vakıf, dernek, sendika, şirket, kooperatif ve siyasi partilerin yöneticisi veya denetçisi olmaktan men. İzne tâbi bir meslek veya sanatı icra etmekten men."
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Uyuşmazlık Mahkemesi başkanı aşağıdakilerin hangisi tarafından atanır?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı",
+        "B": "Yargıtay Hukuk Genel Kurulu",
+        "C": "Bölge Adliye Mahkemesi",
+        "D": "Anayasa Mahkemesi",
+        "E": "Yargıtay Büyük Genel Kurulu"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 13 Yapısı Uyuşmazlık Mahkemesi bir başkan ile altı asıl ve altı yedek üyeden oluşur. Bu üyeler, Yargıtay Hukuk Genel Kurulu ile Danıştay Genel Kurulu tarafından kendi daire başkan ve üyeleri arasından üçer asıl, üçer yedek üye olmak üzere seçilir."
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "I. Kullanma\nII. Yararlanma\nIII. Tasarrufta bulunma\nMülkiyet hakkı yukarıdakilerden hangisi ya da hangilerini kapsamaktadır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "Unite: 9 Mülkiyet hakkı, sahibine en geniş yetkiyi sağlayan bir haktır. Kişi, mülkiyetinde bulunan eşyayı hukuk düzeninin çizdiği sınırlar içinde dilediği gibi kullanabilir, yararlanabilir ve ondan tasarruf etme hakkı da söz konusudur. Çünkü mülkiyet hakkı, Roma Hukukundan itibaren, \"kullanma (usus), tasarruf (abusus) ve yararlanma (fructus)\" yetkilerini içerir."
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Hukuk muhakemesinde dava şartları ve ilk itirazlarla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Olumlu dava şartları, davanın görülmesi için bulunması gereken şartlardır.",
+        "B": "Olumsuz dava şartları, varlığı durumunda davanın görülmesini engelleyen şartlardır.",
+        "C": "Dava şartlarının mevcut olmadığı durumda mahkeme davanın usulden reddine karar verir.",
+        "D": "İlk itirazlar, hâkim tarafından kendiliğinden dikkate alınır. Taraflarca ileri sürülmesi gerekmez.",
+        "E": "Mahkeme önce dava şartlarını sonra ilk itirazları inceler."
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 11 HMK m.116'da hâkim kendiliğinden dikkate alamayacağı, ancak davalı tarafın açıkça ve usulüne uygun şekilde ileri sürdüğü durumda mahkemenin davayı göremeyeceği iki husus düzenlenmiştir. Bu iki hususa, ilk itiraz denilmektedir. İlk itirazlar iki tanedir: 1- Kesin yetkinin bulunmadığı durumlarda davanın yanlış mahkemede açılması durumunda ileri sürülen yetki itirazı (HMK m.19), 2- Uyuşmazlığın mahkemede değil, tarafların kararlaştırdıkları tahkimde (hakemde) çözülmesi gerektiğine ilişkin tahkim itirazı (HMK m.413)."
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Hâkime takdir yetkisi veren boşluk türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Hüküm içi boşluk",
+        "B": "Kanun boşluğu",
+        "C": "Hukuk boşluğu",
+        "D": "Tüzük boşluğu",
+        "E": "Mevzuat boşluğu"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 3 Hüküm içi boşluğun söz konusu olduğu durumlarda aslında olaya uygulanabilecek bir hukuk kuralı vardır. Ancak kanun koyucu somut hukuki meselelerin gösterebileceği farklı özellikler çerçevesinde daha adil bir çözüme varılabilmesi için, hukuk kuralını, hâkime takdir yetkisi tanıyacak şekilde düzenlemiştir."
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Hukukumuzda mahkemelerin kuruluşu, işleyişi, görev ve yetkileri ile yargılama usulleri aşağıdakilerden hangisi ile düzenlenmektedir?",
+      "secenekler": {
+        "A": "Cumhurbaşkanlığı Kararnamesi",
+        "B": "Kanun",
+        "C": "TBMM İç Tüzüğü",
+        "D": "Kanun Hükmünde Kararname",
+        "E": "Anayasa"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 12 Türkiye Cumhuriyeti Anayasası'nın (AY) 142. maddesine göre, 'Mahkemelerin kuruluşu, görev ve yetkileri, işleyişi ve yargılama usulleri kanunla düzenlenir.' Bu hüküm, yargı kollarının anayasal gerekçesini oluşturur."
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "1982 Anayasası'nda yer alan ve \"Hiç kimse kanunen tabi olduğu merci dışında bir mahkemece yargılanamaz.\" şeklinde ifade edilen anayasa hükmü aşağıdaki ilkelerden hangisinin sonucudur?",
+      "secenekler": {
+        "A": "Doğal Hâkim İlkesi",
+        "B": "Masumiyet Karinesi",
+        "C": "Suçta ve Cezada Kanunilik İlkesi",
+        "D": "İyi Niyet İlkesi",
+        "E": "Yargı Bağımsızlığı ilkesi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 14"
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdakilerden hangisi Jellinek'in temel hakları sınıflandırılmasına göre siyasi haklardandır?",
+      "secenekler": {
+        "A": "Dinlenme Hakkı",
+        "B": "Seçme ve Seçilme Hakkı",
+        "C": "Mülkiyet Hakkı",
+        "D": "Konut Hakkı",
+        "E": "Çalışma Hakkı"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 8 Aktif statü haklarına \"siyasi haklar\" da denilmektedir. Büyük ölçüde vatandaşlık esasına bağlanmış olan bu haklara, seçme ve seçilme hakkı, siyasi faaliyette bulunma hakkı, siyasi parti özgürlüğü, kamu hizmetine girme hakkı, dilekçe hakkı gibi hak ve özgürlükler örnek olarak gösterilebilir."
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Aşağıdakilerden hangileri medeni hukuk tüzel kişileridir?",
+      "secenekler": {
+        "A": "Dernek-Vakıf",
+        "B": "Anonim Şirket-KİT (Kamu İktisadi Teşebbüsleri)",
+        "C": "Kooperatif-Vakıf",
+        "D": "Anonim Şirket-Dernek",
+        "E": "KİT (Kamu İktisadi Teşebbüsleri)-Kooperatif"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 6"
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Hiçbir organın, makamın, merciin veya kişinin, yargı yetkisinin kullanılmasında hâkimlere veya mahkemelere emir ve talimat veremeyeceğini, genelge gönderemeyeceğini, tavsiye ve telkinde bulunamayacağını, bu tür bir yetkinin kullanılmasına izin veren yasal düzenlemelerin yürürlüğe konulamayacağını ifade eden ilke aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Dürüstlük ilkesi",
+        "B": "Suçsuzluk karinesi",
+        "C": "Ceza sorumluluğunun şahsiliği",
+        "D": "Yargı bağımsızlığı",
+        "E": "Suçta ve cezada kanunilik"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 14 Yargı bağımsızlığı, hiçbir organ, makam, merci veya kişi, yargı yetkisinin kullanılmasında hakimlere veya mahkemelere emir ve talimat veremeyeceği, genelge gönderemeyeceği, tavsiye ve telkinde bulunamayacağı, bu tür bir yetkinin kullanılmasına izin veren yasal düzenlemelerin yürürlüğe koyulamayacağını ifade etmektedir."
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Siyasi parti kapatma davaları aşağıdakilerin hangisi tarafından karara bağlanır?",
+      "secenekler": {
+        "A": "Danıştay",
+        "B": "Sayıştay",
+        "C": "Anayasa Mahkemesi",
+        "D": "Yargıtay",
+        "E": "Uyuşmazlık Mahkemesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 12 Siyasi partilerin kapatılması, Yargıtay Cumhuriyet Başsavcılığı'nın açacağı dava üzerine Anayasa Mahkemesi tarafından karara bağlanır."
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Bir hukuk kuralının yürürlüğe girdikten sonra, yürürlükten kalkana kadar kapsamına giren olaylara uygulanması kuralına ne ad verilir?",
+      "secenekler": {
+        "A": "Hukuk kurallarının zaman bakımından uygulanması",
+        "B": "Hukuk kurallarının yer bakımından uygulanması",
+        "C": "Hukuk kurallarının kanun bakımından uygulanması",
+        "D": "Hukuk kurallarının ülke bakımından uygulanması",
+        "E": "Hukuk kurallarının mahkeme bakımından uygulanması"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "Unite: 2 Hukuk kurallarının zaman bakımından uygulanmasında ana kural, bir hukuk kuralının yürürlüğe girdikten sonra, yürürlükten kalkana kadar kapsamına giren olaylara uygulanmasıdır."
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisi ceza hukuku yaptırımları arasında yer almaz?",
+      "secenekler": {
+        "A": "Adli para cezası",
+        "B": "Hapis cezası",
+        "C": "İdari para cezası",
+        "D": "Müsadere",
+        "E": "Akıl hastalarına özgü güvenlik tedbirleri"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "Unite: 10 Ceza hukukunda yaptırımlar, genel olarak cezalar ve güvenlik tedbirleri olarak iki kısma ayrılmaktadır. Cezalar da kendi içerisinde hapis cezaları ve adli para cezası olmak üzere ikiye ayrılır. Müsadere ve akıl hastalarına özgü güvenlik tedbirleri birer güvenlik tedbiridir. İdari para cezası ise idari bir yaptırımdır."
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Aşağıdakilerden hangisi din kuralları ile hukuk kuralları arasındaki farklardan biri değildir?",
+      "secenekler": {
+        "A": "Din kuralları zaman içinde değişmez.",
+        "B": "Hukuk kuralları sadece dünyevi ilişkileri düzenlerken din kuralları sadece uhrevi ilişkileri düzenler.",
+        "C": "Din kurallarının yaptırımı manevidir.",
+        "D": "Din kurallarının kaynağı ilahî iradedir.",
+        "E": "Hukuk kuralları zaman içinde ihtiyaca göre değişebilir."
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "Unite: 1 Din kuralları aynı zamanda, hukuk kuralları gibi dünyevi ilişkileri de düzenler."
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Uzun zamandan beri sürekli şekilde tekrarlanan ve toplumun kendilerine uyulmasını zorunlu saydığı sosyal davranış kuralları aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Ahlak kuralları",
+        "B": "Din kuralları",
+        "C": "Görgü kuralları",
+        "D": "Örf ve âdet kuralları",
+        "E": "Hukuk kuralları"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "Unite: 1"
+    }
+  ]
+}
