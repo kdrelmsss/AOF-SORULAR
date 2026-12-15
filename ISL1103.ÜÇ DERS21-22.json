@@ -1,0 +1,228 @@
+{
+  "dosya_adi": "ISL1103.ÜÇ DERS21-22.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 17,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi, bir hukuki uyuşmazlığı yargılama yetkisine sahip olan devletin belirlenmesinde geçerli olan ilkelerden biri değildir?",
+      "secenekler": {
+        "A": "Geçmişe yürümeme İlkesi",
+        "B": "Mülkilik İlkesi",
+        "C": "Şahsilik İlkesi",
+        "D": "Koruma İlkesi",
+        "E": "Evrensellik İlkesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 2 Geçmişe yürüme zaman bakımından uygulama ilkesidir."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Hayat tecrübelerine göre kişinin ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedinin bulunamamış olması hâlinde aşağıdakilerin hangisinden söz edilir?",
+      "secenekler": {
+        "A": "Ölüm karinesi",
+        "B": "Birlikte ölüm karinesi",
+        "C": "Gaiplik",
+        "D": "Ölüm",
+        "E": "Kişiliğin feshi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 5 TMK madde 31 gereği, hayat tecrübelerine göre ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedin bulunamamış olması halinde ölüm karinesinden söz edilir."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Eşitlik ilkesi gereğince aşağıdakilerden hangisi sebebiyle bireyler arasında farklı uygulamalar yapılabilir?",
+      "secenekler": {
+        "A": "Irk",
+        "B": "Din",
+        "C": "Hukuki statü",
+        "D": "Cinsiyet",
+        "E": "Dil"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 14 Diğer bir ifadeyle, tüm insanlar her bakımından eşittir ve hukuki statüden kaynaklanan farklı uygulamalar, ancak zorunlu hâllerde ve somut durumda duyulan ihtiyaçla sınırlı olarak yasa ile öngörülebilir."
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi mal topluluğu niteliğinde bir tüzel kişidir?",
+      "secenekler": {
+        "A": "Üniversite",
+        "B": "Sendika",
+        "C": "Dernek",
+        "D": "Kooperatif",
+        "E": "Şirket"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 6 Kişi topluluklarına; kooperatifler, şirketler, dernekler, sendikalar, siyasi partiler, belediyeler, köyler, avukatlık ortaklığı, devlet örnek verilebilir. Vakıf, Türk Medeni Kanunu'nda düzenlenmiş bir mal topluluğudur. Üniversiteler, TRT (Türkiye Radyo Televizyon Kurumu), YÖK (Yükseköğretim Kurulu) gibi kurumlar da mal topluluklarıdır. mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 5,
+      "soru": "1982 Anayasası’na göre aşağıdakilerden hangisi mülkiyet hakkının sınırlandırılmasının sebeplerinden biridir?",
+      "secenekler": {
+        "A": "Millî güvenlik",
+        "B": "Kamu düzeni",
+        "C": "Kamu yararı",
+        "D": "Suç işlenmesinin önlenmesi",
+        "E": "Genel ahlakın korunması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 14 Mülkiyet hakkı, Anayasa m.35 ve Avrupa İnsan Hakları Sözleşmesi’nin 1. Ek Protokolü’nün 1. maddesi ile güvence alınmıştır. Anayasa m.35’e göre, “Herkes, mülkiyet ve miras haklarına sahiptir. Bu haklar, ancak kamu yararı amacıyla, kanunla sınırlanabilir."
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi hukuki bir olay değildir?",
+      "secenekler": {
+        "A": "Köpek havlaması",
+        "B": "İnsan doğumu",
+        "C": "İnsan ölümü",
+        "D": "Trafik kazası",
+        "E": "Bir evin kiralanması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 7 Köpek havlaması hukukun sonuç bağlamadığı doğal bir olaydır."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi ceza hukuku yaptırımları arasında yer almaz?",
+      "secenekler": {
+        "A": "Adli para cezası",
+        "B": "Hapis cezası",
+        "C": "İdari para cezası",
+        "D": "Müsadere",
+        "E": "Akıl hastalarına özgü güvenlik tedbirleri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 10 Ceza hukukunda yaptırımlar, genel olarak cezalar ve güvenlik tedbirleri olarak iki kısma ayrılmaktadır. Cezalar da kendi içerisinde hapis cezaları ve adli para cezası olmak üzere ikiye ayrılır. Müsadere ve akıl hastalarına özgü güvenlik tedbirleri birer güvenlik tedbiridir. İdari para cezası ise idari bir yaptırımdır."
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdaki hak ve sınıf eşleştirmelerinden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Konut hakkı-Kişisel hak",
+        "B": "Sosyal güvenlik hakkı-Sosyal hak",
+        "C": "Yaşam hakkı-Kişisel hak",
+        "D": "Dilekçe hakkı-Siyasi hak",
+        "E": "Eğitim-öğretim hakkı-Sosyal hak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 8 Sağlık hakkı, çalışma hakkı, konut hakkı, öğrenim hakkı, sosyal güvenlik hakkı gibi hak ve özgürlükleri içeren pozitif statü hakları, kişilere devletten bir şey isteme imkânını tanımasından dolayı “isteme hakları” adıyla da anılmaktadır."
+    },
+    {
+      "soru_no": 9,
+      "soru": "Devletin ekonomik piyasaya müdahale etmemesini savunan devlet anlayışı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Liberal devlet",
+        "B": "Sosyalist devlet",
+        "C": "Sosyal devlet",
+        "D": "Nasyonal sosyalist devlet",
+        "E": "Monarşist devlet"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4 Devletin faaliyet alanı savunma, güvenlik ve adalet hizmetleriyle sınırlı olmalı, bunların dışında kalan diğer alanlara devlet müdahale etmemeli ve bunlar piyasanın kendi koşullarıyla şekillenmelidir."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdakilerden hangisi hakların devren kazanılmasına örnektir?",
+      "secenekler": {
+        "A": "Terk",
+        "B": "Taşınırların satımı",
+        "C": "İşgal",
+        "D": "İhraz",
+        "E": "Zaman aşımı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 9"
+    },
+    {
+      "soru_no": 11,
+      "soru": "Hukuk muhakemesinde dava şartları ve ilk itirazlarla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Olumlu dava şartları, davanın görülmesi için bulunması gereken şartlardır.",
+        "B": "Olumsuz dava şartları, varlığı durumunda davanın görülmesini engelleyen şartlardır.",
+        "C": "Dava şartlarının mevcut olmadığı durumda mahkeme davanın usulden reddine karar verir.",
+        "D": "İlk itirazlar, hâkim tarafından kendiliğinden dikkate alınır. Taraflarca ileri sürülmesi gerekmez.",
+        "E": "Mahkeme önce dava şartlarını sonra ilk itirazları inceler."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 11 HMK m.116’da hâkim kendiliğinden dikkate alamayacağı, ancak davalı tarafın açıkça ve usulüne uygun şekilde ileri sürdüğü durumda mahkemenin davayı göremeyeceği iki husus düzenlenmiştir. Bu iki hususa, ilk itiraz denilmektedir. İlk itirazlar iki tanedir: 1- Kesin yetkinin bulunmadığı durumlarda davanın yanlış mahkemede açılması durumunda ileri sürülen yetki itirazı (HMK m.19), 2- Uyuşmazlığın mahkemede değil, tarafların kararlaştırdıkları tahkimde (hakemde) çözülmesi gerektiğine ilişkin tahkim itirazı (HMK m.413)."
+    },
+    {
+      "soru_no": 12,
+      "soru": "Aşağıdakilerden hangisi bir uyuşmazlığın ilk olarak incelendiği ve karara bağlandığı mahkemeyi ifade eder?",
+      "secenekler": {
+        "A": "İlk Derece Mahkemesi",
+        "B": "Bölge Adliye Mahkemesi",
+        "C": "Yargıtay",
+        "D": "Uyuşmazlık Mahkemesi",
+        "E": "Anayasa Mahkemesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 13 Bölge adliye mahkemeleri gerek hukuk ve gerekse de ceza ilk derece mahkemesinde verilen ve kesin olmayan kararların istinaf incelemesini yaparak karara bağlamak ve kanunlarda gösterilen diğer iş ve işlemleri yapmakla görevlidir (5235 sayılı Kanun m.33) [1][2][3][4][5][6][8][9][10]."
+    },
+    {
+      "soru_no": 13,
+      "soru": "Hâkime takdir yetkisi veren boşluk türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Hüküm içi boşluk",
+        "B": "Kanun boşluğu",
+        "C": "Hukuk boşluğu",
+        "D": "Tüzük boşluğu",
+        "E": "Mevzuat boşluğu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 3 Hüküm içi boşluğun söz konusu olduğu durumlarda aslında olaya uygulanabilecek bir hukuk kuralı vardır. Ancak kanun koyucu somut hukuki meselelerin gösterebileceği farklı özellikler çerçevesinde daha adil bir çözüme varılabilmesi için, hukuk kuralını, hâkime takdir yetkisi tanıyacak şekilde düzenlemiştir."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Medeni yargılamada davacının, birden fazla talepte bulunduğu, öncelikle mahkemeden asıl talebi hakkında karar verilmesini istediği, bu talebine olumsuz karar verildiği durumda ise bu defa ikinci (tali) talebinin incelenerek mahkeme tarafından karar verilmesini istediği dava türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kısmi dava",
+        "B": "Terditli (kademeli) dava",
+        "C": "Belirsiz alacak davası",
+        "D": "İptal davası",
+        "E": "Tam yargı davası"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 11 Terditli davada davacı, birden fazla talepte bulunmakta olup, öncelikle mahkemeden asıl talebi hakkında karar verilmesini istemekte, bu talebine olumsuz karar verildiği durumda ise, bu defa ikinci (tali) talebinin incelenerek mahkeme tarafından karar verilmesini istemektedir"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Hukukumuzda mahkemelerin kuruluşu, işleyişi, görev ve yetkileri ile yargılama usulleri aşağıdakilerden hangisi ile düzenlenmektedir?",
+      "secenekler": {
+        "A": "Cumhurbaşkanlığı Kararnamesi",
+        "B": "Kanun",
+        "C": "TBMM İç Tüzüğü",
+        "D": "Kanun Hükmünde Kararname",
+        "E": "Anayasa"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 12 Türkiye Cumhuriyeti Anayasası’ nın (AY) 142. maddesine göre, ‘Mahkemelerin kuruluşu, görev ve yetkileri, işleyişi ve yargılama usulleri kanunla düzenlenir.’ Bu hüküm, yargı kollarının anayasal gerekçesini oluşturur."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerden hangisi hakların kaybına sebebiyet vermez?",
+      "secenekler": {
+        "A": "Terk",
+        "B": "Devir",
+        "C": "Zaman aşımı",
+        "D": "Kayıp",
+        "E": "Aslen kazanma"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 9 HAKLARIN KAYBI başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 17,
+      "soru": "Görülmekte olan davada uygulanacak hukuk kuralının taraflarca Anayasa'ya aykırılığının iddia edilmesi ve bunun mahkeme tarafından ciddiye alınması veya mahkeme tarafından uygulanacak normun Anayasa’ya aykırı olduğunun düşünülmesi durumunda, bu iddianın mahkeme tarafından Anayasa Mahkemesi’ne \"itiraz\" olarak götürülmesi aşağıdakilerden hangisiyle ifade edilir?",
+      "secenekler": {
+        "A": "Temyiz başvurusu",
+        "B": "Somut norm denetimi",
+        "C": "Bireysel başvuru",
+        "D": "Yüce divan yargılaması",
+        "E": "İstinaf başvurusu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 12 Somut norm denetimi: Bu denetim, bir mahkemede görülmekte olan davada uygulanacak hukuk kuralının taraflarca Anayasaya aykırılığının iddia edilmesi ve bunun mahkeme tarafından ciddiye alınması veya mahkeme tarafından uygulanacak normun Anayasa’ya aykırı olduğunun düşünülmesi durumunda, bu iddianın mahkeme tarafından Anayasa Mahkemesi’ne ‘itiraz’ olarak götürülmesi yoludur. CEVAP AN"
+    }
+  ]
+}

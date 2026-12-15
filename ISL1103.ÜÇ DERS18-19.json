@@ -1,0 +1,241 @@
+{
+  "dosya_adi": "ISL1103.ÜÇ DERS18-19.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 18,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Siyasi partilerin kapatılmasında dava aşağıdakilerden hangisi tarafından açılır?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı",
+        "B": "TBMM Başkanlığı",
+        "C": "Adalet Bakanlığı",
+        "D": "Anayasa Mahkemesi Başkanı",
+        "E": "Yargıtay Cumhuriyet Başsavcılığı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Siyasi partilerin kapatılması, Yargıtay Cumhuriyet Başsavcılığı’nın açacağı dava üzerine Anayasa Mahkemesi tarafından karara bağlanır."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Özel teşebbüsün söz konusu olmadığı, üretim araçlarının özel mülkiyetine izin verilmediği, ekonominin, planlama komitelerinin oluşturduğu çalışma ağları tarafından idare edilen merkezi bir planlama çerçevesinde şekillendirildiği devlet şekli aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Liberal devlet",
+        "B": "Sosyal devlet",
+        "C": "Sosyalist devlet",
+        "D": "Polis devleti",
+        "E": "Hukuk devleti"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi bir hukuki işlemin kurucu unsurlarının eksikliğini ifade eden bir geçersizlik hâlidir?",
+      "secenekler": {
+        "A": "Mutlak butlan",
+        "B": "Yokluk",
+        "C": "Nispi butlan",
+        "D": "Tek taraflı bağlamazlık",
+        "E": "Askıda hükümsüzlük"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yokluk, bir hukuki işlemin kurucu unsurlarının eksikliğini ifade eden bir geçersizlik hâlidir."
+    },
+    {
+      "soru_no": 4,
+      "soru": "Yargılanacak uyuşmazlığın uyuşmazlık ortaya çıkmadan evvel kanunla görevli ve yetkili mahkemeler tarafından çözümleneceğini belirten temel ilke aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Doğal (tabii) hâkim",
+        "B": "Masumiyet (suçsuzluk) karinesi",
+        "C": "Suç ve cezaların kanuniliği",
+        "D": "Hakların bütünselliği",
+        "E": "Normlar hiyerarşisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Doğal (tabii) hâkim ilkesi, yargılanacak uyuşmazlığın uyuşmazlık ortaya çıkmadan evvel kanunla görevli ve yetkili mahkemeler tarafından çözümleneceğini belirten temel ilkedir. mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 5,
+      "soru": "“Kimse hak ve fiil ehliyetlerinden kısmen de olsa vazgeçemez.” hükmünün niteliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Açıklayıcı hukuk kuralı",
+        "B": "Yorumlayıcı hukuk kuralı",
+        "C": "Tanımlayıcı hukuk kuralı",
+        "D": "Tamamlayıcı hukuk kuralı",
+        "E": "Emredici hukuk kuralı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru": "Dernek kurulabilmesi için en az kaç kişinin bir araya gelmesi gerekir?",
+      "secenekler": {
+        "A": "30",
+        "B": "20",
+        "C": "10",
+        "D": "7",
+        "E": "3"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Dernekleri düzenleyen iki temel kanun, Türk Medeni Kanunu (TMK) ile Dernekler Kanunu’dur (DK). TMK m.56/1’e göre dernekler, gerçek veya tüzel en az yedi kişinin kazanç paylaşma dışında belirli ve ortak bir amacı gerçekleştirmek üzere, bilgi ve çalışmalarını sürekli olarak birleştirmek suretiyle oluşturdukları, tüzel kişiliğe sahip kişi topluluklarıdır."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Kanunlarda aksine düzenleme yoksa çekişmesiz yargı işleri aşağıdakilerden hangisinde görülür?",
+      "secenekler": {
+        "A": "Özel hakemde",
+        "B": "Tahkim merkezinde",
+        "C": "Sulh hukuk mahkemesinde",
+        "D": "Asliye ceza mahkemesinde",
+        "E": "İcra hâkimliğinde"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Çekişmesiz yargı işleri kanunlarda aksine düzenleme yoksa sulh hukuk mahkemesinde görülür."
+    },
+    {
+      "soru_no": 8,
+      "soru": "Kişinin adı açısından aşağıdaki seçeneklerden hangisi geçerli değildir?",
+      "secenekler": {
+        "A": "Ad, kişilik hakkının ayrılmaz bir parçasıdır.",
+        "B": "Soyadı özellikle soy bağı, evlenme ve evlat edinme ile kazanılabilir.",
+        "C": "Evlilik dışı çocuğun ön adını nüfus memuru koyar.",
+        "D": "Soyadının evlenme yoluyla kazanılması sadece kadın açısından söz konusudur.",
+        "E": "Boşanan kadının eski eşinin soyadını boşanmadan sonra kullanmaya devam etmesi istisnai olarak mümkündür."
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru": "Aşağıdakilerden hangisi, bir kimsenin kendisinden beklenen özeni göstermiş olmasına rağmen, bir hakkın kazanılmasını engelleyen bir eksikliğin varlığını bilmemesi anlamına gelir?",
+      "secenekler": {
+        "A": "Cehalet",
+        "B": "İlgisizlik",
+        "C": "İyi niyet",
+        "D": "Dürüstlük",
+        "E": "Tarafsızlık"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Durumun gereklerine göre, kendisinden beklenen özeni göstermeyen kimse iyi niyet iddiasında bulunamaz. Burada aranan iyi niyet, bir kimsenin, bir hakkın kazanılmasındaki fiili veya hukuki bir engelin varlığını, geçerli bir mazerete dayalı olarak bilmemesi ve bilmesinin gerekmemesi anlamına gelir. İyi niyetin hukuken geçerli olabilmesinde gerekli koşullar ise, hakkı kazanmayı engelleyen bir eksikliğin varlığı, hakkın kazanılması için kanun koyucunun iyi niyet araması ve kişinin iyi niyetli olması şeklinde üç başlıkta toplanabilir."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Milletvekilinin dokunulmazlığının kaldırılmasına Meclis Genel Kurulunda karar verilmesi hâlinde bu kararın iptali aşağıdakilerin hangisinden istenebilir?",
+      "secenekler": {
+        "A": "Anayasa Mahkemesi",
+        "B": "Cumhurbaşkanı",
+        "C": "Devlet Denetleme Kurulu",
+        "D": "Danıştay",
+        "E": "Kamu Başdenetçisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Meclis Genel Kurul’unda dokunulmazlığın kaldırılmasına karar verilirse ilgili milletvekili veya herhangi bir başka milletvekili, Anayasa ve içtüzük hükümlerine aykırılık iddiasıyla bir hafta içerisinde Anayasa Mahkemesi’ne başvurarak dokunulmazlığın kaldırılması yönündeki meclis kararının iptalini isteyebilir."
+    },
+    {
+      "soru_no": 11,
+      "soru": "İşlenen bir suç ile ilgili olarak belirli eşya veya kazancın mülkiyetinin devlete aktarılması aşağıdakilerden hangisinin tanımıdır?",
+      "secenekler": {
+        "A": "Elkoyma",
+        "B": "Zapt",
+        "C": "Hapis hakkı",
+        "D": "Müsadere",
+        "E": "Kayyım"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Müsadere (zor alım), işlenen bir suç ile ilgili belirli eşya veya kazançların mülkiyetinin devlete aktarılması olarak tanımlanabilir."
+    },
+    {
+      "soru_no": 12,
+      "soru": "Anayasa Mahkemesi’ne bireysel başvuru yolu hangi yıl hukuk uygulamamıza girmiştir?",
+      "secenekler": {
+        "A": "1987",
+        "B": "2001",
+        "C": "2012",
+        "D": "2014",
+        "E": "2017"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa Mahkemesinin diğer bir görevi"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Ölüm karinesinin gerçekleşmesi için gerekli şartların varlığı hâlinde aşağıdakilerden hangisinin emriyle nüfus kütüğünde ölüm kaydı düşülür?",
+      "secenekler": {
+        "A": "Sulh hukuk hâkimi",
+        "B": "Asliye hukuk hâkimi",
+        "C": "Cumhuriyet başsavcısı",
+        "D": "O yerin en büyük mülki amiri",
+        "E": "Hükûmet tabibi veya adli tabip"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ölüm karinesinin gerçekleşmesi için gerekli şartların varlığı hâlinde, o yerin en büyük mülki amirinin emriyle nüfus kütüğünde kaydı düşülür (TMK m.44/1). Ayrıca bir mahkeme kararına gerek yoktur. Böylece bu kişinin mirası mirasçılarına geçer."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Aşağıdakilerden hangisi tüm hukuki işlemlerin kesin hükümsüzlüğüne yol açan sebeplerden biri değildir?",
+      "secenekler": {
+        "A": "Ehliyetsizlik",
+        "B": "Edimler arasındaki orantısızlık",
+        "C": "Kişilik haklarına aykırılık",
+        "D": "Emredici hukuk kurallarına aykırılık",
+        "E": "Kamu düzenine aykırılık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru": "Aşağıdakilerden hangisi üçüncü kuşak haklardan biri değildir?",
+      "secenekler": {
+        "A": "Çevre hakkı",
+        "B": "Barış hakkı",
+        "C": "İnsanlığın ortak mal varlığına saygı hakkı",
+        "D": "Gelişme hakkı",
+        "E": "Çalışma hakkı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Çalışma hakkı ikinci kuşak haklardandır."
+    },
+    {
+      "soru_no": 16,
+      "soru": "I. Ehliyetsizlik II. Şekle aykırılık III. Hukuka aykırılık IV. Ahlaka aykırılık Yukarıdakilerden hangisi yada hangileri kesin hükümsüzlük sebepleri arasında yer alır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I, II ve III",
+        "D": "II, IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru": "Cumhurbaşkanlığı kararnameleri, yayımdan sonraki bir tarih belirlenmemişse ne zaman yürürlüğe girer?",
+      "secenekler": {
+        "A": "TBMM’de kabul edildiği tarihte",
+        "B": "Cumhurbaşkanlığı sözcüsü tarafından kamuoyuna duyurulduğu tarihte",
+        "C": "Resmî Gazete’de yayımlandıkları gün",
+        "D": "Resmî Gazete’de yayımının üzerinden 30 gün geçince",
+        "E": "Resmî Gazete’de yayımlanmasının ertesi gününden itibaren kırk beşinci günün sona ermesi ile"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Cumhurbaşkanlığı kararnameleri ve Cumhurbaşkanı tarafından çıkarılan yönetmelikler, yayımdan sonraki bir tarih belirlenmemişse, Resmî Gazete’de yayımlandıkları gün yürürlüğe girer."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıdakilerden hangisi hukukun işlevlerinden biri olarak değerlendirilemez?",
+      "secenekler": {
+        "A": "Adaleti sağlama",
+        "B": "Hukuki güvenliği sağlama",
+        "C": "Refahı sağlama",
+        "D": "Eşitliği sağlama",
+        "E": "Toplumsal düzen ve barışı sağlama"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "CEVAP AN"
+    }
+  ]
+}

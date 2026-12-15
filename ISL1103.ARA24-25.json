@@ -1,0 +1,228 @@
+{
+  "dosya_adi": "ISL1103.ARA24-25.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 17,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi bir yerleşim yeri örneği değildir?",
+      "secenekler": {
+        "A": "İtibari yerleşim yeri",
+        "B": "Kişinin kendi iradesiyle seçtiği ve sürekli kalma hedefiyle oturduğu yer",
+        "C": "Yasal yerleşim yeri",
+        "D": "Kişinin yazlık konutu",
+        "E": "Velayet altındaki çocuk için velayet hakkı sahibi anne ve babanın yerleşim yeri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kişinin Yerleşim Yeri başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 2,
+      "soru": "4721 sayılı Türk Medeni Kanunu madde 1028 ile 743 sayılı Türk Kanunu Medenisi yürürlükten kaldırılmıştır. Bu yürürlükten kaldırma aşağıdakilerden hangisinin bir örneğidir?",
+      "secenekler": {
+        "A": "Açık ilga",
+        "B": "Kendiliğinden yürürlükten kalkma",
+        "C": "Mahkeme tarafından iptal edilme",
+        "D": "Zımni ilga",
+        "E": "Örtülü ilga"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru": "Bir devletin kendi ülkesinde işlenmeyen, taraflarının kendi vatandaşı olmadığı ve kendi çıkarlarına karşı işlenmeyen bir fiilden kaynaklanan hukuki uyuşmazlıklar hakkında yargılama yetkisi kazanabilmesini ifade eden ilke aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Şahsilik İlkesi",
+        "B": "Evrensellik İlkesi",
+        "C": "Vatandaşlık İlkesi",
+        "D": "Mülkilik İlkesi",
+        "E": "Ülkesellik İlkesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Evrensellik ilkesi, bir devletin kendi ülkesinde işlenmeyen, taraflarının kendi vatandaşı olmadığı ve kendi çıkarlarına karşı işlenmeyen bir fiilden kaynaklanan hukuki uyuşmazlıklar hakkında yargılama yetkisi kazanabilmesini ifade eder. mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 4,
+      "soru": "Tüzel kişiliğin kazanılmasında, kanunen aranan şartlar gerçekleştirildikten sonra, otoritenin, topluluğa kişilik tanıyıp tanımama hususunda takdir yetkisinin olmadığı sistem aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Normatif Sistem",
+        "B": "Serbest Kuruluş Sistemi",
+        "C": "Zorunlu Kuruluş Sistemi",
+        "D": "Karma Sistem",
+        "E": "İzin Sistemi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Normatif sistemin temel özelliği, kanunen aranan şartlar gerçekleştirildikten sonra, otoritenin topluluğa kişilik tanıyıp tanıma hususunda takdir yetkisinin olmayışıdır."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Bir devletin, çıkarlarını ihlal eden fiilleri, söz konusu fiil o devlette işlenmese veya suçun faili çıkarları ihlal edilen devletin vatandaşı olmasa bile yargılama yetkisine sahip olmasını ifade eden ilke aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kanunilik ilkesi",
+        "B": "Şahsilik ilkesi",
+        "C": "Belirlilik ilkesi",
+        "D": "Koruma ilkesi",
+        "E": "Objektiflik ilkesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Koruma ilkesi, bir devletin, çıkarlarını ihlal eden fiilleri, söz konusu fiil o devlette işlenmese veya suçun faili çıkarları ihlal edilen devletin vatandaşı olmasa bile yargılama yetkisine sahip olmasını ifade eder. Koruma ilkesi büyük ölçüde ceza hukuku alanıyla ilgili bir ilkedir. İlke gereğince, devletler çıkarları aleyhine başka ülkelerde kendi vatandaşı olmayan kişilerce işlenen suçlar üzerinde de yargılama yetkisi kazanmaktadır. Bu ilkeye hukukumuzda, Türk Ceza Kanunu’ nun (TCK) 10, 12 ve 13. maddelerinde yer verilmiştir."
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi hukuki fiil değildir?",
+      "secenekler": {
+        "A": "Bir kişinin üçüncü bir kişiyi mirasçı ataması",
+        "B": "Bir kişinin bir başkasının malına zarar vermesi",
+        "C": "Bir kişinin bir başkasının vücuduna zarar vermesi",
+        "D": "İki kişinin satım sözleşmesi yapması",
+        "E": "Alacaklının borçluya bir ihtar göndermesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Cevap E iken B olarak güncellendi."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi gaiplik kararı alınması için gerekli koşullardan biri değildir?",
+      "secenekler": {
+        "A": "Kişiden en az beş yıldan beri haber alınamıyor olması",
+        "B": "Gaiplik kararı için ilgilisi tarafından (duruma göre devlet) başvuruda bulunması",
+        "C": "Kişinin ölümü pek muhtemel olacak şekilde bir kazada kaybolması ve bunun üzerinden bir yıl geçmiş olması",
+        "D": "En son ilandan sonra iki yıl gaibin gelip gelmeyeceğinin beklenmesi",
+        "E": "Mahkemece en az iki kez ilan yapılması ve bu iki ilan arasında en az altı aylık süre bulunması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Gaiplik İle Gerçek Kişiliğin Sona Ermesi başlığı altında yer almaktadır."
+    },
+    {
+      "soru_no": 8,
+      "soru": "I. Kınanma II. Vicdan azabı çekme III. Para cezası IV. Ayıplanma Yukarıdakilerden hangisi ya da hangileri ahlak kurallarının yaptırımlarından biri değildir?",
+      "secenekler": {
+        "A": "Yalnız II",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "Yalnız I",
+        "E": "II ve IV"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ahlak kuralları iyi davranışın, hukuk kuralları ise, haklı davranışın ne olduğu sorusuna cevap verir. Ahlak kurallarının yaptırımı vicdan azabı çekme, ayıplanma veya kınanma gibi manevi niteliktedir. Hâlbuki hukuk kurallarının yaptırımı, devletin zorlayıcı gücüdür."
+    },
+    {
+      "soru_no": 9,
+      "soru": "Devletin kaynağını bir yaratıcıya dayandıran teori aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Biyolojik Teori",
+        "B": "Sosyal Sözleşme Teorisi",
+        "C": "Ekonomik Teori",
+        "D": "İlahi Hukuk Teorisi",
+        "E": "Aile Teorisi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Devletin kaynağını bir yaratıcıya dayandıran teori İlahi hukuk teorisidir."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdakilerden hangisi devletlerin barışçıl yollarla kurulmasının bir örneğidir?",
+      "secenekler": {
+        "A": "Çekya",
+        "B": "Türkiye",
+        "C": "Bosna Hersek",
+        "D": "Sırbistan",
+        "E": "Kosova"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru": "I. Ehliyetsizlik II. Şekle aykırılık III. Hukuka aykırılık IV. Ahlaka aykırılık Yukarıdakilerden hangisi ya da hangileri kesin hükümsüzlük sebepleri arasında yer alır?",
+      "secenekler": {
+        "A": "II ve IV",
+        "B": "I ve III",
+        "C": "I, II, III ve IV",
+        "D": "I, II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru": "Hâkim yorum yaparken aşağıdaki hangi iki unsurdan yararlanır?",
+      "secenekler": {
+        "A": "Siyasi ve bilimsel görüşlerden",
+        "B": "Mahkeme içtihatlarından ve bilimsel görüşlerden",
+        "C": "Mahkeme içtihatlarından ve dinsel görüşlerden",
+        "D": "Bilimsel görüşlerden ve kişisel görüşlerinden",
+        "E": "Kişisel görüşlerinden ve diğer hâkimlerin görüşlerinden"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Hâkim yorum yaparken mahkeme içtihatlarından ve bilimsel görüşlerden"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Aşağıdakilerden hangisinin tüzel kişiliği vardır?",
+      "secenekler": {
+        "A": "Köyler",
+        "B": "Yüksek Seçim Kurulu",
+        "C": "Türkiye Büyük Millet Meclisi",
+        "D": "Anayasa Mahkemesi",
+        "E": "Mahalleler"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye Büyük Millet Meclisinin, Diyanet İşleri Başkanlığının, Yüksek Seçim Kurulunun, Anayasa Mahkemesinin, Emniyet Genel Müdürlüğünün, Orman Genel Müdürlüğünün, Devlet İstatistik Enstitüsünün, Yargıtayın, Danıştayın, Millî İstihbarat Teşkilâtının tüzel kişilikleri yoktur (Syf. 8 - 1. paragraf). Köylerin tüzel kişiliği vardır fakat mahallelerin tüzel kişiliği yoktur (Syf. 7 - 1. Örnek)."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Aşağıdakilerden hangisi kamu hukukunun dallarındandır?",
+      "secenekler": {
+        "A": "Medeni Usul Hukuku",
+        "B": "İş ve Sosyal Güvenlik Hukuku",
+        "C": "İcra ve İflas Hukuku",
+        "D": "Ticaret Hukuku",
+        "E": "Anayasa Hukuku"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kamu hukukunun dalları; anayasa hukuku, idare hukuku, ceza hukuku, ceza usul hukuku, mali hukuk ve milletlerarası hukuktur. Özel hukukun dalları; medeni hukuk, ticaret hukuku ve milletlerarası özel hukuktur. Karma hukuk dalları ise; iş ve sosyal güvenlik hukuku, medeni usul hukuku, icra ve iflâs hukuku, çevre hukuku, hava hukuku ve toprak hukukudur."
+    },
+    {
+      "soru_no": 15,
+      "soru": "I. Lafzi yorum II. Bilimsel yorum III. Amaca göre yorum IV. Sistematik yorum Yukarıda verilenlerden hangisi ya da hangileri bir yorum yöntemi değildir?",
+      "secenekler": {
+        "A": "I ve III",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I, III ve IV",
+        "E": "I, II ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru": "Self-Determinasyon İlkesi ilk defa aşağıdakilerden hangisinde yer almıştır?",
+      "secenekler": {
+        "A": "İkiz paktlar",
+        "B": "1970 tarihli ve 2625 (XXV) sayılı BM Genel Kurulunun Dostça İlişkilere İlişkin Uluslararası Hukuk İlkeleri Bildirgesi",
+        "C": "Uluslararası Adalet Divanı Statüsü",
+        "D": "Birleşmiş Milletler Antlaşması",
+        "E": "1960 yıl ve 1514 (XV) sayılı BM Genel Kurulunun Sömürge Altındaki Ülkelere ve Halklara Bağımsızlığının Verilmesine İlişkin Bildirgesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Günümüzde devletlerin kurulmasının iki yolu bulunmaktadır: Barışçıl yol ve kuvvet kullanma yolu. Barışçıl yolların en yaygın olanı Birinci Dünya Savaşı sonrası oluşturulan Milletler Cemiyeti bünyesinde kurulan manda sisteminden devletlerin bağımsızlığını ilan edebilmesinin hukuki alt yapısını sağlayan self-determinasyon ilkesidir. Bu ilkenin uluslararası hukuk metinlerinde yerini bulması İkinci Dünya Savaşı sonrasında imzalanan Birleşmiş Milletler Antlaşması ile gerçekleşmiştir. Antlaşmanın 1. maddesinin 2. fıkrasında, uluslararası dostça ilişkilerin self–determinasyon ve eşit haklar ilkesi çerçevesinde kurulması Birleşmiş Milletler’in kuruluş amaçlarından birisi olarak ifade edilmiştir"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi hukuki bir olay değildir?",
+      "secenekler": {
+        "A": "İnsan ölümü",
+        "B": "Trafik kazası",
+        "C": "İnsan doğumu",
+        "D": "Bir evin kiralanması",
+        "E": "Köpek havlaması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Köpek havlaması hukukun sonuç bağlamadığı doğal bir olaydır. CEVAP AN"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "dosya_adi": "ISL1103.ARA23-24.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 18,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Kanunların Anayasa'ya uygunluğu hangi merci tarafından denetlenebilir?",
+      "secenekler": {
+        "A": "Yargıtay",
+        "B": "Anayasa Mahkemesi",
+        "C": "Danıştay",
+        "D": "Türkiye Büyük Millet Meclisi",
+        "E": "Cumhurbaşkanı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 2 Hukuk devleti ilkesi gereğince hem kanunlar hem de idarenin işlemleri yargısal denetime tabidir. Kanunların anayasaya uygunluğu Anayasa Mahkemesi tarafından, soyut veya somut norm denetimi yoluyla yapılır."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi devletin kökeni hakkındaki teorilerden biri değildir?",
+      "secenekler": {
+        "A": "Sosyal Sözleşme Teorisi",
+        "B": "Biyolojik Teori",
+        "C": "Sosyalist Devlet Teorisi",
+        "D": "Ekonomik Teori",
+        "E": "İlahi Hukuk Teorisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 4 Devletin kökeni hakkında teoriler; ilahi hukuk teorisi, aile teorisi, biyolojik teori, ekonomik teori ve sosyal sözleşme teorisidir."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Fiil ehliyetinin ayırt etme gücü koşuluna sahip fakat ergin olmayan ya da ergin olmakla birlikte kısıtlanmış kişiler, fiil ehliyeti açısından sınıflandırmada aşağıdakilerden hangi sınıfa girer?",
+      "secenekler": {
+        "A": "Sınırlı ehliyetsiz",
+        "B": "Kısıtlı ehliyetli",
+        "C": "Tam ehliyetsiz",
+        "D": "Tam ehliyetli",
+        "E": "Sınırlı ehliyetli"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisinin tüzel kişiliği yoktur?",
+      "secenekler": {
+        "A": "Mahalle",
+        "B": "İl özel idaresi",
+        "C": "Köy",
+        "D": "Belediye",
+        "E": "Devlet"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 6 Devletin kendisi de kamu idaresi içinde yer alır ve tüzel kişiliğe sahiptir. İl özel idarelerinin de tüzel kişiliği vardır. Belediyeler tüzel kişiliğe sahiptir. Köylerin tüzel kişiliği vardır fakat mahallelerin tüzel kişiliği yoktur. mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi işlemi yapanın mal varlığındaki bir hakka doğrudan doğruya etki ederek o hakkı başkasına devreden, sınırlayan, külfet yükleyen, değiştiren veya sona erdiren işlem türüdür?",
+      "secenekler": {
+        "A": "Borçlandırıcı işlem",
+        "B": "Kazandırıcı işlem",
+        "C": "Tek taraflı işlem",
+        "D": "Tasarruf işlemi",
+        "E": "Karar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru": "Bir kişi ya da mal topluluğunun tüzel kişi olarak nitelendirilebilmesi için aşağıdakilerden hangisinin gerçekleşmesine gerek yoktur?",
+      "secenekler": {
+        "A": "Tüzel kişi olma iradesi",
+        "B": "Amaç",
+        "C": "Ticari faaliyetlerde bulunma",
+        "D": "Hukuk düzenince tanınma",
+        "E": "Örgütlenme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 6 Bir kişi ya da mal topluluğunun tüzel kişi olarak nitelendirilebilmesi için dört unsurun bir arada gerçekleşmesi gerekir: Amaç, Örgütlenme, Hukuk düzenince tanınma, Tüzel kişi olma iradesi"
+    },
+    {
+      "soru_no": 7,
+      "soru": "I. Lafzi yorum II. Bilimsel yorum III. Sistematik yorum IV. Yasama yorumu Yukarıdakilerden hangisi ya da hangileri hukuk kurallarının yorumlanmasında kullanılan yorum yöntemleri arasında yer alır?",
+      "secenekler": {
+        "A": "III ve IV",
+        "B": "I ve III",
+        "C": "Yalnız II",
+        "D": "II ve IV",
+        "E": "Yalnız IV"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 3 Yorum türleri; Yasama yorumu, Yargısal yorum ve Bilimsel yorumdur. Yorum yöntemleri ise Lafzi (Söze Göre) Yorum, Amaca göre (Gai) yorum ve Sistematik yorumdur."
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi devletin kendi unsurlarından bağımsız bir tüzel kişiliğe sahip olmasının sonuçlarından biri değildir?",
+      "secenekler": {
+        "A": "Mahkemelerde davalı olabilmek",
+        "B": "Mal varlığı edinebilmek",
+        "C": "Hükûmet değişikliğinde borçları reddedebilmek",
+        "D": "Hukuki işlem yapabilmek",
+        "E": "Mahkemelerde davacı olabilmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Bir uyuşmazlığı yargılama yetkisinin uyuşmazlığın meydana geldiği devlete ait olduğunu ifade eden ilke aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Evrensellik İlkesi",
+        "B": "Koruma İlkesi",
+        "C": "Mağdura Göre Şahsilik İlkesi",
+        "D": "Faile Göre Şahsilik İlkesi",
+        "E": "Mülkilik İlkesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdakilerden hangisi bir hukuki fiildir?",
+      "secenekler": {
+        "A": "Sınıfta kalan öğrencinin, hocasının arabasının camını kırması",
+        "B": "Balıkçı Ali'nin teknesinin fırtınada alabora olması",
+        "C": "Bir kadının kocasının ölümüyle dul kalması",
+        "D": "Aziz'in yıldırım çarpması sonucu ölmesi",
+        "E": "Bir kişinin 18 yaşını doldurması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru": "Gerçek kişiliğin başlangıcı aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Evlenme",
+        "B": "Reşit olma",
+        "C": "Mahkeme kararı",
+        "D": "Tam ve sağ olarak doğma",
+        "E": "Ayırt etme gücünü kazanma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 5 TMK m.28/1'e göre, kişilik, çocuğun sağ olarak tamamıyla doğduğu anda başlar ve ölümle sona erer. Bu şekilde doğal ve fizyolojik bir olay olan doğuma aynı zamanda hukuki sonuçlar bağlanmış, yani doğum, aynı zamanda hukuki olay olarak görülmüştür."
+    },
+    {
+      "soru_no": 12,
+      "soru": "Bir kanun hükmünün, bir olaya uygulanabilmesi için gerekli tüm unsurları içinde barındırmayıp, hâkime bir araştırma ve değerlendirmede bulunmak suretiyle hükmün unsurlarını tamamlama yetkisi verdiği hâllerde ........................... söz konusu olur. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "kıyas",
+        "B": "yasama yorumu",
+        "C": "hukuk boşluğu",
+        "D": "hüküm içi boşluk",
+        "E": "tamamlayıcı hukuk kuralları"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru": "Tüzel kişilerin ehliyetleri ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Tüzel kişilerin hak ehliyeti yoktur, organların hak ehliyeti vardır.",
+        "B": "Tüzel kişiler, gerçek kişilerin aksine, fiil ehliyetine sahip değildir.",
+        "C": "Tüzel kişiler de hak ve fiil ehliyetine sahiptir.",
+        "D": "Tüzel kişilerin hak ehliyeti vardır fakat fiil ehliyetleri yoktur.",
+        "E": "Bir topluluğun hak ehliyetine sahip olmasına, tüzel kişilik kazanıldıktan sonra, ilgili kamu kurumu tarafından karar verilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 6 Kişi ve mal toplulukları tüzel kişilik kazanmakla birlikte hak ehliyetine sahip olurlar. Tüzel kişiler, kanuna ve kuruluş belgelerine göre gerekli organlara sahip olmakla, fiil ehliyetini de kazanırlar."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Devletin ekonomik piyasaya müdahale etmemesini savunan devlet anlayışı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Liberal devlet",
+        "B": "Nasyonal sosyalist devlet",
+        "C": "Monarşist devlet",
+        "D": "Sosyal devlet",
+        "E": "Sosyalist devlet"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4 Devletin faaliyet alanı savunma, güvenlik ve adalet hizmetleriyle sınırlı olmalı, bunların dışında kalan diğer alanlara devlet müdahale etmemeli ve bunlar piyasanın kendi koşullarıyla şekillenmelidir."
+    },
+    {
+      "soru_no": 15,
+      "soru": "Toplumu oluşturan şahısların davranışlarını ve ilişkilerini düzenleyen ve uyulması devlet zoruna (yaptırıma) bağlanmış kurallar bütününe ne ad verilir?",
+      "secenekler": {
+        "A": "Din",
+        "B": "Hukuk",
+        "C": "Görgü",
+        "D": "Örf ve âdet",
+        "E": "Ahlak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 1 Hukuk, toplumu oluşturan şahısların davranışlarını ve ilişkilerini düzenleyen ve uyulması devlet zoruna (yaptırıma) bağlanmış kurallar bütünüdür."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerden hangisi hukukun yazılı kaynaklarından biri değildir?",
+      "secenekler": {
+        "A": "Kanun",
+        "B": "Cumhurbaşkanlığı kararnamesi",
+        "C": "Yönetmelik",
+        "D": "Anayasa",
+        "E": "Örf ve âdet hukuku"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 1 Örf ve adet yazılı olmayan bir kaynaktır."
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi hukuk kurallarının yürürlükten kalkma şekillerinden biri değildir?",
+      "secenekler": {
+        "A": "Mahkeme tarafından iptal edilme",
+        "B": "Vicdani ret",
+        "C": "Açık ilga",
+        "D": "Zımni ilga",
+        "E": "Kendiliğinden yürürlükten kalkma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıdakilerden hangisi ayırt etme gücünü olağan olarak ortadan kaldıran sebeplerden biri değildir?",
+      "secenekler": {
+        "A": "Akıl zayıflığı",
+        "B": "Sarhoşluk",
+        "C": "Akıl hastalığı",
+        "D": "Yaş küçüklüğü",
+        "E": "Soğuk algınlığı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 5 CEVAP AN"
+    }
+  ]
+}

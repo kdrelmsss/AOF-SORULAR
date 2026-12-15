@@ -1,0 +1,241 @@
+{
+  "dosya_adi": "ISL1103.ARA22-23.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 18,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi tek taraflı bir hukuki işlemdir?",
+      "secenekler": {
+        "A": "Kira Sözleşmesi yapma",
+        "B": "Evlilik Sözleşmesi yapma",
+        "C": "Şirket Sözleşmesi yapma",
+        "D": "Vakıf Kurma",
+        "E": "Miras Paylaşma Sözleşmesi yapma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 7 Arzu edilen hukuki sonucun gerçekleşmesi için bir tek şahsın irade beyanının yeterli olduğu hukuki işlemlere tek taraflı hukuki işlem denir. Örneğin vakıf kurma"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Türk vatandaşı T, Belçika’da Avusturya vatandaşı A’yı öldürür ve Türkiye’ye kaçar. T, işlediği bu suçtan dolayı Türkiye’de yargılanır. T’nin Türkiye’de yargılanması aşağıdaki ilkelerden hangisinin bir sonucudur?",
+      "secenekler": {
+        "A": "Faile Göre Şahsilik İlkesi",
+        "B": "Mağdura Göre Şahsilik İlkesi",
+        "C": "Mülkilik İlkesi",
+        "D": "Geçmişe Yürüme İlkesi",
+        "E": "İleriye Yürüme İlkesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Bir tüzel kişi fiil ehliyetini aşağıdakilerden hangisi gerçekleşince kazanır?",
+      "secenekler": {
+        "A": "Tüzel kişilik kazanmak için aranan belgeleri ilgili makama sunduğunda",
+        "B": "Tüzel kişi sıfatını kazandığı anda",
+        "C": "Yerleşim yeri edindiğinde",
+        "D": "Kanuna ve kuruluş belgelerine göre gerekli organlara sahip olduğunda",
+        "E": "İlgili sanayi veya ticaret odasına kaydolduğunda"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 6 Tüzel kişiler, kanuna ve kuruluş belgelerine göre gerekli organlara sahip olmakla, fiil ehliyetini kazanırlar (TMK m.49)."
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi üst-soy alt-soy kan hısımlığı örneğidir?",
+      "secenekler": {
+        "A": "Yaşça büyük kardeş ile yaşça küçük kardeş arasındaki hısımlık ilişkisi",
+        "B": "Eşlerden biri ile diğerinin babası arasındaki hısımlık ilişkisi",
+        "C": "Büyükbaba ile torunu arasındaki hısımlık ilişkisi",
+        "D": "Yeğen ile amca arasındaki hısımlık ilişkisi",
+        "E": "Kuzenler arasındaki hısımlık ilişkisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 5 Kan hısımlığı birbirinden üreyen veya ortak bir asıldan üreyenlerin aralarındaki bağı ifade eder. TMK m.17 bu anlamda iki tür kan hısımlığını ayırmaktadır: Biri diğerinden gelen altsoy ile üstsoydaki kişiler arasında üstsoy- altsoy hısımlığı (mesela anne baba ile çocuk, büyükanne ve büyükbaba ile torun), mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi tüm hukuki işlemlerin kesin hükümsüzlüğüne yol açan sebeplerden biri değildir?",
+      "secenekler": {
+        "A": "Ehliyetsizlik",
+        "B": "Edimler arasındaki orantısızlık",
+        "C": "Kişilik haklarına aykırılık",
+        "D": "Emredici hukuk kurallarına aykırılık",
+        "E": "Kamu düzenine aykırılık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi federal devletlerde alt katmandaki devletlerin adlandırılmalarından biri değildir?",
+      "secenekler": {
+        "A": "Feodal yönetim",
+        "B": "Devlet (State)",
+        "C": "Memleket (Land)",
+        "D": "Kanton",
+        "E": "Eyalet (Province)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4 Federal devletlerde iki katmanlı devlet yapısı söz konusudur. Her katmandaki yapı devlet statüsünü korumaya devam eder. Alt katmandaki devletler ABD’de devlet (state), Almanya’da memleket (land), İsviçre’de kanton, Kanada’da eyalet (province) şeklinde isimlendirilmektedir."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi bir uyuşmazlık hakkında yargılama yapmaya yetkili devletin belirlenmesinde kullanılabilecek ölçütlerden biri değildir?",
+      "secenekler": {
+        "A": "Şahsilik İlkesi",
+        "B": "Mülkilik İlkesi",
+        "C": "Koruma İlkesi",
+        "D": "İleriye Yürüme İlkesi",
+        "E": "Evrensellik İlkesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi bir devletin bağımsız devlet tüzel kişiliğine sahip olmasının sonuçlarından biri değildir?",
+      "secenekler": {
+        "A": "Hukuki işlemler yapabilmesi",
+        "B": "Borç altına girebilmesi",
+        "C": "Hükûmetin değişmesiyle değişebilmesi",
+        "D": "Mal varlığı edinebilmesi",
+        "E": "Hak sahibi olabilmesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 4 Devletler bir tüzel kişiliğe sahip oldukları için hukuki işlemler yapabilirler. Devletler bu işlemleri ancak gerçek kişiler olan yöneticiler vasıtasıyla yerine getirebilirler. Ancak yöneticilerin yapmış olduğu hukuki işlemler, işlemi yapan kişiler adına değil devlet adına yapılır. Devletler kendilerini oluşturan kişilerin dışında ayrı bir tüzel kişiliğe sahip oldukları için, nesillerin değişmesi, hükümetlerin değişmesi ve kamu görevlilerinin değişmesiyle devlet değişmez"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Uzun zamandan beri sürekli şekilde tekrarlanan ve toplumun kendilerine uyulmasını zorunlu saydığı sosyal davranış kuralları aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Ahlak kuralları",
+        "B": "Din kuralları",
+        "C": "Görgü kuralları",
+        "D": "Örf ve âdet kuralları",
+        "E": "Hukuk kuralları"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 10,
+      "soru": "5320 sayılı Kanun'un 18. maddesine göre; 1 Haziran 2005 tarihi itibarıyla 1929 yıllı Ceza Muhakemeleri Usulü Kanunu bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır. Yukarıdaki örnekte Kanun'un yürürlükten kalkması aşağıdaki yollardan hangisi ile gerçekleşmiştir?",
+      "secenekler": {
+        "A": "Zımnî ilga yolu ile",
+        "B": "Örtülü yürürlükten kaldırma yolu ile",
+        "C": "Önceki kanunda öngörülen yürürlük süresinin dolması ile",
+        "D": "Açık ilga yolu ile",
+        "E": "Anayasa Mahkemesinin iptal kararı ile"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 1 Yürürlükteki bir kanunun tümü veya bazı hükümleri, yeni bir kanun hükmü ile açık olarak yürürlükten kaldırılabilir (açık ilga). Örneğin, TMK m.1028/1 uyarınca “17 Şubat 1926 tarihli ve 743 sayılı Türk Kanunu Medenisi yürürlükten kaldırılmıştır” düzenlemesiyle Türk Kanunu Medenisi açık olarak yürürlükten kaldırılmıştır."
+    },
+    {
+      "soru_no": 11,
+      "soru": "Belirli bir zamanda, belirli bir toplumdaki ilişkileri düzenleyen tüm hukuk kurallarına ne ad verilir?",
+      "secenekler": {
+        "A": "Müspet hukuk",
+        "B": "Mevzu hukuk",
+        "C": "Tarihi hukuk",
+        "D": "İdeal hukuk",
+        "E": "Doğal hukuk"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 1 • Müspet hukuk (pozitif hukuk = yürürlükteki hukuk): Belirli bir zamanda, belirli bir toplumdaki ilişkileri düzenleyen tüm hukuk kurallarıdır"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Aşağıdakilerden hangisi hukuken bir vakıf türü değildir?",
+      "secenekler": {
+        "A": "Sanatkârlar vakfı",
+        "B": "Mazbut vakıf",
+        "C": "Mülhak vakıf",
+        "D": "Cemaat vakfı",
+        "E": "Esnaf vakfı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 6 Vakıflar kanunu'nda sanatkarlar vakfı diye bir vakıf türüne yer verilmemiştir."
+    },
+    {
+      "soru_no": 13,
+      "soru": "Eşlerden birinin boşanma talebiyle açtığı davada, hâkim eşlerin yeniden bir araya gelme olasılığını görmüş ve boşanma yerine sadece ayrılığa hükmetmiştir. Bu olayla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hâkim, kanunun kendisine tanıdığı takdir yetkisini kullanmıştır, diğer koşullara da uygunsa bu karar geçerlidir.",
+        "B": "Bu olayda takdir yetkisini kullanan hâkim, tamamen serbest olup hiçbir ilkeyle bağlı değildir.",
+        "C": "Hâkim, bu kararında tamamen keyfi davranmıştır, karar bu nedenle hukuka aykırıdır.",
+        "D": "Hâkimin bu olayda takdir yetkisini kullanabilmesi, dava taraflarının onayına bağlıdır.",
+        "E": "Hâkim, eşlerin yeniden bir araya gelmelerinin mümkün olmadığını tespit etseydi dahi, boşanma yerine sadece ayrılığa hükmedebilirdi."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Aşağıdakilerin hangisiyle insan, hukuk karşısında kişi olma niteliğini kaybeder?",
+      "secenekler": {
+        "A": "Ölüm",
+        "B": "Boşanma",
+        "C": "Hükümlülük hâli",
+        "D": "Tutukluluk hâli",
+        "E": "Evlenme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 5 insan ölümle hukuk karşısında kişi olma niteliğini kaybeder"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Gerçek kişiliğin sona ermesi bakımından aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Gerçek kişiliğin olağan sona erme hâli ölümdür.",
+        "B": "Kişinin, hayat tecrübelerine göre ölümüne kesin gözle bakılacak bir durum içinde (kazada) kaybolması ve cesedin bulunamamış olması durumunda ölüm karinesi geçerli olur.",
+        "C": "Birden fazla kişiden hangisinin önce veya sonra öldüğü belirsiz ise, bunların aynı anda öldüklerinin kabul edilmesine birlikte ölüm karinesi denir.",
+        "D": "Gaipliğine karar verilen kişi için ölmüş gibi işlem yapılır.",
+        "E": "Gaiplik kararının alınabilmesi için bir kişiden iki yıldır haber alınamaması tek başına yeterli olur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "soru_no": 16,
+      "soru": "05.05.2015 tarihinden itibaren artan terör eylemleri nedeni ile Doğu Anadolu Bölgesi’nde 3 ay süre ile sıkıyönetim ilan edilmiştir. Bu süre içerisinde bölgede Sıkıyönetim Kanunu uygulanmış ve sıkıyönetimin sona ermesi ile birlikte Sıkıyönetim Kanunu da yürürlükten kalkmıştır. Yukarıdaki paragrafta verilen olayda Sıkıyönetim Kanunu'nun yürürlükten kalkması aşağıdakilerden hangisinin örneğidir?",
+      "secenekler": {
+        "A": "Kendiliğinden yürürlükten kalkma",
+        "B": "Açık ilga",
+        "C": "Zımni ilga",
+        "D": "Mahkeme tarafından iptal edilme",
+        "E": "Kapalı ilga"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 2 Kendiliğinden yürürlükten kalkma: Süreli veya geçici hukuk kurallarının sürenin veya durumun ortadan kalkması ile yürürlüğünün kendiliğinden sona ermesi"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi işlemi yapanın mal varlığındaki bir hakka doğrudan doğruya etki ederek o hakkı başkasına devreden, sınırlayan, külfet yükleyen, değiştiren veya sona erdiren işlem türüdür?",
+      "secenekler": {
+        "A": "Borçlandırıcı işlem",
+        "B": "Tasarruf işlemi",
+        "C": "Tek taraflı işlem",
+        "D": "Kazandırıcı işlem",
+        "E": "Karar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 7 Tasarruf işlemleri ise, bu işlemi yapanın malvarlığındaki bir hakka doğrudan doğruya etki ederek, o hakkı başkasına devreden, sınırlayan, külfet yükleyen, değiştiren veya sona erdiren işlemlerdir. Tasarruf işlemleri doğrudan malvarlığını aktifini azaltır [1][2][4][5][7][9][10][11][12][13][14][17]."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Hukuk kuralının yorumlanmasında, kuralın genel olarak mevzuat ve özel olarak da içerisinde yer aldığı hukuki düzenlemenin sistematiği içerisindeki yerinin dikkate alınmasına ne ad verilir?",
+      "secenekler": {
+        "A": "Lafzi Yorum",
+        "B": "Sistematik Yorum",
+        "C": "Amaca Göre Yorum",
+        "D": "Bilimsel Yorum",
+        "E": "Nesnel Yorum"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 3 Hukuk kuralının yorumlanmasında, kuralın genel olarak mevzuat ve özel olarak da içerisinde yer aldığı hukuki düzenlemenin sistematiği içerisindeki yerinin dikkate alınmasına sistematik yorum adı verilir. CEVAP AN"
+    }
+  ]
+}
