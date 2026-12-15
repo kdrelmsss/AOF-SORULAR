@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Hukukun Temel Kavramları",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Aşağıdakilerden hangisi bağımlı haklardandır?",
+      "secenekler": {
+        "A": "İbra",
+        "B": "İpotek hakkı",
+        "C": "Mülkiyet hakkı",
+        "D": "Sağlık hakkı",
+        "E": "Alacağın temliki hakkı"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "İdari yargı yolundaki ilk derece mahkemeleri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Bölge İdare Mahkemeleri",
+        "B": "Sulh Hukuk Mahkemeleri",
+        "C": "Danıştay'ın İlgili Hukuk Daireleri",
+        "D": "İdare ve Vergi Mahkemeleri",
+        "E": "Asliye Hukuk Mahkemeleri"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Aşağıdakilerden hangisi adli yargı ilk derece mahkemesi değildir?",
+      "secenekler": {
+        "A": "İcra mahkemesi",
+        "B": "Bölge adliye mahkemesi",
+        "C": "İş mahkemesi",
+        "D": "Aile mahkemesi",
+        "E": "Ağır ceza mahkemesi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Aşağıdakilerden hangisinin, meclis çalışmalarındaki oy, söz ve düşüncelerinden dolayı cezai sorumluluğu yoktur?",
+      "secenekler": {
+        "A": "Milletvekili",
+        "B": "Müsteşar",
+        "C": "Maslahatgüzar",
+        "D": "Ateşe",
+        "E": "Büyükelçi"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi devletin kendi unsurlarından bağımsız bir tüzel kişiliğe sahip olmasının sonuçlarından biri değildir?",
+      "secenekler": {
+        "A": "Mahkemelerde davalı olabilmek",
+        "B": "Mahkemelerde davacı olabilmek",
+        "C": "Hükümet değişikliğinde borçları reddedebilmek",
+        "D": "Hukuki işlem yapabilmek",
+        "E": "Mal varlığı edinebilmek"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Aşağıdakilerden hangisi devletin kökeni hakkındaki teorilerden biri değildir?",
+      "secenekler": {
+        "A": "Biyolojik Teori",
+        "B": "Sosyalist Devlet Teorisi",
+        "C": "Sosyal Sözleşme Teorisi",
+        "D": "Ekonomik Teori",
+        "E": "İlahi Hukuk Teorisi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Tek zorunlu organının yönetim organı olduğu medeni hukuk tüzel kişisi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Üniversite",
+        "B": "Devlet",
+        "C": "Anonim şirket",
+        "D": "Vakıf",
+        "E": "Dernek"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Bir hukuk kuralının, yürürlükte bulunduğu süre içinde, yürürlüğe girdiği tarihten yürürlükten kalkacağı tarihe kadar kapsamına giren tüm olaylara uygulanması ilkesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İleriye Yürüme İlkesi",
+        "B": "Geçmişe Yürüme İlkesi",
+        "C": "Derhâl Uygulama İlkesi",
+        "D": "Hukuk Güvenliği İlkesi",
+        "E": "Kazanılmış Haklara Saygı İlkesi"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Olağan dönemde temel hak ve hürriyetlerin sınırlandırılmasıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Sınırlama ancak savaş veya seferberlik durumunda mümkündür.",
+        "B": "Sınırlama kanunla olmalıdır.",
+        "C": "Sınırlama Anayasa'nın sözüne ve ruhuna uygun olmalıdır.",
+        "D": "Sınırlama ölçülülük ilkesine uygun olmalıdır.",
+        "E": "Sınırlama temel hak ve hürriyetlerin özüne dokunmamalıdır."
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Aşağıdakilerden hangisi tek taraflı hukuki işlem örneğidir?",
+      "secenekler": {
+        "A": "Kira sözleşmesi",
+        "B": "Miras paylaşma sözleşmesi",
+        "C": "Şirket sözleşmesi",
+        "D": "Vasiyetname yapma",
+        "E": "Dernek genel kurulu kararı"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "1982 Anayasası'nda yer alan ve \"Hiç kimse kanunen tabi olduğu merci dışında bir mahkemece yargılanamaz.\" şeklinde ifade edilen anayasa hükmü aşağıdaki ilkelerden hangisinin sonucudur?",
+      "secenekler": {
+        "A": "Yargı Bağımsızlığı İlkesi",
+        "B": "Doğal Hâkim İlkesi",
+        "C": "İyi Niyet İlkesi",
+        "D": "Suçta ve Cezada Kanunilik İlkesi",
+        "E": "Masumiyet Karinesi"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Aşağıdakilerden hangisi hukukun yazılı kaynaklarından biri değildir?",
+      "secenekler": {
+        "A": "Anayasa",
+        "B": "Cumhurbaşkanlığı kararnamesi",
+        "C": "Kanun",
+        "D": "Örf ve âdet hukuku",
+        "E": "Yönetmelik"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Aşağıdakilerden hangisi hukuk devleti ilkesinin unsurlarından biri değildir?",
+      "secenekler": {
+        "A": "Sosyal güvenliğin sağlanması",
+        "B": "İdarenin eylem ve işlemlerinin yargı denetimine tabi olması",
+        "C": "Bireylerin hukuk güvenliğinin sağlanması",
+        "D": "Yargı bağımsızlığının sağlanması",
+        "E": "Kanunların Anayasa'ya uygunluğunun sağlanması"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Aşağıdakilerden hangisi kendisine bırakılan mirasta hak sahibi olamaz?",
+      "secenekler": {
+        "A": "Ömür boyu hapisle cezalandırılan kişi",
+        "B": "Bitkisel hayata girmiş olan kişi",
+        "C": "Anne ve babası ölmüş olan üç yaşındaki kişi",
+        "D": "20 yaşındaki akıl hastası kişi",
+        "E": "Annesinden ölü doğmuş çocuk"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Aşağıdakilerden hangisi güvenlik tedbiri türlerinden biri değildir?",
+      "secenekler": {
+        "A": "Sürekli, süreli veya geçici bir kamu görevinden men",
+        "B": "Müsadere",
+        "C": "Tutuklama",
+        "D": "Sınır dışı edilme",
+        "E": "Belli hakları kullanmaktan yoksun bırakılma"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "I. Yargı kararları\nII. Anayasa\nIII. Bilimsel görüşler\nIV. Milletlerarası Antlaşmalar\nYukarıdakilerden hangileri hukukun yardımcı kaynaklarındandır?",
+      "secenekler": {
+        "A": "I ve III",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "I. Birinci Kuşak Haklar = Kişi Hakları - Siyasi Haklar\nII. İkinci Kuşak Haklar = Sosyal - Ekonomik - Kültürel Haklar\nIII. Üçüncü Kuşak Haklar = Dayanışma Hakları - Yeni Haklar\nIV. Birinci Kuşak Haklar = Siyasi Haklar - Sosyal Haklar\nYukarıdaki eşleşmelerden hangisinde ya da hangilerinde tarihsel sürece göre hak sınıflandırmalarının karşılığı doğru verilmiştir?",
+      "secenekler": {
+        "A": "Yalnız IV",
+        "B": "I-II",
+        "C": "I-II-III",
+        "D": "I-II-III-IV",
+        "E": "II-III"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisinde bir sözleşme söz konusu değildir?",
+      "secenekler": {
+        "A": "İş adamının yeni iş yeri için depo kiralaması",
+        "B": "Öğrencinin, öğretmenine hediye etmek için çiçek satın alması",
+        "C": "Nilüfer'in bir çocuğu evlat edinmesi",
+        "D": "Can'ın, kendisini temsil etmesi için Avukat Aslı'ya yetki vermesi",
+        "E": "Muharrem'in vasiyetname yapması"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Aşağıdakilerden hangisi cevap dilekçesi ile iddia edilmek zorundadır?",
+      "secenekler": {
+        "A": "Hukuki yarar",
+        "B": "Dava ehliyeti",
+        "C": "Derdestlik itirazı",
+        "D": "Gider avansı",
+        "E": "Tahkim itirazı"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Türk Medeni Kanunu madde 1'de yer alan \"kanun\" sözcüğünü tüm yazılı hukuk kuralları olarak kabul etmemiz hangi yorum türüne örnektir?",
+      "secenekler": {
+        "A": "Sistematik Yorum",
+        "B": "Gai Yorum",
+        "C": "Daraltıcı Yorum",
+        "D": "Yasama Yorumu",
+        "E": "Genişletici Yorum"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    }
+  ]
+}
