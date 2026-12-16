@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "A\\B = {1,3}, B\\A = {5,7} ve A∪B = {1,2,3,4,5,6,7} olmak üzere A∩B kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{2,4,6}",
+        "B": "{1,2,3,4}",
+        "C": "{5,6,7}",
+        "D": "{6}",
+        "E": "{1,3,4,6}"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Evrensel küme E = {a,b,c,d,1,3,5,7,11} ve A = {a,c,3,7,11} kümeleri için A nın tümleyeni olan A^t kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{b,d}",
+        "B": "{1,5,b,d}",
+        "C": "{1,5}",
+        "D": "{b,d,1,5,11}",
+        "E": "{1,5,a,c}"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "A ve B ayrık kümeler olsun. s(A∪B) = 15 ve s(A) = 6 ise s(B) = ?",
+      "secenekler": {
+        "A": "3",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "10"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "|x-2| + |2x-4| = 12 eşitliğini sağlayan x değerlerinin toplamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "((1/2)^(-2) · (-4)^3) / (-2)^7 işleminin sonucu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "2",
+        "B": "-1/2",
+        "C": "-4",
+        "D": "1/4",
+        "E": "-2"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "(∛0,027 + √1,21) / (2√0,49) işleminin sonucu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1",
+        "E": "-1"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "(x^3 - x) / (x^2 + x) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "x",
+        "B": "x+1",
+        "C": "x+2",
+        "D": "x-1",
+        "E": "x-2"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "(m+1)x^2 - 6x + m + 3 = 0 denkleminin köklerinden biri x_1 = 1 ise m değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "0",
+        "B": "1/2",
+        "C": "1",
+        "D": "2",
+        "E": "3"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "x^2 - 10x + 25 = 0 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{1}",
+        "B": "{5}",
+        "C": "{0,5}",
+        "D": "{-5}",
+        "E": "{1,5}"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "10 sayının aritmetik ortalaması 17 olduğuna göre, bu sayıların toplamı kaçtır?",
+      "secenekler": {
+        "A": "85",
+        "B": "90",
+        "C": "125",
+        "D": "140",
+        "E": "170"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Gülce cebindeki paranın 1/5'ini Ahmet'e, kalan parasının 3/4'ünü Beril'e veriyor. Geriye 1200 lirası kaldığına göre Gülce'nin başlangıçta kaç lirası vardır?",
+      "secenekler": {
+        "A": "6000",
+        "B": "5500",
+        "C": "4250",
+        "D": "3200",
+        "E": "2800"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Bir ülkenin nüfusu her yıl %10 azalıyor. 2 yıl sonundaki nüfusunun bugünkü nüfusuna oranı % kaçtır?",
+      "secenekler": {
+        "A": "90",
+        "B": "85",
+        "C": "84",
+        "D": "81",
+        "E": "79"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "(3,-2) ve (1,-1) noktalarından geçen doğrunun eğimi kaçtır?",
+      "secenekler": {
+        "A": "1/2",
+        "B": "-1/2",
+        "C": "1",
+        "D": "-1",
+        "E": "2"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "-2x + 20 ≤ 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(10,∞)",
+        "B": "[10,∞)",
+        "C": "(-∞,10)",
+        "D": "(-∞,10]",
+        "E": "(-10,10)"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "x^2 - 3x - 4 ≤ 0 (orijinal metinde: x^2-3x-40) eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "[-1,4]",
+        "B": "(-1,4)",
+        "C": "(-1,4]",
+        "D": "(-∞,4]",
+        "E": "(-1,∞)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Bir sınıftaki öğrenciler sıralara 4'lü oturduğunda 10 öğrenci ayakta kalıyor. 6'lı oturduklarında ise 2 sıra boş kalıyor. Buna göre sınıfta kaç öğrenci vardır?",
+      "secenekler": {
+        "A": "40",
+        "B": "42",
+        "C": "44",
+        "D": "50",
+        "E": "54"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Bir ürün için talep doğrusu y = -2x + 13 ve arz doğrusu y = x - 5 şeklinde veriliyor. Arz ve talebin eşit olduğu nokta (denge noktası) aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(6,1)",
+        "B": "(1,6)",
+        "C": "(1,2)",
+        "D": "(2,3)",
+        "E": "(1,3)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Toplam gelir R = 50x + 100, toplam maliyet C = 20x + 1600 biçiminde veriliyor. Ürünün başa baş düzeyi x aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "30",
+        "B": "40",
+        "C": "50",
+        "D": "60",
+        "E": "65"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "f(x) = √(11-x) fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "R",
+        "B": "R-{11}",
+        "C": "(-∞,11]",
+        "D": "(-11,11]",
+        "E": "(11,∞)"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Tanım kümesi gerçel sayılar kümesi olan f(x) = x^2 + 1 fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "[0,∞)",
+        "B": "[1,∞)",
+        "C": "[-1,∞)",
+        "D": "(-∞,0]",
+        "E": "R"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    }
+  ]
+}

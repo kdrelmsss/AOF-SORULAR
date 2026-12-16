@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Temel Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "A kümesinin alt kümelerinin sayısı 64 olduğuna göre bu kümenin eleman sayısı kaçtır?",
+      "secenekler": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "En küçük pozitif tam sayı ile en büyük negatif tam sayının toplamı kaçtır?",
+      "secenekler": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "-1"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "2,2 devirli sayısına karşılık gelen rasyonel sayı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "20/9",
+        "B": "22/9",
+        "C": "22/90",
+        "D": "20/90",
+        "E": "18/9"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Bir sınıftaki her öğrencinin Matematik ve Türkçe derslerinin en az birinden geçtiği bilinmektedir. Bu sınıfta Matematik dersinden geçen 20 öğrenci ve Türkçe dersinden geçen 10 öğrenci vardır. Her iki dersten geçen 4 öğrenci olduğuna göre bu sınıfta kaç öğrenci vardır?",
+      "secenekler": {
+        "A": "38",
+        "B": "32",
+        "C": "26",
+        "D": "24",
+        "E": "20"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "A = {a,b,c} ve B = {1,2} kümeleri veriliyor. Aşağıdakilerden hangisi A×B kümesinin elemanı değildir?",
+      "secenekler": {
+        "A": "(a, 1)",
+        "B": "(b, 1)",
+        "C": "(b, 2)",
+        "D": "(c, 1)",
+        "E": "(1, a)"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "√(3√9) = ? işleminin sonucu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "14",
+        "B": "12",
+        "C": "10",
+        "D": "8",
+        "E": "3"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "x^2 + xy + xy^2 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "x + y^2",
+        "B": "x + y + y^2",
+        "C": "x + y",
+        "D": "x^2 + y",
+        "E": "x^2 + y^2"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "4x - 12 = 0 denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{-4}",
+        "B": "{-3}",
+        "C": "{3}",
+        "D": "{4}",
+        "E": "{5}"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "x^2 - 13x + 40 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "x + 8",
+        "B": "x - 10",
+        "C": "x + 5",
+        "D": "x - 4",
+        "E": "x - 5"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "a/b = 3/2 olduğuna göre (5ab)/(a^2 - b^2) kesrinin değeri kaçtır?",
+      "secenekler": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Aynı kapasitede 12 işçi bir işi birlikte 42 saatte bitiriyorsa, aynı işi 9 işçi birlikte kaç saatte bitirir?",
+      "secenekler": {
+        "A": "60",
+        "B": "56",
+        "C": "54",
+        "D": "48",
+        "E": "39"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "%30 kâr ile 260 TL'ye satılan bir ürünün alış fiyatı kaç TL'dir?",
+      "secenekler": {
+        "A": "100 TL",
+        "B": "150 TL",
+        "C": "182 TL",
+        "D": "200 TL",
+        "E": "210 TL"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Eğimi 2 olan ve (3, 4) noktasından geçen doğrunun denklemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "y = 7x - 4",
+        "B": "y = x - 8",
+        "C": "y = 5x - 10",
+        "D": "y = 2x - 2",
+        "E": "y = 3x - 2"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "3x - 9 < 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(18,3)",
+        "B": "(-∞,-3)",
+        "C": "(-∞,3]",
+        "D": "(3,+∞)",
+        "E": "[3,+∞)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "4 yanlışın 1 doğru soruyu götürdüğü 52 soruluk bir sınavda her sorunun değeri 4 puandır. Tüm soruları cevaplayan bir öğrenci 148 puan aldığına göre kaç soruyu doğru cevaplamıştır?",
+      "secenekler": {
+        "A": "39",
+        "B": "40",
+        "C": "41",
+        "D": "42",
+        "E": "43"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Bir firma, ürettiği her bir ürün için değişken maliyeti 12 TL ve sabit maliyeti 15 TL olarak belirlemiştir. Buna göre 5 ürün üretildiğinde toplam maliyet kaç TL'dir?",
+      "secenekler": {
+        "A": "20",
+        "B": "25",
+        "C": "35",
+        "D": "55",
+        "E": "75"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Toplam gelir R = 20x ve toplam maliyet C = 10x + 180 olarak veriliyor. Başabaş noktası aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(18,360)",
+        "B": "(50,300)",
+        "C": "(25,380)",
+        "D": "(90,180)",
+        "E": "(6,3000)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "f: ℝ→ℝ, f(x) = x + 7 fonksiyonu veriliyor. f(3) değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "5",
+        "B": "10",
+        "C": "20",
+        "D": "25",
+        "E": "40"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Aşağıdaki fonksiyonlardan hangisi birebir fonksiyon değildir?",
+      "secenekler": {
+        "A": "f: ℝ→ℝ, f(x) = 2x + 6",
+        "B": "f: ℝ→ℝ, f(x) = -x + 5",
+        "C": "f: ℝ→ℝ, f(x) = 5x - 9",
+        "D": "f: ℝ→ℝ, f(x) = 3x + 8",
+        "E": "f: ℝ→ℝ, f(x) = x^2"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "f(x) = √(x-2) + √(4-x) fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞,2)",
+        "B": "[2,4]",
+        "C": "(2,4)",
+        "D": "(4,∞)",
+        "E": "(-∞,∞)"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    }
+  ]
+}

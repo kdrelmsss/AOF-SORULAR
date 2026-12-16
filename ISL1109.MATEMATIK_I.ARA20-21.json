@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "\"Küme, iyi tanımlanmış tekrarsız nesneler topluluğudur.\" Bu tanımdaki altı çizili kelimeler ile ne kastedilmektedir?",
+      "secenekler": {
+        "A": "Tanımın evrensel olması",
+        "B": "Tanımın yerel olması",
+        "C": "Tanımın kimi, bazı, birkaçı gibi kişisel ifadeleri içermeyen, herkes tarafından bilinen nesneleri ifade etmesi",
+        "D": "Tanımın kimi, bazı, birkaçı gibi kişisel ifadeleri içeren ve konunun uzmanları tarafından bilinen nesneleri ifade etmesi",
+        "E": "Tanımın güzel bir dille yapılması"
+      },
+      "dogru_cevap": "Iptal",
+      "cevap_aciklama": "(Iptal)"
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "60 çikolata üç çocuğa; 3, 4 ve 5 sayıları ile doğru orantılı olarak paylaştırılıyor. En fazla çikolata alan çocuk kaç çikolata almıştır?",
+      "secenekler": {
+        "A": "48",
+        "B": "40",
+        "C": "32",
+        "D": "30",
+        "E": "25"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "(E) Çocukların aldığı çikolata sayıları a, b ve c olsun. Buna göre; a:3 = b:4 = c:5 = k ise a = 3k, b = 4k ve c = 5k olur. 3k + 4k + 5k = 60 olur. Buradan 12k = 60 ve k = 5 olur. En fazla çikolata alan çocuk c = 5k = 5·5 = 25 tane almıştır."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "4 yanlışın 1 doğru soruyu götürdüğü 52 soruluk bir sınavda her sorunun değeri 4 puandır. Tüm soruları cevaplayan bir öğrenci 148 puan aldığına göre kaç soruyu doğru cevaplamıştır?",
+      "secenekler": {
+        "A": "39",
+        "B": "40",
+        "C": "41",
+        "D": "42",
+        "E": "43"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "(B)"
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "50°F (Fahrenheit) kaç °C'dir?",
+      "secenekler": {
+        "A": "1",
+        "B": "8.8",
+        "C": "9",
+        "D": "9.8",
+        "E": "10"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "(E)"
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "√2 sayısı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Doğal sayıdır.",
+        "B": "Tam sayıdır.",
+        "C": "İrrasyonel sayıdır.",
+        "D": "Rasyonel sayıdır.",
+        "E": "Pozitif tam sayıdır."
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "(C) Sayı kümeleri (sayfa 5)"
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Altküme sayısı 8 olan bir kümenin eleman sayısı kaçtır?",
+      "secenekler": {
+        "A": "8",
+        "B": "7",
+        "C": "16",
+        "D": "15",
+        "E": "3"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "(E) Eleman sayısı n olan bir kümenin alt kümelerinin sayısı 2^n ve öz alt kümelerinin sayısı ise 2^n - 1'dir."
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "(x-1)^2 - (x+1)^2 ifadesinin özdeşi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "2x^2 - 2",
+        "B": "-4x",
+        "C": "4x",
+        "D": "-4",
+        "E": "0"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "(B)"
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Aynı kapasitede 12 işçi bir işi birlikte 42 saatte bitiriyorsa, aynı işi 9 işçi birlikte kaç saatte bitirir?",
+      "secenekler": {
+        "A": "60",
+        "B": "56",
+        "C": "54",
+        "D": "48",
+        "E": "39"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "(B)"
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Eleman sayısı 3 olan bir kümenin özalt küme sayısı kaçtır?",
+      "secenekler": {
+        "A": "8",
+        "B": "3",
+        "C": "15",
+        "D": "7",
+        "E": "5"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "(D) Eleman sayısı n olan bir kümenin alt kümelerinin sayısı 2^n ve öz alt kümelerinin sayısı ise 2^n - 1'dir."
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "9x = 0 denkleminin kökü hangisidir?",
+      "secenekler": {
+        "A": "3",
+        "B": "0",
+        "C": "9",
+        "D": "1",
+        "E": "6"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": "(B) x yerine sıfır yazılınca bu eşitlik sıfır olur."
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "E evrensel küme ve A da evrensel kümenin bir alt kümesi ise A'nın tümleyeni olan A^t kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "E\\A",
+        "B": "A\\E",
+        "C": "A",
+        "D": "E",
+        "E": "A-E"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "(A) A altküme E ise A^t = E\\A dır."
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "En küçük pozitif tam sayı ile en büyük negatif tam sayının toplamı kaçtır?",
+      "secenekler": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "-1"
+      },
+      "dogru_cevap": "Iptal",
+      "cevap_aciklama": "(Iptal)"
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "x^2 - 4 = 0 denkleminin kökleri nedir?",
+      "secenekler": {
+        "A": "4 ve 1",
+        "B": "2",
+        "C": "-2 ve 2",
+        "D": "-2 ve 0",
+        "E": "0 ve 1"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "(C) Denklemin çözümü deltadan bulunabileceği gibi x^2 - 4 = (x-2)(x+2) özdeşliğinden de bulunabilir. Buna göre x-2 = 0 ise x = 2 bulunur. x+2 = 0 ise x = -2 bulunur."
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "3x - 2 = 0 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "x = 2",
+        "B": "x = -2",
+        "C": "x = 2/3",
+        "D": "x = -2/3",
+        "E": "x = 3/2"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "(C)"
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "En küçük pozitif tam sayı ile en büyük negatif tam sayının toplamı kaçtır?",
+      "secenekler": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "-1"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "(A) En küçük pozitif tam sayı 1 ve en büyük negatif tam sayı -1 olduğundan bu ikisinin toplamı sıfırdır."
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "2^(3x-1) = 256 ise x kaçtır?",
+      "secenekler": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "0",
+        "E": "5"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": "(A) 2^8 = 256 olduğundan 3x - 1 = 8 buradan 3x = 9 ve x = 3"
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "25°C kaç °F'dır?",
+      "secenekler": {
+        "A": "75",
+        "B": "76",
+        "C": "77",
+        "D": "78",
+        "E": "79"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "(C)"
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Hangi sayının %40'ının 4 fazlası, aynı sayının %60'ına eşit olur?",
+      "secenekler": {
+        "A": "60",
+        "B": "40",
+        "C": "30",
+        "D": "20",
+        "E": "10"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": "(D) Bu sayı x olsun. Soruya göre x·40:100 + 4 = x·60:100 olur. Buradan 4 = 60x:100 - 40x:100. Buradan da 20x:100 = 4 ve x = 20 olur."
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "x^2 - 25 = 0 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{5}",
+        "B": "{-5}",
+        "C": "(-5,5)",
+        "D": "-5,5",
+        "E": "{-5,5}"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": "(E) x^2 = 25 karesi 25 eden iki sayı vardır, -5 ve 5 bunların küme gösterimi {-5,5} tir."
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "3x - 6 = 0 denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "3",
+        "B": "6",
+        "C": "2",
+        "D": "4",
+        "E": "0"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": "(C) x = 2 sayısı bu eşitliği sağlar."
+    }
+  ]
+}
