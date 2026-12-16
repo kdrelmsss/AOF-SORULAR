@@ -1,0 +1,267 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 FİNAL 2018-2019",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Peşin fiyatı 10.000 TL olan bir ticari malın aylık % 5 faiz oranı ile 2 ay vadeli biçimde satın alınması hâlinde bileşik faiz uygulaması ile fiyatı ne kadar olmaktadır?",
+      "secenekler": {
+        "A": "10.500 TL",
+        "B": "10.775 TL",
+        "C": "10.825 TL",
+        "D": "10.975 TL",
+        "E": "11.025 TL"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Vadeli satış fiyatı = Peşin satış fiyatı x (1 + faiz oranı)^vade. Vadeli satış fiyatı = 10.000 x (1 + 0,05)^2 = 11.025 TL."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi 157 Diğer Stoklar Hesabına kaydedilebilecek stoklar arasında yer almaz?",
+      "secenekler": {
+        "A": "Üretime gönderilmiş mallar",
+        "B": "Komisyoncuya satılması için gönderilmiş mallar",
+        "C": "Ekonomik değer kaybına uğramış mallar",
+        "D": "Fiziksel değer kaybına uğramış mallar",
+        "E": "Alımı yapılmış ancak henüz işletmeye ulaşmamış mallar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Fiziksel ya da ekonomik olarak değer kaybına uğramış mallar, komisyoncuya satılması için gönderilen mallar ve alımı yapılmış, henüz yolda olan mallar, 157 diğer stoklar hesabında takip edilirler."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Peşin fiyatı 13.000 TL olan ticari bir mal, aylık % 4 vade farkı uygulanarak 5 ay vadeli satın alınmıştır. Basit faiz uygulaması ile vadeli satın alma fiyatı ne kadar olmaktadır?",
+      "secenekler": {
+        "A": "13.520 TL",
+        "B": "14.040 TL",
+        "C": "14.560 TL",
+        "D": "15.600 TL",
+        "E": "16.120 TL"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Aylık vade farkı = 13.000 x 0,04 = 520 TL. 5 aylık vade farkı = 520 x 5 = 2.600 TL. Vadeli fiyat = 13.000 + 2.600 = 15.600 TL."
+    },
+    {
+      "soru_no": 4,
+      "soru": "I. Hisse senedi iptal kârları\nII. Hisse senedi ihraç primleri\nIII. Olağanüstü yedekler\nYukarıdakilerden hangisi ya da hangileri sermaye yedeğidir?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Hisse senedi iptal kârları ve hisse senedi ihraç primleri sermaye yedeğidir."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Bir işletme devralınırken katlanılan maliyet ile söz konusu işletmenin rayiç bedelle hesaplanan net varlıklarının (öz varlık) değeri arasındaki fark, aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
+      "secenekler": {
+        "A": "Şerefiye",
+        "B": "İmtiyaz",
+        "C": "Patent",
+        "D": "Alametifarika",
+        "E": "Lisans"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Bir işletme devralınırken katlanılan maliyet ile söz konusu işletmenin rayiç bedelle hesaplanan net varlıklarının (öz varlık) değeri arasındaki farka şerefiye adı verilmektedir."
+    },
+    {
+      "soru_no": 6,
+      "soru": "İşletmenin borçları ve sermayesi işletmenin aşağıdaki hangi yapısını gösterir?",
+      "secenekler": {
+        "A": "Ekonomik yapısını",
+        "B": "Finansal yapısını",
+        "C": "Aktif yapısını",
+        "D": "Bir dönemlik bilançosunu",
+        "E": "Gelir tablosunu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru": "Hisse senedi satın alındığında aşağıdaki hangi değer üzerinden ilgili hesaba kaydedilir?",
+      "secenekler": {
+        "A": "Nominal değer",
+        "B": "Borsa değeri",
+        "C": "Alış değeri",
+        "D": "Maliyet bedeli",
+        "E": "Rayiç bedeli"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru": "Sürekli Envanter Yöntemi'nde her satıştan sonra borçlandırılan hesap, aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "153 Ticari Mallar Hesabı",
+        "B": "191 İndirilecek KDV Hesabı",
+        "C": "321 Borç Senetleri Hesabı",
+        "D": "320 Satıcılar Hesabı",
+        "E": "621 Satılan Ticari Mallar Maliyeti Hesabı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sürekli envanter yönteminde; her satıştan sonra, satılan malların maliyet bedeli bilindiği için, 621 satılan ticari malların maliyeti hesabına borç kaydı yapılır."
+    },
+    {
+      "soru_no": 9,
+      "soru": "İmtiyaz, patent, lisans, ticari marka ve unvan gibi bir bedel ödenerek elde edilen çeşitli haklar, aşağıdaki varlık gruplarından hangisi kapsamında yer almaktadır?",
+      "secenekler": {
+        "A": "Maddi varlıklar",
+        "B": "Mali varlıklar",
+        "C": "Maddi olmayan duran varlıklar",
+        "D": "Maddi duran varlıklar",
+        "E": "Mali duran varlıklar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İmtiyaz, patent, lisans, ticari marka ve unvan gibi bir bedel ödenerek elde edilen çeşitli haklar, maddi olmayan duran varlıklar kapsamında yer almaktadır."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Türk Ticaret Kanunu'na göre muhasebe belge ve defterlerini saklama süresi kaç yıldır?",
+      "secenekler": {
+        "A": "10 yıl",
+        "B": "2 yıl",
+        "C": "6 yıl",
+        "D": "8 yıl",
+        "E": "1 yıl"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru": "I. Ticari bir işletmenin işletilme maksadının olması\nII. Bir ticaret ünvanının bulunması\nIII. Ortaklarının tüzel kişi olması\nYukarıdakilerden hangisi ya da hangileri kolektif şirketin özellikleri arasındadır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ticari bir işletmenin işletilme maksadının olması ve bir ticaret ünvanının bulunması kolektif şirketin özelliklerindendir."
+    },
+    {
+      "soru_no": 12,
+      "soru": "Tek düzen hesap planındaki hesap kodları dikkate alındığında gelir tablosu hesapları hangi rakam ile başlamaktadır?",
+      "secenekler": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Gelir tablosu hesapları 6 ile başlayan kodlarla ifade edilmektedir."
+    },
+    {
+      "soru_no": 13,
+      "soru": "Aşağıdaki hesaplardan hangisi bilançonun aktifinde hem duran hem de dönen varlıklar içerisinde aynı ad ile yer alır?",
+      "secenekler": {
+        "A": "Alıcılar",
+        "B": "Satıcılar",
+        "C": "Borç senetleri",
+        "D": "Demirbaşlar",
+        "E": "Ticari mallar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru": "İşletmeler banka kredisi kullandıklarında katlandıkları faiz giderlerini aşağıdaki hesaplardan hangisine kaydetmektedirler?",
+      "secenekler": {
+        "A": "İşletme giderleri",
+        "B": "Genel yönetim giderleri",
+        "C": "Kambiyo giderleri",
+        "D": "Finansman giderleri",
+        "E": "Üretim giderleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İşletmeler banka kredisi kullandıklarında katlandıkları faiz giderlerini finansman giderleri hesabına kaydederler."
+    },
+    {
+      "soru_no": 15,
+      "soru": "Yasal zorunluluğu olan işletmelerde, dönem kârının ne kadarlık bir bölümü I. Tertip Yasal Yedek Akçe olarak ayrılmak zorundadır?",
+      "secenekler": {
+        "A": "% 3",
+        "B": "% 5",
+        "C": "% 10",
+        "D": "% 15",
+        "E": "% 20"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sermaye şirketleri dönem net kârının % 5'ini yasal yedek akçe olarak ayırmak zorundadır."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Varlıklarda artış ve ilk kaydın borcuna yazıldığı genellikle borç kalanı veren hesaplara ne ad verilir?",
+      "secenekler": {
+        "A": "Sonuç hesapları",
+        "B": "Nazım hesaplar",
+        "C": "Kaynak hesapları",
+        "D": "Varlık hesapları",
+        "E": "Hesap kapatma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi, bir işletmenin bankadan aldığı kredinin kendi mevduat hesabına aktarılması ile ilgili kaydı göstermektedir?",
+      "secenekler": {
+        "A": "Banka Kredileri Hesabı (Borçlu) / Bankalar Hesabı (Alacaklı)",
+        "B": "Kasa Hesabı (Borçlu) / Bankalar Hesabı (Alacaklı)",
+        "C": "Bankalar Hesabı (Borçlu) / Banka Kredileri Hesabı (Alacaklı)",
+        "D": "Banka Kredileri Hesabı (Borçlu) / Kasa Hesabı (Alacaklı)",
+        "E": "Kasa Hesabı (Borçlu) / Banka Kredileri Hesabı (Alacaklı)"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Alınan kredi mevduat hesabına aktarıldığında Bankalar hesabı borçlanırken, Banka Kredileri hesabı alacaklandırılır."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıdakilerden hangisi muhasebenin temel kavramlarından biri değildir?",
+      "secenekler": {
+        "A": "İşletmenin sürekliliği kavramı",
+        "B": "Dönemsellik kavramı",
+        "C": "Kişilik kavramı",
+        "D": "İhtiyatlılık kavramı",
+        "E": "Tarihsellik kavramı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru": "İşletmenin mali durumunu oluşturan varlıklarının ve borçlarının saptanması işlemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Gelir tablosu çıkarma",
+        "B": "Aylık mizan çıkarma",
+        "C": "Envanter çıkarma",
+        "D": "Bilanço çıkarma",
+        "E": "Muhasebe kaydı yapma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru": "Bir firma % 18 KDV dâhil olmak üzere 6.018 TL tutarında mal satışı gerçekleştirmişse, KDV hariç net satış geliri kaç TL olmuştur?",
+      "secenekler": {
+        "A": "4.800",
+        "B": "5.100",
+        "C": "5.700",
+        "D": "6.200",
+        "E": "6.600"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "6.018 / 1,18 = 5.100 TL"
+    }
+  ]
+}
