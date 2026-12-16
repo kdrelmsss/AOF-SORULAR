@@ -1,0 +1,241 @@
+{
+  "dosya_adi": "ISL1103.ARA21-22.pdf",
+  "ders": "Hukukun Temel Kavramları",
+  "soru_sayisi": 18,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi sosyal düzen (toplumsal davranış) kurallarından biri değildir?",
+      "secenekler": {
+        "A": "Ahlak kuralları",
+        "B": "Din kuralları",
+        "C": "Görgü kuralları",
+        "D": "Örf ve âdet kuralları",
+        "E": "Moda kuralları"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 1 Moda kuralları, gelip geçici oldukları için kalıcı olmadıkları için toplumsal davranış kurallarından değildirler."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Hukuk kurallarının yürürlüğe girmesiyle alakalı olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Bir hukuk kuralı ancak yürürlüğe girmesinden sonra hukuki etki ve sonuç doğurur.",
+        "B": "Kanunlar, milletler arası antlaşmalar, Cumhurbaşkanlığı kararnameleri ve yönetmelikler Resmî Gazete’de yayımlanarak yürürlüğe girerler.",
+        "C": "Bir kanunun yürürlüğe gireceği tarih kanunda açıkça gösterilmişse, söz konusu kanun belirtilen bu tarihte yürürlüğe girer.",
+        "D": "Bir kanunun yürürlüğe gireceği tarih kanunda açıkça belirtilmemiş ise, söz konusu kanun Resmî Gazete’de yayımlandığı günden 15 gün sonra yürürlüğe girer.",
+        "E": "Cumhurbaşkanlığı kararnameleri ve Cumhurbaşkanı tarafından çıkarılan yönetmelikler, yürürlükleri için yayımdan sonraki bir tarih ayrıca belirlenmemişse, Resmî Gazete’de yayımlandıkları gün yürürlüğe girer."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 2 Bir kanunun yürürlüğe gireceği tarihin kanunda açıkça belirtilmemiş ise, söz konusu kanun, Resmî Gazete’de yayımlandığı gün yürürlüğe girer."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi hukuki işlemlerin hükümsüzlük türlerinden biri değildir?",
+      "secenekler": {
+        "A": "Yokluk",
+        "B": "Hapis cezası",
+        "C": "Kesin hükümsüzlük",
+        "D": "İptal edilebilirlik",
+        "E": "Nispi etkisizlik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Türk vatandaşı T, Belçika’da Avusturya vatandaşı A’yı öldürür ve Türkiye’ye kaçar. T, işlediği bu suçtan dolayı Türkiye’de yargılanır. T’nin Türkiye’de yargılanması aşağıdaki ilkelerden hangisinin bir sonucudur?",
+      "secenekler": {
+        "A": "Faile Göre Şahsilik İlkesi",
+        "B": "Mağdura Göre Şahsilik İlkesi",
+        "C": "Mülkilik İlkesi",
+        "D": "Geçmişe Yürüme İlkesi",
+        "E": "İleriye Yürüme İlkesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 2 mel Kavramları İKKAT! l Kavramları testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi hukuk kurallarının niteliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Normatiflik",
+        "B": "Belirsizlik",
+        "C": "Genellik",
+        "D": "Soyutluk",
+        "E": "Süreklilik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi hukuki bir olay değildir?",
+      "secenekler": {
+        "A": "Köpek havlaması",
+        "B": "İnsan doğumu",
+        "C": "İnsan ölümü",
+        "D": "Trafik kazası",
+        "E": "Bir evin kiralanması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 7 Köpek havlaması hukukun sonuç bağlamadığı doğal bir olaydır."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Tek zorunlu organının yönetim organı olduğu medeni hukuk tüzel kişisi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Dernek",
+        "B": "Devlet",
+        "C": "Anonim şirket",
+        "D": "Vakıf",
+        "E": "Üniversite"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisinde bir sözleşme söz konusu değildir?",
+      "secenekler": {
+        "A": "Nilüfer’in bir çocuğu evlat edinmesi",
+        "B": "Can’ın, kendisini temsil etmesi için Avukat Aslı’ya yetki vermesi",
+        "C": "Muharrem’in vasiyetname yapması",
+        "D": "Öğrencinin, öğretmenine hediye etmek için çiçek satın alması",
+        "E": "İş adamının yeni iş yeri için depo kiralaması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 7 Arzu edilen hukuk sonucun meydana gelmesi için iki tarafın karşılıklı ve birbirine uygun irade açıklamalarına sözleşme denir. İki taraflı hukuki işlemler, diğer bir deyişle sözleşmeler arzu edilen hukuki sonucun meydana gelebilmesi için iki tarafın karşılıklı ve birbirine uygun irade açıklamalarında bulunmalarının gerekli olduğu hukuki işlemlerdir. Vasiyetname yapma (TMK m.514 vd.) tek taraflı hukuki işlemdir."
+    },
+    {
+      "soru_no": 9,
+      "soru": "Aşağıdakilerden hangisi İlahî Hukuk Teorisi'ni açıklar?",
+      "secenekler": {
+        "A": "Devlet, çekirdek ailenin zamanla büyümesi ve aynı kandan oluşan ailelerin birleşerek genişlemesi suretiyle oluşmuştur.",
+        "B": "Devlet, biyolojik gelişmenin bir aşamasından ibaret olan ve canlı bir varlık olarak kabul gören, kendiliğinden meydana gelen ve diğer canlılar gibi doğan, büyüyen ve nihayet varlığını kaybeden büyük bir organizmadır.",
+        "C": "Devlet, ekonomik olayların sosyal ve siyasal olaylara etkisi sonucunda ortaya çıkmıştır.",
+        "D": "Devletin kaynağı ve niteliği bir yaratıcıya dayanmaktadır; devlet, Tanrı tarafından yaratılmıştır.",
+        "E": "Devletin de insan gibi bir bedeni, uzuvları, fonksiyonları ve hayatı vardır. Bu çerçevede insandaki beslenme, devlette üretimi, insan vücudundaki yağ birikimi devletteki sermaye birikimini, insan vücudundaki kan dolaşımı, devletteki mal ve eşya dolaşımını; insan vücudundaki damarlar, devletteki kara, deniz ve hava yollarını karşılar."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 4 İlahi hukuk teorisine “yaratılış teorisi” ismini vermek de mümkündür. Devletin kaynağı ve niteliği bir yaratıcıya dayandırılmaktadır. Bu anlayışa göre devlet, Tanrı tarafından yaratılmış ve Tanrı insanların yönetilmesi görevini bir kişiye, aileye veya gruba vermiştir."
+    },
+    {
+      "soru_no": 10,
+      "soru": "Kanunda uygulanabilir bir hüküm yoksa TMK’ya göre hâkim, aşağıdakilerden hangisine göre karar verir?",
+      "secenekler": {
+        "A": "Ahlak kuralları",
+        "B": "Görgü hukuku",
+        "C": "Örf ve âdet hukuku",
+        "D": "Takdir yetkisi",
+        "E": "Kıyas"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "soru_no": 11,
+      "soru": "Aşağıdakilerden hangisi hukukun yazılı kaynaklarından biri değildir?",
+      "secenekler": {
+        "A": "Örf ve âdet hukuku",
+        "B": "Anayasa",
+        "C": "Kanun",
+        "D": "Cumhurbaşkanlığı kararnamesi",
+        "E": "Yönetmelik"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 1 Örf ve adet yazılı olmayan bir kaynaktır."
+    },
+    {
+      "soru_no": 12,
+      "soru": "\"Herkes herkesle kavga hâlindeydi, insan insanın kurduydu.” düşüncesini savunan düşünür aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "T. Hobbes",
+        "B": "J. Locke",
+        "C": "J. J. Rousseau",
+        "D": "K. Marx",
+        "E": "Hegel"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4 Hobbes’a göre doğal yaşama döneminde her ne kadar insanların sahip oldukları her şey üzerinde sınırsız tasarruf imkanları olsa da bu döneme kaos ve kargaşa hakimdi.Herkes herkesle kavga hâlindeydi. Yani “İnsan İnsanın Kurduydu” (homo homini lipus). Kaos ve kargaşaya son vermek için insanlar, doğal yaşam döneminde sahip oldukları sınırsız tasarruf yetkisinden karşılıklı olarak vazgeçmişler, haklarının ve yetkilerinin önemli bir kısmını mutlak olarak devlet denilen otoriteye terk etmek zorunda kalmışlardır."
+    },
+    {
+      "soru_no": 13,
+      "soru": "Üç Unsur Teorisi ilk defa aşağıdakilerden hangisi tarafından dile getirilmiştir?",
+      "secenekler": {
+        "A": "Machiavelli",
+        "B": "T. Hobbes",
+        "C": "J. Locke",
+        "D": "J. J. Rousseau",
+        "E": "G. Jellinek"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Bir kişiden uzun süreden beri haber alınamaması hâlinde kişilik aşağıdaki hukuki kurumlardan hangisiyle sona erer?",
+      "secenekler": {
+        "A": "Gaiplik",
+        "B": "Ölüm karinesi",
+        "C": "Birlikte ölüm karinesi",
+        "D": "Ölüm",
+        "E": "Kişiliğin feshi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 5 Kişiden ya uzun süreden beri haber alınamaması halin gaiplik kararı ile kişi ölmüş gibi kabul edilir."
+    },
+    {
+      "soru_no": 15,
+      "soru": "Aşağıdakilerden hangisi hukuken bir vakıf türü değildir?",
+      "secenekler": {
+        "A": "Sanatkârlar vakfı",
+        "B": "Mazbut vakıf",
+        "C": "Mülhak vakıf",
+        "D": "Cemaat vakfı",
+        "E": "Esnaf vakfı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 6 Vakıflar kanunu'nda sanatkarlar vakfı diye bir vakıf türüne yer verilmemiştir."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerden hangisi kısıtlama sebebi değildir?",
+      "secenekler": {
+        "A": "Küçüklük",
+        "B": "Savurganlık",
+        "C": "Kötü yönetim",
+        "D": "Akıl zayıflığı",
+        "E": "Uyuşturucu madde bağımlılığı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 5 Ergin kişilerin kısıtlanma sebepleri TMK m.405 vd. hükümlerde düzenlenmiştir. Bunlar sırasıyla, akıl hastalığı, akıl zayıflığı (TMK m.405), savurganlık, alkol ve uyuşturucu madde bağımlılığı, kötü yaşam tarzı, kötü yönetim (TMK m.406), bir yıl ve daha uzun süreli özgürlüğü bağlayıcı bir hapis cezası ile hüküm giymedir (TMK m.407). Ayrıca kişinin, yaşlılığı, sakatlığı, deneyimsizliği veya ağır hastalığı nedeniyle işlerini gerektiği gibi yönetememesi nedeniyle kendi talebiyle fiil ehliyetinin kısıtlanması mümkündür (TMK m.408)."
+    },
+    {
+      "soru_no": 17,
+      "soru": "Bir olay için konulmuş hukuk kuralının, hakkında hüküm konulmamış bir olaya uygulanması suretiyle doldurulmasına ne ad verilir?",
+      "secenekler": {
+        "A": "Kıyas",
+        "B": "Hâkimin hukuk yaratması",
+        "C": "Hâkimin hüküm kurması",
+        "D": "Hâkimin takdir yetkisi",
+        "E": "Sistematik yorum"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 3 Bir olay için konulmuş hukuk kuralının hakkında hüküm konulmamış bir olaya uygulanması suretiyle doldurulmasına Kıyas denir."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıdakilerden hangisi mal topluluğu niteliğinde bir tüzel kişidir?",
+      "secenekler": {
+        "A": "Üniversite",
+        "B": "Sendika",
+        "C": "Dernek",
+        "D": "Kooperatif",
+        "E": "Şirket"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 6 Kişi topluluklarına; kooperatifler, şirketler, dernekler, sendikalar, siyasi partiler, belediyeler, köyler, avukatlık ortaklığı, devlet örnek verilebilir. Vakıf, Türk Medeni Kanunu'nda düzenlenmiş bir mal topluluğudur. Üniversiteler, TRT (Türkiye Radyo Televizyon Kurumu), YÖK (Yükseköğretim Kurulu) gibi kurumlar da mal topluluklarıdır. CEVAP AN"
+    }
+  ]
+}
