@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Öz alt kümelerinin sayısı 127 olan bir kümenin eleman sayısı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "(x,5) = (4,y) eşitliğine göre 5x + 4y değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "41",
+        "B": "40",
+        "C": "21",
+        "D": "20",
+        "E": "9"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "%50'sinin 5 fazlası 55 olan sayı kaçtır?",
+      "secenekler": {
+        "A": "5",
+        "B": "10",
+        "C": "25",
+        "D": "50",
+        "E": "100"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "200°C kaç °F dır?",
+      "secenekler": {
+        "A": "392",
+        "B": "328",
+        "C": "300",
+        "D": "250",
+        "E": "200"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aşağıdakilerden hangisi bir doğru belirtmez?",
+      "secenekler": {
+        "A": "y = x^2",
+        "B": "y = x",
+        "C": "y = x - 1",
+        "D": "y = 1",
+        "E": "x = 1"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Aşağıda verilen fonksiyonlardan derecesi 3 olan hangisidir?",
+      "secenekler": {
+        "A": "f(x) = 3",
+        "B": "f(x) = 3x + 3",
+        "C": "f(x) = 3x^2 + 3x + 3",
+        "D": "f(x) = 3x^3 + 3x^2 + 3x + 3",
+        "E": "f(x) = 3x^4 + 3x^3 + 3x^2 + 3x + 3"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "x^2 - y^2 = 16 ve x + y = -4 ise x·y nin değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "-16",
+        "B": "-4",
+        "C": "0",
+        "D": "4",
+        "E": "16"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "f(x) = x^2 - 8x + 12 fonksiyonunun azalan olduğu aralık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞,-4)",
+        "B": "(-∞,4)",
+        "C": "(-4,0)",
+        "D": "(0,4)",
+        "E": "(4,+∞)"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "(2,4) ve (-1,1) noktalarından geçen doğrunun denklemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "y = x - 2",
+        "B": "y = x + 2",
+        "C": "y = x - 4",
+        "D": "y = x + 4",
+        "E": "y = x"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Aşağıdaki fonksiyonlardan hangisinin grafiği bir paraboldür?",
+      "secenekler": {
+        "A": "y = x",
+        "B": "y = x^2 - x - 2",
+        "C": "y = x - 1",
+        "D": "y = |x|",
+        "E": "y = 1"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Matematik ve Türkçe derslerini alan öğrencilerden oluşan bir sınıfta, iki dersi de alan 5, Matematik dersini alan 12 ve Türkçe dersini alan 18 öğrenci olduğuna göre bu sınıfta kaç öğrenci vardır?",
+      "secenekler": {
+        "A": "17",
+        "B": "23",
+        "C": "25",
+        "D": "27",
+        "E": "35"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "A kümesinin alt küme sayısı 16 olduğuna göre bu kümenin eleman sayısı kaçtır?",
+      "secenekler": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "3^(2x-1) = 27 ise x aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Üç basamaklı en büyük sayı ile iki basamaklı en küçük sayının toplamı kaçtır?",
+      "secenekler": {
+        "A": "1009",
+        "B": "999",
+        "C": "998",
+        "D": "997",
+        "E": "910"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "|4x-6| = 10 eşitliğini sağlayan x değerleri aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "1 ve 5",
+        "B": "-1 ve 4",
+        "C": "1 ve 4",
+        "D": "-4 ve -1",
+        "E": "4 ve 5"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "3024^2 - 3023^2 işleminin sonucu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "-1",
+        "B": "0",
+        "C": "1",
+        "D": "2000",
+        "E": "6047"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Dört tane sayının aritmetik ortalaması 21 dir. Bu sayılara hangi sayı eklenirse aritmetik ortalama 22 olur?",
+      "secenekler": {
+        "A": "34",
+        "B": "30",
+        "C": "28",
+        "D": "26",
+        "E": "22"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Bir araç A şehrinden B şehrine 20 km/saat hızla gidip 30 km/saat hızla geri dönüyor. Gidiş-dönüş 10 saat sürdüğüne göre bu şehirler arası uzaklık kaç km'dir?",
+      "secenekler": {
+        "A": "80",
+        "B": "90",
+        "C": "100",
+        "D": "120",
+        "E": "130"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "%30 zararla 210 TL'ye satılan bir ürünün maliyet fiyatı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "290",
+        "B": "300",
+        "C": "310",
+        "D": "400",
+        "E": "1470"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "|2x-1| < 11 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-5,10]",
+        "B": "[-5, 6)",
+        "C": "(-10, 6]",
+        "D": "(-∞, 6]",
+        "E": "(-5,6)"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    }
+  ]
+}
