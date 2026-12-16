@@ -1,0 +1,310 @@
+{
+  "source_file": "ISL1101.ARA24.25.pdf",
+  "course_code": "ISL1101",
+  "course_name": "Genel Muhasebe",
+  "total_questions": 20,
+  "answer_key": {
+    "1": "E",
+    "2": "B",
+    "3": "E",
+    "4": "B",
+    "5": "C",
+    "6": "D",
+    "7": "A",
+    "8": "D",
+    "9": "E",
+    "10": "D",
+    "11": "A",
+    "12": "D",
+    "13": "E",
+    "14": "B",
+    "15": "C",
+    "16": "A",
+    "17": "B",
+    "18": "C",
+    "19": "A",
+    "20": "C"
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "page": 1,
+      "question": "Saılan mal ya da hizmet karşılığında alıcının borçlandığı tutarı göstermek üzere malı satan ya da hizmeİ yapan tüccar tarağndan alıcıya verilen İcari belgeye ne ad verilir?",
+      "options": {
+        "A": "Pay senedi",
+        "B": "Bono",
+        "C": "Poliçe",
+        "D": "Tahvil",
+        "E": "Fatura"
+      },
+      "correct_answer": "E",
+      "explanation": "(E)"
+    },
+    {
+      "question_number": 2,
+      "page": 1,
+      "question": "İnsan ihİyaçlarını karşılamak amacıyla kuruluşta ham madde, malzeme, araç gereç gibi faktörleri bir araya geİrerek mal veya hizmet üretmek ve bunları satmak doğrultusunda kurulan ikİsadi birimlere ne ad verilmektedir?",
+      "options": {
+        "A": "Girişimci",
+        "B": "İşletme",
+        "C": "Muhasebe",
+        "D": "İnsan kaynakları",
+        "E": "Deneİm"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    },
+    {
+      "question_number": 3,
+      "page": 1,
+      "question": "Aşağıda belirİlen maddelerden hangisi faturada bulunması gereken bilgilerden biri değildir?",
+      "options": {
+        "A": "Düzenleyen işletmeye ait bilgiler",
+        "B": "Miktar, tutar, mamul türü ve vergiye ilişkin bilgiler",
+        "C": "En az iki nüsha olarak hazırlanması",
+        "D": "Müteselsil sıra numarası",
+        "E": "Kefil olan kişi veya kurum bilgileri"
+      },
+      "correct_answer": "E",
+      "explanation": "(E)"
+    },
+    {
+      "question_number": 4,
+      "page": 1,
+      "question": "Kasadan çıkan paraların nereye gitğini belirleyen belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mahsup fişi",
+        "B": "Tediye fişi",
+        "C": "Çek",
+        "D": "Tahsil fişi",
+        "E": "Poliçe"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    },
+    {
+      "question_number": 5,
+      "page": 1,
+      "question": "Aşağıdakilerden hangisi hesabın ana başlıklarından biri değildir?",
+      "options": {
+        "A": "Nazım hesaplar",
+        "B": "Gelir tablosu hesapları",
+        "C": "Envanter hesapları",
+        "D": "Sonuç hesapları",
+        "E": "Bilanço hesapları"
+      },
+      "correct_answer": "C",
+      "explanation": "(C)"
+    },
+    {
+      "question_number": 6,
+      "page": 1,
+      "question": "Açılış bilançosu kaydı yapılırken elde bulunan nakit mevcudu aşağıda verilen hesaplardan hangisine kaydedilir?",
+      "options": {
+        "A": "Sermaye",
+        "B": "Banka",
+        "C": "Hisse senetleri",
+        "D": "Kasa",
+        "E": "Alıcılar"
+      },
+      "correct_answer": "D",
+      "explanation": "(D)"
+    },
+    {
+      "question_number": 7,
+      "page": 1,
+      "question": "Dönem sonunda (31.12.2024) vadesinin dolmasına 80 gün kalmış, 50.000 TL tutarındaki alacak senedinin, % 10 reeksont oranı ile ve iç iskonto formülüne göre reeskont tutarı yaklaşık ne kadardır? (Yıl 365 gün olarak alınacakır.)",
+      "options": {
+        "A": "1.072 TL",
+        "B": "1.314 TL",
+        "C": "1.292 TL",
+        "D": "1.183 TL",
+        "E": "1.121 TL"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 8,
+      "page": 1,
+      "question": "İşletmenin varlıkları yani kasadaki parası, alacakları, İcari malı, demirbaşları, araçları vb. işletmenin....................... oluşturur. İşletmenin kaynakları da borçları ile sermayesinin toplamı olup, işletmenin........................... gösterir. 1 Ocak'tan başlayıp 31 Aralık'a kadar süren zaman aralığı, bir yıllık süreye muhasebe açısından bir dönemi ya da......................... oluşturur. Paragrafa boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi geİrilmelidir?",
+      "options": {
+        "A": "finansal yapısını- bir mali yılı- ekonomik yapısını",
+        "B": "bir mali yılı - finansal yapısını - ekonomik yapısını",
+        "C": "bir mali yılı- ekonomik yapısını- finansal yapısını",
+        "D": "ekonomik yapısını- finansal yapısını- bir mali yıl",
+        "E": "ekonomik yapısını-bir mali yılı- finansal yapısını"
+      },
+      "correct_answer": "D",
+      "explanation": "(D) 2"
+    },
+    {
+      "question_number": 9,
+      "page": 2,
+      "question": "Gelir tablosu ile ilgili aşağıdakilerden hangisi yanlışır?",
+      "options": {
+        "A": "Gelir tablosu belli bir döneme ilişkin işletmenin sonuçlarını gösterir.",
+        "B": "Gelir tablosunda vergiden sonraki tutar net kârdır.",
+        "C": "İşletmenin net kâr ve zararının nasıl oluştuğu gelir tablosunda bir bütün olarak gösterilir.",
+        "D": "Bir işletmenin belli bir döneme ait tüm gelir giderlerini gösterir.",
+        "E": "Gelir tablosu, bilanço gibi dinamik değil staİk bir yapıya sahipİr."
+      },
+      "correct_answer": "E",
+      "explanation": "(E)"
+    },
+    {
+      "question_number": 10,
+      "page": 2,
+      "question": "Tek düzen hesap çerçevesinde hesap kodlamasında 1-10 ve 100 sırasıyla hangi kavramları ifade etmektedir?",
+      "options": {
+        "A": "1 Hazır Değerler, 10 Kasa, 100 Dönen Varlıklar",
+        "B": "1 Kasa, 10 Dönen Varlıklar, 100 Hazır Değerler",
+        "C": "1 Hazır Değerler, 10 Dönen Varlıklar, 100 Kasa",
+        "D": "1 Dönen Varlıklar, 10 Hazır Değerler, 100 Kasa",
+        "E": "1 Kasa, 10 Hazır Değerleri,100 Dönen Varlıklar"
+      },
+      "correct_answer": "D",
+      "explanation": "(D)"
+    },
+    {
+      "question_number": 11,
+      "page": 2,
+      "question": "Bir firmanın geçici yaırım amacıyla saın aldığı tahviller, hangi değer üzerinden kaydedilmektedir?",
+      "options": {
+        "A": "Alış değeri",
+        "B": "Mukayyet değer",
+        "C": "Nominal değer",
+        "D": "Piyasa değeri",
+        "E": "İİbari değer"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 12,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi işletmenin temel eşitliklerinden biri değildir?",
+      "options": {
+        "A": "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "B": "Sermaye = Varlıklar - Borçlar",
+        "C": "Varlıklar = Kaynaklar",
+        "D": "Varlıklar = Alacaklar - Borçlar",
+        "E": "Varlıklar = Borçlar + Sermaye"
+      },
+      "correct_answer": "D",
+      "explanation": "(D)"
+    },
+    {
+      "question_number": 13,
+      "page": 2,
+      "question": "Aynı bankada hesabı bulunan kişilerin hesapları arasında yapılan aktarma işlemine ne ad verilir?",
+      "options": {
+        "A": "Adisyon",
+        "B": "Ekstre",
+        "C": "Plasman",
+        "D": "Bloke",
+        "E": "Virman"
+      },
+      "correct_answer": "E",
+      "explanation": "(E)"
+    },
+    {
+      "question_number": 14,
+      "page": 2,
+      "question": "İşletme alım-saım üreİm işlerini yaparken ihİyaç duyulacak paranın en uygun kanallardan temin edilmesi, eldeki sermayenin en uygun yaırımlarda değerlendirilmesi faaliyeİ aşağıdakilerden hangisi ile ifade edilir?",
+      "options": {
+        "A": "Muhasebe fonksiyonu",
+        "B": "Finansman fonksiyonu",
+        "C": "Üreİm fonksiyonu",
+        "D": "Pazarlama fonksiyonu",
+        "E": "İnsan kaynakları fonksiyonu"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    },
+    {
+      "question_number": 15,
+      "page": 2,
+      "question": "Öz sermayenin hesaplanması için gerekli formül aşağıdakilerden hangisinde doğru olarak verilmişİr?",
+      "options": {
+        "A": "Borçlar + Alacaklar= Öz Sermaye",
+        "B": "Varlıklar + Alacaklar= Öz Sermaye",
+        "C": "Varlıklar – Borçlar= Öz Sermaye",
+        "D": "Borçlar - Alacaklar= Öz Sermaye",
+        "E": "Varlıklar + Borçlar= Öz Sermaye"
+      },
+      "correct_answer": "C",
+      "explanation": "(C)"
+    },
+    {
+      "question_number": 16,
+      "page": 2,
+      "question": "Bir işletmenin, bilanço günündeki mevcutlarını, alacaklarını ve borçlarını saymak, ölçmek, tartmak ve değerlendirmek sureİyle kesin bir şekilde ve müfredatlı olarak tespit etmesine ne ad verilir?",
+      "options": {
+        "A": "Envanter",
+        "B": "Mizan",
+        "C": "Analiz",
+        "D": "Tahakkuk",
+        "E": "Kayıtlama"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 17,
+      "page": 2,
+      "question": "İşletme 12.10.20XX tarihinde alacak senetleri için belirli bir miktar reeskont hesaplamışır. Dönem sonunda yapılacak muhasebe kaydı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Alacak Senetleri Reeskont hesabı borçlu, Reeskont Faiz Giderleri hesabı alacaklı",
+        "B": "Reeskont Faiz Giderleri hesabı borçlu, Alacak Senetleri Reeskont hesabı alacaklı",
+        "C": "Alacak Senetleri Reeskont hesabı borçlu, Faiz Gelirleri hesabı alacaklı",
+        "D": "Reeskont Faiz Gelirleri hesabı borçlu, Alacak Senetleri Reeskont hesabı alacaklı",
+        "E": "Alacak Senetleri Reeskont hesabı borçlu, Reeskont Faiz Gelirleri hesabı alacaklı"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    },
+    {
+      "question_number": 18,
+      "page": 2,
+      "question": "I. Kişilik\nII. Parayla ölçülme\nIII. Tutarlılık Yukarıdakilerden hangisi ya da hangileri, muhasebenin temel kavramları arasında yer almaktadır?",
+      "options": {
+        "A": "II ve III",
+        "B": "I ve III",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "Yalnız I"
+      },
+      "correct_answer": "C",
+      "explanation": "(C) 3"
+    },
+    {
+      "question_number": 19,
+      "page": 3,
+      "question": "Aşağıdakilerden hangisi hazır değerleri izlemek üzere tek düzen hesap planında kullanılan hesaplardan biri değildir?",
+      "options": {
+        "A": "Duran varlıklar",
+        "B": "Bankalar",
+        "C": "Kasa",
+        "D": "Alınan çekler",
+        "E": "Verilen çekler ve ödeme emirleri"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 20,
+      "page": 3,
+      "question": "31 Aralık iİbarıyla cüzdanda bulunan 10.000 TL'lik alacak senetleri için 1.000 TL reeskont hesaplanmışır. Bu durumda senetlerin tasarruf (peşin) değeri kaç TL'dir?",
+      "options": {
+        "A": "11.000 TL",
+        "B": "10.000 TL",
+        "C": "9.000 TL",
+        "D": "7.000 TL",
+        "E": "8.000 TL"
+      },
+      "correct_answer": "C",
+      "explanation": "(C)"
+    }
+  ]
+}

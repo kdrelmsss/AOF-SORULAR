@@ -1,0 +1,290 @@
+{
+  "source_file": "ISL1101.ARA22-23.pdf",
+  "course_code": "ISL1101",
+  "course_name": "Genel Muhasebe",
+  "total_questions": 20,
+  "answer_key": {
+    "1": "E",
+    "2": "B",
+    "3": "D",
+    "4": "E",
+    "5": "A",
+    "6": "D",
+    "7": "B",
+    "8": "A",
+    "9": "D",
+    "10": "E",
+    "11": "E",
+    "12": "IPTAL",
+    "13": "C",
+    "14": "E",
+    "15": "C",
+    "16": "A",
+    "17": "A",
+    "18": "A",
+    "19": "E",
+    "20": "E"
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "page": 1,
+      "question": "Aşağıdakilerden hangisi belirli bir süre içerisinde işletme varlıklarında ve kaynaklarında para ile ifade edilebilen ve değişime uğrayan olaylardan biri değildir?",
+      "options": {
+        "A": "Olayların her birinin ne olduğunu gösteren belgelerin toplanması",
+        "B": "Olayların her birinin varlık ve kaynaklar üzerinde meydana geİrdiği etkilerin birlikte kaydedilmesi",
+        "C": "Olay kayıtlarından yararlanılarak varlık veya kaynaklardaki değişmelerin sınıflandırılması",
+        "D": "Varlık ve kaynaklar arasındaki değişimlerin bir bütünlük içerisinde özetlenmesi",
+        "E": "Olayların her birinin ilgili kişilerle ilişkilendirilmesi"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 2,
+      "page": 1,
+      "question": "I. Dönem sonu iİbarıyla sayarak, ölçerek, tartarak ve değerlendirerek işletmenin varlıklarını ve borçlarını kesin ve ayrınılı olarak belirlemeye “Muhasebe Dışı Envanter ” denir. II. 12. ayın sonunda ancak envanter işlemlerinden sonra düzenlenen mizana da “Kesin Mizan ” denir. III. Aylık kontrol için düzenlenen mizana “Genel Geçici Mizan ” denir. Yukarıda verilen tanımlardan hangisi ya da hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 3,
+      "page": 1,
+      "question": "İşletme %10 KDV dâhil 11.000 TL’lik malı aynı tutarda bir çek keşide ederek saın almışır. Yapılacak kayıƩa aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+      "options": {
+        "A": "Kasa hesabı borçlu 11.000 TL",
+        "B": "Ticari Mallar hesabı alacaklı 11.000 TL",
+        "C": "391 Hesaplanan KDV hesabı alacaklı 10.000 TL",
+        "D": "Verilen Çekler ve Ödeme Emirleri hesabı alacaklı 11.000 TL",
+        "E": "Bankalar hesabı alacaklı 11.000 TL"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 4,
+      "page": 1,
+      "question": "Kasa hesabının borç toplamı 10.000 TL, Alıcılar hesabının borç toplamı 12.000 TL, Kasa hesabının alacak toplamı 3.000 TL ve Alıcılar hesabının alacak toplamı 11.000 TL olduğuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Kasa hesabı kalan vermemişİr.",
+        "B": "Kasa hesabının alacak toplamı 7.000 TL’dir.",
+        "C": "Alıcılar hesabının alacak toplamı 23.000 TL’dir.",
+        "D": "Kasa hesabının borç toplamı 13.000 TL’dir.",
+        "E": "Alıcılar hesabının borç kalanı 1.000 TL’dir."
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 5,
+      "page": 1,
+      "question": "Aşağıdaki hesaplardan hangisi İcari alacaklar hesap grubu içerisinde yer alır?",
+      "options": {
+        "A": "Alıcılar",
+        "B": "Saıcılar",
+        "C": "Alınan depozito ve teminatlar",
+        "D": "Borç senetleri",
+        "E": "Bankalar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 6,
+      "page": 1,
+      "question": "Varlıklarda arış ve ilk kaydın borcuna yazıldığı genellikle borç kalanı veren hesaplara ne ad verilir?",
+      "options": {
+        "A": "Sonuç hesapları",
+        "B": "Nazım hesaplar",
+        "C": "Kaynak hesapları",
+        "D": "Varlık hesapları",
+        "E": "Hesap kapatma"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 7,
+      "page": 2,
+      "question": "İşletmenin borçları ve sermayesi işletmenin aşağıdaki hangi yapısını gösterir?",
+      "options": {
+        "A": "Ekonomik yapısını",
+        "B": "Finansal yapısını",
+        "C": "Akİf yapısını",
+        "D": "Bir dönemlik bilançosunu",
+        "E": "Gelir tablosunu"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 8,
+      "page": 2,
+      "question": "Parasal işlemlerin belgeye dayalı olarak ilgili deferlere yazılması işlemine ne ad verilir?",
+      "options": {
+        "A": "Kaydetme",
+        "B": "Tasnif etme",
+        "C": "Sınıflandırma",
+        "D": "Özetleme",
+        "E": "Raporlama"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 9,
+      "page": 2,
+      "question": "Belli bir tarihteki işletmenin mali durumunu gösteren staİk olan tablo aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gelir tablosu",
+        "B": "Kâr -zarar cetveli",
+        "C": "Nakit akım tablosu",
+        "D": "Bilanço",
+        "E": "Fon akım tablosu"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 10,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi dış İcaret işlemlerinde kullanılan fatura çeşitleri arasında yer almaz?",
+      "options": {
+        "A": "Proforma fatura",
+        "B": "Orijinal fatura",
+        "C": "Konsolosluk faturası",
+        "D": "Navlun faturası",
+        "E": "Saış faturası"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 11,
+      "page": 2,
+      "question": "I. Bilanço hesapları II. Nazım hesapları III. Sonuç hesapları Yukarıdaki ifadelerden hangisi ya da hangileri hesapların ana başlıkları arasında yer alır?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 12,
+      "page": 2,
+      "question": "X işletmesi 13.08.20xx tarihinde Asya işletmesinden 10.000 TL’ lik mal saın almış ve karşılığında bir çek düzenleyip (keşide edilip) saıcı işletmeye vermişİr. 18.08.20xx tarihinde söz konusu çek tutarı, lehtarı tarağndan tahsil edilmişİr. İşletme yapmış olduğu çek tahsiline binaen aşağıdaki hesaplardan hangisine borç kaydı yapmışır?",
+      "options": {
+        "A": "Kasa Hesabı",
+        "B": "İndirilecek KDV Hesabı",
+        "C": "Hesaplanan KDV Hesabı",
+        "D": "Bankalar Hesabı",
+        "E": "Verilen Çekler ve Ödeme Emirleri Hesabı"
+      },
+      "correct_answer": "IPTAL"
+    },
+    {
+      "question_number": 13,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi fatura vermek zorunda olanlar arasında yer almaz?",
+      "options": {
+        "A": "Birinci Sınıf Tüccarlar",
+        "B": "İkinci Sınıf Tüccarlar",
+        "C": "Üçüncü Sınıf Tüccarlar",
+        "D": "Kazançları Basit Usulde Tespit Edilen Tüccarlar",
+        "E": "Defer Tutmak Zorunda Olan Çifçiler"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 14,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi işletmenin temel eşitliklerinden biri değildir?",
+      "options": {
+        "A": "Varlıklar = Kaynaklar",
+        "B": "Varlıklar = Borçlar + Sermaye",
+        "C": "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "D": "Sermaye = Varlıklar - Borçlar",
+        "E": "Varlıklar = Alacaklar - Borçlar"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 15,
+      "page": 3,
+      "question": "Bir işletmenin toplam varlıkları ile toplam borçları arasındaki fark, aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
+      "options": {
+        "A": "Akİf",
+        "B": "Kaynak",
+        "C": "Öz sermaye",
+        "D": "Yabancı sermaye",
+        "E": "Pasif"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 16,
+      "page": 3,
+      "question": "Kesin mizanın borç kalanı veren hesapların toplamı ile alacak kalanı veren hesapların toplamı (sütun) bilançoda sırasıyla hangi kavramları ifade etmektedir?",
+      "options": {
+        "A": "Varlıklarını -Kaynaklarını",
+        "B": "Alacaklarını -Borçlarını",
+        "C": "Borçlarını -Alacaklarını",
+        "D": "Kaynaklarını -Varlıklarını",
+        "E": "Alacaklarını -Varlıklarını"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 17,
+      "page": 3,
+      "question": "İşletmeler şüpheli duruma gelmiş alacakları için muhasebenin temel kavramlarından hangisi gereği karşılık ayırır?",
+      "options": {
+        "A": "İhİyatlılık",
+        "B": "Dönemsellik",
+        "C": "Parayla ölçülme",
+        "D": "Kişilik",
+        "E": "Maliyet esası"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 18,
+      "page": 3,
+      "question": "İşletmenin varlıkları, yani kasadaki parası, alacakları, İcari malı, demirbaşları, araçları vb. işletmenin aşağıdaki yapılarından hangisini oluşturur?",
+      "options": {
+        "A": "Ekonomik yapısını",
+        "B": "Finansal yapısını",
+        "C": "Bilanço yapısını",
+        "D": "Mali yapısını",
+        "E": "Kaynak yapısını"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 19,
+      "page": 3,
+      "question": "Aşağıdakilerden hangisi hazır değerler grubunda yer alan hesaplardan biri değildir?",
+      "options": {
+        "A": "100 KASA",
+        "B": "101 ALINAN ÇEKLER",
+        "C": "102 BANKALAR",
+        "D": "103 VERİLEN ÇEKLER ve ÖDEME EMİRLERİ (-)",
+        "E": "110 HİSSE SENETLERİ"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 20,
+      "page": 3,
+      "question": "Aşağıdakilerinden hangisi yasal deferlere yapılan kayıtların ispat edici unsurudur?",
+      "options": {
+        "A": "Geçici mizanlar",
+        "B": "Yardımcı deferler",
+        "C": "Kesin mizanlar",
+        "D": "Dosyalar",
+        "E": "Belgeler"
+      },
+      "correct_answer": "E"
+    }
+  ]
+}

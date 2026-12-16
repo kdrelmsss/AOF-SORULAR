@@ -1,0 +1,310 @@
+{
+  "source_file": "ISL1101.ARA25-26.pdf",
+  "course_code": "ISL1101",
+  "course_name": "Genel Muhasebe",
+  "total_questions": 20,
+  "answer_key": {
+    "1": "D",
+    "2": "B",
+    "3": "D",
+    "4": "E",
+    "5": "A",
+    "6": "B",
+    "7": "C",
+    "8": "A",
+    "9": "C",
+    "10": "E",
+    "11": "C",
+    "12": "D",
+    "13": "C",
+    "14": "D",
+    "15": "E",
+    "16": "A",
+    "17": "E",
+    "18": "B",
+    "19": "A",
+    "20": "B"
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "page": 1,
+      "question": "Aşağıdakilerden hangisi diğer alacaklar grubunda yer almaz?",
+      "options": {
+        "A": "Diğer Çeşitli Alacaklar",
+        "B": "İşİraklerden Alacaklar",
+        "C": "Ortaklardan Alacaklar",
+        "D": "Verilen Depozito ve Teminatlar",
+        "E": "Bağlı Ortaklıklardan Alacaklar"
+      },
+      "correct_answer": "D",
+      "explanation": "(D)"
+    },
+    {
+      "question_number": 2,
+      "page": 1,
+      "question": "Aşağıdaki hesaplardan hangisi İcari alacaklar hesap grubu içerisinde yer alır?",
+      "options": {
+        "A": "Borç senetleri",
+        "B": "Alıcılar",
+        "C": "Saıcılar",
+        "D": "Alınan depozito ve teminatlar",
+        "E": "Bankalar"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    },
+    {
+      "question_number": 3,
+      "page": 1,
+      "question": "Hisse senedi saın alındığında aşağıdaki hangi değer üzerinden ilgili hesaba kaydedilir?",
+      "options": {
+        "A": "Maliyet bedeli",
+        "B": "Nominal değer",
+        "C": "Borsa değeri",
+        "D": "Alış değeri",
+        "E": "Rayiç bedeli"
+      },
+      "correct_answer": "D",
+      "explanation": "(D)"
+    },
+    {
+      "question_number": 4,
+      "page": 1,
+      "question": "Aşağıdakilerden hangisi muhasebe akım şeması içerisinde yer almaz?",
+      "options": {
+        "A": "Hesapların kapaılması",
+        "B": "Hesapların açılması",
+        "C": "Gelir tablosunun düzenlenmesi",
+        "D": "Kesin mizanın düzenlenmesi",
+        "E": "Hesapların kontrol edilmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "(E)"
+    },
+    {
+      "question_number": 5,
+      "page": 1,
+      "question": "Bir işletmenin toplam borçları 40.000 TL ve öz sermayesi 140.000 TL ise varlık toplamı kaç TL olur?",
+      "options": {
+        "A": "180.000",
+        "B": "200.000",
+        "C": "100.000",
+        "D": "40.000",
+        "E": "140.000"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 6,
+      "page": 1,
+      "question": "X işletmesi 1.000 liralık posta pulu saın almışır. Yapılacak kayıƩa aşağıdaki hesaplardan hangisi borçlandırılır?",
+      "options": {
+        "A": "Bankalar",
+        "B": "Diğer Hazır Değerler",
+        "C": "Kasa",
+        "D": "Alınan Çekler",
+        "E": "Verilen Çekler ve Ödeme Emirleri"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    },
+    {
+      "question_number": 7,
+      "page": 1,
+      "question": "Bir işletmenin belli bir döneme ait elde etği tüm gelirler, yapığı tüm giderler ve bunların sonunda elde etği net kâr ya da zararı gösteren tablo aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bilanço",
+        "B": "Fon kaynakları ve kullanımları tablosu",
+        "C": "Gelir tablosu",
+        "D": "Kâr dağıım tablosu",
+        "E": "Fon akım tablosu"
+      },
+      "correct_answer": "C",
+      "explanation": "(C)"
+    },
+    {
+      "question_number": 8,
+      "page": 1,
+      "question": "I. Emniyet amacı\nII. Yararlanma amacı\nIII. Spekülasyon amacı\nIV. Denetleme amacı Yukarıdakilerden hangisi ya da hangileri menkul kıymetlerin edinme amaçları arasında yer alır?",
+      "options": {
+        "A": "I,II ve III",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I,III ve IV",
+        "E": "II ve III"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 9,
+      "page": 1,
+      "question": "Tek düzen hesap çerçevesinde hesap kodlamasında 1-10 ve 100 sırasıyla hangi kavramları ifade etmektedir?",
+      "options": {
+        "A": "1 Kasa, 10 Hazır Değerleri, 100 Dönen Varlıklar",
+        "B": "1 Hazır Değerler, 10 Dönen Varlıklar, 100 Kasa",
+        "C": "1 Dönen Varlıklar, 10 Hazır Değerler, 100 Kasa",
+        "D": "1 Kasa, 10 Dönen Varlıklar, 100 Hazır Değerler",
+        "E": "1 Hazır Değerler, 10 Kasa, 100 Dönen Varlıklar"
+      },
+      "correct_answer": "C",
+      "explanation": "(C)"
+    },
+    {
+      "question_number": 10,
+      "page": 1,
+      "question": "Aşağıda belirİlen kişilerden hangisi, yapıkları saışlar veya sundukları hizmetler için fatura düzenlemek ve fatura almak zorunda değildir?",
+      "options": {
+        "A": "Birinci sınıf tüccarlar",
+        "B": "İkinci sınıf tüccarlar",
+        "C": "Vergiden muaf esnaf",
+        "D": "Defer tutmak zorunda olan çifçiler",
+        "E": "Üçüncü sınıf tüccarlar"
+      },
+      "correct_answer": "E",
+      "explanation": "(E) 2"
+    },
+    {
+      "question_number": 11,
+      "page": 2,
+      "question": "İşletmelerin İcari faaliyetleri nedeniyle oluşan kısa vadeli (bir yıl içerisinde tahsil edilecek) senetsiz alacakları aşağıdaki hesaplardan hangisiyle takip edilir?",
+      "options": {
+        "A": "121 alacak senetleri",
+        "B": "220 alıcılar",
+        "C": "120 alıcılar",
+        "D": "221 alacak senetleri",
+        "E": "320 saıcılar"
+      },
+      "correct_answer": "C",
+      "explanation": "(C)"
+    },
+    {
+      "question_number": 12,
+      "page": 2,
+      "question": "I. Hesaba ilk kez kayıt yapılmasına hesabın açılması denir.\nII. Bir hesabın borç ve alacak tarafları arasındaki farka hesap bakiyesi (kalanı) denir.\nIII. Hesabın borç tutarı alacak tutarına eşitse hesap kapanmış olur. Hesapların işleyişleri ile ilgili yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız III",
+        "B": "I ve II",
+        "C": "Yalnız I",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "correct_answer": "D",
+      "explanation": "(D)"
+    },
+    {
+      "question_number": 13,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi Türk Ticaret Kanunu kapsamında düzenlenen belgeler arasında yer alır?",
+      "options": {
+        "A": "Fatura",
+        "B": "Sevk irsaliyesi",
+        "C": "Bono",
+        "D": "Gider pusulası",
+        "E": "Müstahsil makbuzu"
+      },
+      "correct_answer": "C",
+      "explanation": "(C)"
+    },
+    {
+      "question_number": 14,
+      "page": 2,
+      "question": "Bir işletmenin varlıklar toplamı: 250.000 TL, borçları toplamı 140.000 TL ise bu işletmenin sermayesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "250.000 TL",
+        "B": "360.000 TL",
+        "C": "390.000 TL",
+        "D": "110.000 TL",
+        "E": "280.000 TL"
+      },
+      "correct_answer": "D",
+      "explanation": "(D)"
+    },
+    {
+      "question_number": 15,
+      "page": 2,
+      "question": "Muhasebe kayıt ve raporlama sisteminin her dönemde aynı şekilde uygulanması gerekİğini ifade eden muhasebenin temel kavramı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İhİyatlılık",
+        "B": "Kişilik",
+        "C": "Özün önceliği",
+        "D": "Parayla ölçme",
+        "E": "Tutarlılık"
+      },
+      "correct_answer": "E",
+      "explanation": "(E)"
+    },
+    {
+      "question_number": 16,
+      "page": 2,
+      "question": "Bir işletmenin kasa hesabının borç toplamı 13.000 TL, alacak toplamı 8.000 TL ise aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Kasa hesabı 5.000 TL borçlu",
+        "B": "Kasa hesabı 5.000 TL alacaklı",
+        "C": "Kasa hesabının her iki tarağ eşit",
+        "D": "Kasa hesabı 21.000 TL alacaklı",
+        "E": "Kasa hesabı 21.000 TL borçlu"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 17,
+      "page": 2,
+      "question": "Aşağıdaki hesaplardan hangisinde ilk kayıt alacak tarağna yapılır?",
+      "options": {
+        "A": "Bankalar hesabı",
+        "B": "Kasa",
+        "C": "Ticari mallar",
+        "D": "Demirbaşlar hesabı",
+        "E": "Saıcılar hesabı"
+      },
+      "correct_answer": "E",
+      "explanation": "(E)"
+    },
+    {
+      "question_number": 18,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi sevk irsaliyesinin düzenlenmesinin zorunlu olduğu durumlar arasında yer almaz?",
+      "options": {
+        "A": "Mal, alıcıdan başka bir adrese teslim edilecekse",
+        "B": "Mal alıcıya teslim edilecekse",
+        "C": "Mal, firma içi başka bir şubeye veya depoya sevk ediliyorsa",
+        "D": "Faturanın düzenlenmesi gecikmişse, ancak mal sevki yapılması gerekiyorsa",
+        "E": "Mal, fatura düzenlenmeden önce alıcıya gönderiliyorsa"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    },
+    {
+      "question_number": 19,
+      "page": 2,
+      "question": "İşletmenin mali durumunu oluşturan varlıklarının ve borçlarının saptanması işlemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Envanter çıkarma",
+        "B": "Muhasebe kaydı yapma",
+        "C": "Bilanço çıkarma",
+        "D": "Aylık mizan çıkarma",
+        "E": "Gelir tablosu çıkarma"
+      },
+      "correct_answer": "A",
+      "explanation": "(A)"
+    },
+    {
+      "question_number": 20,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi işletmenin ana fonksiyonunu yerine geİren ana bölümlerden biri değildir?",
+      "options": {
+        "A": "Üreİm fonksiyonu",
+        "B": "Depolama fonksiyonu",
+        "C": "Muhasebe fonksiyonu",
+        "D": "Pazarlama fonksiyonu",
+        "E": "Yöneİm fonksiyonu"
+      },
+      "correct_answer": "B",
+      "explanation": "(B)"
+    }
+  ]
+}

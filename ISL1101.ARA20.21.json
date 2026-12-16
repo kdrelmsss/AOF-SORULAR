@@ -1,0 +1,290 @@
+{
+  "source_file": "ISL1101.ARA20.21.pdf",
+  "course_code": "ISL1101",
+  "course_name": "Genel Muhasebe",
+  "total_questions": 20,
+  "answer_key": {
+    "1": "D",
+    "2": "E",
+    "3": "A",
+    "4": "C",
+    "5": "B",
+    "6": "A",
+    "7": "E",
+    "8": "E",
+    "9": "A",
+    "10": "E",
+    "11": "A",
+    "12": "D",
+    "13": "D",
+    "14": "D",
+    "15": "D",
+    "16": "B",
+    "17": "A",
+    "18": "B",
+    "19": "B",
+    "20": "A"
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "page": 1,
+      "question": "Ham madde, malzeme, iş gücü, makine-teçhizat ve bilgi birikimi kullanılarak bir mal ya da hizmeİn meydana geİrilmesi eylemine ne ad verilir?",
+      "options": {
+        "A": "Pazarlama",
+        "B": "Muhasebe",
+        "C": "Finansman",
+        "D": "Üreİm",
+        "E": "Emek"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 2,
+      "page": 1,
+      "question": "Aşağıdakilerinden hangisi yasal deferlere yapılan kayıtların ispat edici unsurudur?",
+      "options": {
+        "A": "Geçici mizanlar",
+        "B": "Yardımcı deferler",
+        "C": "Kesin mizanlar",
+        "D": "Dosyalar",
+        "E": "Belgeler ve fişler"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 3,
+      "page": 1,
+      "question": "Menkul kıymetleri izlemek üzere tek düzen hesap planında aşağıdakilerden hangisi yer almaz?",
+      "options": {
+        "A": "Kasa hesabı",
+        "B": "Hisse senetleri hesabı",
+        "C": "Özel kesim tahvil senet ve bonoları hesabı",
+        "D": "Kamu kesimi tahvil senet ve bonoları hesabı",
+        "E": "Menkul kıymet değer düşüklüğü karşılığı hesabı"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 4,
+      "page": 1,
+      "question": "01.01.20.. tarihinde 40.000 nakit, 15.000 TL hisse senedi, 20.000 TL senetsiz alacak, 18.000 TL demirbaş ile 6.000 TL kısa vadeli senetli borç ve 9.000 TL uzun vadeli senetli borç ile İcari faaliyete başlayan bir işletmenin sermayesi kaç TL 'dir?",
+      "options": {
+        "A": "87.000 TL",
+        "B": "82.000 TL",
+        "C": "78.000 TL",
+        "D": "73.000 TL",
+        "E": "67.000 TL"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 5,
+      "page": 1,
+      "question": "Kasadaki paranın 30.000 TL’si bankaya yaırılarak vadesiz bir mevduat hesabı açırılıyor. Bu durumda yapılacak kayıƩa aşağıdakilerden hangisine borç kaydı yapılır?",
+      "options": {
+        "A": "Kasa",
+        "B": "Bankalar",
+        "C": "Alıcılar",
+        "D": "Saıcılar",
+        "E": "Ticari mallar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 6,
+      "page": 1,
+      "question": "Karşılıklı iki sayfadan oluşan ve hesabın sol tarağna borçlu kalemler, sağ tarağna alacaklı kalemlerin kaydedildiği defer aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Büyük defer",
+        "B": "Yevmiye deferi",
+        "C": "Hesap deferi",
+        "D": "Mizan deferi",
+        "E": "Envanter deferi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 7,
+      "page": 2,
+      "question": "I. Emek II. Sermaye III. Girişimci Yukarıdakilerden hangisi ya da hangileri üreİm faktörleri arasında yer alır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 8,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi faydalı finansal bilgilerin niteliksel özellikleri arasında yer almaz?",
+      "options": {
+        "A": "İhİyaca uygunluk",
+        "B": "Önemlilik",
+        "C": "Gerçeğe uygun sunum",
+        "D": "Karşılaşırılabilirlik",
+        "E": "Değişİrilemezlik"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 9,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi gelir tablosu ilkelerinden biri değildir?",
+      "options": {
+        "A": "Alacakların özelliklerine göre ayrılması ilkesi",
+        "B": "Gerçekleşmiş hasılat ilkesi",
+        "C": "Dönemsel hasılat -maliyet eşitliği ilkesi",
+        "D": "Uygun karşılık ilkesi",
+        "E": "Değerlemede tutarlılık ilkesi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 10,
+      "page": 2,
+      "question": "Faaliyeİne öteden beri devam eden işletmelerde 1 Ocak’ta düzenlenen bilanço aşağıdakilerden hangisiyle ifade edilir?",
+      "options": {
+        "A": "İşletme bilançosu",
+        "B": "Envanter bilançosu",
+        "C": "Ara bilançosu",
+        "D": "Dönem sonu bilançosu",
+        "E": "Dönem başı bilançosu"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 11,
+      "page": 3,
+      "question": "Aşağıdakilerden hangisi bir işletmenin kaynakları arasında yer alır?",
+      "options": {
+        "A": "Borçlar",
+        "B": "Ticari mallar",
+        "C": "Demirbaşlar",
+        "D": "Taşıt araçları",
+        "E": "Alacaklar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 12,
+      "page": 3,
+      "question": "Bir işletmenin belli bir döneme ait elde etği tüm gelirler, yapığı tüm giderler ve bunların sonunda elde etği net kâr ya da zararı gösteren tablo aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bilanço",
+        "B": "Fon akım tablosu",
+        "C": "Fon kaynakları ve kullanımları tablosu",
+        "D": "Gelir tablosu",
+        "E": "Kâr dağıım tablosu"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 13,
+      "page": 3,
+      "question": "Bir işletmenin, bilanço günündeki mevcutlarını, alacaklarını ve borçlarını saymak, ölçmek, tartmak ve değerlendirmek sureİyle kesin bir şekilde ve müfredatlı olarak tespit etmesine ne ad verilir?",
+      "options": {
+        "A": "Kayıtlama",
+        "B": "Mizan",
+        "C": "Tahakkuk",
+        "D": "Envanter",
+        "E": "Analiz"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 14,
+      "page": 3,
+      "question": "Bir çekin, lehine ciro yapılan kişinin adı ve soyadı yazılıp imzalanması sureİyle ciro edilmesi durumunda aşağıdaki ciro türlerinden hangisi gerçekleşmiş olur?",
+      "options": {
+        "A": "Beyaz ciro",
+        "B": "Açık ciro",
+        "C": "Hamiline ciro",
+        "D": "Tam ciro",
+        "E": "Taşıyana ciro"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 15,
+      "page": 3,
+      "question": "Bir işletmenin kasasında bulunan alacak senetleri, aşağıdaki yardımcı hesapların hangisinde izlenmektedir?",
+      "options": {
+        "A": "Tahsildeki senetler",
+        "B": "TeminaƩaki senetler",
+        "C": "Takipteki senetler",
+        "D": "Cüzdandaki senetler",
+        "E": "Cirolu senetler"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 16,
+      "page": 3,
+      "question": "Aşağıdaki kavramlardan hangisi, hisse senedi sahiplerinin şirket kârından hisseleri oranında aldıkları \"kâr payı\" ile eş anlamlıdır?",
+      "options": {
+        "A": "Opsiyon",
+        "B": "TemeƩü",
+        "C": "Varant",
+        "D": "Komisyon",
+        "E": "Obligasyon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 17,
+      "page": 3,
+      "question": "İşletmeler şüpheli duruma gelmiş alacakları için muhasebenin temel kavramlarından hangisi gereği karşılık ayırır?",
+      "options": {
+        "A": "İhİyatlılık",
+        "B": "Dönemsellik",
+        "C": "Parayla ölçülme",
+        "D": "Kişilik",
+        "E": "Maliyet esası"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 18,
+      "page": 3,
+      "question": "Muhasebe kayıt ve raporlama sisteminin her dönemde aynı şekilde uygulanması gerekİğini ifade eden kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Özün önceliği",
+        "B": "Tutarlılık",
+        "C": "Maliyet esası",
+        "D": "Önemlilik",
+        "E": "Parayla ölçme"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 19,
+      "page": 3,
+      "question": "Hesap kavramı ile ilgili olarak aşağıdakilerden hangisi yanlışır?",
+      "options": {
+        "A": "Muhasebede hesap şekli iki taraflı bir cetvel veya T cetveli şeklindedir.",
+        "B": "Hesabın borç toplamı alacak toplamından büyükse hesap alacak kalanı verir.",
+        "C": "Her hesabın bir tarağ arış gösterirken bir tarağ azalış gösterir.",
+        "D": "Hesabın borç tutarı alacak tutarına eşitse hesap kapanmış olur.",
+        "E": "Hesabın borç ve alacak tarafları arasındaki fark hesap bakiyesini oluşturur."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 20,
+      "page": 4,
+      "question": "Mali nitelikteki olayların her bir bilanço unsurunda ve faaliyet sonucunu oluşturan her birinin yarayğı değişikliklerin izlenmesine yarayan çizelge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hesap",
+        "B": "Bilanço",
+        "C": "Gelir tablosu",
+        "D": "Kâr -zarar cetveli",
+        "E": "Yevmiye deferi"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

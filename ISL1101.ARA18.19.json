@@ -1,0 +1,290 @@
+{
+  "source_file": "ISL1101.ARA18.19.pdf",
+  "course_code": "ISL1101",
+  "course_name": "Genel Muhasebe",
+  "total_questions": 20,
+  "answer_key": {
+    "1": "B",
+    "2": "C",
+    "3": "C",
+    "4": "B",
+    "5": "E",
+    "6": "C",
+    "7": "D",
+    "8": "D",
+    "9": "E",
+    "10": "D",
+    "11": "A",
+    "12": "A",
+    "13": "A",
+    "14": "B",
+    "15": "B",
+    "16": "E",
+    "17": "C",
+    "18": "E",
+    "19": "D",
+    "20": "A"
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "page": 1,
+      "question": "Dönem sonunda (31.12.20XX) vadesinin dolmasına 80 gün kalmış, 50.000 TL tutarındaki alacak senedinin, % 10 reeksont oranı ile ve iç iskonto formülüne göre reeskont tutarı ne kadardır?",
+      "options": {
+        "A": "1.183 TL",
+        "B": "1.072 TL",
+        "C": "1.292 TL",
+        "D": "1.314 TL",
+        "E": "1.121 TL"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 2,
+      "page": 1,
+      "question": "Aşağıdakilerin hangisinde, 120 Alıcılar Hesabı tam olarak tanımlanmaktadır?",
+      "options": {
+        "A": "İşletmelerin İcari faaliyetleri nedeniyle oluşan uzun vadeli senetsiz alacaklarının izlendiği hesapır.",
+        "B": "İşletmelerin İcari faaliyetleri nedeniyle oluşan uzun vadeli senetli alacaklarının izlendiği hesapır.",
+        "C": "İşletmelerin İcari faaliyetleri nedeniyle oluşan kısa vadeli senetsiz alacaklarının izlendiği hesapır.",
+        "D": "İşletmelerin İcari faaliyetleri nedeniyle oluşan kısa vadeli senetli alacaklarının izlendiği hesapır.",
+        "E": "İşletmelerin İcari faaliyetleri dışında oluşan kısa vadeli senetli alacaklarının izlendiği hesapır."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 3,
+      "page": 1,
+      "question": "I. Fatura II. Gider pusulası III. Çek\nIV. Ücret bordrosu Yukarıdakilerden hangileri, Vergi Usul Kanunundan kaynaklanan belgeler arasında yer alır?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "I, II ve IV",
+        "D": "II ve III",
+        "E": "II, III ve IV"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 4,
+      "page": 1,
+      "question": "Demirbaşlar, bilançonun hangi bölümünde yer almaktadır?",
+      "options": {
+        "A": "Öz kaynaklar",
+        "B": "Duran varlıklar",
+        "C": "Kısa vadeli yabancı kaynaklar",
+        "D": "Dönen varlıklar",
+        "E": "Uzun vadeli yabancı kaynaklar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 5,
+      "page": 1,
+      "question": "Bir şirkeİn sermayesine kaılma (ortaklık) payını temsil eden hisse senedi, aşağıdaki şirket türlerinden hangisi tarağndan çıkarılabilmektedir?",
+      "options": {
+        "A": "Adi şirket",
+        "B": "Kolekİf şirket",
+        "C": "Limitet şirket",
+        "D": "Karma şirket",
+        "E": "Anonim şirket"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 6,
+      "page": 1,
+      "question": "Temel muhasebe eşitliği veya bilanço eşitliği olarak adlandırılan eşitlik, aşağıdakilerden hangisinde tam olarak ifade edilmişİr?",
+      "options": {
+        "A": "Mevcutlar + Alacaklar = Varlıklar + Borçlar",
+        "B": "Mevcutlar + Borçlar = Varlıklar + Sermaye",
+        "C": "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "D": "Varlıklar + Alacaklar = Mevcutlar + Borçlar",
+        "E": "Mevcutlar + Alacaklar = Varlıklar + Sermaye"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 7,
+      "page": 1,
+      "question": "Tek Düzen Hesap Planı 'na göre, uzun vadeli yabancı kaynaklar hangi rakam ile başlayan kodlarla ifade edilmektedir?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 8,
+      "page": 1,
+      "question": "Bir işletmenin belli bir döneme ait elde etği tüm gelirler, yapığı tüm giderler ve bunların sonunda elde etği net kâr ya da zararı gösteren tablo aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bilanço",
+        "B": "Fon akım tablosu",
+        "C": "Fon kaynakları ve kullanımları tablosu",
+        "D": "Gelir tablosu",
+        "E": "Kâr dağıım tablosu"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 9,
+      "page": 2,
+      "question": "I. Kişilik II. Parayla ölçülme III. Tutarlılık Yukarıdakilerden hangisi ya da hangileri, muhasebenin temel kavramları arasında yer almaktadır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 10,
+      "page": 2,
+      "question": "Bir işletmenin kasasında bulunan alacak senetleri, aşağıdaki yardımcı hesaplardan hangisinde izlenmektedir?",
+      "options": {
+        "A": "Tahsildeki senetler",
+        "B": "TeminaƩaki senetler",
+        "C": "Takipteki senetler",
+        "D": "Cüzdandaki senetler",
+        "E": "Cirolu senetler"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 11,
+      "page": 2,
+      "question": "Alacaklıların borçludan olan alacağını, borçlu bulunduğu üçüncü bir tarafa devretmesi şeklinde gerçekleşen uygulama aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Poliçe",
+        "B": "Emre yazılı senet",
+        "C": "Adisyon",
+        "D": "Tediye makbuzu",
+        "E": "Tahsilat makbuzu"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 12,
+      "page": 2,
+      "question": "Bir firmanın geçici yaırım amacıyla saın aldığı tahviller, hangi değer üzerinden kaydedilmektedir?",
+      "options": {
+        "A": "Alış değeri",
+        "B": "İİbari değer",
+        "C": "Nominal değer",
+        "D": "Piyasa değeri",
+        "E": "Mukayyet değer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 13,
+      "page": 2,
+      "question": "Muhasebe işlemlerinde yevmiye deferine kayıt yapılırken bir madde içinde birkaç hesaba borç kaydı, birkaç hesaba da alacak kaydı yapıldığında bu durum aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
+      "options": {
+        "A": "Karışık madde",
+        "B": "Basit madde",
+        "C": "Temel madde",
+        "D": "Birleşik madde",
+        "E": "Asal madde"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 14,
+      "page": 2,
+      "question": "I. Kasa II. Saıcılar III.Ticari mallar\nIV. Demirbaşlar Bir işletmenin dönem başı bilançosu açılış kaydında, yukarıdaki hesaplardan hangisi ya da hangileri için alacak kaydı yapılmaktadır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve IV",
+        "D": "II, III ve IV",
+        "E": "III ve IV"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 15,
+      "page": 2,
+      "question": "Malın alıcıya teslim edilmek üzere saıcı tarağndan taşındığı ve taşıyrıldığı durumlarda saıcının, teslim edilen malın alıcı tarağndan taşınması veya taşıyrılması hâlinde ise alıcının düzenlemesi gereken İcari belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Fatura",
+        "B": "Sevk irsaliyesi",
+        "C": "Perakende saış fişi",
+        "D": "Gider pusulası",
+        "E": "Müstahsil makbuzu"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 16,
+      "page": 2,
+      "question": "Dönem sonu muhasebe işlemleri sürecinde, kesin mizanın düzenlenmesinden önce yapılması gereken işlem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Dönem sonu bilançosunun düzenlenmesi",
+        "B": "Dönem sonu gelir tablosunun düzenlenmesi",
+        "C": "Hesapların kapaılması",
+        "D": "Kâr dağıım tablosunun düzenlenmesi",
+        "E": "Genel geçici mizanın düzenlenmesi"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 17,
+      "page": 3,
+      "question": "Bir işletmenin toplam varlıkları ile toplam borçları arasındaki fark, aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
+      "options": {
+        "A": "Akİf",
+        "B": "Kaynak",
+        "C": "Öz sermaye",
+        "D": "Yabancı sermaye",
+        "E": "Pasif"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 18,
+      "page": 3,
+      "question": "Anonim şirketler ile kamu kurum ya da kuruluşlarının finansal ihİyaçlarını karşılamak için ihraç etkleri borçlanma senetleri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hisse senedi",
+        "B": "İnİfa senedi",
+        "C": "Yaırım fonu kaılım belgesi",
+        "D": "Varlığa dayalı menkul değer",
+        "E": "Tahvil"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 19,
+      "page": 3,
+      "question": "Bir işletmenin, bilanço günündeki mevcutlarını, alacaklarını ve borçlarını saymak, ölçmek, tartmak ve değerlendirmek sureİyle kesin bir şekilde ve müfredatlı olarak tespit etmesi, aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
+      "options": {
+        "A": "Kayıtlama",
+        "B": "Mizan",
+        "C": "Tahakkuk",
+        "D": "Envanter",
+        "E": "Analiz"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 20,
+      "page": 3,
+      "question": "Aşağıdaki kavramlardan hangisi, hisse senedi sahiplerinin şirket kârından hisseleri oranında aldıkları \"kâr payı\" ile eş anlamlıdır?",
+      "options": {
+        "A": "TemeƩü",
+        "B": "Opsiyon",
+        "C": "Varant",
+        "D": "Komisyon",
+        "E": "Obligasyon"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}
