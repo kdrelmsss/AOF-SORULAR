@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "x^(3a-10) · 2x - 1 = 0 ifadesinin ikinci dereceden bir bilinmeyenli bir denklem olabilmesi için a ne olmalıdır?",
+      "secenekler": {
+        "A": "10",
+        "B": "4",
+        "C": "3",
+        "D": "7",
+        "E": "-3"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "En küçük pozitif tam sayı ile en büyük negatif tam sayının toplamı kaçtır?",
+      "secenekler": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "0",
+        "E": "-1"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "f(x) = 2x - 1 ve g(x) = x^3 + 1 olmak üzere; (f∘g)(2) değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "19",
+        "B": "9",
+        "C": "10",
+        "D": "18",
+        "E": "17"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "|x-1| = 8 mutlak değer denklemini sağlayan x değerlerinin toplamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "-1",
+        "E": "-2"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "2y - 6x - 4 = 0 denklemi ile verilen doğrunun eğimi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "3",
+        "B": "6",
+        "C": "2",
+        "D": "1",
+        "E": "4"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "f(x) = √(x-1) fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞,1)",
+        "B": "[-3,1)",
+        "C": "[1,∞)",
+        "D": "(-3,1)",
+        "E": "(1,∞)"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "3x - 2(4x-3) = 9 + 2(3-x) denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "1",
+        "B": "5",
+        "C": "2",
+        "D": "-4",
+        "E": "-3"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Futbol ve basketbol oynayanlardan oluşan 24 kişilik bir grupta sadece futbol oynayanlar 8 ve sadece basketbol oynayanlar 12 kişidir. Buna göre hem futbol hem de basketbol oynayanların sayısı kaçtır?",
+      "secenekler": {
+        "A": "7",
+        "B": "5",
+        "C": "4",
+        "D": "6",
+        "E": "8"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "x = 2,998 ve y = 3,002 olduğuna göre, (x-y)^2 + 4xy ifadesinin değeri kaçtır?",
+      "secenekler": {
+        "A": "36",
+        "B": "40",
+        "C": "25",
+        "D": "6",
+        "E": "30"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "f(x) = (3x+5)/(x^2 - x - 6) fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{3,5,-6}",
+        "B": "(-∞,-2)∪(3,∞)",
+        "C": "{2,3}",
+        "D": "(-2,3)",
+        "E": "ℝ/{-2,3}"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "a, b ve c birbirinden farklı rakamlar olmak üzere 2a + 3b - c ifadesinin en büyük değeri kaçtır?",
+      "secenekler": {
+        "A": "25",
+        "B": "43",
+        "C": "58",
+        "D": "14",
+        "E": "36"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "4 yanlışın 1 doğru soruyu götürdüğü 40 soruluk bir sınavda her sorunun değeri 4 puandır. Tüm soruları cevaplayan bir öğrenci 60 puan aldığına göre kaç soruyu doğru cevaplamıştır?",
+      "secenekler": {
+        "A": "18",
+        "B": "25",
+        "C": "15",
+        "D": "20",
+        "E": "10"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Eleman sayısı 3 olan bir kümenin özalt küme sayısı kaçtır?",
+      "secenekler": {
+        "A": "1",
+        "B": "7",
+        "C": "15",
+        "D": "3",
+        "E": "5"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "E = {a,b,c,k,7,9}, A = {b,k,9} ve B = {a,c,k,9} olduğuna göre A∩B kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{c,7,9}",
+        "B": "{a,c,7}",
+        "C": "{a,c}",
+        "D": "{a,c,k,9}",
+        "E": "{c,k,9}"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "x - 8 = 0 (orijinal metinde: 1x-8=0) denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "2",
+        "B": "3",
+        "C": "0",
+        "D": "6",
+        "E": "4"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Tuz oranı %15 olan 20 kg lık tuzlu su karışımına 5 kg tuz, 7 kg su katılırsa karışımın tuz oranı yüzde kaç olur?",
+      "secenekler": {
+        "A": "30",
+        "B": "20",
+        "C": "25",
+        "D": "15",
+        "E": "10"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "İki şehir arasında gidiş geliş iki farklı yoldan yapılmaktadır. Birinci yol 5x km, ikinci yol ise x+20 km dir. İkinci yol daha kısa olduğuna göre x için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "1 < x < 2",
+        "B": "4 < x < 5",
+        "C": "2 < x < 3",
+        "D": "x > 5",
+        "E": "1 > x"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Toplam gelir R = 50x toplam maliyet C = 20x + 1.500 biçiminde veriliyor. Buna göre kaçıncı üründen sonra kâra geçilir?",
+      "secenekler": {
+        "A": "50",
+        "B": "40",
+        "C": "30",
+        "D": "35",
+        "E": "25"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "5 işçi bir işi 12 saate yaparsa, aynı kapasitedeki 10 işçi aynı işi kaç saate yapar?",
+      "secenekler": {
+        "A": "12",
+        "B": "5",
+        "C": "10",
+        "D": "6",
+        "E": "3"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "3x - 6 > 0 eşitsizliğini sağlayan sayılar hangileridir?",
+      "secenekler": {
+        "A": "2'den büyük tüm reel sayılar",
+        "B": "2 ve 2'den büyük tüm reel sayılar",
+        "C": "6'dan küçük tüm reel sayılar",
+        "D": "3'ten büyük tüm reel sayılar",
+        "E": "3 ile 6 arasındaki tüm reel sayılar"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    }
+  ]
+}

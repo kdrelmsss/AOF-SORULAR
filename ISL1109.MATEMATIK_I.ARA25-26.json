@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "4x - 8 = 0 denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "6",
+        "B": "4",
+        "C": "0",
+        "D": "3",
+        "E": "2"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Toplamları 20, karelerinin toplamı minimum olan iki pozitif sayı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "10 ve 10",
+        "B": "12 ve 8",
+        "C": "15 ve 5",
+        "D": "11 ve 9",
+        "E": "13 ve 7"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "A = {1,2}, A∪B = {1,2,3,4,5} ve A\\B = {1} ise B kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{1,2,3}",
+        "B": "{2,3,4,5}",
+        "C": "{2,3,4}",
+        "D": "{1,2}",
+        "E": "{2}"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Toplam gelir R = 50x toplam maliyet C = 20x + 1.500 biçiminde veriliyor. Buna göre kaçıncı üründen sonra kâra geçilir?",
+      "secenekler": {
+        "A": "50",
+        "B": "35",
+        "C": "40",
+        "D": "30",
+        "E": "25"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "|3 - 2x| ≤ 5 eşitsizliğinin çözüm aralığı hangisidir?",
+      "secenekler": {
+        "A": "(1,4)",
+        "B": "[-1,-4]",
+        "C": "[-1,4)",
+        "D": "[1,4)",
+        "E": "[-1,4]"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "((x^3 - 8)(x + 2)) / ((x^2 + 2x + 4)(x^2 - 4)) ifadesinin en sade hâli aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "1",
+        "B": "(x-1)",
+        "C": "(x+2)",
+        "D": "(x-2)",
+        "E": "(x+2)/(x-2)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Bir miktar para üç kişi arasında eşit paylaşılacaktır. Bu para beş kişi arasında eşit bir şekilde paylaşılacak olsaydı kişi başı 5.000 lira daha az olacaktı. Buna göre paylaşılan para kaç liradır?",
+      "secenekler": {
+        "A": "75.000",
+        "B": "50.000",
+        "C": "42.500",
+        "D": "37.500",
+        "E": "52.500"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "x^2 - 4 < 0 eşitsizliğinin çözüm aralığı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-2,2)",
+        "B": "[-2,2]",
+        "C": "[-4,4]",
+        "D": "(2,4)",
+        "E": "(-4,4)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "f(x) = √(x-1) fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "[-3, 1)",
+        "B": "(-∞,1)",
+        "C": "(-3,1)",
+        "D": "(1,∞)",
+        "E": "[1,∞)"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "{x: x eleman ℝ ve x ≤ a} kümesinin aralık gösterimi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞,a)",
+        "B": "[-∞,a]",
+        "C": "(a,-∞]",
+        "D": "(-∞,a]",
+        "E": "(a,+∞)"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "5 tane sayının aritmetik ortalaması 28'dir. Bu sayılara hangi sayı eklenirse aritmetik ortalaması 30 olur?",
+      "secenekler": {
+        "A": "34",
+        "B": "32",
+        "C": "30",
+        "D": "38",
+        "E": "40"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "A kümesinin alt kümelerinin sayısı 64 olduğuna göre bu kümenin eleman sayısı kaçtır?",
+      "secenekler": {
+        "A": "8",
+        "B": "5",
+        "C": "7",
+        "D": "6",
+        "E": "4"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "%30 kârla satılan bir malın etiket fiyatı üzerinden %10 indirim yapılırsa bu maldan % kaç kâr elde edilmiştir?",
+      "secenekler": {
+        "A": "13",
+        "B": "23",
+        "C": "17",
+        "D": "20",
+        "E": "7"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "|x-1| + |3-3x| = 16 denkleminde x'in alacağı değerler toplamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "1",
+        "B": "-2",
+        "C": "3",
+        "D": "2",
+        "E": "-1"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "f(x) = √(x-2) + √(4-x) fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞,∞)",
+        "B": "[2,4]",
+        "C": "(0,2)",
+        "D": "(4,∞)",
+        "E": "(2,4)"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "(x-1)^2 - (x+1)^2 ifadesinin özdeşi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "-4",
+        "B": "2x^2 - 2",
+        "C": "-4x",
+        "D": "0",
+        "E": "4x"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "f(x) = 3x + 2 ve g(x) = 1 - x ise (f+g)(5) = ?",
+      "secenekler": {
+        "A": "9",
+        "B": "13",
+        "C": "8",
+        "D": "10",
+        "E": "17"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "(x-1)/(x+2) ≥ 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "[-2,1)",
+        "B": "(-2,1)",
+        "C": "(-∞,-2)∪[1,+∞)",
+        "D": "(-∞,-2)∪(1,+∞)",
+        "E": "(-∞,-2]∪[1,+∞)"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "[-6,5] ∩ (-3,5) arakesit kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "[-3,5]",
+        "B": "(-3,5)",
+        "C": "(-6,5)",
+        "D": "[-3,5)",
+        "E": "(-3,5]"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "A ve B kentlerinden saatteki hızı 70 km ve 80 km olan iki otomobil birbirlerine doğru aynı anda hareket ederek 4 saat sonra karşılaştıklarına göre A ve B kentleri arası kaç km'dir?",
+      "secenekler": {
+        "A": "640",
+        "B": "560",
+        "C": "600",
+        "D": "620",
+        "E": "580"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    }
+  ]
+}

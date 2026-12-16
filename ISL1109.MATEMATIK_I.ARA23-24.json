@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "f(x) = 25 - x ise 2f(1) = ?",
+      "secenekler": {
+        "A": "49",
+        "B": "23",
+        "C": "48",
+        "D": "50",
+        "E": "51"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "x + y = 3 ve x·y = 2 olduğuna göre, x^3·y^3 ifadesinin değeri kaçtır?",
+      "secenekler": {
+        "A": "6",
+        "B": "8",
+        "C": "9",
+        "D": "10",
+        "E": "12"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "a = -8/3, b = -9/4, c = -10/6 sayılarının sıralanışı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "c < a < b",
+        "B": "a < c < b",
+        "C": "b < a < c",
+        "D": "c < b < a",
+        "E": "a < b < c"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "|x-1| + |3-3x| = 16 denkleminde x'in alacağı değerler toplamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "3",
+        "B": "-2",
+        "C": "1",
+        "D": "2",
+        "E": "-1"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "f(x) = x + 1, g(x) = x^2 - 1 ise (g∘f)(2) = ?",
+      "secenekler": {
+        "A": "3",
+        "B": "8",
+        "C": "2",
+        "D": "4",
+        "E": "0"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "x = 2,998 ve y = 3,002 olduğuna göre, (x-y)^2 + 4xy ifadesinin değeri kaçtır?",
+      "secenekler": {
+        "A": "6",
+        "B": "25",
+        "C": "30",
+        "D": "36",
+        "E": "40"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "İki şehir arasında gidiş geliş iki farklı yoldan yapılmaktadır. 1. yol 5x km 2. yol ise x+20 km dir. İkinci yol daha kısa olduğuna göre x için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "1 > x",
+        "B": "4 < x < 5",
+        "C": "2 < x < 3",
+        "D": "1 < x < 2",
+        "E": "x > 5"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Altküme sayısı 8 olan bir kümenin eleman sayısı kaçtır?",
+      "secenekler": {
+        "A": "7",
+        "B": "8",
+        "C": "3",
+        "D": "15",
+        "E": "16"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "3x - 9 < 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞, 3)",
+        "B": "(-∞, -3)",
+        "C": "(-∞, 3]",
+        "D": "(3, +∞)",
+        "E": "[3, +∞)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "3^x + 3^(x+1) + 3^(x+2) = 13·3^(3x) ise x değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "0",
+        "B": "-2",
+        "C": "1",
+        "D": "-1",
+        "E": "2"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "4 tane sayının aritmetik ortalaması 35'tir. Bu sayılara hangi sayı eklenirse aritmetik ortalama 40 olur?",
+      "secenekler": {
+        "A": "40",
+        "B": "45",
+        "C": "50",
+        "D": "55",
+        "E": "60"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "f(x) = (2x-1)/(3x+1) fonksiyonunun ters fonksiyonu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "f^(-1)(x) = (x+1)/(2-3x)",
+        "B": "f^(-1)(x) = (x+1)/(3x-2)",
+        "C": "f^(-1)(x) = (-2x+1)/(3x-1)",
+        "D": "f^(-1)(x) = (x-1)/(2-3x)",
+        "E": "f^(-1)(x) = (x+1)/(2+3x)"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "A = {d,e,f} ve B = {5,6,7,8} kümeleri veriliyor. Aşağıdakilerden hangisi B×A kümesinin elemanlarından biri değildir?",
+      "secenekler": {
+        "A": "(7, d)",
+        "B": "(5, e)",
+        "C": "(f, 8)",
+        "D": "(8, f)",
+        "E": "(6, e)"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Hangi sayının %40'ının 4 fazlası, aynı sayının %60'ına eşittir?",
+      "secenekler": {
+        "A": "20",
+        "B": "30",
+        "C": "60",
+        "D": "40",
+        "E": "10"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "|3x-2| ≥ 4 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞, -2/3)∪[2, ∞)",
+        "B": "(-∞, -2/3]∪[2, ∞)",
+        "C": "(-∞, -2/3)∪(2, ∞)",
+        "D": "(-∞, -2/3]∪(2, ∞)",
+        "E": "(-∞, -2]∪[2, ∞)"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "3(x-2) > 2(x+1) + 5 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-∞, -13)",
+        "B": "(13, +∞)",
+        "C": "(-13, +∞)",
+        "D": "(-∞, +∞)",
+        "E": "(-13, +13)"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "4 yanlışın 1 doğru soruyu götürdüğü 52 soruluk bir sınavda her sorunun değeri 4 puandır. Tüm soruları cevaplayan bir öğrenci 148 puan aldığına göre kaç soruyu doğru cevaplamıştır?",
+      "secenekler": {
+        "A": "41",
+        "B": "42",
+        "C": "43",
+        "D": "40",
+        "E": "39"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Bir sayının 3 fazlasının 1/6'sı, aynı sayının 1/3'ünün 9 eksiğine eşittir. Bu sayı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "60",
+        "B": "51",
+        "C": "53",
+        "D": "55",
+        "E": "57"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "A ve B kentlerinden saatteki hızı 70 km ve 80 km olan iki otomobil birbirlerine doğru aynı anda hareket ederek 4 saat sonra karşılaştıklarına göre A ve B kentleri arası kaç km dir?",
+      "secenekler": {
+        "A": "620",
+        "B": "560",
+        "C": "640",
+        "D": "600",
+        "E": "580"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Aşağıdakilerden hangisi çözüm kümesi {-1,3} olan ikinci dereceden bir denklemdir?",
+      "secenekler": {
+        "A": "-x^2 - 2x - 3 = 0",
+        "B": "x^2 + 2x - 3 = 0",
+        "C": "x^2 - 2x + 3 = 0",
+        "D": "-x^2 + 2x + 1 = 0",
+        "E": "x^2 - 2x - 3 = 0"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    }
+  ]
+}

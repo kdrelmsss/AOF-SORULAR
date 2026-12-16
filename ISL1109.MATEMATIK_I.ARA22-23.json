@@ -1,0 +1,266 @@
+{
+  "ders_adi": "Matematik I",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "4 yanlışın 1 doğru soruyu götürdüğü 52 soruluk bir sınavda her sorunun değeri 4 puandır. Tüm soruları cevaplayan bir öğrenci 148 puan aldığına göre kaç soruyu doğru cevaplamıştır?",
+      "secenekler": {
+        "A": "39",
+        "B": "40",
+        "C": "41",
+        "D": "42",
+        "E": "43"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "f(x) = 25 - x ise 2f(1) = ?",
+      "secenekler": {
+        "A": "23",
+        "B": "48",
+        "C": "49",
+        "D": "50",
+        "E": "51"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "2 usta bir günde 48 m^2 duvar boyarsa aynı nitelikte 5 usta bir günde kaç m^2 duvar boyar?",
+      "secenekler": {
+        "A": "54",
+        "B": "56",
+        "C": "58",
+        "D": "96",
+        "E": "120"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "f(x) = (2x+1)/(x^2 - 3x + 2) fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{1,2}",
+        "B": "R\\{-2,-1}",
+        "C": "R\\{-1,2}",
+        "D": "R\\{-2,1}",
+        "E": "R\\{1,2}"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "(x-1)^2 - (x+1)^2 ifadesinin özdeşi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "2x^2 - 2",
+        "B": "-4x",
+        "C": "4x",
+        "D": "-4",
+        "E": "0"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "x = 2,998 ve y = 3,002 olduğuna göre, (x-y)^2 + 4xy ifadesinin değeri kaçtır?",
+      "secenekler": {
+        "A": "6",
+        "B": "25",
+        "C": "30",
+        "D": "36",
+        "E": "40"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "|x-2| < 5 mutlak değerli eşitsizliğin çözüm aralığı hangisidir?",
+      "secenekler": {
+        "A": "(-3,7)",
+        "B": "(3,7)",
+        "C": "(-3,5)",
+        "D": "(-5,5)",
+        "E": "[-3,6]"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "A = [-3,+∞) ve B = [-2,+∞) (orijinal metinde: [-2,-∞)) olduğuna göre A∩B kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "(-3,-2]",
+        "B": "[-3,-2)",
+        "C": "[-2,+∞)",
+        "D": "(-3,-2)",
+        "E": "(-3,-1]"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "90 bilye 3 çocuk arasında 2, 3 ve 4 sayıları ile orantılı olarak dağıtılırsa çocuklardan en çok bilye alan çocuk kaç bilye alır?",
+      "secenekler": {
+        "A": "20",
+        "B": "30",
+        "C": "35",
+        "D": "40",
+        "E": "50"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "Bankaya yıllık %5 faiz ile yatırılan 800 TL nin 3 yıllık faiz getirisi ile yıllık %4 faiz ile 3 aylığına yatırılan bir miktar paranın faiz getirisi eşit olduğuna göre yatırılan para kaç TL dir?",
+      "secenekler": {
+        "A": "10.000",
+        "B": "12.000",
+        "C": "14.000",
+        "D": "16.000",
+        "E": "18.000"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "En küçük pozitif tam sayı ile en büyük negatif tam sayının toplamı kaçtır?",
+      "secenekler": {
+        "A": "-1",
+        "B": "0",
+        "C": "1",
+        "D": "2",
+        "E": "3"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "3x - 6 = 0 denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "0",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "6"
+      },
+      "dogru_cevap": "B",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "A = {1,2}, A∪B = {1,2,3,4,5} ve A\\B = {1} ise B kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "{2}",
+        "B": "{1,2}",
+        "C": "{1,2,3}",
+        "D": "{2,3,4}",
+        "E": "{2,3,4,5}"
+      },
+      "dogru_cevap": "E",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "(x-1)/(x+2) ≥ 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "[-2,1)",
+        "B": "(-2,1)",
+        "C": "(-∞,-2]∪[1,+∞)",
+        "D": "(-∞,-2)∪[1,+∞)",
+        "E": "(-∞,-2)∪(1,+∞)"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Matematik, Türkçe ve İngilizce derslerinin en az birini alan öğrencilerden oluşan bir sınıfta, üç dersi de alan 5, matematik ve Türkçe dersini alan 8, matematik ve İngilizce dersini alan 7, Türkçe ve İngilizce dersini alan 9 öğrenci vardır. Matematik dersini alan 21, Türkçe dersini alan 32 ve İngilizce dersini alan 36 öğrenci olduğuna göre bu sınıfta kaç öğrenci vardır?",
+      "secenekler": {
+        "A": "33",
+        "B": "55",
+        "C": "65",
+        "D": "70",
+        "E": "80"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "3x - 15 = 0 eşitliğini sağlayan x kaçtır?",
+      "secenekler": {
+        "A": "5",
+        "B": "8",
+        "C": "12",
+        "D": "15",
+        "E": "18"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Bir miktar para üç kişi arasında eşit paylaşılacaktır. Bu para beş kişi arasında eşit bir şekilde paylaşılacak olsaydı kişi başı 5.000 lira daha az olacaktı. Buna göre paylaşılan para kaç liradır?",
+      "secenekler": {
+        "A": "37.500",
+        "B": "42.500",
+        "C": "50.000",
+        "D": "52.500",
+        "E": "75.000"
+      },
+      "dogru_cevap": "A",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Bir sayının 2 fazlasının 1/5'i aynı sayının 1/3'ünün 5 eksiğine eşittir. Probleminin lineer denklemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "x - 81 = 0",
+        "B": "2x + 81 = 0",
+        "C": "2x - 81 = 0",
+        "D": "2x - 71 = 0",
+        "E": "2x + 71 = 0"
+      },
+      "dogru_cevap": "C",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "2^3 · 4^2 işleminin sonucu kaçtır?",
+      "secenekler": {
+        "A": "8",
+        "B": "32",
+        "C": "64",
+        "D": "128",
+        "E": "512"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "f: ℝ→ℝ, y = x^2 - 4 fonksiyonu için -3'ün görüntüsü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "-9",
+        "B": "-4",
+        "C": "4",
+        "D": "5",
+        "E": "9"
+      },
+      "dogru_cevap": "D",
+      "cevap_aciklama": ""
+    }
+  ]
+}
