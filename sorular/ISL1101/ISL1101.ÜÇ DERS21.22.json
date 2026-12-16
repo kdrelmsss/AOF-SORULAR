@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1101",
+  "ders_adi": "Genel Muhasebe",
+  "year": "2021-2022",
+  "examType": "Üç Ders Sınavı",
+  "kaynak_dosya": "ISL1101.ÜÇ DERS21.22.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "İmtiyaz, patent, lisans, ticari marka ve unvan gibi bir bedel\nödenerek elde edilen kullanma, yararlanma gibi yetkiler\ndolayısıyla yapılan harcamaları kapsayan hesap aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Şerefiye",
+        "Haklar",
+        "Özel maliyetler",
+        "Araştırma ve geliştirme giderleri",
+        "Yapılmakta olan yatırımlar"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 2,
+      "q": "VUK(Vergi Usul Kanunu)’un işe başlamayı bildirimine göre işe\nbaşlayanlar, keyfiyeti vergi dairesine bildirmeye mecburdurlar.\nBuna göre aşağıdaki ifadelerden hangisi yanlıştır?",
+      "opts": [
+        "Vergiye tabi ticaret ve sanat erbabı işe başlamayı bildirmeli",
+        "Serbest meslek erbabı işe başlamayı bildirmeli",
+        "Kurumlar vergisi mükellefleri işe başlamayı bildirmeli",
+        "Kolektif ve adi şirket ortaklarıyla komandit şirketlerin komandite ortakları işe başlamayı bildirmeli",
+        "Öteden beri iş yapan serbest meslek erbabı işe başlamayı bildirmeli"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 3,
+      "q": "I. Araştırma ve Geliştirme Giderleri\nII. Pazarlama Satış ve Dağıtım Giderleri\nIII. Genel Yönetim Giderleri\nIV. Finansman Giderleri\nYukarıdaki giderlerden hangileri faaliyet giderleri arasında yer\nalır?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "I ve IV",
+        "I, II ve III",
+        "I, III ve IV"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 13 Faaliyet Giderleri üç alt başlığa ayrılır. Bunlar; • Araştırma ve Geliştirme Giderleri, • Pazarlama Satış ve Dağıtım Giderleri, • Genel Yönetim Giderlerdir."
+    },
+    {
+      "qNum": 4,
+      "q": "İşletmeler, genellikle faaliyet dönemi veya muhasebe dönemi\nolarak ………………… süreyi esas alırlar.\nCümlede boş bırakılan yere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "bir haalık",
+        "bir aylık",
+        "üç aylık",
+        "bir yıllık",
+        "beş yıllık"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 5 İşletmeler, genellikle faaliyet dönemi veya muhasebe dönemi olarak bir yıllık süreyi esas alırlar."
+    },
+    {
+      "qNum": 5,
+      "q": "I. tertip yedek akçe için eldeki net kârdan % kaçı ayrılması\ngerekir?",
+      "opts": [
+        "3",
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 12"
+    },
+    {
+      "qNum": 6,
+      "q": "Kira gelirinin elde edilmesinde, kirayı veren taraf şirket gibi\ntüzel kişi ise ayrıca aşağıdaki hangi hesabın dikkate alınması\ngerekir?",
+      "opts": [
+        "Kasa/Banka hesabı",
+        "Ödenecek vergi ve fonlar hesabı",
+        "Hesaplanan KDV hesabı",
+        "İndirilecek KDV hesabı",
+        "Peşin ödenen vergi ve fonlar hesabı"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 7,
+      "q": "Ticari borçlar ve işleyişi ile ilgili olarak aşağıdaki ifadelerden\nhangisi yanlıştır?",
+      "opts": [
+        "Ticari borç oluştuğunda hesaba alacak kaydı yapılır.",
+        "Ticari borçlarla ilgili hesaplar alacak kalanı verir.",
+        "Ticari borçlarla ilgili hesaplar varlık hesaplarıdır.",
+        "Ticari borçlarla ilgili hesaplar pasif hesaplardır.",
+        "Ticari borçlarla ilgili hesaplar kaynak hesaplarıdır."
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 11 Borç hesapları varlık hesapları değil, kaynak hesaplarıdır."
+    },
+    {
+      "qNum": 8,
+      "q": "I. Birinci Sınıf Tüccarlar\nII. İkinci Sınıf Tüccarlar\nIII. Kazançları Basit Usulde Tespit Edilen Tüccarlar\nIV. Deer Tutmak Zorunda Olan Çiçiler\nYukarıdaki taraflardan hangileri fatura vermek zorundadırlar?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "II ve IV",
+        "I, II ve III",
+        "I, II, III ve IV"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 4 Birinci Sınıf Tüccarlar, İkinci Sınıf Tüccarlar, Kazançları Basit Usulde Tespit Edilen Tüccarlar, deer Tutmak Zorunda Olan Çiçiler."
+    },
+    {
+      "qNum": 9,
+      "q": "Firmanın tüm gelir ve giderlerinin karşılaştığı hesabın adı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Brüt satış kâr/zararı",
+        "Olağan dışı gelirler ve kârlar hesabı",
+        "Dönem kâr/zarar hesabı",
+        "Önceki dönem kâr zarar hesabı",
+        "Yansıtma hesapları"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 12"
+    },
+    {
+      "qNum": 10,
+      "q": "Krediyi alanın imzasından başka hiçbir teminata bağlanmamış\nbulunan, ticari itibara güvenilerek verilen kredi türü\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Kapalı kredi",
+        "Açık kredi",
+        "Kefalet karşılığı kredi",
+        "İpotek karşılığı kredi",
+        "Maddi teminat karşılığı kredi"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdaki hesaplardan hangisi bilançonun aktifinde hem duran\nhem de dönen varlıklar içerisinde aynı ad ile yer alır?",
+      "opts": [
+        "Alıcılar",
+        "Satıcılar",
+        "Borç senetleri",
+        "Demirbaşlar",
+        "Ticari mallar"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 12,
+      "q": "I. Sürekli Envanter Yöntemi; çeşit sayısı az, birim maliyeti\nyüksek malların alınıp satıldığı (otomobil galerileri, beyaz eşya\nveya mobilya vb. malların satıldığı) işletmelerde uygulanır.\nII. Özellikle satış aşamasında satılan malların maliyeti\nbilindiğinden, ek hesaplamalara gerek kalmaz.\nIII. Sürekli Envanter Yöntemi'nde; her satıştan sonra, satılan\nmalların maliyet bedeli bilindiği için, 621 satılan ticari malların\nmaliyeti hesabına borç, 153 ticari mallar hesabına alacak\nolarak kaydedilir.\nYukarıdaki Sürekli Envanter Yöntemi ile ilgili ifadelerden\nhangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 8 Sürekli Envanter Yöntemi Bu yöntem; çeşit sayısı az, birim maliyeti yüksek malların alınıp satıldığı (otomobil galerileri,beyaz eşya veya mobilya vb malların satıldığı) işletmelerde uygulanır. Özellikle satış aşamasında satılan malların maliyeti bilindiğinden, ek hesaplamalara gerek kalmaz [7]. Ticari mallar satın alındığında “Aralıklı Envanter Yöntemi”ndeki gibi (153 ticari mallar hesabının borcuna maliyet bedelleriyle) kayıt yapılır. Alış giderlerinin kaydı, alıştan iadeler ve alış iskontolarının kaydı “Aralıklı Envanter Yöntemi”nde olduğu gibidir."
+    },
+    {
+      "qNum": 13,
+      "q": "Yıl sonunda menkul kıymet ihraç farkındaki tutar aşağıdaki\nhangi hesaba devredilerek kapatılır?",
+      "opts": [
+        "Tahvil anapara borç taksit ve faizleri",
+        "Uzun vadeli kredilerin anapara taksitleri ve faizleri",
+        "Çıkarılmış bonolar ve senetler",
+        "Gider tahakkukları",
+        "Finansman giderleri"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 14,
+      "q": "Kiralanan gayrimenkullerin geliştirilmesi veya ekonomik\ndeğerinin sürekli olarak artırılması amacıyla yapılan giderler\nile (normal bakım, onarım ve temizleme giderleri hariç) bu\ngayrimenkulün kullanılması için yapılıp kira süresinin sonunda\nmal sahibine bırakılacak olan varlıkların bedellerini kapsayan\nhesap aşağıdakilerden hangisidir?",
+      "opts": [
+        "Yapılmakta olan yatırımlar",
+        "Özel maliyetler",
+        "Kuruluş ve örgütlenme giderleri",
+        "Şerefiye",
+        "Haklar"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi bir faaliyetin ticari faaliyet olarak\ndeğerlendirilebilmesi için gereken özelliklerinden\nbiri değildir?",
+      "opts": [
+        "Emek-sermaye özelliği",
+        "Devamlılık özelliği",
+        "Organizasyon özelliği",
+        "İş yeri metrekare özelliği",
+        "Gelir ve kazanç elde etme özelliği"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 16,
+      "q": "Muhasebe kayıt ve raporlama sisteminin her dönemde aynı\nşekilde uygulanması gerektiğini ifade eden kavram\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Özün önceliği",
+        "Tutarlılık",
+        "Maliyet esası",
+        "Önemlilik",
+        "Parayla ölçme"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 2 Tutarlılık kavramı: Muhasebe kayıt ve raporlama sisteminin her dönemde aynı şekilde uygulanması gerektiğini ifade eder. Seçilen politika ve izlenen yöntemler ve kayıt yöntemi değiştirilmemelidir. Şüphesiz gelişen ve değişen şartlar karşısında ile değişiklik yapılırsa bu değişim yapıldığı açıklanmalıdır."
+    },
+    {
+      "qNum": 17,
+      "q": "I. Emniyet amacı\nII. Yararlanma amacı\nIII. Spekülasyon amacı\nYukarıdakilerden hangisi ya da hangileri menkul kıymetlerin\nedinim amaçları arasında yer alır?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 6 I. Emniyet amacı II. Yararlanma amacı III. Spekülasyon amacı"
+    },
+    {
+      "qNum": 10,
+      "q": "500 ₺ nakit, kalan kısmı kısa süreli kredili satın alınmıştır.\nBu bilgilere göre hazırlanacak yevmiye maddesinde aşağıda\nyer alan hesaplardan hangisinin kullanımı yanlıştır?",
+      "opts": [
+        "153 Ticari Mallar Hesabı",
+        "191 İndirilecek KDV Hesabı",
+        "100 Kasa Hesabı",
+        "320 Satıcılar Hesabı",
+        "420 Satıcılar Hesabı"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 11 kısa süreli kredili satın alınmış olduğu için 420 Satıcılar Hesabı kullanılamaz."
+    },
+    {
+      "qNum": 19,
+      "q": "I. Kâr etmek.\nII. Topluma hizmet etmek.\nIII. Müşterilerinin kârını artırmak.\nIV. Faaliyetlerini uzun süre devam ettirmek.\nYukarıdakilerden hangileri işletmelerin temel amaçları\narasında yer alır?",
+      "opts": [
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve IV",
+        "II, III ve IV"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 1 İşletmelerin temelde üç amacı vardır. Bunlar; • Kâr etmek, • Topluma hizmet etmek, • Faaliyetlerini uzun süre devam ettirmektir."
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi bilanço hesap sınıflaması arasında yer\nalmaz?",
+      "opts": [
+        "Dönen varlıklar",
+        "Duran varlıklar",
+        "Kısa vadeli yabancı kaynaklar",
+        "Öz kaynaklar",
+        "Nazım hesaplar"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 3"
+    }
+  ]
+}
