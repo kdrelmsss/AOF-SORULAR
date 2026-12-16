@@ -1,0 +1,266 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 Final 2024-2025",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Ham madde, malzeme, iş gücü, makine-teçhizat ve bilgi birikimi kullanılarak bir mal ya da hizmetin meydana getirilmesi eylemine ne ad verilir?",
+      "secenekler": {
+        "A": "Finansman",
+        "B": "Emek",
+        "C": "Üretim",
+        "D": "Pazarlama",
+        "E": "Muhasebe"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru": "Temel muhasebe eşitliği veya bilanço eşitliği olarak adlandırılan eşitlik, aşağıdakilerden hangisinde tam olarak ifade edilmiştir?",
+      "secenekler": {
+        "A": "Mevcutlar + Borçlar = Varlıklar + Sermaye",
+        "B": "Varlıklar + Alacaklar = Mevcutlar + Borçlar",
+        "C": "Mevcutlar + Alacaklar = Varlıklar + Borçlar",
+        "D": "Mevcutlar + Alacaklar = Varlıklar + Sermaye",
+        "E": "Mevcutlar + Alacaklar = Borçlar + Sermaye"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru": "Ödenmiş sermaye aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Firma ana sözleşmesinde belirtilen esas sermaye ile ödenmiş kısmı arasındaki farkı gösterir.",
+        "B": "Firma ana sözleşmesinde belirtilen esas sermaye ile henüz ödenmemiş kısmı arasındaki farkı gösterir.",
+        "C": "Firma muhasebesinde belirtilen 500 sermaye hesabı kalanıdır.",
+        "D": "Firma ana sözleşmesinde belirtilen sermaye ile borçları toplamıdır.",
+        "E": "Firma muhasebesine belirtilen esas sermayedir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru": "Alınan kredi için bankanın tahakkuk ettirdiği faiz aşağıdaki hesaplardan hangisinin borcuna kaydolur?",
+      "secenekler": {
+        "A": "Finansman giderleri",
+        "B": "Gider tahakkukları",
+        "C": "Diğer olağan dışı giderler",
+        "D": "Faiz giderleri",
+        "E": "Banka kredileri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru": "İşletme, satıcıya olan 10.000 TL'lik borcuna karşılık işletmede bulunan 10.000 TL'lik bir müşteri çekini ciro etmiş ve göndermiştir. Buna göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Alınan çekler borçlu 10.000 TL, satıcılar alacaklı 10.000 TL",
+        "B": "Satışlar borçlu, verilen çekler ve ödeme emirleri alacaklı 10.000 TL",
+        "C": "Satıcılar borçlu 10.000 TL, alınan çekler alacaklı 10.000 TL",
+        "D": "Borç senetleri borçlu 10.000 TL, alacak senetleri alacaklı 10.000 TL",
+        "E": "Satıcılar alacaklı 10.000 TL, alıcılar borçlu 10.000 TL"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru": "Türk Ticaret Kanunu'na göre muhasebe belge ve defterlerini saklama süresi kaç yıldır?",
+      "secenekler": {
+        "A": "2 yıl",
+        "B": "6 yıl",
+        "C": "8 yıl",
+        "D": "1 yıl",
+        "E": "10 yıl"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru": "İşletmede, üçüncü kişilere karşı bir işin yapılmasının üstlenilmesi ve bir akdin karşılığı olarak geri alınmak üzere verilen, bir yıldan uzun süreli depozito ve teminat niteliğindeki değerlerin izlendiği hesaptır. Yukarıda tanımı yapılan hesap hangisidir?",
+      "secenekler": {
+        "A": "Bağlı Ortaklıklar",
+        "B": "Verilen Depozito ve Teminatlar",
+        "C": "Şüpheli Diğer Alacaklar Karşılığı",
+        "D": "Alacak Senetleri Reeskontu",
+        "E": "Ortaklardan Alacaklar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru": "İşletmelerin ticari faaliyetleri nedeniyle oluşan kısa vadeli (bir yıl içerisinde tahsil edilecek) senetli alacakları aşağıdaki hesaplardan hangisiyle takip edilir?",
+      "secenekler": {
+        "A": "221 alacak senetleri",
+        "B": "320 satıcılar",
+        "C": "121 alacak senetleri",
+        "D": "120 alıcılar",
+        "E": "220 alıcılar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru": "Tek düzen hesap planındaki hesap kodları dikkate alındığında gelir tablosu hesapları hangi rakam ile başlamaktadır?",
+      "secenekler": {
+        "A": "4",
+        "B": "7",
+        "C": "3",
+        "D": "5",
+        "E": "6"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru": "Hesaplarla ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Sonuç hesapları gelir ve gider hesabı olarak iki alt başlıkta incelenebilir.",
+        "B": "Kaynak hesabındaki artışlar hesabın alacağına kaydedilir.",
+        "C": "Bilançonun aktif tarafına varlık, pasif tarafına kaynak denilmektedir.",
+        "D": "Gelir hesabındaki artışlar hesabın borcuna kaydedilir.",
+        "E": "Kaynak hesaplarında ilk kayıt hesabın alacağına yazılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru": "Bir işletmenin toplam varlıkları ile toplam borçları arasındaki fark, aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
+      "secenekler": {
+        "A": "Yabancı sermaye",
+        "B": "Öz sermaye",
+        "C": "Kaynaktır",
+        "D": "Aktif",
+        "E": "Pasif"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru": "Ticari, sınai ve zirai kazanç sahipleri elde ettikleri gelir ve giderlerini ait oldukları dönem itibarıyla karşılaştırarak kâr veya zararlarını belirlemeleri aşağıdaki hangi kavram gereğidir?",
+      "secenekler": {
+        "A": "Muhasebe kavramı",
+        "B": "Sosyal sorumluluk kavramı",
+        "C": "Maliyet kavramı",
+        "D": "Dönemsellik kavramı",
+        "E": "Belgeleme kavramı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru": "Vadeli satışlarda, vade farkları Türkiye Muhasebe Standartları'na göre ne olarak kaydedilir?",
+      "secenekler": {
+        "A": "Diğer gelirler",
+        "B": "Dönem net kârı",
+        "C": "Satış geliri",
+        "D": "Olağanüstü gelirler",
+        "E": "Dönem kârı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru": "Kiralanan iş yerinde restorasyon çalışmaları yaptıran işletme sahibi 20.000 TL'lik harcama yapmıştır. Söz konusu harcama aşağıdaki hesaplardan hangisinde izlenir?",
+      "secenekler": {
+        "A": "Haklar",
+        "B": "Özel Maliyetler",
+        "C": "Araştırma ve Geliştirme Giderleri",
+        "D": "Şerefiye",
+        "E": "Kuruluş ve Örgütlenme Giderleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru": "İşletmeler, satış yapabilmek, satışlarını artırabilmek için bazı giderlere katlanırlar. İşletmelerde Satış faaliyetiyle ilgili tüm giderler aşağıdaki hesaplardan hangisinin borcuna kaydedilmektedir?",
+      "secenekler": {
+        "A": "153 Ticari mallar",
+        "B": "157 Diğer stoklar",
+        "C": "621 Satılan ticari mallar maliyeti",
+        "D": "760 Pazarlama, satış ve dağıtım giderleri",
+        "E": "610 Satıştan iadeler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru": "I. Emniyet amacı\nII. Yararlanma amacı\nIII. Spekülasyon amacı\nYukarıdakilerden hangisi ya da hangileri menkul kıymetlerin edinim amaçları arasında yer alır?",
+      "secenekler": {
+        "A": "I, II ve III",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru": "Şirketlerin kuruluş aşamasında işe başlama bildirimleri işe başlama tarihinden itibaren kaç gün içerisinde yapılmaktadır?",
+      "secenekler": {
+        "A": "20",
+        "B": "5",
+        "C": "3",
+        "D": "30",
+        "E": "10"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru": "Kredili (veresiye) olarak alınan ticari malın iade edilmesi durumunda borçlandırılacak hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Satıcılar hesabı",
+        "B": "Ticari Mallar hesabı",
+        "C": "Kasa Hesabı",
+        "D": "İndirilecek KDV hesabı",
+        "E": "Bankalar Hesabı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru": "VUK 218. m.'ye göre defterlerde kayıtlar arasında usulen yazılmaya mahsus olan satırlar, çizilmeksizin ................. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "Çizilerek boş bırakılamaz.",
+        "B": "Doldurulmak zorunluluğu yoktur.",
+        "C": "Öylece boş bırakılabilir.",
+        "D": "Boş bırakılamaz ve atlanamaz.",
+        "E": "Boş bırakılıp atlanabilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru": "Firmanın tüm gelirleri ile giderlerinin karşılaştığı hesap aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "690 Dönem Kârı veya Zararı",
+        "B": "591 Dönem Net Zararı",
+        "C": "691 Dönem Kârı Vergi ve Diğer Yasal Yükümlülükler Karşılığı",
+        "D": "360 Ödenecek Vergi ve Fonlar",
+        "E": "590 Dönem Net Kârı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    }
+  ]
+}

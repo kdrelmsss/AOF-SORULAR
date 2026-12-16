@@ -1,0 +1,266 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 Final 2022-2023",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "İşletmenin esas faaliyetleri ile ilgili senetsiz olarak yaptığı kredili alışlar nedeniyle doğan borçlar hangi hesapta izlenir?",
+      "secenekler": {
+        "A": "Senetsiz borçlar hesabı",
+        "B": "Ticari borçlar hesabı",
+        "C": "Borç senetleri hesabı",
+        "D": "Ertelenmiş vade farkı faiz giderleri",
+        "E": "Satıcılar hesabı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Satıcılar Veresiye satın alınan mal ve hizmet bedelleri ve satıcının işletme adına yaptığı harcamalardan dolayı bu hesap alacaklanır ve ticari mal iadesinde, indirimlerde ve borç ödendiği zaman bu hesap borçlandırılır. Bir yıldan daha kısa sürede ödenecek senetsiz borçlar '320 satıcılar', bir yıldan daha uzun süreli senetsiz borçlar '420 satıcılar' hesabında izlenir."
+    },
+    {
+      "soru_no": 2,
+      "soru": "Tedavüldeki finansman bonoları ve banka bonoları gibi kısa vadeli para ve sermaye piyasası araçları karşılığında sağlanan fonlar hangi hesapta izlenmektedir?",
+      "secenekler": {
+        "A": "Uzun vadeli kredilerin anapara taksitleri ve faizleri",
+        "B": "Gelecek aylara ait giderler",
+        "C": "Çıkarılmış bonolar ve senetler",
+        "D": "Gider tahakkukları",
+        "E": "Tahvil anapara borç taksit ve faizleri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru": "Birim maliyeti düşük, çeşit sayısı fazla malların satıldığı marketler vb. işletmelerde ticari malların takibinde (muhasebeleştirilmesinde) aşağıdaki hangi yöntem kullanılır?",
+      "secenekler": {
+        "A": "Sürekli Envater Yöntemi",
+        "B": "Aralıklı (Dönem sonu) Envater Yöntemi",
+        "C": "Amortisman Yöntemi",
+        "D": "Endirekt Kayıt Yöntemi",
+        "E": "Satış Yöntemi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "ARALIKLI ENVANTER YÖNTEMİ 'Dönem Sonu Envanter Yöntemi' olarak da bilinen bu yöntem, birim maliyeti düşük çeşit sayısı fazla malların satıldığı marketler vb. işletmelerde uygulanır. Çünkü satış aşamasında, satılan ticari malların maliyetini (STMM'yi) hesaplamak oldukca güçtür ve pratik de değildir."
+    },
+    {
+      "soru_no": 4,
+      "soru": "Bağlı ortaklıklar hesabı, işletmenin ................. oranından fazla ortağı olup yönetim çoğunluğunu seçme hakkına sahip olduğu sermaye paylarının izlendiği hesaptır. Cümlede boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+      "secenekler": {
+        "A": "%10",
+        "B": "%20",
+        "C": "%25",
+        "D": "%30",
+        "E": "%50"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "'Bağlı ortaklıklar hesabı, işletmenin % 50 oranından fazla ortağı olup yönetim çoğunluğunu seçme hakkına sahip olduğu sermaye paylarının izlendiği hesaptır.'"
+    },
+    {
+      "soru_no": 5,
+      "soru": "I. Dönem başı envanterinin yapılması\nII. Hesapların açılması\nIII. Oran analizinin yapılması\nYukarıdakilerden hangisi ya da hangileri muhasebe akım şemasındaki aşamalardandır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdaki hesaplardan hangisi tek düzen hesap planında ticari alacaklar grubunda yer almaz?",
+      "secenekler": {
+        "A": "Alıcılar",
+        "B": "Alacak senetleri",
+        "C": "Verilen depozito ve teminatlar",
+        "D": "Alınan depozito ve teminatlar",
+        "E": "Şüpheli ticari alacaklar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru": "Tek düzen hesap planı üstünde 9 ile başlayan, mali tabloların toplamlarına direkt etki etmeyen hesaplar aşağıdakilerden hangi hesap ismi ile adlandırılır?",
+      "secenekler": {
+        "A": "Bilanço hesaplarıları",
+        "B": "Nazım hesapları",
+        "C": "Gelir tablosu hesapları",
+        "D": "Varlık hesapları",
+        "E": "Kaynak hesapları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tek düzen hesap planı üstünde 9 ile başlayan, mali tabloların toplamlarına direkt etki etmeyen hesaplara nazım hesaplar denir."
+    },
+    {
+      "soru_no": 8,
+      "soru": "Muhasebe, malî nitelikli olayları kaydettiğinden bir yönüyle işletmenin hafızası bir yönüyle de ................. olmaktadır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "işletmenin dili",
+        "B": "muhasebe hesapları",
+        "C": "işletmenin kazancı",
+        "D": "işletmenin dönemi",
+        "E": "işletmenin önemi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru": "Firmanın tüm gelir ve giderlerinin karşılaştığı hesabın adı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Brüt satış kâr/zararı",
+        "B": "Olağan dışı gelirler ve kârlar hesabı",
+        "C": "Dönem kâr/zarar hesabı",
+        "D": "Önceki dönem kâr zarar hesabı",
+        "E": "Yansıtma hesapları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru": "Borçlar Kanunu'nda düzenlenmiş olup birden fazla gerçek kişinin ortak bir amaca erişmek için bir araya gelmeleri ile ortaya çıkar ve TTK'de düzenlenmiş bulunan ticaret şirketlerinin niteliklerini haiz olmayan, bununla beraber özel kanunla kurulmuş olmayan şirketlerdir. Tanımı yapılan şirket aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Anonim Şirket",
+        "B": "Kolektif Şirket",
+        "C": "Komandit şirket",
+        "D": "Limitet şirket",
+        "E": "Adi Şirket"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Borçlar Kanunu'nda düzenlenmiş olup birden fazla gerçek kişinin ortak bir amaca erişmek için bir araya gelmeleri ile ortaya çıkar ve TTK'de düzenlenmiş bulunan ticaret şirketlerinin niteliklerini haiz olmayan, bununla beraber özel kanunla kurulmuş olmayan şirketlerdir."
+    },
+    {
+      "soru_no": 11,
+      "soru": "Aşağıdakilerden hangisi Tek Düzen Hesap Planında ayrılan giderler arasında yer almaz?",
+      "secenekler": {
+        "A": "Satışların Maliyeti",
+        "B": "Faaliyet Giderleri",
+        "C": "Diğer Faaliyetlerden Olağan Gider ve Zararlar",
+        "D": "Finansman Giderleri",
+        "E": "Araştırma ve Geliştirme Giderleri"
+      },
+      "dogru_cevap": "Iptal",
+      "aciklama": "Iptal"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Aşağıdakilerden hangisi bir faaliyetin ticari faaliyet olarak değerlendirilebilmesi için gereken özelliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Emek-sermaye özelliği",
+        "B": "Devamlılık özelliği",
+        "C": "Organizasyon özelliği",
+        "D": "İş yeri metrekare özelliği",
+        "E": "Gelir ve kazanç elde etme özelliği"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru": "Muhasebe ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Muhasebede, işletme sahiplerinin varlıklar üzerindeki haklarına 'sermaye' denir.",
+        "B": "İşletme sahiplerinin üçüncü şahısların varlıklar üzerindeki haklarına 'borçlar' denir.",
+        "C": "Bir işletmenin sahip olduğu tüm ekonomik değerlere 'varlıklar' denir.",
+        "D": "Varlıklar, kısa vadeli yabancı kaynaklar ve uzun vadeli yabancı kaynaklar olmak üzere ikiye ayrılır.",
+        "E": "İşletmeler, borç alabildikleri gibi, başkalarına da borç verebilmekte ve bunlar işletmenin alacakları olarak varlıklar arasında yer almaktadır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bir işletmenin sahip olduğu tüm ekonomik değerlere 'varlıklar' denir. Bunlar, mevcutlar ve alacaklar olmak üzere ikiye ayrılır."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Bir gelir ortaya çıktığında aşağıdaki hangi hesabın alacağına kaydedilir?",
+      "secenekler": {
+        "A": "Gider tahakkukları",
+        "B": "Gelir hesapları",
+        "C": "Kasa hesabı",
+        "D": "Sermaye hesabı",
+        "E": "Ortaklara borçlar hesabı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Gelirler, meydana geldiğinde ilgili hesaplar alacaklı olarak kaydedilirler. Gelir hesaplarının alacak bakiyesi, gelir tablosunda belirtilen gelirlerde yer alır."
+    },
+    {
+      "soru_no": 15,
+      "soru": "Aşağıdaki hesaplardan hangisine ilk kayıt alacak tarafına yapılır?",
+      "secenekler": {
+        "A": "Bankalar hesabı",
+        "B": "Verilen çekler ve ödeme emirleri",
+        "C": "Alınan çekler",
+        "D": "Hisse senetleri",
+        "E": "Kasa"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru": "16.11.20xx tarihinde fatura ile KDV hariç, 40.000 TL'lik ticari mal 16.000 TL'si peşin, kalan kısmı kısa süreli kredili olarak satın alınmıştır. KDV oranı %10'dur. Bir işletme ile ilgili bilgilerle yapılacak muhasebe kaydında aşağıdaki hesaplardan hangisi kullanılmaz?",
+      "secenekler": {
+        "A": "Ticari mallar hesabı",
+        "B": "İndirilecek KDV Hesabı",
+        "C": "Kasa Hesabı",
+        "D": "Satıcılar Hesabı",
+        "E": "Hesaplanan KDV Hesabı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ticari mal alımında Hesaplanan KDV hesabı kullanılmaz. 191 İndirilecek KDV hesabı kullanılır."
+    },
+    {
+      "soru_no": 17,
+      "soru": "I. Bir sermaye şirketinin yönetimine katılma şeklinde sürekli niyetle alınan hisse senetleri mali duran varlıklar grubunda kayıtlanır.\nII. İştiraklere borçlar kısa vadeli ise '332 iştiraklere borçlar' hesabında izlenir.\nIII. İştiraklere borçlar uzun vadeli '432 iştiraklere borçlar' hesabında izlenir.\nİştiraklere borçlar grubu ile ilgili yukarıdaki bilgilerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Bir sermaye şirketinin yönetimine katılma şeklinde sürekli niyetle alınan hisse senetleri mali duran varlıklar grubunda kayıtlanır. İştiraklere borçlar kısa vadeli ise '332 iştiraklere borçlar' hesabında ve uzun vadeli ise '432 iştiraklere borçlar' hesabında izlenir."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Bilanço tarihinden itibaren bir yıl içinde ödenecek tahvil anapara borç taksitleri ile tahvillerin tahakkuk edip de henüz ödenmeyen faizlerinin izlendiği hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "303 uzun vadeli kredilerin anapara taksitleri ve faizleri",
+        "B": "180 gelecek aylara ait giderler",
+        "C": "780 finansman giderleri",
+        "D": "382 gider tahakkukları",
+        "E": "304 tahvil anapara borç taksit ve faizleri"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "304 Tahvil Anapara Borç Taksit ve Faizleri Bilanço tarihinden itibaren bir yıl içinde ödenecek tahvil anapara borç taksitleri ile tahvillerin tahakkuk edip de henüz ödenmeyen faizlerinin izlendiği hesaptır. Hesap, kısa vadeli olma niteliği kazanmış yukarıda belirtilen tahvil anapara borç, taksit ve faizleri bu hesaba alacak, ödenmeleri halinde borç kaydedilir."
+    },
+    {
+      "soru_no": 19,
+      "soru": "Anonim şirketlerin sermaye payları karşılığı olarak çıkarılan ve sermaye temini için ihraç ettikleri ve kâr getirisi olan kıymetli evrak aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Hisse senedi",
+        "B": "İntifa senedi",
+        "C": "Alacak senedi",
+        "D": "Tahvil",
+        "E": "Çek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru": "Kiralanan gayrimenkullerin geliştirilmesi veya ekonomik değerinin sürekli olarak artırılması amacıyla yapılan giderler ile (normal bakım, onarım ve temizleme giderleri hariç) bu gayrimenkulün kullanılması için yapılıp kira süresinin sonunda mal sahibine bırakılacak olan varlıkların bedellerini kapsayan hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yapılmakta olan yatırımlar",
+        "B": "Özel maliyetler",
+        "C": "Kuruluş ve örgütlenme giderleri",
+        "D": "Şerefiye",
+        "E": "Haklar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    }
+  ]
+}

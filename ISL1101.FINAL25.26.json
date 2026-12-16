@@ -1,0 +1,266 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 Final 2025-2026",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Bir işletmenin başka bir işletmenin sermayesinde %50 den fazla payı bulunan ortaklık şekli aşağıdakilerden hangisinde doğru olarak ifade edilmiştir?",
+      "secenekler": {
+        "A": "İştirak yatırımcılar",
+        "B": "Bağlı sözleşmeler",
+        "C": "İştirak",
+        "D": "Bağlı ortaklık",
+        "E": "Bağlı menkul kıymetler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru": "Şüpheli bir alacağa karşılık olarak ayrılabilecek maksimum oran aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "%100",
+        "B": "%75",
+        "C": "%25",
+        "D": "%50",
+        "E": "%10"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 3,
+      "soru": "Belirli bir süre içerisinde oluşan mali nitelikli olayların işletmenin varlık ve kaynak unsurlarında meydana getirdiği değişmeler hakkında bilgi veren ve işletme faaliyet sonuçlarını gösteren tablolar aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Faaliyet tabloları",
+        "B": "İşletme tabloları",
+        "C": "Envanter tabloları",
+        "D": "Muhasebe tabloları",
+        "E": "Mali tablolar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru": "Hisse senedinin üzerinde yazılı olan tutara ne ad verilir?",
+      "secenekler": {
+        "A": "Maliyet bedeli",
+        "B": "Nominal değer",
+        "C": "Tasarruf değeri",
+        "D": "Rayiç bedel",
+        "E": "Borsa rayici"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıdakilerden hangisi duran varlıklar sınıfının grupları arasında yer almaz?",
+      "secenekler": {
+        "A": "Mali Duran Varlıklar",
+        "B": "Maddi Duran Varlıklar",
+        "C": "Hazır Değerler",
+        "D": "Özel Tükenmeye Tabi Varlıklar",
+        "E": "Maddi olmayan Duran Varlıklar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi gelir vergisinin özelliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Yıllık olması",
+        "B": "Tüzel kişi olması",
+        "C": "Safi olması",
+        "D": "Gerçek olması",
+        "E": "Şahsi olması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru": "Parasal işlemlerin belgeye dayalı olarak ilgili defterlere yazılması işlemine ne ad verilir?",
+      "secenekler": {
+        "A": "Özetleme",
+        "B": "Tasnif etme",
+        "C": "Kaydetme",
+        "D": "Sınıflandırma",
+        "E": "Raporlama"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 8,
+      "soru": "Aşağıdakilerden hangisi bilançoda yer alması gereken ifadelerden biri değildir?",
+      "secenekler": {
+        "A": "İşletme adı",
+        "B": "İşletme sahibinin adı",
+        "C": "Bilanço kelimesi",
+        "D": "Para birimi (TL)",
+        "E": "Düzenlenme tarihi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru": "İşletme, satın alacağı mallar için 3.000 TL avansı banka aracılığıyla ödemiştir. Yapılacak kayıtta aşağıdaki hesaplardan hangisi doğru olarak yer alır?",
+      "secenekler": {
+        "A": "100 kasa hs. alacaklı 3.000 TL",
+        "B": "102 bankalar hs. borçlu 3.000 TL",
+        "C": "159 verilen sipariş avansları hs. Borçlu 3.000 TL",
+        "D": "100 kasa hs. borçlu 3.000 TL",
+        "E": "159 verilen sipariş avansları hs. alacaklı 3.000 TL"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 10,
+      "soru": "I. Muhasebe işlemleri belirli bir tarihte başlar ve belirli bir tarihte sona erer.\nII. Muhasebe dönemi genel olarak 1 Ocak'ta başlar ve 31 Aralık'ta sona erer.\nIII. Hesap dönemlerinden birinin bitiş anı kendisinden sonraki dönemin başlayış anı olmaktadır.\nMuhasebe işlemleri ile ilgili yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "Yalnız I",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 11,
+      "soru": "Aşağıdakilerden hangisi bilanço hesap sınıflaması arasında yer almaz?",
+      "secenekler": {
+        "A": "Duran varlıklar",
+        "B": "Dönen varlıklar",
+        "C": "Öz kaynaklar",
+        "D": "Kısa vadeli yabancı kaynaklar",
+        "E": "Nazım hesaplar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 12,
+      "soru": "Bir firmada, geçmiş faaliyet dönemlerinde ortaya çıkmış ve işletme sahibine veya ortaklarına dağıtılmamış olan kârın ilgili yedek hesaplarına alınmayan kısmı aşağıdaki hangi hesaba nasıl alınır?",
+      "secenekler": {
+        "A": "370 dönem kârı vergi ve yasal yük karşılıkları hesabının alacağına aktarılır.",
+        "B": "500 sermaye hesabının alacağına aktarılır.",
+        "C": "590 dönem net kârı hesabının alacağına aktarılır.",
+        "D": "570 geçmiş yıllar kârları hesabının alacağına aktarılır.",
+        "E": "193 peşin ödenen vergiler hesabı alacağına aktarılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 13,
+      "soru": "A işletmesi almış olduğu karar ile firmaya yeni bir ortak almıştır. Yeni ortak ise 25.000 TL tutarında ticari malları ile sermaye taahhüdünü yerine getirmiştir. Buna göre aşağıdaki kayıtlardan hangisi doğrudur?",
+      "secenekler": {
+        "A": "Ödenmemiş Sermaye hesabı 25.000 TL borçlu, Ticari Mallar hesabı 25.000 TL alacaklı",
+        "B": "Ticari Mallar hesabı 25.000 TL borçlu, Sermaye hesabı 25.000 TL alacaklı",
+        "C": "Ödenmemiş Sermaye hesabı 25.000 TL borçlu, Sermaye hesabı 25.000 TL alacaklı",
+        "D": "Sermaye hesabı 25.000 TL borçlu, Ticari Mallar hesabı 25.000 TL alacaklı",
+        "E": "Kasa hesabı 25.000 TL borçlu, Ticari Mallar hesabı 25.000 TL alacaklı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 14,
+      "soru": "Aşağıdakilerden hangisi kesin mizan düzenlemeden önce özel olarak yapılması gereken işlemlerden biri değildir?",
+      "secenekler": {
+        "A": "Gelir ve gider hesaplarının tümü kâr veya zarar hesabına aktarılır.",
+        "B": "Dönem sonu envanteri ile defter kayıtları karşılaştırılarak gerekli düzenlemeler yapılır.",
+        "C": "Mal hesabının alt hesapları varsa bunlar önce mal hesabına devredilir.",
+        "D": "Bilanço düzenlenir.",
+        "E": "Duran varlıklar için amortisman ayrılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru": "Banka kredilerinin faizleri, tahakkuk edip henüz ödenmemişse ................. hesabına yazılır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "Gider Tahakkukları",
+        "B": "Finansman Giderleri",
+        "C": "Bankalar",
+        "D": "Banka Kredileri",
+        "E": "Kasa"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerin hangisinde, 120 Alıcılar Hesabı tam olarak tanımlanmaktadır?",
+      "secenekler": {
+        "A": "İşletmelerin ticari faaliyetleri nedeniyle oluşan kısa vadeli senetli alacaklarının izlendiği hesaptır.",
+        "B": "İşletmelerin ticari faaliyetleri nedeniyle oluşan uzun vadeli senetli alacaklarının izlendiği hesaptır.",
+        "C": "İşletmelerin ticari faaliyetleri nedeniyle oluşan uzun vadeli senetsiz alacaklarının izlendiği hesaptır.",
+        "D": "İşletmelerin ticari faaliyetleri dışında oluşan kısa vadeli senetli alacaklarının izlendiği hesaptır.",
+        "E": "İşletmelerin ticari faaliyetleri nedeniyle oluşan kısa vadeli senetsiz alacaklarının izlendiği hesaptır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi Vergi Usul Kanunu kapsamında düzenlenen belgeler arasında yer alır?",
+      "secenekler": {
+        "A": "Emre yazılı senetler",
+        "B": "Bono",
+        "C": "Fatura",
+        "D": "Poliçe",
+        "E": "Çek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 18,
+      "soru": "İşletmede, yapımı süren ve tamamlandığında ilgili maddi duran varlık hesabına aktarılacak olan, her türlü madde ve malzeme ile işçilik ve genel giderlerle ilgili harcamaların izlendiği hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yapılmakta Olan Yatırımlar Hesabı",
+        "B": "Demirbaşlar Hesabı",
+        "C": "Tesis, Makine ve Cihazlar Hesabı",
+        "D": "Kuruluş ve Örgütlenme Giderleri",
+        "E": "Yeraltı ve Yerüstü Düzenleri Hesabı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 19,
+      "soru": "Dönem içinde tahakkuk etmiş ancak henüz ödemesi yapılmamış olan, son aya ait elektrik, su, telefon ücreti gibi giderler aşağıdaki hangi esasa göre gider kayıtlarının yapılması gerekir?",
+      "secenekler": {
+        "A": "Doğruluğa göre",
+        "B": "Dönemselliğe göre",
+        "C": "Giderleştirme esası",
+        "D": "Dönem kazancı esası",
+        "E": "Tahakkuk esasına göre"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 20,
+      "soru": "Kira gelirinde kiraya veren gerçek kişi ise aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Gelir vergisi (stopaj) hesaplanıp kesilir.",
+        "B": "Hesaplanan KDV dikkate alınır.",
+        "C": "Hesaplanan KDV dikkate alınmaz.",
+        "D": "Gelir vergisi (stopaj) hesaplanmaz.",
+        "E": "İndirilecek KDV dikkate alınmaz."
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    }
+  ]
+}

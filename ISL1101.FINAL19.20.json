@@ -1,0 +1,266 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 Final 2019-2020",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "İşletme, bir ihaleye girmek için 450 TL teminat yatırmış ise yapacağı kayıtla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Müşteriler hesabına (alıcılar) 450 TL ve borçlu yazılır.",
+        "B": "Alacak senetlerine 450 TL borçlu yazılır.",
+        "C": "Verilen depozito ve teminatlar hesabının alacağına 450 TL yazılır.",
+        "D": "Verilen depozito ve teminatlar hesabının borcuna 450 TL yazılır.",
+        "E": "Alınan depozito ve teminatlar hesabının alacağına 450 TL yazılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Bilançonun Denklik İlkesi uyarınca, aşağıdaki hesaplamalardan hangisinin sonucunda öz kaynak tutarı tespit edilmektedir?",
+      "secenekler": {
+        "A": "(Varlıklar + Borçlar) - Alacaklar",
+        "B": "(Alacaklar + Borçlar) - Varlıklar",
+        "C": "(Varlıklar + Alacaklar) - Borçlar",
+        "D": "Varlıklar - (Alacaklar + Borçlar)",
+        "E": "Alacaklar - (Varlıklar + Borçlar)"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 12 Öz kaynaklar = (Varlıklar + Alacaklar) - Borçlar"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Bir işletmede ticari döngüyü oluşturan unsurlar aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Ticari Mal - Gelir - Borç",
+        "B": "Para - Ticari Mal - Alacak",
+        "C": "Alacak - Para - Borç",
+        "D": "Borç - Gelir - Para",
+        "E": "Gider - Ticari Mal - Para"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Dönem sonunda satılan ticari malın maliyeti, aşağıdaki hesaplama yöntemlerinden hangisine göre belirlenmektedir?",
+      "secenekler": {
+        "A": "Dönem başı mal mevcudu + dönem içi mal alışları + dönem sonu mal mevcudu",
+        "B": "Dönem başı mal mevcudu + dönem içi mal alışları - dönem sonu mal mevcudu",
+        "C": "Dönem başı mal mevcudu - dönem içi mal alışları + dönem sonu mal mevcudu",
+        "D": "Dönem başı mal mevcudu - dönem içi mal alışları - dönem sonu mal mevcudu",
+        "E": "Dönem başı mal mevcudu + dönem içi mal alışları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 8 Dönem başı mal mevcudu + dönem içi mal alışları - dönem sonu mal mevcudu"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Her yıl dönem kârının belirli bir bölümünün yedek akçe olarak ayrılması, aşağıdaki işletme türlerinden hangileri için zorunludur?",
+      "secenekler": {
+        "A": "Sermaye şirketleri",
+        "B": "Şahıs şirketleri",
+        "C": "Tek kişi işletmeleri",
+        "D": "Adi şirketler",
+        "E": "Tüm işletmeler"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 12 Sermaye şirketleri için yedek akçe ayrılması zorunluluğu vardır."
+    },
+    {
+      "soru_no": 6,
+      "soru": "Anonim şirketlerin sermaye payları karşılığı olarak çıkarılan ve sermaye temini için ihraç ettikleri ve kâr getirisi olan kıymetli evrak aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Alacak senedi",
+        "B": "İntifa senedi",
+        "C": "Hisse senedi",
+        "D": "Tahvil",
+        "E": "Çek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Bir işletmenin kasasındaki parası 30.000 TL, ticari malı 70.000 TL, demirbaşları 15.000 TL ve borcu 40.000 TL ise sermayesi ne kadardır?",
+      "secenekler": {
+        "A": "115.000 TL",
+        "B": "155.000 TL",
+        "C": "75.000 TL",
+        "D": "65.000 TL",
+        "E": "100.000 TL"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Nominal değerinin altında ihraç edilen tahvil, senet ve diğer menkul kıymetlerin nominal değeri ile satış fiyatı arasındaki farkın gelecek döneme ait olan kısımları aşağıdaki hesaplardan hangisinde izlenir?",
+      "secenekler": {
+        "A": "Çıkarılmış Bonolar ve Senetler",
+        "B": "Tahvil Anapara Borç Taksit ve Faizleri",
+        "C": "Banka Kredileri",
+        "D": "Menkul Kıymetler İhraç Farkları",
+        "E": "Menkul Kıymetler Değer Düşüklüğü Karşılığı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 10"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Faaliyetine öteden beri devam eden işletmelerde 1 Ocakta düzenlenen bilançoya ne denir?",
+      "secenekler": {
+        "A": "İşletme bilançosu",
+        "B": "Dönem başı bilançosu",
+        "C": "Ara bilançosu",
+        "D": "Dönem sonu bilançosu",
+        "E": "Envanter bilançosu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Muhasebe standartları uyarınca peşin fiyatı 1.000 TL olan ticari mallar 3 ay vadeli aylık vade farkı için %04 faiz oranı ile hesaplama yapıldığında, basit faiz yöntemine göre ticari malların vadeli satış fiyatı kaç lira olur?",
+      "secenekler": {
+        "A": "1.090 TL",
+        "B": "1.129 TL",
+        "C": "1.300 TL",
+        "D": "1.160 TL",
+        "E": "1.120 TL"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 11 Vade Farkı hesaplaması = peşin fiyat x (1+faiz oranı)^n. Peşin fiyatı 18.000 TL olan ticari mallar, aylık %05 vade farkı uygulanarak 3 ay vadeli satın alınmıştır. Vadeli satış fiyatı = 18.000 x (1+0,05)^3 = 20.837,25 TL olur. Bir aylık vadeli satış fiyatı = 18.000 x (1.05)^1 = 18.900 TL veya birinci ayın vade farkı = 18.900 - 18.000 = 900 TL. İki aylık vadeli satış fiyatı = 18.000 x (1.05)^2 = 19.845 - 18.900 = 945 TL. İkinci ayın vade farkıdır. Birinci ayın vade farkından 45 TL fazla olması bileşik faiz uygulamasından kaynaklanmaktadır. Üç aylık vadeli satış fiyatı = 18.000 x (1.05)^3 = 20.837 TL (20.837 - 18.945 = 992 TL üçüncü ayın vade farkıdır)."
+    },
+    {
+      "soru_no": 11,
+      "soru": "İşletmelerin kiralamış oldukları gayrimenkuller üzerinde yapmış oldukları değer arttırıcı giderler, aşağıdaki hesaplarından hangisinin borcunda izlenir?",
+      "secenekler": {
+        "A": "Kuruluş ve örgütlenme giderleri",
+        "B": "Genel yönetim giderleri",
+        "C": "Şerefiyeler",
+        "D": "Özel maliyetler",
+        "E": "Araştırma geliştirme giderleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 9 264 Özel maliyetler Kiralanan gayrimenkullerin geliştirilmesi veya ekonomik değerinin sürekli olarak artırılması amacıyla yapılan giderler ile (normal bakım, onarım ve temizleme giderleri hariç) bu gayrimenkulün kullanılması için yapılıp kira süresinin sonunda mal sahibine bırakılacak olan, varlıkların bedellerini kapsar."
+    },
+    {
+      "soru_no": 12,
+      "soru": "Üçüncü şahısların işletme varlıkları üzerindeki haklarına ne ad verilir?",
+      "secenekler": {
+        "A": "Sermaye",
+        "B": "Alacaklar",
+        "C": "Borçlar",
+        "D": "Kâr",
+        "E": "Zarar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Yevmiye kaydında bir hesap borçlandırılıp diğer bir hesap alacaklandırılmışsa buna ne tür madde denir?",
+      "secenekler": {
+        "A": "Birleşik madde",
+        "B": "Basit madde",
+        "C": "Yevmiye madde",
+        "D": "Karşılıklı madde",
+        "E": "Karışık madde"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "soru_no": 14,
+      "soru": "I. Analiz\nII. Ölçme\nIII. Sınıflandırma\nIV. Kontrol\nYukarıdakilerden hangileri muhasebenin fonksiyonlarındandır?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "III ve IV",
+        "D": "I ve III",
+        "E": "II ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Cari dönemde gerçekleşmesine rağmen tahsilatı gelecek dönemde yapılacak gelirlerin cari dönem geliri olarak kayıt altına alınması, muhasebenin hangi temel ilkesi uyarınca yapılmaktadır?",
+      "secenekler": {
+        "A": "İhtiyatlılık",
+        "B": "Özün önceliği",
+        "C": "Süreklilik",
+        "D": "Kişilik",
+        "E": "Dönemsellik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 13 Cari dönemde gerçekleşmesine rağmen tahsilatı gelecek dönemde yapılacak gelirlerin cari dönem geliri olarak kayıt altına alınması, muhasebenin dönemsellik ilkesi uyarınca yapılmaktadır."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Fatura düzenlemek zorunda olmayan çiftçilerden alınan ürünler için tüccar tarafından düzenlenerek çiftçiye imzalatılan belge aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Poliçe",
+        "B": "Tahvil",
+        "C": "Hisse senedi",
+        "D": "Gider pusulası",
+        "E": "Müstahsil makbuzu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Bir işten dolayı A firması 1.500 TL komisyon geliri elde etmiş, ancak henüz bunu tahsil etmemişse, yapılacak kayıtta aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Komisyon Giderleri borçlu",
+        "B": "Gelir Tahakkukları alacaklı",
+        "C": "Gider Tahakkukları borçlu",
+        "D": "Komisyon Gelirleri borçlu",
+        "E": "Komisyon Gelirleri alacaklı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 13"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Ticari malların satın alışıyla ilgili maliyetler (yükleme, nakliye, sigorta vb.) aşağıdaki hangi hesabın borçlu tarafına yazılır?",
+      "secenekler": {
+        "A": "Ticari mallar hesabına",
+        "B": "Ticari mallar hesabının alt hesabı olarak alış iskontoları hesabına",
+        "C": "Ticari malların hesabının alt hesabı olarak alış iadeleri hesabına",
+        "D": "Satıcılar hesabına",
+        "E": "Genel yönetim giderleri hesabına"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 8"
+    },
+    {
+      "soru_no": 19,
+      "soru": "İşletmenin varlıkları yani kasadaki parası, alacakları, ticari malı, demirbaşları, araçları vb. işletmenin hangi yapısını oluşturur?",
+      "secenekler": {
+        "A": "Kaynak yapısını",
+        "B": "Finansal yapısını",
+        "C": "Bilanço yapısını",
+        "D": "Mali yapısını",
+        "E": "Ekonomik yapısını"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 20,
+      "soru": "İşletmeler şüpheli duruma gelmiş alacakları için, muhasebenin temel kavramlarından hangisi gereği karşılık ayırmaktadırlar?",
+      "secenekler": {
+        "A": "İhtiyatlılık",
+        "B": "Dönemsellik",
+        "C": "Parayla ölçülme",
+        "D": "Kişilik",
+        "E": "Maliyet esası"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 7 İşletmeler şüpheli duruma gelmiş alacakları için, muhasebenin temel kavramlarından ihtiyatlılık ilkesi uyarınca karşılık ayırabilmektedirler."
+    }
+  ]
+}

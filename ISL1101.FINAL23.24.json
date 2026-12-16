@@ -1,0 +1,266 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 Final 2023-2024",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Aşağıdakilerden hangisi Mali Duran Varlıklar hesap grubunda yer alır?",
+      "secenekler": {
+        "A": "İştirakler",
+        "B": "Gelir tahakkukları",
+        "C": "Şerefiyeler",
+        "D": "Haklar",
+        "E": "Taşıtlar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 2,
+      "soru": "Aşağıdaki varlıklardan hangisi bankadan alınan ipotek karşılığı kredi için teminat oluşturmaktadır?",
+      "secenekler": {
+        "A": "Ticari mallar",
+        "B": "Hisse senetleri",
+        "C": "Tahviller",
+        "D": "Taşınmazlar",
+        "E": "Alacak senetleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 10 İpotek karşılığı kredi, taşınmazların ipotek ettirilmesi suretiyle alınmaktadır. Diğer unsurlar rehinli kredi için teminata konu olurlar."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Firmanın geçmiş faaliyet dönemlerinde net zararı varsa 1 Ocak tarihinde aşağıdaki hangi hesaba aktarılmalıdır?",
+      "secenekler": {
+        "A": "Olağan kârlar",
+        "B": "Dönem kâr zararı",
+        "C": "Geçmiş yıllar zararları hesabına",
+        "D": "Diğer kârlar",
+        "E": "Dönem net kâr zararı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 4,
+      "soru": "I. Emek\nII. Sermaye\nIII. Girişimci\nYukarıdakilerden hangisi ya da hangileri üretim faktörleri arasında yer alır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 1 Emek, sermaye, toprak ve girişimci üretim faktörleri olarak adlandırılır."
+    },
+    {
+      "soru_no": 5,
+      "soru": "İade edilen ticari malların KDV'si aşağıdaki hangi hesabın alacağına kaydedilir?",
+      "secenekler": {
+        "A": "320 Satıcılar",
+        "B": "191 İndirilecek KDV",
+        "C": "153 Ticari Mallar",
+        "D": "391 Hesaplanan KDV",
+        "E": "360 Ödenecek Vergi ve Fonlar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 8 İade edilen ticari malların KDV'si '391 hesaplanan KDV' hesabının alacağına kaydedilir."
+    },
+    {
+      "soru_no": 6,
+      "soru": "I. Ticari mallar hesabı, bir kaynak hesabıdır.\nII. Ticari mallar hesabında bütün artışlar borç tarafa yazılır.\nIII. Ticari mal alımında ödenen bütün nakliye, sigorta ve hamaliye giderleri de o malın maliyetine eklenmek amacıyla ticari mallar hesabının borç tarafına yazılır.\nYukarıda ticari mallar ile ilgili verilen ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "Yalnız II",
+        "B": "I ve III",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 7,
+      "soru": "Firmanın tüm gelirleri ile giderlerinin karşılaştığı hesap aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "360 Ödenecek Vergi ve Fonlar",
+        "B": "690 Dönem Kârı veya Zararı",
+        "C": "590 Dönem Net Kârı",
+        "D": "591 Dönem Net Zararı",
+        "E": "691 Dönem Kârı Vergi ve Diğer Yasal Yükümlülükler Karşılığı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 12 Firmanın tüm gelirleri ile giderlerinin karşılaştığı hesap 690 dönem kâr/zarar hesabıdır."
+    },
+    {
+      "soru_no": 8,
+      "soru": "Gelir-gider kavramı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Gelir, sermaye artırıcı etki yapan işlemlerden doğar.",
+        "B": "Gelir, genellikle varlık veya hizmet satışlarından elde edilen kâr, faiz, kira geliri vb. işlemlerden sağlanan hasılattır.",
+        "C": "Gider, gelir elde etmek amacıyla yapılan varlık tüketimidir.",
+        "D": "Gelirlerin giderlerden fazla olması durumunda brüt kâr elde edilir.",
+        "E": "Tüm gelirlerinin tüm giderlerine eşit olması durumunda işletme tasfiye olur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 9,
+      "soru": "Aşağıdakilerden hangisi faaliyet giderleri kapsamında yer alır?",
+      "secenekler": {
+        "A": "Menkul kıymet satış zararları",
+        "B": "Komisyon giderleri",
+        "C": "Pazarlama Satış ve Dağıtım Giderleri",
+        "D": "Kambiyo zararları",
+        "E": "Karşılık giderleri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 13 Faaliyet Giderleri üç alt başlığa ayrılır. Bunlar; Araştırma ve Geliştirme Giderleri, Pazarlama Satış ve Dağıtım Giderleri, Genel Yönetim Giderlerdir"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Malın tesliminden itibaren faturanın 10 gün içinde düzenlenmesi yerine hemen düzenlemek isteyen mükellefler aşağıdaki hangi belgeyi düzenleyebilirler?",
+      "secenekler": {
+        "A": "İrsaliyeli fatura",
+        "B": "Poliçe",
+        "C": "Çek",
+        "D": "Perakende satış fişi",
+        "E": "Tahvil"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4 Malın tesliminden itibaren faturanın 10 gün içinde düzenlenmesi yerine hemen düzenlemek isteyen mükellefler, irsaliyeli fatura düzenleyebilirler."
+    },
+    {
+      "soru_no": 11,
+      "soru": "Selim Bey 80.000 TL nakit (nakit parasının 60.000 TL'sini bankaya yatırmıştır.), 25.000 TL'lik ticari mal ve 50.000 TL'lik demirbaş ile bir işletme kurmuştur. Bu bilgilere göre işletme hesaplarıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Ticari Mallar hesabının borç tarafına 25.000 TL yazılmalıdır.",
+        "B": "Demirbaşlar hesabının borç tarafında 50.000 TL yazılmalıdır.",
+        "C": "Kasa hesabının borç tarafına 20.000 TL yazılmalıdır.",
+        "D": "Kasa hesabının borç tarafına 80.000 TL yazılmalıdır.",
+        "E": "Bankalar hesabının borç tarafına 60.000 TL yazılmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 3 Kasa hesabına 80.000 TL yazılamaz çünkü nakit paranın 60.000 TL'si bankaya yatırılmış"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Şirketlerin kuruluş aşamasında işe başlama bildirimleri işe başlama tarihinden itibaren kaç gün içerisinde yapılmaktadır?",
+      "secenekler": {
+        "A": "20",
+        "B": "10",
+        "C": "3",
+        "D": "5",
+        "E": "30"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 14 Gerçek kişilerde işe başlama bildirimleri, işe başlama tarihinden itibaren on gün içinde kendilerince, avukatlarınca veya muhasebecilerince, şirketlerin kuruluş aşamasında işe başlama bildirimleri ise işe başlama tarihinden itibaren on gün içinde vergi dairesine yapılır."
+    },
+    {
+      "soru_no": 13,
+      "soru": "I. Ticari bir işletmenin işletilme maksadının olması\nII. Bir ticaret ünvanının bulunması\nIII. Ortaklarının tüzel kişi olması\nYukarıdakilerden hangisi ya da hangileri kolektif şirketin özellikleri arasındadır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 14 Ticari bir işletmenin işletilme maksadının olması ve bir ticaret ünvanının bulunması kolektif şirketin özelliklerindendir."
+    },
+    {
+      "soru_no": 14,
+      "soru": "I. İşletmenin doğrudan diğer şirketin yönetimine katılmak üzere edindiği hisse senetlerinin izlendiği hesaptır.\nII. Hesabın kaydedilmesinde maliyet yöntemi ve öz kaynak yöntemi olmak üzere iki yöntem kullanılmaktadır.\nIII. İştirak ilişkisinden bahsedebilmek için sermaye payı dikkate alınmaksızın sahip olunan oy hakkının en az %10 ile %50 arasında bulunması gerekir.\nÖzellikleri verilen hesap aşağıdakilerin hangisinde doğru ifade edilmiştir?",
+      "secenekler": {
+        "A": "Bağlı menkul kıymetler",
+        "B": "Diğer mali duran varlıklar",
+        "C": "İştirakler",
+        "D": "İştiraklere sermaye taahhütleri",
+        "E": "Bağlı ortaklıklar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": ""
+    },
+    {
+      "soru_no": 15,
+      "soru": "Cari dönemde gerçekleşmesine rağmen tahsilatı gelecek dönemde yapılacak gelirlerin cari dönem geliri olarak kayıt altına alınması, muhasebenin hangi temel ilkesi uyarınca yapılmaktadır?",
+      "secenekler": {
+        "A": "Özün önceliği",
+        "B": "İhtiyatlılık",
+        "C": "Süreklilik",
+        "D": "Kişilik",
+        "E": "Dönemsellik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 13 Cari dönemde gerçekleşmesine rağmen tahsilatı gelecek dönemde yapılacak gelirlerin cari dönem geliri olarak kayıt altına alınması, muhasebenin dönemsellik ilkesi uyarınca yapılmaktadır."
+    },
+    {
+      "soru_no": 16,
+      "soru": "Kesin mizanın borç kalanı veren hesapların toplamı ile alacak kalanı veren hesapların toplamı (sütun) bilançoda sırasıyla hangi kavramları ifade etmektedir?",
+      "secenekler": {
+        "A": "Varlıklarını-Kaynaklarını",
+        "B": "Borçlarını-Alacaklarını",
+        "C": "Alacaklarını-Varlıklarını",
+        "D": "Kaynaklarını-Varlıklarını",
+        "E": "Alacaklarını-Borçlarını"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 5 Kesin mizanın borç kalanı veren hesapların toplamı bilançonun varlıklarını, alacak kalanı veren hesapların toplamı (sütun) bilançonun kaynaklarını vermektedir."
+    },
+    {
+      "soru_no": 17,
+      "soru": "Hisse senedinin üzerinde yazılı olan tutara ne ad verilir?",
+      "secenekler": {
+        "A": "Borsa rayici",
+        "B": "Maliyet bedeli",
+        "C": "Nominal değer",
+        "D": "Rayiç bedel",
+        "E": "Tasarruf değeri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 6 Nominal değer, hisse senedinin üzerinde yazılı olan değerdir"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Bağlı ortaklardan alacaklar hesabını kullanan bağlı ortakların sermaye tutarı aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "%50'den fazla",
+        "B": "%55'ten fazla",
+        "C": "% 60'dan fazla",
+        "D": "% 65'ten fazla",
+        "E": "% 70'den fazla"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 7 Ortak olunan firmanın sermayesinin %10-%50 arasında sermaye ortaklığı elde edilmişse bu o firmaya iştiraktir. %50'den fazla ise bu oran, artık bu firma bir bağlı ortaklıktır."
+    },
+    {
+      "soru_no": 19,
+      "soru": "Bir işletmenin esas faaliyet konusuyla ilgili olarak yapmış olduğu mal ve hizmet alımlarında ortaya çıkan kısa vadeli ve uzun vadeli senetli veya senetsiz borçlarının izlendiği hesap grubu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Ticari borçlar",
+        "B": "Finansal borçlar",
+        "C": "Personele borçlar",
+        "D": "Mali borçlar",
+        "E": "Devlete borçlar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 11 Ticari borçlar, bir işletmenin esas faaliyet konusuyla ilgili olarak yapmış olduğu mal ve hizmet alımlarında ortaya çıkan kısa vadeli ve uzun vadeli senetli veya senetsiz borçlarının izlendiği hesap grubudur."
+    },
+    {
+      "soru_no": 20,
+      "soru": "03.05.20XX tarihinde %18 KDV dâhil 45.500 TL ticari mal 16.400 TL nakit, kalan kısmı kısa süreli kredili satın alınmıştır. İşletmenin almış olduğu mal için aşağıdaki hesaplardan hangisini kullanması gerekmez?",
+      "secenekler": {
+        "A": "191 İndirilecek KDV",
+        "B": "103 Verilen Çekler ve Ödeme Emirleri",
+        "C": "320 Satıcılar",
+        "D": "100 Kasa",
+        "E": "153 Ticari Mallar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 11 Kısa süreli borçlanma olduğu için 420 Satıcılar hesabı kullanılmaz."
+    }
+  ]
+}

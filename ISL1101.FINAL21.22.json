@@ -1,0 +1,266 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 Final 2021-2022",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Hisse senedi satın alındığında aşağıdaki hangi değer üzerinden ilgili hesaba kaydedilir?",
+      "secenekler": {
+        "A": "Nominal değer",
+        "B": "Borsa değeri",
+        "C": "Alış değeri",
+        "D": "Maliyet bedeli",
+        "E": "Rayiç bedeli"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Mali tablolarını aylık düzenleyen firmalarda 180 Gelecek aylara ait giderler hesabındaki tutar her ay, ................. hesaba aktarılır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "100 Kasa Hesabı",
+        "B": "770 Genel Yönetim Giderleri Hesabı",
+        "C": "780 Finansman Giderleri Hesabı",
+        "D": "181 Gelir Tahakkukları Hesabı",
+        "E": "280 Gelecek Yıllara Ait Giderler Hesabı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 13 Mali tablolarını aylık düzenleyen firmalarda 180 nolu hesaptaki tutar her ay, 770 nolu hesaba aktarılır."
+    },
+    {
+      "soru_no": 3,
+      "soru": "Gelir sağlamak amacıyla katlanılan maliyetler aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Gider",
+        "B": "Gelir",
+        "C": "Kazanç",
+        "D": "Kâr",
+        "E": "Satış"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 13 Gelirler, sermayede artışa neden olan hesaplardır. Diğer bir ifadeyle gelir; işletmelerin ana faaliyetlerinden ve ana faaliyetleri dışından elde ettikleri brüt toplam tutardır. İşletmenin ana gelir kaynağı, satışlarıdır. İşletmeler faaliyetlerini yerine getirebilmek için bazı giderlere katlanmak, bazı maliyetleri yapmak zorundadırlar. İşte gelir sağlamak amacıyla katlanılan maliyetlere gider denir. Giderler, sermayeyi azaltıcı etkiye sahiptir. Peşin ödenen giderler bilançonun düzenleniş tarihinden itibaren bir yıldan daha fazla süreye ait ise içinde bulunulan yıla ait olan kısım bir gider hesabında (genel yönetim giderleri gibi), o yılı aşan kısım ise 'Gelecek Yıllara Ait Giderler' hesabında (B) tarafta gösterilir."
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi bir kazançtan gelir vergisi alınabilmesi için kazancın taşıması gereken özellikler arasında yer almaz?",
+      "secenekler": {
+        "A": "Şahsi Olması",
+        "B": "Yıllık Olması",
+        "C": "Safi Olması",
+        "D": "Gerçek Olması",
+        "E": "Brüt Olması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 14 Bir kazançtan gelir vergisi alınması için şahsi olması, yıllık olması, safi olması, gerçek olması, genel olması ve elde edilmiş olması özelliklerini taşıması gerekmektedir."
+    },
+    {
+      "soru_no": 5,
+      "soru": "03.01.20xx tarihinde %10 KDV dâhil 30.000 TL ticari mal 10.500 TL nakit, kalan kısmı kısa süreli kredili satın alınmıştır. Bu bilgilere göre hazırlanacak yevmiye maddesinde aşağıda yer alan hesaplardan hangisinin kullanımı yanlıştır?",
+      "secenekler": {
+        "A": "153 Ticari Mallar Hesabı",
+        "B": "191 İndirilecek KDV Hesabı",
+        "C": "100 Kasa Hesabı",
+        "D": "320 Satıcılar Hesabı",
+        "E": "420 Satıcılar Hesabı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 11 kısa süreli kredili satın alınmış olduğu için 420 Satıcılar Hesabı kullanılamaz."
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi alışveriş belgeleri arasında yer almaz?",
+      "secenekler": {
+        "A": "Sipariş mektubu",
+        "B": "Sipariş kabul mektubu",
+        "C": "Mal gönderme mektubu",
+        "D": "Mal iade mektubu",
+        "E": "Mal teslim alma mektubu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 4 mal iade mektubu alışveriş belgeleri arasında yer almaz"
+    },
+    {
+      "soru_no": 7,
+      "soru": "İşletmeler, genellikle faaliyet dönemi veya muhasebe dönemi olarak ................. süreyi esas alırlar. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "bir aylık",
+        "B": "bir yıllık",
+        "C": "bir haftalık",
+        "D": "beş yıllık",
+        "E": "üç aylık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 5 İşletmeler, genellikle faaliyet dönemi veya muhasebe dönemi olarak bir yıllık süreyi esas alırlar."
+    },
+    {
+      "soru_no": 8,
+      "soru": "İşletmede, üçüncü kişilere karşı bir işin yapılmasının üstlenilmesi ve bir akdin karşılığı olarak geri alınmak üzere verilen, bir yıldan uzun süreli depozito ve teminat niteliğindeki değerlerin izlendiği hesaptır. Yukarıda tanımı yapılan hesap hangisidir?",
+      "secenekler": {
+        "A": "Verilen Depozito ve Teminatlar",
+        "B": "Alacak Senetleri Reeskontu",
+        "C": "Ortaklardan Alacaklar",
+        "D": "Şüpheli Diğer Alacaklar Karşılığı",
+        "E": "Bağlı Ortaklıklar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 9 226 Verilen depozito ve teminatlar; İşletmede, üçüncü kişilere karşı bir işin yapılmasının üstlenilmesi ve bir akdin karşılığı olarak geri alınmak üzere verilen, bir yıldan uzun süreli depozito ve teminat niteliğindeki değerlerin izlendiği hesaptır."
+    },
+    {
+      "soru_no": 9,
+      "soru": "İşletmede emek, sermaye, girişim yeteneği ve doğal kaynakların bir araya gelmesi ile ortaya çıkan ve faaliyet sonucunda oluşan katma değer aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Ticaret",
+        "B": "Ticari işlem",
+        "C": "Ekonomik iş",
+        "D": "Ticari kazanç",
+        "E": "İşletmecilik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 14"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Varlık hesapları ile kaynak hesapları, aşağıdaki hesap gruplarından hangisinin kapsamına girmektedir?",
+      "secenekler": {
+        "A": "Gelir tablosu hesapları",
+        "B": "Bilanço hesapları",
+        "C": "Sonuç hesapları",
+        "D": "Gelir ve gider hesapları",
+        "E": "Nazım hesaplar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 3 Varlık ve kaynak hesapları, bilanço hesapları kapsamındadır."
+    },
+    {
+      "soru_no": 11,
+      "soru": "Aşağıdaki hesaplardan hangisi bilançonun aktifinde hem duran hem de dönen varlıklar içerisinde aynı ad ile yer alır?",
+      "secenekler": {
+        "A": "Alıcılar",
+        "B": "Satıcılar",
+        "C": "Borç senetleri",
+        "D": "Demirbaşlar",
+        "E": "Ticari mallar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Aşağıdakilerden hangisi muhasebenin temel kavramlarından biri değildir?",
+      "secenekler": {
+        "A": "İşletmenin Sürekliliği kavramı",
+        "B": "Dönemsellik kavramı",
+        "C": "Kişilik kavramı",
+        "D": "İhtiyatlılık kavramı",
+        "E": "Tarihsellik kavramı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "soru_no": 13,
+      "soru": "İşletmenin varlıkları yani kasadaki parası, alacakları, ticari malı, demirbaşları, araçları vb. işletmenin ................. oluşturur. İşletmenin kaynakları da borçları ile sermayesinin toplamı olup, işletmenin ................. gösterir. 1 Ocak'tan başlayıp 31 Aralık'a kadar süren zaman aralığı, bir yıllık süreye muhasebe açısından bir dönemi ya da ................. oluşturur. Paragrafta boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "ekonomik yapısını - finansal yapısını - bir mali yıl",
+        "B": "finansal yapısını - bir mali yıl - ekonomik yapısını",
+        "C": "bir mali yıl - ekonomik yapısını - finansal yapısını",
+        "D": "bir mali yıl - finansal yapısını - ekonomik yapısını",
+        "E": "ekonomik yapısını - bir mali yılı - finansal yapısını"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 1 İşletmenin varlıkları yani kasadaki parası, alacakları, ticari malı, demirbaşları, araçları vb. işletmenin ekonomik yapısını oluşturur. İşletmenin kaynakları da; borçları ile sermayesinin toplamı olup, işletmenin finansal yapısını gösterir. 1 Ocak'tan başlayıp 31 Aralık'a kadar süren zaman aralığı, bir yıllık süreye muhasebe açısından bir dönemi ya da bir mali yılı oluşturur."
+    },
+    {
+      "soru_no": 14,
+      "soru": "Firmanın tüm gelir ve giderlerinin karşılaştığı hesabın adı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Brüt satış kâr/zararı",
+        "B": "Olağan dışı gelirler ve kârlar hesabı",
+        "C": "Dönem kâr/zarar hesabı",
+        "D": "Önceki dönem kâr zarar hesabı",
+        "E": "Yansıtma hesapları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 12"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Ekonomik ya da fiziksel olarak değer kaybı olmuş mallar, komisyoncuya satılması için gönderilen mallar ve alımı yapılmış henüz yolda olan mallar aşağıdaki hangi hesapta takip edilir?",
+      "secenekler": {
+        "A": "İlk madde ve malzeme",
+        "B": "Yarı mamuller",
+        "C": "Ticari mallar",
+        "D": "Diğer stoklar",
+        "E": "Alınan siparişler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 8 Komisyoncuya satılmak üzere gönderilen mallar, diğer stoklar hesabında takip edilir."
+    },
+    {
+      "soru_no": 16,
+      "soru": "İşletmenin esas faaliyetleri ile ilgili olarak doğan borçlar aşağıdaki hangi hesap grubunda raporlanır?",
+      "secenekler": {
+        "A": "Ticari borçlar",
+        "B": "İlgili taraflara borçlar",
+        "C": "Diğer borçlar",
+        "D": "Mali borçlar",
+        "E": "Yatırım faaliyetlerden borçlar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 11 İşletmenin esas faaliyetlerinden doğan borçları, ticari borçlar grubu hesaplarında izlenir."
+    },
+    {
+      "soru_no": 17,
+      "soru": "I. Sürekli Envanter Yöntemi; çeşit sayısı az, birim maliyeti yüksek malların alınıp satıldığı (otomobil galerileri, beyaz eşya veya mobilya vb. malların satıldığı) işletmelerde uygulanır.\nII. Özellikle satış aşamasında satılan malların maliyeti bilindiğinden, ek hesaplamalara gerek kalmaz.\nIII. Sürekli Envanter Yöntemi'nde; her satıştan sonra, satılan malların maliyet bedeli bilindiği için, 621 satılan ticari malların maliyeti hesabına borç, 153 ticari mallar hesabına alacak olarak kaydedilir.\nYukarıdaki Sürekli Envanter Yöntemi ile ilgili ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 8 Sürekli Envanter Yöntemi Bu yöntem; çeşit sayısı az, birim maliyeti yüksek malların alınıp satıldığı (otomobil galerileri, beyaz eşya veya mobilya vb malların satıldığı) işletmelerde uygulanır. Özellikle satış aşamasında satılan malların maliyeti bilindiğinden, ek hesaplamalara gerek kalmaz. Ticari mallar satın alındığında 'Aralıklı Envanter Yöntemi'ndeki gibi (153 ticari mallar hesabının borcuna maliyet bedelleriyle) kayıt yapılır. Alış giderlerinin kaydı, alıştan iadeler ve alış iskontolarının kaydı 'Aralıklı Envanter Yöntemi'nde olduğu gibidir."
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıda belirtilen maddelerden hangisi Türk Ticaret Kanunu'na göre bonoda bulunması gereken asgari bilgiler arasında yer almaz?",
+      "secenekler": {
+        "A": "Üzerinde çek kelimesi ve banka adı yazan",
+        "B": "Kayıtsız ve şartsız belirli bir bedeli ödemek vaadi",
+        "C": "Vade",
+        "D": "Ödeme yeri",
+        "E": "Düzenleyenin imzası"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Çıkarılmış tahviller hesabı, çıkarılan tahvillerin ................. kadar alacaklandırılır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "nominal değeri",
+        "B": "maliyet değeri",
+        "C": "rayiç bedeli",
+        "D": "itibari değeri",
+        "E": "emsal bedeli"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 10 Çıkarılmış tahviller hesabı, çıkarılan tahvillerin nominal değeri kadar alacaklandırılır."
+    },
+    {
+      "soru_no": 20,
+      "soru": "Kiralanan gayrimenkullerin geliştirilmesi veya ekonomik değerinin sürekli olarak artırılması amacıyla yapılan giderler ile (normal bakım, onarım ve temizleme giderleri hariç) bu gayrimenkulün kullanılması için yapılıp kira süresinin sonunda mal sahibine bırakılacak olan varlıkların bedellerini kapsayan hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yapılmakta olan yatırımlar",
+        "B": "Özel maliyetler",
+        "C": "Kuruluş ve örgütlenme giderleri",
+        "D": "Şerefiye",
+        "E": "Haklar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 9"
+    }
+  ]
+}

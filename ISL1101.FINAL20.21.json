@@ -1,0 +1,266 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "ISL1101 Final 2020-2021",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "I. Kasa\nII. Bankalar\nIII. Stoklar\nIV. Alınan çekler\nYukarıdaki hesaplardan hangisi ya da hangileri Hazır Değerler kapsamında yer alır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I, II ve IV",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 6 Kasa, bankalar ve alınan çekler, hazır değerler arasındadır."
+    },
+    {
+      "soru_no": 2,
+      "soru": "İşletmenin borçları ve sermayesi işletmenin aşağıdaki hangi yapısını gösterir?",
+      "secenekler": {
+        "A": "Ekonomik yapısını",
+        "B": "Finansal yapısını",
+        "C": "Aktif yapısını",
+        "D": "Bir dönemlik bilançosunu",
+        "E": "Gelir tablosunu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi Mali Duran Varlıklar hesap grubunda yer alır?",
+      "secenekler": {
+        "A": "Haklar",
+        "B": "Şerefiyeler",
+        "C": "İştirakler",
+        "D": "Gelir tahakkukları",
+        "E": "Taşıtlar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 9 Ticari alacaklar grubu içerisinde alıcılar, alacak senetleri ve verilen depozito ve teminatlar hesabı incelenecektir. Mali duran varlıklar içerisinde, bağlı menkul kıymetler, iştirakler ve bağlı ortaklıklar hesabı ele alınacaktır. Maddi duran varlıklar grubunda, arazi ve arsalar, yer altı ve yer üstü düzenler, binalar, tesis makine ve cihazlar, taşıtlar, demirbaşlar, birikmiş amortismanlar, diğer duran varlıklar ve yapılmakta olan yatırımlar hesabı incelenecektir. Maddi olmayan duran varlıklar grubunda ise, haklar, şerefiye, kuruluş ve örgütlenme giderleri, araştırma ve geliştirme giderleri, özel maliyetler, diğer maddi olmayan duran varlıklar, birikmiş amortismanlar ve verilen avanslar hesabı ele alınacaktır."
+    },
+    {
+      "soru_no": 4,
+      "soru": "I. Kredi hesabından nakden veya mevduat hesabına çekilen paralar\nII. Krediye istinaden hesaplanan faiz ve komisyonlar\nIII. Krediye karşılık yapılan ödemeler\nBanka kredileri hesabı yukarıda verilen işlemlerden hangisi ya da hangilerinden dolayı alacaklandırılır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 10 Krediye karşılık yapılan ödemelerden dolayı banka kredileri hesabı borçlandırılır."
+    },
+    {
+      "soru_no": 5,
+      "soru": "Aşağıda belirtilen maddelerden hangisi TTK'ye göre bonoda bulunması gereken asgari bilgiler arasında yer almaz?",
+      "secenekler": {
+        "A": "Üzerinde çek kelimesi ve banka adı yazan",
+        "B": "Kayıtsız ve şartsız belirli bir bedeli ödemek vaadi",
+        "C": "Vade",
+        "D": "Ödeme yeri",
+        "E": "Düzenleyenin imzası"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "soru_no": 6,
+      "soru": "I. Şahsi olması\nII. Yıllık olması\nIII. Safi olması\nIV. Gerçek olması\nYukarıdaki gelir özelliklerden hangileri gelir vergisi esasları kapsamında sayılan nitelikler arasında yer alır?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "I, II ve III",
+        "C": "II ve IV",
+        "D": "III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 14 Sayılan tüm nitelikler gelir vergisi esasları kapsamındadır."
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi işletmenin temel eşitliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Varlıklar = Kaynaklar",
+        "B": "Varlıklar = Borçlar + Sermaye",
+        "C": "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "D": "Sermaye = Varlıklar - Borçlar",
+        "E": "Varlıklar = Alacaklar - Borçlar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "soru_no": 8,
+      "soru": "İşletmelerin kullandıkları sermaye, bazen iş hacmine oranla fazla olabilir. Bu durumda aşağıdakilerden hangisi yapılır?",
+      "secenekler": {
+        "A": "Herhangi bir işlem gerektirmez.",
+        "B": "Sermaye azaltımı yapılır.",
+        "C": "Sermaye artırımı yapılır.",
+        "D": "Daha fazla mal alımı yapılır.",
+        "E": "Daha fazla borçlanılabilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 12 Bazen de işletmelerin kullandıkları sermaye, iş hacmine oranla fazla olabilir. Bu durumda sermaye azaltımı yapılır. Sermaye azaltımında da ana sözleşme değişikliğinden başlayıp ticaret sicili gazetesinde yayınına kadar bürokrasi işlemi yapılır ve sermaye azaltılabilir."
+    },
+    {
+      "soru_no": 9,
+      "soru": "İşletmenin esas faaliyetleri ile ilgili senetsiz olarak yaptığı kredili alışlar nedeniyle doğan borçlar hangi hesapta izlenir?",
+      "secenekler": {
+        "A": "Senetsiz borçlar hesabı",
+        "B": "Ticari borçlar hesabı",
+        "C": "Borç senetleri hesabı",
+        "D": "Ertelenmiş vade farkı faiz giderleri",
+        "E": "Satıcılar hesabı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 11 Satıcılar Veresiye satın alınan mal ve hizmet bedelleri ve satıcının işletme adına yaptığı harcamalardan dolayı bu hesap alacaklanır ve ticari mal iadesinde, indirimlerde ve borç ödendiği zaman bu hesap borçlandırılır. Bir yıldan daha kısa sürede ödenecek senetsiz borçlar '320 satıcılar', bir yıldan daha uzun süreli senetsiz borçlar '420 satıcılar' hesabında izlenir."
+    },
+    {
+      "soru_no": 10,
+      "soru": "İşletmeler kullandıkları sermayeyi zaman içinde yetersiz görürlerse aşağıdakilerden hangisini yaparlar?",
+      "secenekler": {
+        "A": "Herhangi bir işlem gerektirmez.",
+        "B": "Sermaye azaltımı yapılır.",
+        "C": "Sermaye artırımı yapılır.",
+        "D": "Daha fazla mal alımı yapılır.",
+        "E": "Daha fazla borçlanılabilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 12 Ödenmiş sermaye, firma ana sözleşmesinde belirtilen esas sermaye ile henüz ödenmemiş kısmı arasındaki farkı gösterir. İşletmeler, kullandıkları sermayeyi zaman içinde yetersiz görüp sermaye artırımı da yapabilirler. Bunun için ana sözleşme değişikliği yaparak noterde onaylatıp Sanayi ve Ticaret Müdürlüğüne ve ilgili birimlere bildirilmesi onay alınması gerekmektedir. Bazen de işletmelerin kullandıkları sermaye, iş hacmine oranla fazla olabilir. Bu durumda sermaye azaltımı yapılır. Sermaye azaltımında da ana sözleşme değişikliğinden başlayıp ticaret sicili gazetesinde yayınına kadar bürokrasi işlemi yapılır ve sermaye azaltılabilir."
+    },
+    {
+      "soru_no": 11,
+      "soru": "Gelir Vergisi Kanunu'na göre aşağıdakilerden hangisi bir faaliyetin ticari faaliyet olarak değerlendirilebilmesi için taşıması gereken özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Emek - sermaye özelliği",
+        "B": "Devamlılık özelliği",
+        "C": "Sosyal fayda sağlama özelliği",
+        "D": "Organizasyon özelliği",
+        "E": "Gelir ve kazanç elde etme özelliği"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 14 Bir faaliyetin ticari faaliyet olarak kabul edilebilmesi için, belirli bir eğitime sahip olmak gerekli değildir."
+    },
+    {
+      "soru_no": 12,
+      "soru": "Yıl sonunda envanter işlemleri öncesinde çıkarılan mizan aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Aylık mizan",
+        "B": "Genel geçici mizan",
+        "C": "Kesin mizan",
+        "D": "Genel kesin mizan",
+        "E": "Envanter mizanı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "soru_no": 13,
+      "soru": "İşletme %10 KDV dâhil 11.000 TL'lik malı aynı tutarda bir çek keşide ederek satın almıştır. Yapılacak kayıtta aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+      "secenekler": {
+        "A": "Kasa hesabı borçlu 11.000 TL",
+        "B": "Ticari mallar hesabı alacaklı 11.000 TL",
+        "C": "Verilen çekler ve ödeme emirleri hesabı borçlu 11.000 TL",
+        "D": "Verilen çekler ve ödeme emirleri hesabı alacaklı 11.000 TL",
+        "E": "Bankalar hesabı alacaklı 11.000 TL"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 6 X işletmesi 08.08.20xx tarihinde Günay işletmesinden 7.000 TL liralık mal satın almış ve karşılığında bir çek düzenleyip (keşide edilip) satıcı işletmeye vermiştir (KDV %10). 08.08.20xx 153 TİCARİ MALLAR HS. 191 İNDİRİLECEK KDV HS. 103 VERİLEN ÇEKLER ve ÖDEME EM. HS. 103.01 Verilen Çekler Çek ile ödeme yapılması 7.000 700 7.700"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Aşağıda mizanla ilgili verilen ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Mizanlar düzenlendiği tarihe kadar yapılmış olan tüm kayıtların son durumunu gösterir.",
+        "B": "Aylık kontrol için çıkarılan mizanlara 'aylık mizan' denir.",
+        "C": "12. ayın sonunda envanterden sonra düzenlenmiş mizana 'dönem sonu mizanı' denir.",
+        "D": "12. ayın sonunda envanterden sonra düzenlenmiş mizana 'kesin mizan' denir.",
+        "E": "Mizanda tutar ve kalan değerlerinde borç ve alacak toplamının birbirine eşit olması gerekir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "soru_no": 15,
+      "soru": "İşletme satın aldığı malların nakliye gideri olarak %10 KDV dâhil 1.100 TL ödemiştir. Yapılacak kayıtta aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+      "secenekler": {
+        "A": "Ticari mallar hs. borçlu 1.100 TL",
+        "B": "Ticari mallar hs. alacaklı 1.100 TL",
+        "C": "Kasa hs. alacaklı 1.000 TL",
+        "D": "Ticari mallar hs. borçlu 1.000 TL",
+        "E": "Ticari mallar hs. alacaklı 1.000 TL"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 8 Satın alınan ticari malların işletmeye nakli için 06.01.20xx tarihinde %10 KDV dahil 660 TL, bir çek cirosu ile ödenmiştir. 153 TİCARİ MALLAR 153.01 Alış giderleri 191 İNDİRİLECEK KDV 600 60 101 ALINAN ÇEKLER Nakliye gideri 660"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Peşin fiyatı 10.000 TL olan bir ticari malın aylık % 5 faiz oranı ile 2 ay vadeli biçimde satın alınması hâlinde bileşik faiz uygulaması ile fiyatı ne kadar olmaktadır?",
+      "secenekler": {
+        "A": "10.500 TL",
+        "B": "10.775 TL",
+        "C": "10.825 TL",
+        "D": "10.975 TL",
+        "E": "11.025 TL"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Unite: 11 Vadeli satış fiyatı = Peşin satış fiyatı x (1 + faiz oranı)^vade Vadeli satış fiyatı = 10.000 x (1 + 0,05)^2 = 11.025 TL."
+    },
+    {
+      "soru_no": 17,
+      "soru": "Alacaklıların borçludan olan alacağını, borçlu bulunduğu üçüncü bir tarafa devretmesi şeklinde gerçekleşen uygulama aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Poliçe",
+        "B": "Emre yazılı senet",
+        "C": "Adisyon",
+        "D": "Tediye makbuzu",
+        "E": "Tahsilat makbuzu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 4 Poliçe, alacaklıların borçludan olan alacağını, borçlu bulunduğu üçüncü bir tarafa devretmesi şeklinde gerçekleşen bir uygulamadır."
+    },
+    {
+      "soru_no": 18,
+      "soru": "................. bir yıldan veya bir normal faaliyet döneminden daha uzun sürelerle, işletme faaliyetlerinin gerçekleştirilmesi için kullanılmak amacıyla elde edilen varlıkları kapsar. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "Dönen varlıklar",
+        "B": "Duran varlıklar",
+        "C": "Ticari alacaklar",
+        "D": "Kasa",
+        "E": "Banka"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Unite: 9 Duran varlıklar, bir yıldan veya bir normal faaliyet döneminden daha uzun sürelerle, işletme faaliyetlerinin gerçekleştirilmesi için kullanılmak amacıyla elde edilen varlıkları kapsar."
+    },
+    {
+      "soru_no": 19,
+      "soru": "İşletme sattığı mallarla ilgili olarak 2.000 TL reklam harcaması yapmıştır. Yapılacak kayıtta aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+      "secenekler": {
+        "A": "770 genel yönetim giderleri hs.borçlu 2.000 TL",
+        "B": "770 genel yönetim giderleri hs.alacaklı 2.000 TL",
+        "C": "100 kasa hs. borçlu 2.000 TL",
+        "D": "760 pazarlama satış ve dağıtım giderleri hs. borçlu 2.000 TL",
+        "E": "760 pazarlama satış ve dağıtım giderleri hs. alacaklı 2.000 TL"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Unite: 8 Örneğin firma 18.01.20xx tarihinde %10 KDV dahil 550 TL'lik bir reklam harcaması yapmış ve parasını da bankadaki hesabından ödemiş olsun. 760 PAZARLAMA SATIŞ ve DAĞITIM GİDERLERİ 191 İNDİRİLECEK KDV 500 50 102 BANKALAR Satiş Gideri 550"
+    },
+    {
+      "soru_no": 20,
+      "soru": "Kira gelirinde kiraya veren tüzel kişi (şirket) ise aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Hesaplanan KDV dikkate alınır.",
+        "B": "Hesaplanan KDV dikkate alınmaz.",
+        "C": "İndirilecek KDV dikkate alınır.",
+        "D": "İndirilecek KDV dikkate alınmaz.",
+        "E": "Amortisman hesaplanır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Unite: 13 Kira gelirinde kiraya veren tüzel kişi (şirket) ise hesaplanan KDV dikkate alınmalıdır. Gerçek kişi ise KDV hesaplanmaz, gelir vergisi (stopaj) hesaplanıp kesilir."
+    }
+  ]
+}
