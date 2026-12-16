@@ -177,15 +177,18 @@ async def generate_unit_mp3(pdf_path: Path, course_code: str):
     picked = [sentences[i] for i in range(0, len(sentences), step)][:24]
     speech_text = " ".join(picked)
 
-    print(f"SES BAŞLADI ({voice}): {pdf_path.name}", flush=True)
-    try:
-        communicate = edge_tts.Communicate(speech_text, voice)
-        await asyncio.wait_for(communicate.save(str(out_mp3)), timeout=25)
-        print(f"OK (SES {voice}): {pdf_path.name} -> {out_mp3}", flush=True)
-    except Exception as e:
-        if out_mp3.exists():
-            out_mp3.unlink()
-        print(f"SES ATLANDI ({pdf_path.name}): {e}", flush=True)
+    for attempt in range(1, 3):
+        print(f"SES BAŞLADI ({voice}, deneme {attempt}): {pdf_path.name}", flush=True)
+        try:
+            communicate = edge_tts.Communicate(speech_text, voice)
+            await asyncio.wait_for(communicate.save(str(out_mp3)), timeout=60)
+            print(f"OK (SES {voice}): {pdf_path.name} -> {out_mp3}", flush=True)
+            return
+        except Exception as e:
+            if out_mp3.exists():
+                out_mp3.unlink()
+            print(f"SES HATA ({pdf_path.name}, deneme {attempt}): {e}", flush=True)
+            await asyncio.sleep(2)
 
 
 def extract_questions_from_pdf(pdf_path: Path) -> tuple[str, list]:
