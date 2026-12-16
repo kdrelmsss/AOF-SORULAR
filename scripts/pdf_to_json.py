@@ -23,6 +23,18 @@ CID_MAP = {
 LETTER_TO_IDX = {"A": 0, "B": 1, "C": 2, "D": 3, "E": 4}
 
 
+def to_ascii_upper(text: str) -> str:
+    return (
+        text.upper()
+        .replace("İ", "I")
+        .replace("Ğ", "G")
+        .replace("Ü", "U")
+        .replace("Ş", "S")
+        .replace("Ö", "O")
+        .replace("Ç", "C")
+    )
+
+
 def clean_text(text: str) -> str:
     for k, v in CID_MAP.items():
         text = text.replace(k, v)
@@ -31,15 +43,7 @@ def clean_text(text: str) -> str:
 
 def parse_meta_from_filename(filename: str) -> dict:
     stem = Path(filename).stem
-    upper_tr = stem.upper()
-    ascii_up = (
-        upper_tr.replace("İ", "I")
-        .replace("Ğ", "G")
-        .replace("Ü", "U")
-        .replace("Ş", "S")
-        .replace("Ö", "O")
-        .replace("Ç", "C")
-    )
+    ascii_up = to_ascii_upper(stem)
 
     code_match = re.search(r"([A-Z]{2,5}\d{3,4})", ascii_up)
     course_code = code_match.group(1) if code_match else "GENEL"
@@ -70,6 +74,74 @@ def parse_meta_from_filename(filename: str) -> dict:
         exam_type = "Ara Sınav (Vize)"
 
     return {"courseCode": course_code, "year": year, "examType": exam_type}
+
+
+def is_unit_pdf(pdf_path: Path) -> bool:
+    ascii_path = to_ascii_upper(str(pdf_path))
+    return any(k in ascii_path for k in ("UNITE", "UNIT", "OZET", "SUMMARY", "KITAP", "DERSNOTU"))
+
+
+def extract_unit_no(pdf_path: Path, full_text: str) -> int:
+    ascii_name = to_ascii_upper(pdf_path.stem)
+    m_file = re.search(r"(?:UNITE|UNIT|OZET)[._\-\s]*(\d{1,2})", ascii_name)
+    if m_file:
+        return int(m_file.group(1))
+
+    ascii_txt = to_ascii_upper(full_text[:1500])
+    m_txt = re.search(r"(?:(\d{1,2})\.\s*UNITE|UNITE\s*(\d{1,2}))", ascii_txt)
+    if m_txt:
+        return int(m_txt.group(1) or m_txt.group(2))
+
+    return 1
+
+
+def extract_unit_from_pdf(pdf_path: Path, meta: dict) -> dict | None:
+    page_texts = []
+    with pdfplumber.open(pdf_path) as pdf:
+        for page in pdf.pages:
+            txt = clean_text(page.extract_text() or "")
+            if txt.strip():
+                page_texts.append(txt)
+
+    if not page_texts:
+        return None
+
+    raw_full = "\n".join(page_texts)
+    unit_no = extract_unit_no(pdf_path, raw_full)
+
+    cleaned_pages = []
+    first_heading = ""
+    for p_txt in page_texts:
+        lines = []
+        for line in p_txt.splitlines():
+            s = line.strip()
+            if not s:
+                continue
+            if re.fullmatch(r"\d{1,3}", s):
+                continue
+            if "Atatürk Üniversitesi Açıköğretim Fakültesi" in s:
+                continue
+            lines.append(s)
+            if not first_heading and len(s) >= 4 and not s.isdigit():
+                first_heading = s
+        if lines:
+            cleaned_pages.append("\n".join(lines))
+
+    body = "\n\n".join(cleaned_pages).strip()
+    if not body:
+        return None
+
+    title = first_heading if (first_heading and len(first_heading) <= 120) else f"{unit_no}. Ünite Özeti"
+    period = "Vize Kapsamı" if unit_no <= 7 else "Final Kapsamı"
+
+    return {
+        "courseCode": meta["courseCode"],
+        "unitNo": unit_no,
+        "title": title,
+        "period": period,
+        "kaynak_dosya": pdf_path.name,
+        "body": body,
+    }
 
 
 def extract_questions_from_pdf(pdf_path: Path) -> tuple[str, list]:
@@ -166,12 +238,24 @@ def main():
 
     for pdf_path in sorted(PDF_DIR.rglob("*.pdf")):
         meta = parse_meta_from_filename(pdf_path.name)
+        course_dir = OUT_DIR / meta["courseCode"]
+
+        if is_unit_pdf(pdf_path):
+            unit_payload = extract_unit_from_pdf(pdf_path, meta)
+            if not unit_payload:
+                print(f"ATLANDI (ünite metni çıkarılamadı): {pdf_path}")
+                continue
+            course_dir.mkdir(parents=True, exist_ok=True)
+            out_file = course_dir / f"{pdf_path.stem}.json"
+            out_file.write_text(json.dumps(unit_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+            print(f"OK (ÜNİTE {unit_payload['unitNo']}): {pdf_path.name} -> {out_file}")
+            continue
+
         course_title, questions = extract_questions_from_pdf(pdf_path)
         if not questions:
             print(f"ATLANDI (soru bulunamadı): {pdf_path}")
             continue
 
-        course_dir = OUT_DIR / meta["courseCode"]
         course_dir.mkdir(parents=True, exist_ok=True)
         out_file = course_dir / f"{pdf_path.stem}.json"
 
@@ -184,7 +268,7 @@ def main():
             "questions": questions,
         }
         out_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"OK: {pdf_path.name} -> {out_file} ({len(questions)} soru)")
+        print(f"OK (SORU): {pdf_path.name} -> {out_file} ({len(questions)} soru)")
 
 
 if __name__ == "__main__":
