@@ -1,0 +1,246 @@
+{
+  "sinav_adi": "Genel Muhasebe - Bütünleme Sınavı (2024-2025)",
+  "ders_kodu": "ISL1101",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "İşletmelerin bankadan aldıkları krediler için ödedikleri faiz tutarları aşağıdaki hangi hesap yardımıyla giderleştirilir?",
+      "secenekler": {
+        "A": "770 Genel Yönetim Giderleri",
+        "B": "642 Faiz Gelirleri",
+        "C": "780 Finansman Giderleri",
+        "D": "180 Gelecek Aylara Ait Giderler",
+        "E": "280 Gelecek Yıllara Ait Giderler"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Üretim faktörlerini bilinçli ve sistemli olarak bir araya toplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da hizmet üreten ekonomik birim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İş gücü",
+        "B": "Girişimci",
+        "C": "Müşteri",
+        "D": "İnsan",
+        "E": "İşletme"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Aşağıdakilerden hangisi fatura vermek zorunda olmayıp, almak ve istemek zorunda olan mükelleflerdendir?",
+      "secenekler": {
+        "A": "İkinci sınıf tüccarlar",
+        "B": "Birinci sınıf tüccarlar",
+        "C": "Vergiden muaf esnaf",
+        "D": "Defter tutmak zorunda olan çiftçiler",
+        "E": "Kazançları basit usulde tespit edilen tüccarlar"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Gelir sağlamak amacıyla katlanılan maliyetler aşağıdakilerden hangisiyle adlandırılır?",
+      "secenekler": {
+        "A": "Gelir",
+        "B": "Maliyet",
+        "C": "Kâr",
+        "D": "Satış",
+        "E": "Gider"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "İşletmeye para girişi olduğu zaman düzenlenen belge aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Tediye fişi",
+        "B": "Çek",
+        "C": "Tahsil fişi",
+        "D": "Mahsup fişi",
+        "E": "Poliçe"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Bir firmada, geçmiş faaliyet dönemlerinde ortaya çıkmış ve işletme sahibine veya ortaklarına dağıtılmamış olan kârın ilgili yedek hesaplarına alınmayan kısmı aşağıdaki hangi hesaba nasıl alınır?",
+      "secenekler": {
+        "A": "590 Dönem Net Kârı hesabının alacağına aktarılır.",
+        "B": "500 Sermaye hesabının alacağına aktarılır.",
+        "C": "193 Peşin Ödenen Vergiler ve Fonlar hesabının alacağına aktarılır.",
+        "D": "570 Geçmiş Yıllar Kârları hesabının alacağına aktarılır.",
+        "E": "370 Dönem Kârı Vergi ve Diğer Yasal Yükümlülükler Karşılığı hesabının alacağına aktarılır."
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "İşletme sahip ve ortaklarının işletmeye koydukları varlıklar üzerindeki hakları aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Krediler",
+        "B": "Alacaklar",
+        "C": "Sermaye",
+        "D": "Borçlar",
+        "E": "Varlıklar"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "I. Muhasebe işlemleri belirli bir tarihte başlar ve belirli bir tarihte sona erer.\nII. Muhasebe dönemi genel olarak 1 Ocak'ta başlar ve 31 Aralık'ta sona erer.\nIII. Hesap dönemlerinden birinin bitiş anı kendisinden sonraki dönemin başlayış anı olmaktadır.\nYukarıda muhasebe işlemleri ile ilgili verilen ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "I, II ve III",
+        "B": "II ve III",
+        "C": "I ve II",
+        "D": "Yalnız I",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Ticari bilançonun vergi kanunlarına uyumlaştırılmış hâline .......... denir.\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "reeskont",
+        "B": "mali bilanço",
+        "C": "gelir tablosu",
+        "D": "mali kazanç",
+        "E": "ticari kazanç"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "ERÇİM AŞ fabrika üretim binası olarak kullanmak üzere 550.000 TL değerinde + %10 KDV tutarında yeni bir bina satın almıştır. KDV tutarı peşin olarak ödenmiş kalan miktar için senet verilmiştir. Yapılacak muhasebe kaydı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Borç senetleri hesabı alacaklı 550.000 TL",
+        "B": "Binalar hesabı borçlu 550.000 TL",
+        "C": "Kasa hesabı alacaklı 55.000 TL",
+        "D": "İndirilecek KDV hesabı borçlu 55.000 TL",
+        "E": "Alacak senetleri hesabı alacaklı 605.000 TL"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Aşağıdaki hesaplardan hangisi bir duran varlık hesabıdır?",
+      "secenekler": {
+        "A": "Genel yönetim giderleri",
+        "B": "Araştırma ve geliştirme giderleri",
+        "C": "Finansman giderleri",
+        "D": "Pazarlama satış ve dağıtım giderleri",
+        "E": "Gelecek aylara ait giderler"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Aşağıdakilerden hangisi kesin mizan düzenlemeden önce özel olarak yapılması gereken işlemlerden biri değildir?",
+      "secenekler": {
+        "A": "Gelir ve gider hesaplarının tümü kâr veya zarar hesabına aktarılır.",
+        "B": "Mal hesabının alt hesapları varsa bunlar önce mal hesabına devredilir.",
+        "C": "Dönem sonu envanteri ile defter kayıtları karşılaştırılarak gerekli düzenlemeler yapılır.",
+        "D": "Duran varlıklar için amortisman ayrılır.",
+        "E": "Bilanço düzenlenir."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Senet yenileme işleminde, eski senetle yeni senet arasındaki olumlu fark aşağıdaki hesaplardan hangisinin alacağına kaydedilir?",
+      "secenekler": {
+        "A": "Alıcılar Hesabı",
+        "B": "Alacak Senetleri Hesabı",
+        "C": "Satıştan İadeler Hesabı",
+        "D": "Faiz Gelirleri Hesabı",
+        "E": "Kasa Hesabı"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "İşletme, kasa hesabında 100.000 TL nakit ve banka hesabında 50.000 TL ile kurulmuştur. İşletmenin yaptığı büyük defter kayıtları (T hesapları) ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "İşletmenin toplam sermayesi 150.000 TL olur.",
+        "B": "Sermaye hesabının borç tarafında 150.000 TL olur.",
+        "C": "Sermaye hesabının alacak tarafında 150.000 TL olur.",
+        "D": "Kasa hesabının borç tarafında 100.000 TL olur.",
+        "E": "Banka hesabının borç tarafında 50.000 TL olur."
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "X işletmesi 1.000 liralık posta pulu satın almıştır. Yapılacak kayıtta aşağıdaki hesaplardan hangisi borçlandırılır?",
+      "secenekler": {
+        "A": "Diğer Hazır Değerler",
+        "B": "Kasa",
+        "C": "Alınan Çekler",
+        "D": "Bankalar",
+        "E": "Verilen Çekler ve Ödeme Emirleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "I. Sürekli Envanter Yöntemi; çeşit sayısı az, birim maliyeti yüksek malların alınıp satıldığı (otomobil galerileri, beyaz eşya veya mobilya vb. malların satıldığı) işletmelerde uygulanır.\nII. Özellikle satış aşamasında satılan malların maliyeti bilindiğinden, ek hesaplamalara gerek kalmaz.\nIII. Sürekli Envanter Yöntemi'nde; her satıştan sonra, satılan malların maliyet bedeli bilindiği için, 621 Satılan Ticari Malların Maliyeti hesabına borç, 153 Ticari Mallar hesabına alacak olarak kaydedilir.\nYukarıdaki Sürekli Envanter Yöntemi ile ilgili ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "II ve III",
+        "B": "I, II ve III",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Aşağıdakilerden hangisi muhasebenin temel kavramlarından biri değildir?",
+      "secenekler": {
+        "A": "İşletmenin sürekliliği kavramı",
+        "B": "Dönemsellik kavramı",
+        "C": "İhtiyatlılık kavramı",
+        "D": "Tarihsellik kavramı",
+        "E": "Kişilik kavramı"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Aşağıdakilerden hangisi Öz Kaynaklar hesap sınıfında bulunan hesap gruplarından biri değildir?",
+      "secenekler": {
+        "A": "Brüt kâr veya zarar",
+        "B": "Dönem net kârı veya zararı",
+        "C": "Sermaye yedekleri",
+        "D": "Ödenmiş sermaye",
+        "E": "Kâr yedekleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Mükelleflerden gerçek kişilerin sadece Türkiye'de elde ettikleri kazanç ve iratların tamamı üzerinden vergilendirilmesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Tam Mükellefiyet",
+        "B": "Vergilendirme",
+        "C": "Matrahlandırma",
+        "D": "Dar Mükellefiyet",
+        "E": "Yarım mükellefiyet"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Esas faaliyet konusu ticari mal alım-satımı olan işletme, yönetim bölümünde kullanılmak üzere %18 KDV dâhil 2.360 TL temizlik malzemesi satın almıştır. Karşılığında 3 ay vadeli bir senet düzenleyerek vermiştir. Bu işlemle ilgili olarak doğan borç aşağıdaki hesaplardan hangisinde izlenecektir?",
+      "secenekler": {
+        "A": "336 Diğer Çeşitli Borçlar",
+        "B": "436 Diğer Çeşitli Borçlar",
+        "C": "335 Personele Borçlar",
+        "D": "320 Satıcılar",
+        "E": "321 Borç Senetleri"
+      },
+      "dogru_cevap": "A"
+    }
+  ]
+}

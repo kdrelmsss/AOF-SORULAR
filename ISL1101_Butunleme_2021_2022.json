@@ -1,0 +1,275 @@
+{
+  "sinav_adi": "Genel Muhasebe - Bütünleme Sınavı (2021-2022)",
+  "ders_kodu": "ISL1101",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "I. Araştırma ve Geliştirme Giderleri\nII. Pazarlama Satış ve Dağıtım Giderleri\nIII. Genel Yönetim Giderleri\nIV. Finansman Giderleri\nYukarıdaki giderlerden hangileri faaliyet giderleri arasında yer alır?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I ve IV",
+        "D": "I, II ve III",
+        "E": "I, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "unite": 13,
+      "aciklama": "Faaliyet Giderleri üç alt başlığa ayrılır. Bunlar; Araştırma ve Geliştirme Giderleri, Pazarlama Satış ve Dağıtım Giderleri, Genel Yönetim Giderleridir."
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "Aşağıdakilerden hangisi menkul kıymet kapsamında yer almaz?",
+      "secenekler": {
+        "A": "Hisse senedi",
+        "B": "Tahvil",
+        "C": "Takasbank",
+        "D": "Hazine ve finansman bonosu",
+        "E": "Yatırım fonu katılma belgesi"
+      },
+      "dogru_cevap": "C",
+      "unite": 6,
+      "aciklama": "Hisse senedi, tahvil, hazine ve finansman bonosu, yatırım fonu katılma belgesi, kâr-zarar ortaklığı belgesi, gelir ortaklığı senedi menkul kıymetlerdir."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Ticari borçlar ve işleyişi ile ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Ticari borç oluştuğunda hesaba alacak kaydı yapılır.",
+        "B": "Ticari borçlarla ilgili hesaplar alacak kalanı verir.",
+        "C": "Ticari borçlarla ilgili hesaplar varlık hesaplarıdır.",
+        "D": "Ticari borçlarla ilgili hesaplar pasif hesaplardır.",
+        "E": "Ticari borçlarla ilgili hesaplar kaynak hesaplarıdır."
+      },
+      "dogru_cevap": "C",
+      "unite": 11,
+      "aciklama": "Borç hesapları varlık hesapları değil, kaynak hesaplarıdır."
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "İşletmelerin mal satın alırken ödedikleri KDV (Katma Değer Vergisi) hangi hesapta takip edilir?",
+      "secenekler": {
+        "A": "Genel yönetim giderleri hesabı",
+        "B": "Pazarlama satış dağıtım giderleri hesabı",
+        "C": "İndirilecek KDV hesabı",
+        "D": "Hesaplanan KDV hesabı",
+        "E": "Devreden KDV hesabı"
+      },
+      "dogru_cevap": "C",
+      "unite": 8
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "I. Birinci Sınıf Tüccarlar\nII. İkinci Sınıf Tüccarlar\nIII. Kazançları Basit Usulde Tespit Edilen Tüccarlar\nIV. Defter Tutmak Zorunda Olan Çiftçiler\nYukarıdaki taraflardan hangileri fatura vermek zorundadırlar?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "II ve IV",
+        "D": "I, II ve III",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "unite": 4,
+      "aciklama": "Birinci Sınıf Tüccarlar, İkinci Sınıf Tüccarlar, Kazançları Basit Usulde Tespit Edilen Tüccarlar, Defter Tutmak Zorunda Olan Çiftçiler."
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Bir işletme 10.01.20XX tarihinde %10 KDV'li 22.000 TL'lik ticari malı (20.000 + 2.000) veresiye satın almıştır. İşletmenin yapacağı muhasebe kaydı ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Ticari mallar hesabı alacaklı 20.000 TL",
+        "B": "Hesaplanan KDV hesabı alacaklı 2.000 TL",
+        "C": "Satıcılar hesabı borçlu 22.000 TL",
+        "D": "Hesaplanan KDV hesabı borçlu 2.000 TL",
+        "E": "İndirilecek KDV hesabı borçlu 2.000 TL"
+      },
+      "dogru_cevap": "E",
+      "unite": 3,
+      "aciklama": "153 Ticari Mallar hesabı ve 191 İndirilecek KDV hesabı borçlu çalışırken, 320 Satıcılar hesabı alacaklı çalıştırılır."
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "İşletme, satıcıya olan 10.000 TL'lik borcuna karşılık işletmede bulunan 10.000 TL'lik bir müşteri çekini ciro etmiş ve göndermiştir. Buna göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Alınan çekler borçlu 10.000 TL, satıcılar alacaklı 10.000 TL",
+        "B": "Satıcılar alacaklı 10.000 TL, alıcılar borçlu 10.000 TL",
+        "C": "Satıcılar borçlu 10.000 TL, alınan çekler alacaklı 10.000 TL",
+        "D": "Satışlar borçlu, verilen çekler ve ödeme emirleri alacaklı 10.000 TL",
+        "E": "Borç senetleri borçlu 10.000 TL, alacak senetleri alacaklı 10.000 TL"
+      },
+      "dogru_cevap": "C",
+      "unite": 11
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "I. Kâr etmek.\nII. Topluma hizmet etmek.\nIII. Müşterilerinin kârını artırmak.\nIV. Faaliyetlerini uzun süre devam ettirmek.\nYukarıdakilerden hangileri işletmelerin temel amaçları arasında yer alır?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "unite": 1,
+      "aciklama": "İşletmelerin temelde üç amacı vardır. Bunlar; kâr etmek, topluma hizmet etmek ve faaliyetlerini uzun süre devam ettirmektir."
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Bağlı ortaklıklardan alacaklar hesabını kullanan bağlı ortaklıkların sermaye tutarı aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "%10'dan az",
+        "B": "%10'dan fazla",
+        "C": "%10-%50",
+        "D": "%50'den az",
+        "E": "%50'den fazla"
+      },
+      "dogru_cevap": "E",
+      "unite": 7,
+      "aciklama": "Ortak olunan firmanın sermayesinin %10-%50 arasında sermaye ortaklığı elde edilmişse bu o firmaya iştiraktir. %50'den fazla ise bu oran, artık bu firma bir bağlı ortaklıktır."
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "İmtiyaz, patent, lisans, ticari marka ve unvan gibi bir bedel ödenerek elde edilen kullanma, yararlanma gibi yetkiler dolayısıyla yapılan harcamaları kapsayan hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Şerefiye",
+        "B": "Haklar",
+        "C": "Özel maliyetler",
+        "D": "Araştırma ve geliştirme giderleri",
+        "E": "Yapılmakta olan yatırımlar"
+      },
+      "dogru_cevap": "B",
+      "unite": 9
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Kira gelirinin elde edilmesinde, kirayı veren taraf şirket gibi tüzel kişi ise ayrıca aşağıdaki hangi hesabın dikkate alınması gerekir?",
+      "secenekler": {
+        "A": "Kasa/Banka hesabı",
+        "B": "Ödenecek vergi ve fonlar hesabı",
+        "C": "Hesaplanan KDV hesabı",
+        "D": "İndirilecek KDV hesabı",
+        "E": "Peşin ödenen vergi ve fonlar hesabı"
+      },
+      "dogru_cevap": "C",
+      "unite": 13
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "I. tertip yedek akçe için eldeki net kârın % kaçının ayrılması gerekir?",
+      "secenekler": {
+        "A": "3",
+        "B": "5",
+        "C": "10",
+        "D": "15",
+        "E": "20"
+      },
+      "dogru_cevap": "B",
+      "unite": 12
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Yıl sonunda menkul kıymet ihraç farkındaki tutar aşağıdaki hangi hesaba devredilerek kapatılır?",
+      "secenekler": {
+        "A": "Tahvil anapara borç taksit ve faizleri",
+        "B": "Uzun vadeli kredilerin anapara taksitleri ve faizleri",
+        "C": "Çıkarılmış bonolar ve senetler",
+        "D": "Gider tahakkukları",
+        "E": "Finansman giderleri"
+      },
+      "dogru_cevap": "E",
+      "unite": 10
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "VUK (Vergi Usul Kanunu)'un işe başlamayı bildirimine göre işe başlayanlar, keyfiyeti vergi dairesine bildirmeye mecburdurlar. Buna göre aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Vergiye tabi ticaret ve sanat erbabı işe başlamayı bildirmeli",
+        "B": "Serbest meslek erbabı işe başlamayı bildirmeli",
+        "C": "Kurumlar vergisi mükellefleri işe başlamayı bildirmeli",
+        "D": "Kolektif ve adi şirket ortaklarıyla komandit şirketlerin komandite ortakları işe başlamayı bildirmeli",
+        "E": "Öteden beri iş yapan serbest meslek erbabı işe başlamayı bildirmeli"
+      },
+      "dogru_cevap": "E",
+      "unite": 14
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Yevmiye kaydıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Yevmiye kayıtları yapılırken en azından bir hesap borçlandırılıp diğer bir hesap alacaklandırılmasına basit madde denir.",
+        "B": "Bir hesabın borcuna, birkaç hesabın alacağına veya birkaç hesabın borcuna, bir hesabın alacağına kayıt yapılmasına birleşik madde denir.",
+        "C": "Çift taraflı kayıt tekniğinin doğal sonucu olarak yevmiye maddesindeki borçlu ve alacaklı sütuna kaydedilen rakamların toplamları birbirine eşit olmalıdır.",
+        "D": "Birkaç hesabın borçlandırılıp birkaç hesabın da alacaklandırılmasına karışık madde denir.",
+        "E": "Yevmiye defterindeki \"yekûn\" ve \"nakli yekûn\" rakamlarının birbirine eşit olması gerekmez."
+      },
+      "dogru_cevap": "E",
+      "unite": 5,
+      "aciklama": "Yevmiye defterinin sayfa bitimi sonucunda, söz konusu sayfanın borçlu ve alacaklı sütun rakamları ayrı ayrı toplanır ve \"yekûn\" ya da toplam olarak kaydedilir. Bu toplamlar sonraki sayfanın üst kısmına yani ilk satıra \"Nakli yekûn\" ya da \"Aktarılan Toplam\" olarak yazılır. Tabii ki, yine borçlu ve alacaklı sütunların toplamları birbirine eşit olmalıdır."
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Aşağıdakilerden hangisi bir faaliyetin ticari faaliyet olarak değerlendirilebilmesi için gereken özelliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Emek-sermaye özelliği",
+        "B": "Devamlılık özelliği",
+        "C": "Organizasyon özelliği",
+        "D": "İş yeri metrekare özelliği",
+        "E": "Gelir ve kazanç elde etme özelliği"
+      },
+      "dogru_cevap": "D",
+      "unite": 14
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": ".......... bir işletmenin elindeki sermayesini mala yatırması, bu malı satması ve alacaklarını tahsil edip tekrar paraya dönüştürmesidir.\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "Muhasebe",
+        "B": "Bilanço",
+        "C": "Gelir tablosu",
+        "D": "Ticari döngü",
+        "E": "Temel muhasebe eşitliği"
+      },
+      "dogru_cevap": "D",
+      "unite": 2,
+      "aciklama": "Ticari döngü, bir işletmenin elindeki sermayesini mala yatırması, bu malı satması ve alacaklarını tahsil edip tekrar paraya dönüştürmesidir."
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Ortaklara dağıtılacak kâr payının .......... kadarının II. tertip yedek akçe olarak ayrılması zorunludur.\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "1/10'u",
+        "B": "2/5'i",
+        "C": "1/3'ü",
+        "D": "2/3'ü",
+        "E": "1/5'i"
+      },
+      "dogru_cevap": "A",
+      "unite": 12,
+      "aciklama": "Ortaklara dağıtılacak kâr payının 1/10'u kadarının II. tertip yedek akçe olarak ayrılması zorunludur."
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Krediyi alanın imzasından başka hiçbir teminata bağlanmamış bulunan, ticari itibara güvenilerek verilen kredi türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kapalı kredi",
+        "B": "Açık kredi",
+        "C": "Kefalet karşılığı kredi",
+        "D": "İpotek karşılığı kredi",
+        "E": "Maddi teminat karşılığı kredi"
+      },
+      "dogru_cevap": "B",
+      "unite": 10
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Birim maliyeti düşük çeşit sayısı fazla malların satıldığı marketler vb. işletmelerde ticari malların takibinde (muhasebeleştirilmesinde) aşağıdaki hangi yöntem kullanılır?",
+      "secenekler": {
+        "A": "Sürekli Envanter Yöntemi",
+        "B": "Aralıklı (Dönem sonu) Envanter Yöntemi",
+        "C": "Amortisman Yöntemi",
+        "D": "Endirekt Kayıt Yöntemi",
+        "E": "Satış Yöntemi"
+      },
+      "dogru_cevap": "B"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "sinav_adi": "Genel Muhasebe - Bütünleme Sınavı (2023-2024)",
+  "ders_kodu": "ISL1101",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Faaliyetine öteden beri devam eden işletmelerde 1 Ocak'ta düzenlenen bilanço aşağıdakilerden hangisiyle ifade edilir?",
+      "secenekler": {
+        "A": "Ara bilançosu",
+        "B": "Dönem sonu bilançosu",
+        "C": "Envanter bilançosu",
+        "D": "Dönem başı bilançosu",
+        "E": "İşletme bilançosu"
+      },
+      "dogru_cevap": "D",
+      "unite": 5
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "İşletmeler, satış yapabilmek, satışlarını artırabilmek için bazı giderlere katlanırlar. İşletmelerde satış faaliyetiyle ilgili tüm giderler aşağıdaki hesaplardan hangisinin borcuna kaydedilmektedir?",
+      "secenekler": {
+        "A": "153 Ticari Mallar",
+        "B": "610 Satıştan İadeler",
+        "C": "621 Satılan Ticari Mallar Maliyeti",
+        "D": "760 Pazarlama, Satış ve Dağıtım Giderleri",
+        "E": "157 Diğer Stoklar"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Tek düzen hesap çerçevesinde hesap kodlamasında 1, 10 ve 100 sırasıyla hangi kavramları ifade etmektedir?",
+      "secenekler": {
+        "A": "1 Kasa, 10 Dönen Varlıklar, 100 Hazır Değerler",
+        "B": "1 Hazır Değerler, 10 Dönen Varlıklar, 100 Kasa",
+        "C": "1 Dönen Varlıklar, 10 Hazır Değerler, 100 Kasa",
+        "D": "1 Hazır Değerler, 10 Kasa, 100 Dönen Varlıklar",
+        "E": "1 Kasa, 10 Hazır Değerler, 100 Dönen Varlıklar"
+      },
+      "dogru_cevap": "C",
+      "unite": 3,
+      "aciklama": "1 Dönen Varlıklar, 10 Hazır Değerler, 100 Kasa."
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Tek düzen hesap planındaki hesap kodları dikkate alındığında gelir tablosu hesapları hangi rakam ile başlamaktadır?",
+      "secenekler": {
+        "A": "4",
+        "B": "6",
+        "C": "7",
+        "D": "3",
+        "E": "5"
+      },
+      "dogru_cevap": "B",
+      "unite": 13,
+      "aciklama": "Gelir tablosu hesapları 6 ile başlayan kodlarla ifade edilmektedir."
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "İşletmenin esas faaliyetleri ile ilgili olarak doğan borçlar aşağıdaki hangi hesap grubunda raporlanır?",
+      "secenekler": {
+        "A": "Ticari borçlar",
+        "B": "Yatırım faaliyetlerinden borçlar",
+        "C": "Diğer borçlar",
+        "D": "Mali borçlar",
+        "E": "İlgili taraflara borçlar"
+      },
+      "dogru_cevap": "A",
+      "unite": 11,
+      "aciklama": "İşletmenin esas faaliyetlerinden doğan borçları, ticari borçlar grubu hesaplarında izlenir."
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "İşletmede, yapımı süren ve tamamlandığında ilgili maddi duran varlık hesabına aktarılacak olan, her türlü madde ve malzeme ile işçilik ve genel giderlerle ilgili harcamaların izlendiği hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Demirbaşlar Hesabı",
+        "B": "Yapılmakta Olan Yatırımlar Hesabı",
+        "C": "Tesis, Makine ve Cihazlar Hesabı",
+        "D": "Yeraltı ve Yerüstü Düzenleri Hesabı",
+        "E": "Kuruluş ve Örgütlenme Giderleri"
+      },
+      "dogru_cevap": "B",
+      "unite": 9,
+      "aciklama": "İşletmede, yapımı süren ve tamamlandığında ilgili maddi duran varlık hesabına aktarılacak olan, her türlü madde ve malzeme ile işçilik ve genel giderlerle ilgili harcamaların izlendiği hesap, Yapılmakta Olan Yatırımlar Hesabıdır."
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Menkul Kıymet İhraç Farkları Hesabı, dönem sonunda aşağıda verilen hesapların hangisine devredilerek kapatılır?",
+      "secenekler": {
+        "A": "Bankalar",
+        "B": "Menkul Kıymet İhraç Farkları (-)",
+        "C": "Komisyon Giderleri",
+        "D": "Finansman Giderleri",
+        "E": "Çıkarılmış Bonolar ve Senetler"
+      },
+      "dogru_cevap": "D",
+      "unite": 10,
+      "aciklama": "Menkul kıymet ihraç farkları hesabı, dönem sonunda finansman giderleri hesabına devredilerek kapatılır."
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Öz kaynak yönteminde iştirakler kayıt altına alınırken aşağıdaki yöntemlerden hangisi kullanılmaktadır?",
+      "secenekler": {
+        "A": "Emsal değeri",
+        "B": "Maliyet değeri",
+        "C": "Vergi değeri",
+        "D": "Öz kaynak yöntemi",
+        "E": "Tasarruf değeri"
+      },
+      "dogru_cevap": "B",
+      "unite": 9,
+      "aciklama": "Öz kaynak yönteminde iştirakler maliyet değerleri ile kayıt altına alınır."
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Gelir Vergisi Kanunu'na göre aşağıdakilerden hangisi bir faaliyetin ticari faaliyet olarak değerlendirilebilmesi için taşıması gereken özelliklerden biri değildir?",
+      "secenekler": {
+        "A": "Organizasyon özelliği",
+        "B": "Devamlılık özelliği",
+        "C": "Emek-sermaye özelliği",
+        "D": "Sosyal fayda sağlama özelliği",
+        "E": "Gelir ve kazanç elde etme özelliği"
+      },
+      "dogru_cevap": "D",
+      "unite": 14,
+      "aciklama": "Bir faaliyetin ticari faaliyet olarak kabul edilebilmesi için, belirli bir eğitime sahip olmak gerekli değildir."
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "I. Borçlar geçmişte olan işlemlerin veya gerçekleşen diğer olayların neticesinde oluşur.\nII. Muhasebenin genel kabul görmüş ilkeleri ve bilanço ilkelerine göre, bir yıl içerisinde ödenecek borçlar kısa vadeli ve bir yıldan daha fazla sürede ödenecek borçlar ise uzun vadelidir.\nIII. Uzun vadeli borçlardan vadeleri bir yılın altına düşenler, kısa vadeli borçlar grubuna aktarılırlar.\nYukarıda borçlar ile ilgili verilen ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "II ve III",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "31 Aralık itibarıyla cüzdanda bulunan 10.000 TL'lik alacak senetleri için 1.000 TL reeskont hesaplanmıştır. Bu durumda senetlerin tasarruf (peşin) değeri kaç TL'dir?",
+      "secenekler": {
+        "A": "8.000 TL",
+        "B": "7.000 TL",
+        "C": "10.000 TL",
+        "D": "11.000 TL",
+        "E": "9.000 TL"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "I. Hisse senedi iptal kârları\nII. Hisse senedi ihraç primleri\nIII. Olağanüstü yedekler\nYukarıdakilerden hangisi ya da hangileri sermaye yedeğidir?",
+      "secenekler": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "Yalnız I",
+        "D": "Yalnız III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "A",
+      "unite": 12,
+      "aciklama": "Hisse senedi iptal kârları ve hisse senedi ihraç primleri sermaye yedeğidir."
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "İşletmenin borçları ve sermayesi işletmenin aşağıdaki hangi yapısını gösterir?",
+      "secenekler": {
+        "A": "Aktif yapısını",
+        "B": "Finansal yapısını",
+        "C": "Bir dönemlik bilançosunu",
+        "D": "Gelir tablosunu",
+        "E": "Ekonomik yapısını"
+      },
+      "dogru_cevap": "B",
+      "unite": 1
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Aşağıdakilerden hangisi muhasebenin temel kavramlarından biri değildir?",
+      "secenekler": {
+        "A": "Tarihsellik kavramı",
+        "B": "Dönemsellik kavramı",
+        "C": "İşletmenin sürekliliği kavramı",
+        "D": "Kişilik kavramı",
+        "E": "İhtiyatlılık kavramı"
+      },
+      "dogru_cevap": "A",
+      "unite": 2
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "İşletmeler banka kredisi kullandıklarında katlandıkları faiz giderlerini aşağıdaki hesaplardan hangisine kaydetmektedirler?",
+      "secenekler": {
+        "A": "Genel yönetim giderleri",
+        "B": "İşletme giderleri",
+        "C": "Finansman giderleri",
+        "D": "Üretim giderleri",
+        "E": "Kambiyo giderleri"
+      },
+      "dogru_cevap": "C",
+      "unite": 10,
+      "aciklama": "İşletmeler banka kredisi kullandıklarında katlandıkları faiz giderlerini finansman giderleri hesabına kaydederler."
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Aşağıdakilerden hangisi 157 Diğer Stoklar Hesabı'na kaydedilebilecek stoklar arasında yer almaz?",
+      "secenekler": {
+        "A": "Alımı yapılmış ancak henüz işletmeye ulaşmamış mallar",
+        "B": "Ekonomik değer kaybına uğramış mallar",
+        "C": "Komisyoncuya satılması için gönderilmiş mallar",
+        "D": "Fiziksel değer kaybına uğramış mallar",
+        "E": "Üretime gönderilmiş mallar"
+      },
+      "dogru_cevap": "E",
+      "unite": 8,
+      "aciklama": "Fiziksel ya da ekonomik olarak değer kaybına uğramış mallar, komisyoncuya satılması için gönderilen mallar ve alımı yapılmış, henüz yolda olan mallar, 157 Diğer Stoklar hesabında takip edilirler."
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Aşağıdakilerden hangisi faydalı finansal bilgilerin niteliksel özellikleri arasında yer almaz?",
+      "secenekler": {
+        "A": "Değiştirilemezlik",
+        "B": "Önemlilik",
+        "C": "Karşılaştırılabilirlik",
+        "D": "İhtiyaca uygunluk",
+        "E": "Gerçeğe uygun sunum"
+      },
+      "dogru_cevap": "A",
+      "unite": 4,
+      "aciklama": "Faydalı finansal bilgilerin niteliksel özellikleri arasında değiştirilemezlik diye bir özellik yoktur."
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "I. Kira gelirinde kiraya veren tüzel kişi olması hâlinde (şirket) hesaplanan KDV'nin dikkate alınması gerekir.\nII. Kira geliri kiraya verenin tüzel kişi/şirket ve gerçek kişi oluşuna göre farklılık gösterir.\nIII. Kiraya veren gerçek kişi ise, bu durumda KDV hesaplanmayıp sadece gelir vergisi (stopaj) hesaplanır.\nYukarıda kira geliri ile ilgili verilen ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "II ve III",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "Yalnız I",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Satılan mal veya yapılan iş karşılığında müşterinin aldığı mal/hizmet tutarını göstermek üzere malı satan veya işi yapan tüccar tarafından müşteriye verilen ticari vesika aşağıdakilerden hangisinde doğru olarak ifade edilmiştir?",
+      "secenekler": {
+        "A": "Senet",
+        "B": "Bono",
+        "C": "Fatura",
+        "D": "Çek",
+        "E": "Makbuz"
+      },
+      "dogru_cevap": "C",
+      "unite": 14,
+      "aciklama": "Fatura, satılan mal veya yapılan iş karşılığında müşterinin aldığı mal/hizmet tutarını göstermek üzere malı satan veya işi yapan tüccar tarafından müşteriye verilen ticari vesikadır."
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Aşağıdaki hesaplardan hangisi öz kaynaklar grubu içerisinde yer almaz?",
+      "secenekler": {
+        "A": "Yasal yedekler",
+        "B": "Dönem net kârı",
+        "C": "Özel fonlar",
+        "D": "Hisse senedi iptal kârları",
+        "E": "Satılan ticari malların maliyeti"
+      },
+      "dogru_cevap": "E",
+      "unite": 12
+    }
+  ]
+}

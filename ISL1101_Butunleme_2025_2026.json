@@ -1,0 +1,246 @@
+{
+  "sinav_adi": "Genel Muhasebe - Bütünleme Sınavı (2025-2026)",
+  "ders_kodu": "ISL1101",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Bir işletme iştirak olarak başka bir işletmenin sermayesine en fazla yüzde kaç oranında katılabilir?",
+      "secenekler": {
+        "A": "%40",
+        "B": "%50",
+        "C": "%30",
+        "D": "%10",
+        "E": "%20"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "I. Satışların maliyeti\nII. Diğer faaliyetlerden olağan gider ve zararlar\nIII. Olağan dışı gider ve zararlar\nYukarıdaki maliyet, gider ve zarar hesaplarından hangisi ya da hangileri, Tek Düzen Hesap Planı'nda yer alan giderleri oluşturmaktadır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Dönem içinde tahakkuk etmiş ancak henüz ödemesi yapılmamış olan, son aya ait elektrik, su, telefon ücreti gibi giderler aşağıdaki hangi esasa göre gider kayıtlarının yapılması gerekir?",
+      "secenekler": {
+        "A": "Dönem kazancı esası",
+        "B": "Tahakkuk esasına göre",
+        "C": "Dönemselliğe göre",
+        "D": "Doğruluğa göre",
+        "E": "Giderleştirme esası"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "İşletme 21.11.20.. tarihinde Gençlik ve Spor Genel Müdürlüğünün açmış olduğu \"kapalı spor salonu\" ihalesine girebilmek için istenen 120.000 TL tutarlı teminat mektubunu, çalışmakta olduğu A Bankasına müracaat ederek almış ve bunun için 1.000 TL komisyonu ödemiştir. Teminat mektubu nedeniyle ödenen komisyon için yapılacak muhasebe kaydı ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Kasa hesabı borçlu 1.000 TL",
+        "B": "Kasa hesabı alacaklı 120.000 TL",
+        "C": "Finansman Giderleri hesabı borçlu 1.000 TL",
+        "D": "Finansman Giderleri hesabı borçlu 120.000 TL",
+        "E": "Bankalar hesabı borçlu 1.000 TL"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Varlıklarda artış ve ilk kaydın borcuna yazıldığı genellikle borç kalanı veren hesaplara ne ad verilir?",
+      "secenekler": {
+        "A": "Sonuç hesapları",
+        "B": "Kaynak hesapları",
+        "C": "Nazım hesaplar",
+        "D": "Varlık hesapları",
+        "E": "Hesap kapatma"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Temel muhasebe eşitliği veya bilanço eşitliği olarak adlandırılan eşitlik, aşağıdakilerden hangisinde tam olarak ifade edilmiştir?",
+      "secenekler": {
+        "A": "Mevcutlar + Alacaklar = Varlıklar + Sermaye",
+        "B": "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "C": "Mevcutlar + Alacaklar = Varlıklar + Borçlar",
+        "D": "Varlıklar + Alacaklar = Mevcutlar + Borçlar",
+        "E": "Mevcutlar + Borçlar = Varlıklar + Sermaye"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "İşletmenin borçları ve sermayesi işletmenin aşağıdaki hangi yapısını gösterir?",
+      "secenekler": {
+        "A": "Gelir tablosunu",
+        "B": "Ekonomik yapısını",
+        "C": "Aktif yapısını",
+        "D": "Bir dönemlik bilançosunu",
+        "E": "Finansal yapısını"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Bir ödeme yapmak amacıyla, banka hesabına dayalı olarak çek düzenlemek, imzalamak işlemi aşağıdakilerden hangisinde doğru olarak ifade edilmiştir?",
+      "secenekler": {
+        "A": "Tahvil hazırlamak",
+        "B": "Poliçe hazırlamak",
+        "C": "Temettü dağıtmak",
+        "D": "Çek keşide etmek",
+        "E": "Bono düzenlemek"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "İştiraklerdeki sermaye payları hesabında aranan asgari yüzde oranını taşımadığı için iştiraklerde yer almayan ancak uzun vadede elde tutulması amaçlanan hisse senedi veya hisse senedi dışında uzun vadeli amaçlarla tutulan menkul kıymetlerdir. Tanımı yapılan hesap aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Bağlı menkul kıymetler",
+        "B": "İştirak yatırımcılar",
+        "C": "Bağlı sözleşmeler",
+        "D": "İştirak",
+        "E": "Bağlı ortaklık"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "İşletmelerin mal satın alırken ödedikleri KDV (Katma Değer Vergisi) hangi hesapta takip edilir?",
+      "secenekler": {
+        "A": "Devreden KDV hesabı",
+        "B": "Pazarlama satış dağıtım giderleri hesabı",
+        "C": "Genel yönetim giderleri hesabı",
+        "D": "Hesaplanan KDV hesabı",
+        "E": "İndirilecek KDV hesabı"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Bir işletmenin, bilanço günündeki mevcutlarını, alacaklarını ve borçlarını saymak, ölçmek, tartmak ve değerlendirmek suretiyle kesin bir şekilde ve müfredatlı olarak tespit etmesine ne ad verilir?",
+      "secenekler": {
+        "A": "Kayıtlama",
+        "B": "Envanter",
+        "C": "Mizan",
+        "D": "Tahakkuk",
+        "E": "Analiz"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Kiralanan gayrimenkullerin geliştirilmesi veya ekonomik değerinin sürekli olarak artırılması amacıyla yapılan giderler ile (normal bakım, onarım ve temizleme giderleri hariç) bu gayrimenkulün kullanılması için yapılıp kira süresinin sonunda mal sahibine bırakılacak olan varlıkların bedellerini kapsayan hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Haklar",
+        "B": "Kuruluş ve örgütlenme giderleri",
+        "C": "Yapılmakta olan yatırımlar",
+        "D": "Özel maliyetler",
+        "E": "Şerefiye"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "VUK'ta düzenlenen kayıt nizamı ve defter tasdikleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Kayıt ve belgelerde Türkçe ifade ve Türk para birimi kullanılır.",
+        "B": "Tutulması mecburi defterler mürekkeple veya makine ile yazılır.",
+        "C": "Kayıtlar arasında usulen yazılmaya mahsus olan satırlar, çizilmeksizin boş bırakılamaz ve atlanamaz.",
+        "D": "Bir defter kaydını kazımak, çizmek veya silmek, daksil vb. kullanmak suretiyle, okunamaz bir hâle getirmek yasaktır.",
+        "E": "İşlemler defterlere zamanından önce kaydedilir."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Yıl içinde 193 Peşin Ödenen Vergi ve Fonlar Hesabı'nın borcuna yazılan peşin ödenmiş vergiler, yıl sonunda aşağıdaki hesaplardan hangisine devredilir?",
+      "secenekler": {
+        "A": "371 Dönem Kârının Peşin Ödenen Vergi ve Diğer Yasal Yükümlülükleri",
+        "B": "692 Dönem Net Kârı veya Zararı",
+        "C": "100 Kasa Hesabı",
+        "D": "580 Geçmiş Dönem Zararları",
+        "E": "370 Dönem Kârı Vergi ve Diğer Yasal Yükümlülükler Karşılığı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "\"Aralıklı Envanter Yöntemi\"nin uygulandığı bir işletmede ticari mallar hesabının dönem sonu borç toplamı 150.000 TL, alacak toplamı ise 15.000 TL'dir. Dönem sonu envanter (sayım sonucu) bilgilerine göre işletmede 25.000 TL mal bulunmaktadır. Bu bilgilere göre yapılacak dönem sonu kaydında aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+      "secenekler": {
+        "A": "Satılan ticari malların maliyeti hs. 150.000 TL borçlu",
+        "B": "Satılan ticari malların maliyeti hs. 150.000 TL alacaklı",
+        "C": "Satılan ticari malların maliyeti hs. 110.000 TL borçlu",
+        "D": "Ticari mallar hesabı 110.000 TL borçlu",
+        "E": "Genel yönetim giderleri hs. 110.000 TL borçlu"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Uzun vadeli ortak olmak amacıyla alınan hisselerin oranının %10'dan az olması hâlinde alınan hisse senetleri hangi hesapta izlenir?",
+      "secenekler": {
+        "A": "Diğer Mali Duran Varlıklar",
+        "B": "Hisse Senetleri Hesabı",
+        "C": "İştirakler",
+        "D": "Bağlı Menkul Kıymetler",
+        "E": "Bağlı Ortaklıklar"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Bir işletme dönem sonunda 12.000 TL tutarında kâr elde edip bu kârı ortaklara dağıtmadan sermayeye eklemiştir. Aşağıdaki kayıtlardan hangisinde dönem sonu kârının sermayeye eklendiği kayıt doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Dönem Net Kârı hesabı 12.000 TL borçlu, Sermaye hesabı 12.000 TL alacaklı",
+        "B": "Sermaye hesabı 12.000 TL borçlu, Kasa hesabı 12.000 TL alacaklı",
+        "C": "Kasa hesabı 12.000 TL borçlu, Sermaye hesabı 12.000 TL alacaklı",
+        "D": "Ödenmemiş Sermaye hesabı 12.000 TL borçlu, Sermaye hesabı 12.000 TL alacaklı",
+        "E": "Sermaye hesabı 12.000 TL borçlu, Dönem Net Kârı hesabı 12.000 TL alacaklı"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "İşletmelerin ticari faaliyetleri nedeniyle ortaya çıkan alacaklarına karşılık aldığı bono ve poliçeler hangi hesapta izlenir?",
+      "secenekler": {
+        "A": "120 Alıcılar",
+        "B": "221 Alacak Senetleri",
+        "C": "121 Alacak Senetleri",
+        "D": "320 Satıcılar",
+        "E": "220 Alıcılar"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Aşağıdakilerden hangisi bono hazırlarken bulunması gereken unsurlar arasında yer almaz?",
+      "secenekler": {
+        "A": "Borçlunun adı ve soyadı",
+        "B": "Düzenleyenin imzası",
+        "C": "Senedin düzenlendiği tarih ve yer",
+        "D": "Ödeme yeri",
+        "E": "Ödeme vadesi"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Aşağıdakilerden hangisi bir faaliyetin ticari faaliyet olarak değerlendirilebilmesi için gereken özelliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Organizasyon özelliği",
+        "B": "Emek-sermaye özelliği",
+        "C": "İş yeri metrekare özelliği",
+        "D": "Devamlılık özelliği",
+        "E": "Gelir ve kazanç elde etme özelliği"
+      },
+      "dogru_cevap": "C"
+    }
+  ]
+}
