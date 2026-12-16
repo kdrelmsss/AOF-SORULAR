@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.YAZ19-20.pdf",
+  "course": "Matematik I",
+  "exam_info": "2019-2020 Yaz Okulu Sınavı (ATA-AÖF ALMS)",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "2^k = 8 ve 3^m = 81 ise k.m kaçtır?",
+      "options": {
+        "a": "12",
+        "b": "6",
+        "c": "3",
+        "d": "2",
+        "e": "1"
+      },
+      "answer": "a",
+      "explanation": null
+    },
+    {
+      "number": 2,
+      "question": "4x - 10y + 20 = 10 lineer denkleminin bir çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "(0, 2)",
+        "b": "(0, 5)",
+        "c": "(2, 0)",
+        "d": "(5, 0)",
+        "e": "(2, 5)"
+      },
+      "answer": "a",
+      "explanation": null
+    },
+    {
+      "number": 3,
+      "question": "f(x) = x + 1, g(x) = x^2 - 2 ise (gof)(1) işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "3",
+        "e": "4"
+      },
+      "answer": "c",
+      "explanation": null
+    },
+    {
+      "number": 4,
+      "question": "log_5(x - 5) = 2 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "2",
+        "b": "5",
+        "c": "10",
+        "d": "15",
+        "e": "30"
+      },
+      "answer": "e",
+      "explanation": null
+    },
+    {
+      "number": 5,
+      "question": "lim_{x -> 0} √(2x^4 + 5x^3 + 4x + 9) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "5",
+        "e": "9"
+      },
+      "answer": "b",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "5 / (x + 5) = 5 / (2x - 10) denklemini sağlayan x kaçtır?",
+      "options": {
+        "a": "5",
+        "b": "10",
+        "c": "15",
+        "d": "20",
+        "e": "25"
+      },
+      "answer": "c",
+      "explanation": null
+    },
+    {
+      "number": 7,
+      "question": "f(x) = (2x + 4)^2 ise f'(0) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "16",
+        "b": "8",
+        "c": "4",
+        "d": "2",
+        "e": "0"
+      },
+      "answer": "a",
+      "explanation": null
+    },
+    {
+      "number": 8,
+      "question": "√112 / √7 işleminin sonucu kaçtır?",
+      "options": {
+        "a": "3",
+        "b": "4",
+        "c": "5",
+        "d": "6",
+        "e": "7"
+      },
+      "answer": "b",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "A = {a, c, 2, 3} ve B = {a, b, 2} olduğuna göre A ∩ B kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "{a, 2}",
+        "b": "{a, b, c, 2, 3}",
+        "c": "{a, 3}",
+        "d": "{c, 3}",
+        "e": "{c, 2, 3}"
+      },
+      "answer": "a",
+      "explanation": null
+    },
+    {
+      "number": 10,
+      "question": "x^2 - 3x + 2m = 0 denkleminin köklerinden biri x_1 = 2 ise m değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "3",
+        "b": "2",
+        "c": "1",
+        "d": "-1",
+        "e": "-2"
+      },
+      "answer": "c",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "2x - 6(x - 2) = 2(1 - x) denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "1",
+        "b": "1/2",
+        "c": "3",
+        "d": "3/2",
+        "e": "5"
+      },
+      "answer": "e",
+      "explanation": null
+    },
+    {
+      "number": 12,
+      "question": "x^2 - 3x + 2 < 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "(-∞, 1) ∪ (2, +∞)",
+        "b": "(-∞, -1)",
+        "c": "[2, +∞)",
+        "d": "(-2, -1)",
+        "e": "(1, 2)"
+      },
+      "answer": "e",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "x + y + 3 = 0 ve 3x - y + 1 = 0 doğrularının kesişme noktası aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "(-1, 2)",
+        "b": "(-1, -2)",
+        "c": "(1, -2)",
+        "d": "(1, 2)",
+        "e": "(2, 1)"
+      },
+      "answer": "b",
+      "explanation": null
+    },
+    {
+      "number": 14,
+      "question": "Toplam gelir R = 30x, toplam maliyet C = 10x + 600 biçiminde veriliyor. Kaçıncı üründen sonra kâra geçilecektir?",
+      "options": {
+        "a": "28",
+        "b": "30",
+        "c": "32",
+        "d": "34",
+        "e": "36"
+      },
+      "answer": "b",
+      "explanation": null
+    },
+    {
+      "number": 15,
+      "question": "Gülce cebindeki paranın 1/5'ini Ahmet'e, kalan parasının 3/4'ünü Beril'e veriyor. Geriye 1200 lirası kaldığına göre Gülce'nin başlangıçta kaç lirası vardır?",
+      "options": {
+        "a": "6000",
+        "b": "5500",
+        "c": "4250",
+        "d": "3200",
+        "e": "2800"
+      },
+      "answer": "a",
+      "explanation": null
+    },
+    {
+      "number": 16,
+      "question": "x miktarı göstermek üzere bir malın toplam maliyet fonksiyonu C(x) = -x^2 + 60x + 100 olarak veriliyor. Bu durumda maksimum maliyet aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "1000",
+        "b": "1200",
+        "c": "1500",
+        "d": "2000",
+        "e": "4000"
+      },
+      "answer": "a",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "2^(3x - 6) = 8^2 ise x'in değeri kaçtır?",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "5",
+        "e": "6"
+      },
+      "answer": "c",
+      "explanation": null
+    },
+    {
+      "number": 18,
+      "question": "|2x - 1| < 11 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "a": "(-5, 10)",
+        "b": "[-5, 6)",
+        "c": "(-10, 6]",
+        "d": "(-∞, 6]",
+        "e": "(-5, 6)"
+      },
+      "answer": "e",
+      "explanation": null
+    },
+    {
+      "number": 19,
+      "question": "Bir malın alış fiyatı x lira ve satış fiyatı y liradır. Satış için iki durum söz konusudur. I. Durum: y = 4x + 1400, II. Durum: y = 9x - 1100. II. Durum, I. Durumdan daha kârlı ise x tamsayı olarak en az kaç lira olmalıdır?",
+      "options": {
+        "a": "500",
+        "b": "501",
+        "c": "502",
+        "d": "503",
+        "e": "504"
+      },
+      "answer": "b",
+      "explanation": null
+    },
+    {
+      "number": 20,
+      "question": "f(x) = x^2 + 5x + 5 parabolü üzerinde bir noktanın koordinatları toplamı minimum kaç olur?",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "-1",
+        "d": "-3",
+        "e": "-4"
+      },
+      "answer": "e",
+      "explanation": null
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.YAZ25-26.pdf",
+  "course": "Matematik I",
+  "exam_info": "2025-2026 Yaz Okulu ve Mezuniyet Üç Ders Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Bir üçgenin tabanı ve bu tabana ait yüksekliğinin toplamı 16 br ise bu üçgenin maksimum alanı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "64",
+        "B": "16",
+        "C": "36",
+        "D": "32",
+        "E": "81"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 2,
+      "question": "f(x) = (3x + 5) / (x^2 - x - 6) fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{3, 5, -6}",
+        "B": "{2, 3}",
+        "C": "R / {-2, 3}",
+        "D": "(-∞, -2) ∪ (3, ∞)",
+        "E": "(-2, 3)"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 3,
+      "question": "Toplam gelir R = 50x ve toplam maliyet C = 10x + 1600 biçiminde veriliyor. Ürünün başabaş düzeyi olan x değeri nedir?",
+      "options": {
+        "A": "10",
+        "B": "50",
+        "C": "20",
+        "D": "40",
+        "E": "30"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 4,
+      "question": "(x^2 + x - 2) / (x^2 - x - 2) > 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(-∞, -2) ∪ (-1, 1] ∪ (2, ∞)",
+        "B": "(-∞, -2) ∪ [-1, 1] ∪ (3, ∞)",
+        "C": "(-∞, -2) ∪ (-1, 1) ∪ (2, ∞)",
+        "D": "(-∞, -2) ∪ [-1, 1] ∪ (2, ∞)",
+        "E": "(-∞, -2) ∪ [-1, 1) ∪ (2, ∞)"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 5,
+      "question": "E = {a, b, c, k, 7, 9}, A = {b, k, 7, 9} ve B = {a, c, k, 7, 9} olduğuna göre A' ∩ B kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{a, c, k, 9}",
+        "B": "{a, c}",
+        "C": "{a, c, 7}",
+        "D": "{c, k, 9}",
+        "E": "{c, 7, 9}"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "A ve B iki küme olsun. s(A) = 3s(B), s(A ∩ B) = 5 ve s(A \\ B) = 16 ise A ∪ B kümesinin eleman sayısı kaçtır?",
+      "options": {
+        "A": "21",
+        "B": "22",
+        "C": "24",
+        "D": "20",
+        "E": "23"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 7,
+      "question": "f: R -> R, f(x) = 3x - 2 fonksiyonu veriliyor. f(0) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "5",
+        "B": "-5",
+        "C": "-2",
+        "D": "3",
+        "E": "2"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 8,
+      "question": "27^(2x - 1) = 9^(5 + x) üslü denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "13/4",
+        "B": "4/7",
+        "C": "7/4",
+        "D": "-13/4",
+        "E": "13/8"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "Toplam gelir R = 30x, toplam maliyet C = 10x + 600 şeklinde ise Başabaş noktası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(10, 300)",
+        "B": "(15, 450)",
+        "C": "(40, 1200)",
+        "D": "(30, 900)",
+        "E": "(20, 600)"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 10,
+      "question": "4 işçi 16 m^2 duvarı 8 günde örüyor. Aynı kapasitede 3 işçi 24 m^2 duvarı kaç günde örer?",
+      "options": {
+        "A": "16",
+        "B": "20",
+        "C": "18",
+        "D": "14",
+        "E": "12"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "lim_{x -> 0} (x^3 + 2x^2 + 3x - 2) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "0",
+        "D": "2",
+        "E": "-2"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 12,
+      "question": "2^3 . 4^2 işleminin sonucu kaçtır?",
+      "options": {
+        "A": "64",
+        "B": "128",
+        "C": "512",
+        "D": "8",
+        "E": "32"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "f(x) = ln(√x) + e^(2x) fonksiyonunun türevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1/(2x) + e^(2x)",
+        "B": "2/√x + 2e^(2x)",
+        "C": "1/(2x) + 2e^(2x)",
+        "D": "1/√x + e^(2x)",
+        "E": "1/(2√x) + 2e^(2x)"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 14,
+      "question": "(x - 1)/4 + (x + 1)/3 = (x - 2)/12 + 1 denklemini sağlayan x değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "3/2",
+        "B": "2/3",
+        "C": "-3/2",
+        "D": "1/2",
+        "E": "-1/2"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 15,
+      "question": "1/(x - 2) - 1/(x + 2) = 1/8 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{6}",
+        "B": "{-6, +6}",
+        "C": "{-6}",
+        "D": "{3}",
+        "E": "{-3, +3}"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 16,
+      "question": "lim_{x -> 0} (1 - cos x) / (1 - e^x) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "+∞",
+        "B": "-1",
+        "C": "2",
+        "D": "0",
+        "E": "1"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "(3, 1) ve (-1, 2) noktalarından geçen doğrunun eğimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1/4",
+        "B": "-1/4",
+        "C": "4",
+        "D": "1/2",
+        "E": "-1/2"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 18,
+      "question": "f(x) = (-x^3 + 1) / (2x^3 - 1) eğrisinin yatay asimptotu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = -1/2",
+        "B": "y = -2",
+        "C": "Yatay asimptotu yoktur.",
+        "D": "y = 2",
+        "E": "y = -1/3"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 19,
+      "question": "log_4(x^3) + log_2(√x) = 8 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "4",
+        "B": "32",
+        "C": "1",
+        "D": "2",
+        "E": "16"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 20,
+      "question": "x + my + 2 = 0 ve 2x + 3y + 4 = 0 doğrularının çakışık olması için m kaç olmalıdır?",
+      "options": {
+        "A": "1",
+        "B": "2/3",
+        "C": "-1/2",
+        "D": "-3/2",
+        "E": "3/2"
+      },
+      "answer": "E",
+      "explanation": null
+    }
+  ]
+}

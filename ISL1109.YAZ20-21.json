@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.YAZ20-21.pdf",
+  "course": "Matematik I",
+  "exam_info": "2020-2021 Yaz Okulu Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "f(x) = 5x^7 + 8x^5 - 3x^2 + 6x - 25 fonksiyonu kaçıncı dereceden polinom fonksiyondur?",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "6",
+        "D": "7",
+        "E": "3"
+      },
+      "answer": "D",
+      "explanation": "Unite: 8 Değişkenin en yüksek derecesi polinomun derecesidir."
+    },
+    {
+      "number": 2,
+      "question": "f(x) = 2x + 3 fonksiyonu için f(0) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "0",
+        "E": "5"
+      },
+      "answer": "A",
+      "explanation": "Unite: 8 f(0) = 2*0 + 3 = 3"
+    },
+    {
+      "number": 3,
+      "question": "İki basamaklı en büyük pozitif tam sayı ile iki basamaklı en küçük pozitif tam sayının toplamı kaçtır?",
+      "options": {
+        "A": "99",
+        "B": "89",
+        "C": "100",
+        "D": "109",
+        "E": "9"
+      },
+      "answer": "D",
+      "explanation": "Unite: 2 99 + 10 = 109"
+    },
+    {
+      "number": 4,
+      "question": "[-5, 4] ∩ (-2, 6) arakesit kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "[-5, 4]",
+        "B": "(-2, 6)",
+        "C": "[-2, 6)",
+        "D": "(-2, 4)",
+        "E": "(-2, 4]"
+      },
+      "answer": "E",
+      "explanation": "Unite: 2"
+    },
+    {
+      "number": 5,
+      "question": "3x - 2 = 0 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "x = 2",
+        "B": "x = -2",
+        "C": "x = 2/3",
+        "D": "x = -2/3",
+        "E": "x = 3/2"
+      },
+      "answer": "C",
+      "explanation": "Unite: 5"
+    },
+    {
+      "number": 6,
+      "question": "50°F (Fahrenheit) kaç °C'dir?",
+      "options": {
+        "A": "8",
+        "B": "8.8",
+        "C": "9",
+        "D": "9.8",
+        "E": "10"
+      },
+      "answer": "E",
+      "explanation": "Unite: 6"
+    },
+    {
+      "number": 7,
+      "question": "{x: x eleman R ve x <= a} kümesinin aralık gösterimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(a, +∞]",
+        "B": "(-∞, a]",
+        "C": "(a, -∞]",
+        "D": "(-∞, a)",
+        "E": "[-∞, a]"
+      },
+      "answer": "B",
+      "explanation": "Unite: 2 Aralıklar sayfa 11"
+    },
+    {
+      "number": 8,
+      "question": "Altküme sayısı 8 olan bir kümenin eleman sayısı kaçtır?",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "16",
+        "D": "15",
+        "E": "3"
+      },
+      "answer": "E",
+      "explanation": "Unite: 1 Eleman sayısı n olan bir kümenin alt kümelerinin sayısı 2^n ve öz alt kümelerinin sayısı ise 2^n - 1'dir."
+    },
+    {
+      "number": 9,
+      "question": "A = {1, 2}, A ∪ B = {1, 2, 3, 4, 5} ve A \\ B = {1} ise B kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{1, 2}",
+        "B": "{1, 2, 3}",
+        "C": "{2}",
+        "D": "{2, 3, 4}",
+        "E": "{2, 3, 4, 5}"
+      },
+      "answer": "E",
+      "explanation": "Unite: 1"
+    },
+    {
+      "number": 10,
+      "question": "x -> 2 için lim(x^3 - 2x^2 + x + 1) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "C",
+      "explanation": "Unite: 10 limit f(2) = 8 - 8 + 2 + 1 = 3"
+    },
+    {
+      "number": 11,
+      "question": "5 işçi bir işi 12 saate yaparsa, 10 işçi aynı işi kaç saate yapar?",
+      "options": {
+        "A": "12",
+        "B": "10",
+        "C": "5",
+        "D": "6",
+        "E": "3"
+      },
+      "answer": "D",
+      "explanation": "Unite: 4 İşçi sayısı arttığında işin yapılma süresi azalacağından bu iki oran arasında ters orantı vardır. O hâlde 5 işçi 12 saat, 10 işçi x saat -> 5.12 = 10.x -> x = 5.12:10 = 6"
+    },
+    {
+      "number": 12,
+      "question": "f(x) = x^2 - 4 fonksiyonunun azalan olduğu aralık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(-∞, 0)",
+        "B": "(0, ∞)",
+        "C": "(-2, 2)",
+        "D": "[-2, 2]",
+        "E": "(0, 4)"
+      },
+      "answer": "A",
+      "explanation": "Unite: 12 türevin işaret tablosu ile bulunur."
+    },
+    {
+      "number": 13,
+      "question": "Bir sayının 3 fazlasının beşte biri aynı sayının yarısının 4 eksiğine eşittir. Bu sayı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "45/3",
+        "B": "46/3",
+        "C": "46/5",
+        "D": "45/4",
+        "E": "45/6"
+      },
+      "answer": "B",
+      "explanation": "Unite: 6 Sayı x olsun. (x+3)*1:5 = x:2 - 4 Buradan gerekli işlemler yapılırsa 3x = 46 ve x = 46:3 olur."
+    },
+    {
+      "number": 14,
+      "question": "4 yanlışın bir doğruyu götürdüğü 52 soruluk bir sınavda her sorunun değeri 4 puandır. Tüm soruları cevaplayan bir öğrenci 148 puan aldığına göre bu öğrenci kaç soruyu doğru cevaplamıştır?",
+      "options": {
+        "A": "39",
+        "B": "40",
+        "C": "41",
+        "D": "42",
+        "E": "43"
+      },
+      "answer": "B",
+      "explanation": "Unite: 6 Doğru cevap sayısına x denirse denklem şöyle kurulur. 4[x - (52 - x):4] = 148"
+    },
+    {
+      "number": 15,
+      "question": "3x - 9 < 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(-∞, 3)",
+        "B": "(-∞, -3)",
+        "C": "(-∞, 3]",
+        "D": "(3, +∞)",
+        "E": "[3, +∞)"
+      },
+      "answer": "A",
+      "explanation": "Unite: 5"
+    },
+    {
+      "number": 16,
+      "question": "Hangi sayının %40'ının 4 fazlası, aynı sayının %60'ına eşit olur?",
+      "options": {
+        "A": "60",
+        "B": "40",
+        "C": "30",
+        "D": "20",
+        "E": "10"
+      },
+      "answer": "D",
+      "explanation": "Unite: 4 Bu sayı x olsun. Soruya göre x.40:100 + 4 = x.60:100 olur. Buradan 4 = 60x:100 - 40x:100 Buradan da 20x:100 = 4 ve x = 20 olur."
+    },
+    {
+      "number": 17,
+      "question": "x^(3a-10) - 2x - 1 ifadesinin ikinci dereceden bir bilinmeyenli bir denklem olabilmesi için a ne olmalıdır?",
+      "options": {
+        "A": "3",
+        "B": "-3",
+        "C": "10",
+        "D": "4",
+        "E": "7"
+      },
+      "answer": "D",
+      "explanation": "Unite: 3 3a-10 = 2 olmalı, buradan 3a = 12 ve a = 4 bulunur."
+    },
+    {
+      "number": 18,
+      "question": "5 tane sayının aritmetik ortalaması 28'dir. Bu sayılara hangi sayı eklenirse aritmetik ortalaması 30 olur?",
+      "options": {
+        "A": "30",
+        "B": "32",
+        "C": "34",
+        "D": "38",
+        "E": "40"
+      },
+      "answer": "E",
+      "explanation": "Unite: 4 5*28 = 140 6*30 = 180 180 - 140 = 40"
+    },
+    {
+      "number": 19,
+      "question": "f(x) = x^2 - x fonksiyonuna x_0 = 3 apsisli noktadan çizilecek teğet doğrunun eğimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "6",
+        "E": "9"
+      },
+      "answer": "C",
+      "explanation": "Unite: 12 m = f'(x_0)"
+    },
+    {
+      "number": 20,
+      "question": "3x - 15 = 0 eşitliğini sağlayan x kaçtır?",
+      "options": {
+        "A": "5",
+        "B": "15",
+        "C": "12",
+        "D": "18",
+        "E": "8"
+      },
+      "answer": "A",
+      "explanation": "Unite: 3 3x - 15 = 0 ise 3x = 15 ve x = 5 olur."
+    }
+  ]
+}
