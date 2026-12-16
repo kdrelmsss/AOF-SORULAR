@@ -24,7 +24,7 @@ jobs:
           python-version: "3.11"
 
       - name: Gerekli kütüphaneyi yükle
-        run: pip install pdfplumber
+        run: pip install pdfplumber edge-tts
 
       - name: PDF dosyalarını JSON'a çevir
         run: python scripts/pdf_to_json.py
@@ -34,5 +34,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --staged --quiet || git commit -m "Otomatik PDF/ZIP güncellemesi"
+          git diff --staged --quiet || git commit -m "Otomatik PDF/ZIP ve ses güncellemesi"
           git push
