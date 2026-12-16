@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.BÜT21-22.pdf",
+  "course": "Temel Matematik \\ Matematik",
+  "exam_info": "2021-2022 Bütünleme Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "A = {a, b, c} ve B = {1, 2, 3, 4} kümeleri veriliyor. Buna göre A × B kümesinin eleman sayısı kaçtır?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "10",
+        "D": "12",
+        "E": "15"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 2,
+      "question": "a = -2/9, b = 5/7, c = 3/7 sayılarının sıralanışı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "a < b < c",
+        "B": "a < c < b",
+        "C": "b < a < c",
+        "D": "c < b < a",
+        "E": "c < a < b"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 3,
+      "question": "x^2 - 4x + m = 0 denkleminin köklerinden biri x_1 = 1 ise m değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-2",
+        "B": "-5",
+        "C": "2",
+        "D": "3",
+        "E": "5"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 4,
+      "question": "%40 zararla 120 TL'ye satılan bir mal, %20 karla kaç TL'ye satılırdı?",
+      "options": {
+        "A": "120",
+        "B": "200",
+        "C": "240",
+        "D": "250",
+        "E": "260"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 5,
+      "question": "|x - 1| <= 4 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(-2, 4)",
+        "B": "[-3, 5]",
+        "C": "[0, 1]",
+        "D": "(-∞, 5)",
+        "E": "[-3, +∞)"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "25 °C kaç °F'dir?",
+      "options": {
+        "A": "75",
+        "B": "76",
+        "C": "77",
+        "D": "78",
+        "E": "79"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 7,
+      "question": "Toplam gelir R = 50x, toplam maliyet C = 10x + 1600 biçiminde veriliyor. Ürünün başabaş düzeyini yani, x'i bulunuz?",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "40",
+        "E": "50"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 8,
+      "question": "f: R -> R, f(x) = 5x - 9 fonksiyonunun ters fonksiyonu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "f^(-1): R -> R, f^(-1)(x) = x + 9/5",
+        "B": "f^(-1): R -> R, f^(-1)(x) = x + 9",
+        "C": "f^(-1): R -> R, f^(-1)(x) = (x + 9) / 5",
+        "D": "f^(-1): R -> R, f^(-1)(x) = (x - 4) / 5",
+        "E": "f^(-1): R -> R, f^(-1)(x) = 5x + 9"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "(2, 0) noktasından geçen ve eğimi m = 2 olan doğrunun denklemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = 2x - 3",
+        "B": "y = x - 4",
+        "C": "y = 2x - 4",
+        "D": "y = 2x + 4",
+        "E": "y = -2x + 2"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 10,
+      "question": "Aşağıdaki fonksiyonlardan hangisinin grafiği doğru belirtmez?",
+      "options": {
+        "A": "y = 2x",
+        "B": "y = x^2",
+        "C": "y = x - 2",
+        "D": "y = 2",
+        "E": "x = 2"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "f(x) = (1/2)^x fonksiyonu için f(-3) aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1/4",
+        "B": "-2",
+        "C": "-4",
+        "D": "8",
+        "E": "16"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 12,
+      "question": "log 1 + 2 log 10 + log 100 işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "10",
+        "D": "log 10",
+        "E": "log 111"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "lim_{x -> 0} (x^3 + 2x^2 + 3x - 2) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-2",
+        "B": "0",
+        "C": "1",
+        "D": "2",
+        "E": "3"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 14,
+      "question": "lim_{x -> ∞} (2x + 1) / (x - 2) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-∞",
+        "B": "-2",
+        "C": "2",
+        "D": "Yok",
+        "E": "∞"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 15,
+      "question": "f(x) = 2x^3 + x ise, f'(x) türevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "6x^2 + 1",
+        "B": "x^2 + 1",
+        "C": "x^3",
+        "D": "6x^2",
+        "E": "6x^2 + x"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 16,
+      "question": "f(x) = e^(2x) ise, f'(x) fonksiyonu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "e^(2x)",
+        "B": "e^x",
+        "C": "e^(2x) / 2",
+        "D": "2e^x",
+        "E": "2e^(2x)"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "f(x) = -x^2 + 6x - 5 fonksiyonu x'in hangi değeri için maksimum olur?",
+      "options": {
+        "A": "x = 2",
+        "B": "x = 3",
+        "C": "x = 4",
+        "D": "x = 0",
+        "E": "x = -5"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 18,
+      "question": "f(x) = x^2 + 2x fonksiyonunun grafiğine x = 2 apsisli noktadan çizilen teğetin eğimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "m_T = 2",
+        "B": "m_T = 3",
+        "C": "m_T = 4",
+        "D": "m_T = 6",
+        "E": "m_T = -2"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 19,
+      "question": "f(x) = (3x^2 - 4) / (x^2 + 2) eğrisinin düşey asimptotu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "x = √2",
+        "B": "x = -√2",
+        "C": "x = 2",
+        "D": "x = -2",
+        "E": "Düşey asimptot yoktur."
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 20,
+      "question": "Toplamları 80 ve çarpımları maksimum olan x ve y sayılarını bulunuz. Bu optimizasyon probleminin tek değişkene indirgenmiş fonksiyonu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "A = x + y",
+        "B": "A = xy",
+        "C": "A = x + 80",
+        "D": "A = 80x - x^2",
+        "E": "A = 80 - x"
+      },
+      "answer": "D",
+      "explanation": null
+    }
+  ]
+}

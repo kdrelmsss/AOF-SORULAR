@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.BÜT19-20.pdf",
+  "course": "Matematik I - Temel Matematik",
+  "exam_info": "2019-2020 Bütünleme Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Öz alt kümelerinin sayısı 127 olan bir kümenin eleman sayısı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 2,
+      "question": "(x, 5) = (4, y) eşitliğine göre 5x + 4y değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "41",
+        "B": "40",
+        "C": "21",
+        "D": "20",
+        "E": "9"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 3,
+      "question": "2^k = 8 ve 3^m = 81 ise k . m kaçtır?",
+      "options": {
+        "A": "12",
+        "B": "6",
+        "C": "3",
+        "D": "2",
+        "E": "1"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 4,
+      "question": "[(x^2 - 1) / (x^2 - 4)] . [(x - 2) / (x + 1)] işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(x^2 - 1) / (x^2 - 4)",
+        "B": "(x - 2) / (x + 1)",
+        "C": "(x^2 - 1) / (x + 1)",
+        "D": "(x - 2) / (x^2 - 4)",
+        "E": "(x - 1) / (x + 2)"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 5,
+      "question": "%50'sinin 5 fazlası 55 olan sayı kaçtır?",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "25",
+        "D": "50",
+        "E": "100"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "4x - 10y + 20 = 10 lineer denkleminin bir çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(0, 2)",
+        "B": "(0, 5)",
+        "C": "(2, 0)",
+        "D": "(5, 0)",
+        "E": "(2, 5)"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 7,
+      "question": "200 °C kaç °F'dır?",
+      "options": {
+        "A": "392",
+        "B": "328",
+        "C": "300",
+        "D": "250",
+        "E": "200"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 8,
+      "question": "f(x) = x + 1, g(x) = x^2 - 2 ise (gof)(1) işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "Aşağıdakilerden hangisi bir doğru belirtmez?",
+      "options": {
+        "A": "y = x^2",
+        "B": "y = x",
+        "C": "y = x - 1",
+        "D": "y = 1",
+        "E": "x = 1"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 10,
+      "question": "Aşağıda verilen fonksiyonlardan derecesi 3 olan hangisidir?",
+      "options": {
+        "A": "f(x) = 3",
+        "B": "f(x) = 3x + 3",
+        "C": "f(x) = 3x^2 + 3x + 3",
+        "D": "f(x) = 3x^3 + 3x^2 + 3x + 3",
+        "E": "f(x) = 3x^4 + 3x^3 + 3x^2 + 3x + 3"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "log_5(x - 5) = 2 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "10",
+        "D": "15",
+        "E": "30"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 12,
+      "question": "lim_{x -> 0} √(2x^4 + 5x^3 + 4x + 9) limitinin sonucu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "9"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "f(x) = (2x + 4)^2 ise f'(0) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "16",
+        "B": "8",
+        "C": "4",
+        "D": "2",
+        "E": "0"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 14,
+      "question": "f(x) = x^2 - 8x + 12 fonksiyonunun azalan olduğu aralık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(-∞, -4)",
+        "B": "(-∞, 4)",
+        "C": "(-4, 0)",
+        "D": "(0, 4)",
+        "E": "(4, +∞)"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 15,
+      "question": "f(x) = (x^2 + 2x + 1) / (x - 1) eğrisinin düşey asimptotu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "x = -2",
+        "B": "x = -1",
+        "C": "x = 0",
+        "D": "x = 1",
+        "E": "x = 2"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 16,
+      "question": "x^2 - y^2 = 16 ve x + y = -4 ise x . y'nin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-16",
+        "B": "-4",
+        "C": "0",
+        "D": "4",
+        "E": "16"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "-4, -6, -11/2, -13/2 reel sayılarının doğru sıralanışı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-13/2 < -11/2 < -6 < -4",
+        "B": "-11/2 < -13/2 < -6 < -4",
+        "C": "-13/2 < -6 < -11/2 < -4",
+        "D": "-11/2 < -4 < -13/2 < -6",
+        "E": "-4 < -6 < -11/2 < -13/2"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 18,
+      "question": "5 / (x + 5) = 5 / (2x - 10) denklemini sağlayan x kaçtır?",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "20",
+        "E": "25"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 19,
+      "question": "(2, 4) ve (-1, 1) noktalarından geçen doğrunun denklemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = x - 2",
+        "B": "y = x + 2",
+        "C": "y = x - 4",
+        "D": "y = x + 4",
+        "E": "y = x"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 20,
+      "question": "Aşağıdaki fonksiyonlardan hangisinin grafiği bir paraboldür?",
+      "options": {
+        "A": "y = x",
+        "B": "y = x^2 - x - 2",
+        "C": "y = x - 1",
+        "D": "y = |x|",
+        "E": "y = 1"
+      },
+      "answer": "B",
+      "explanation": null
+    }
+  ]
+}
