@@ -1,0 +1,258 @@
+{
+  "sinav_adi": "Genel Muhasebe - Bütünleme Sınavı (2018-2019)",
+  "ders_kodu": "ISL1101",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Ticari mal aldığınızda tüccar tarafından düzenlenen faturanın içeriğine kaç gün içinde itiraz edebilirsiniz?",
+      "secenekler": {
+        "A": "30 gün",
+        "B": "8 gün",
+        "C": "15 gün",
+        "D": "45 gün",
+        "E": "20 gün"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": "İşletmelerin gerek yatırım gerekse işletme sermayesi ihtiyacını karşılamak üzere yaptığı kısa ve uzun vadeli borçlanmaların faiz, komisyon ve kur farklarının izlendiği hesap aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Finansman giderleri",
+        "B": "Kambiyo giderleri",
+        "C": "Genel yönetim giderleri",
+        "D": "Satış giderleri",
+        "E": "AR-GE giderleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İşletmelerin gerek yatırım gerekse işletme sermayesi ihtiyacını karşılamak üzere yaptığı kısa ve uzun vadeli borçlanmaların faiz, komisyon ve kur farklarının izlendiği hesap, finansman giderleri hesabıdır."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Yıl sonunda envanter işlemleri öncesinde çıkarılan mizan aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Aylık mizan",
+        "B": "Genel geçici mizan",
+        "C": "Kesin mizan",
+        "D": "Genel kesin mizan",
+        "E": "Envanter mizanı"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "Aşağıdakilerden hangisi işletmenin temel eşitliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Varlıklar = Kaynaklar",
+        "B": "Varlıklar = Borçlar + Sermaye",
+        "C": "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "D": "Sermaye = Varlıklar - Borçlar",
+        "E": "Varlıklar = Alacaklar - Borçlar"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "153 Ticari Mallar hesabı ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Bir varlık hesabıdır.",
+        "B": "Mal alışları hesabın borç tarafına kaydedilir.",
+        "C": "Mal alımlarında ödenen nakliye, sigorta, hamaliye gibi giderler hesabın alacak tarafına kaydedilir.",
+        "D": "Ticari mal satışında 600 Yurtiçi Satışlar hesabı kullanılır.",
+        "E": "Ticari mal alışları bu hesaba alış değeri ile kaydedilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ticari mal alımında ödenen bütün nakliye, sigorta ve hamaliye giderleri de o malın maliyetine eklenmek amacıyla, ticari mallar hesabının borç tarafına kaydedilir."
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "Bir çekin, lehine ciro yapılan kişinin adı ve soyadı yazılıp imzalanması suretiyle ciro edilmesi durumunda aşağıdaki ciro türlerinden hangisi gerçekleşmiş olur?",
+      "secenekler": {
+        "A": "Beyaz ciro",
+        "B": "Açık ciro",
+        "C": "Hamiline ciro",
+        "D": "Tam ciro",
+        "E": "Taşıyana ciro"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bir çekin, lehine ciro yapılan kişinin adı ve soyadı yazılıp imzalanması suretiyle ciro edilmesi, tam ciro olarak nitelendirilmektedir."
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "Üretim faktörlerini bilinçli ve sistemli olarak bir araya toplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da hizmet üreten ekonomik birim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "İş gücü",
+        "B": "İnsan",
+        "C": "İşletme",
+        "D": "Birey",
+        "E": "Girişimci"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İşletme; üretim faktörlerini bilinçli ve sistemli olarak bir araya toplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da hizmet üreten ekonomik birimlerdir."
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Bir işletmenin esas faaliyet konusuyla ilgili olarak yapmış olduğu mal ve hizmet alımlarında ortaya çıkan kısa vadeli ve uzun vadeli senetli veya senetsiz borçlarının izlendiği hesap grubu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Ticari borçlar",
+        "B": "Mali borçlar",
+        "C": "Finansal borçlar",
+        "D": "Personele borçlar",
+        "E": "Devlete borçlar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ticari borçlar, bir işletmenin esas faaliyet konusuyla ilgili olarak yapmış olduğu mal ve hizmet alımlarında ortaya çıkan kısa vadeli ve uzun vadeli senetli veya senetsiz borçlarının izlendiği hesap grubudur."
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "İşletmenin varlıkları ve kaynakları üzerinde değişim meydana getiren ve para ile ifade edilen mali nitelikli işlemlere ait bilgileri; kaydetmek, sınıflandırmak, özetlemek, analiz etmek ve yorumlamak suretiyle ilgili kişi ve kurumlara raporlar hâlinde sunan bir bilgi sistemi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Kaydetme",
+        "B": "Muhasebe",
+        "C": "Sınıflandırma",
+        "D": "İşletme",
+        "E": "Finans"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "İşletmeler, şüpheli duruma gelmiş bir ticari alacağın ne kadarlık bir bölümü için karşılık ayırabilmektedir?",
+      "secenekler": {
+        "A": "%10",
+        "B": "%25",
+        "C": "%50",
+        "D": "%75",
+        "E": "%100"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İşletmeler şüpheli duruma gelmiş bir ticari alacağın tamamı için karşılık ayırabilmektedirler."
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "Aşağıdakilerden hangisi öz kaynaklar kapsamında yer almaz?",
+      "secenekler": {
+        "A": "Sermaye",
+        "B": "Varlıklar",
+        "C": "Sermaye yedekleri",
+        "D": "Dönem net kârı",
+        "E": "Kâr yedekleri"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Türk Ticaret Kanunu'na göre ülkemizde tahvil ihraç etme olanağı, özel sektör kuruluşları içinde aşağıdaki şirket türlerinden hangisine tanınmıştır?",
+      "secenekler": {
+        "A": "Anonim şirket",
+        "B": "Kolektif şirket",
+        "C": "Limited şirket",
+        "D": "Komandit şirket",
+        "E": "Adi şirket"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Özel sektör kuruluşları içinde sadece anonim şirketler tahvil ihraç edebilmektedirler."
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "I. Kasa\nII. Bankalar\nIII. Stoklar\nIV. Alınan çekler\nYukarıdaki hesaplardan hangisi ya da hangileri \"Hazır Değerler\" kapsamında yer alır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I, II ve IV",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kasa, bankalar ve alınan çekler, hazır değerler arasındadır."
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "Adi komandit şirketlerde alacaklılara karşı sorumlulukları birbirinden farklılaştırılmış kaç ortaklık türü vardır?",
+      "secenekler": {
+        "A": "Tüm ortakların sorumluluğu eşittir.",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Adi komandit şirketlerde sınırlı sorumlu ve sınırsız sorumlu olmak üzere 2 ayrı ortaklık türü vardır."
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Kasa hesabı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Pasif karakterli bir hesaptır.",
+        "B": "Sadece TL paralar, bu hesapta izlenir.",
+        "C": "Kasaya para girdiğinde alacaklı çalışır.",
+        "D": "Alacak kalanı da vermesi mümkündür.",
+        "E": "Hazır değerler içinde yer alır."
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Belirli bir süre içerisinde oluşan mali nitelikli olayların işletmenin varlık ve kaynak unsurlarında meydana getirdiği değişmeler hakkında bilgi veren ve işletme faaliyet sonuçlarını gösteren tablolar aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Mali tablolar",
+        "B": "Envanter tabloları",
+        "C": "İşletme tabloları",
+        "D": "Muhasebe tabloları",
+        "E": "Faaliyet tabloları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Belirli bir süre içerisinde oluşan mali nitelikli olayların işletmenin varlık ve kaynak unsurlarında meydana getirdiği değişmeler hakkında bilgi veren ve işletme faaliyet sonuçlarını gösteren tablolara, mali tablolar adı verilmektedir."
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Bir yıldan veya bir normal faaliyet döneminden daha uzun sürelerle, işletme faaliyetlerinin gerçekleştirilmesi için kullanılmak amacıyla elde edilen varlıklar, aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
+      "secenekler": {
+        "A": "Cari varlıklar",
+        "B": "Dönen varlıklar",
+        "C": "Cari aktifler",
+        "D": "Duran varlıklar",
+        "E": "Dönen aktifler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Duran varlıklar; bir yıldan veya bir normal faaliyet döneminden daha uzun sürelerle, işletme faaliyetlerinin gerçekleştirilmesi için kullanılmak amacıyla elde edilen varlıkları kapsar."
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "Bilanço hesap sınıflaması içerisinde aşağıdakilerden hangi hesap yer almaz?",
+      "secenekler": {
+        "A": "Dönen varlıklar",
+        "B": "Duran varlıklar",
+        "C": "Kısa vadeli yabancı kaynaklar",
+        "D": "Öz kaynaklar",
+        "E": "Nazım hesaplar"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Dönem sonunda kayıtlı değeri 40.000 TL olan demirbaşlara %20 oranında amortisman ayıran bir işletmenin yapacağı yevmiye kaydı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Birikmiş amortismanlar hesabına 8.000 TL borç kaydı, Genel yönetim giderleri hesabına 8.000 TL alacak kaydı",
+        "B": "Demirbaşlar hesabına 8.000 TL borç kaydı, Birikmiş amortismanlar hesabına 8.000 TL alacak kaydı",
+        "C": "Birikmiş amortismanlar hesabına 8.000 TL borç kaydı, Demirbaşlar hesabına 8.000 TL alacak kaydı",
+        "D": "Genel yönetim giderleri hesabına 8.000 TL borç kaydı, Demirbaşlar hesabına 8.000 TL alacak kaydı",
+        "E": "Genel yönetim giderleri hesabına 8.000 TL borç kaydı, Birikmiş amortismanlar hesabına 8.000 TL alacak kaydı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Genel yönetim giderleri hesabına 8.000 TL borç kaydı, Birikmiş amortismanlar hesabına 8.000 TL alacak kaydı."
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "Aşağıdaki hesaplardan hangisi tek düzen hesap planında ticari alacaklar grubunda yer almaz?",
+      "secenekler": {
+        "A": "Alıcılar",
+        "B": "Alacak senetleri",
+        "C": "Verilen depozito ve teminatlar",
+        "D": "Alınan depozito ve teminatlar",
+        "E": "Şüpheli ticari alacaklar"
+      },
+      "dogru_cevap": "D"
+    }
+  ]
+}
