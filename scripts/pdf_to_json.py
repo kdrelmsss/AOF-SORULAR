@@ -130,7 +130,7 @@ def extract_zips():
                 with zf.open(info) as src, open(out_pdf, "wb") as dst:
                     dst.write(src.read())
                 extracted += 1
-        print(f"ZIP AÇILDI: {z_path.name} -> {target_dir} ({extracted} PDF)")
+        print(f"ZIP AÇILDI: {z_path.name} -> {target_dir} ({extracted} PDF)", flush=True)
         z_path.unlink()
 
 
@@ -178,9 +178,15 @@ async def generate_unit_mp3(pdf_path: Path, course_code: str):
     picked = [sentences[i] for i in range(0, len(sentences), step)][:24]
     speech_text = " ".join(picked)
 
-    communicate = edge_tts.Communicate(speech_text, voice)
-    await communicate.save(str(out_mp3))
-    print(f"OK (SES {voice}): {pdf_path.name} -> {out_mp3}")
+    print(f"SES BAŞLADI ({voice}): {pdf_path.name}", flush=True)
+    try:
+        communicate = edge_tts.Communicate(speech_text, voice)
+        await asyncio.wait_for(communicate.save(str(out_mp3)), timeout=25)
+        print(f"OK (SES {voice}): {pdf_path.name} -> {out_mp3}", flush=True)
+    except Exception as e:
+        if out_mp3.exists():
+            out_mp3.unlink()
+        print(f"SES ATLANDI ({pdf_path.name}): {e}", flush=True)
 
 
 def extract_questions_from_pdf(pdf_path: Path) -> tuple[str, list]:
@@ -272,7 +278,7 @@ def extract_questions_from_pdf(pdf_path: Path) -> tuple[str, list]:
 
 def main():
     if not PDF_DIR.exists():
-        print("pdf/ klasörü bulunamadı.")
+        print("pdf/ klasörü bulunamadı.", flush=True)
         return
 
     extract_zips()
@@ -285,7 +291,7 @@ def main():
 
         course_title, questions = extract_questions_from_pdf(pdf_path)
         if not questions:
-            print(f"ATLANDI (soru bulunamadı): {pdf_path}")
+            print(f"ATLANDI (soru bulunamadı): {pdf_path}", flush=True)
             continue
 
         course_dir = OUT_DIR / meta["courseCode"]
@@ -301,7 +307,7 @@ def main():
             "questions": questions,
         }
         out_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"OK (SORU): {pdf_path.name} -> {out_file} ({len(questions)} soru)")
+        print(f"OK (SORU): {pdf_path.name} -> {out_file} ({len(questions)} soru)", flush=True)
 
 
 if __name__ == "__main__":
