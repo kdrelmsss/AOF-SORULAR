@@ -1,0 +1,290 @@
+{
+  "source_file": "ISL1101.ARA21.22.pdf",
+  "course_code": "ISL1101",
+  "course_name": "Genel Muhasebe",
+  "total_questions": 20,
+  "answer_key": {
+    "1": "E",
+    "2": "A",
+    "3": "E",
+    "4": "B",
+    "5": "A",
+    "6": "D",
+    "7": "C",
+    "8": "B",
+    "9": "D",
+    "10": "C",
+    "11": "B",
+    "12": "E",
+    "13": "D",
+    "14": "D",
+    "15": "D",
+    "16": "B",
+    "17": "D",
+    "18": "B",
+    "19": "E",
+    "20": "E"
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "page": 1,
+      "question": "Gelir tablosu ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Gelir tablosu, bir işletmenin belli bir döneme ait elde ettiği tüm gelirler, yaptığı tüm giderler ve bunların sonunda elde ettiği net kâr veya zararı gösteren tablodur.",
+        "B": "Gelir tablosu ilgili dönemin tüm gelir ve giderlerini ayrıntılı olarak göstererek yönetici ve ilgili taraflara bilgi verir ve alacakları kararlarda yardımcı olur.",
+        "C": "Gelir tablosunun hazırlanıp sunuş biçimine göre hesap tipi gelir tablosu ve rapor tipi gelir tablosu olarak ikiye ayrılır.",
+        "D": "Rapor tipi gelir tablosu beş bölümden oluşur.",
+        "E": "Gelir tablosunda gelirler ile giderler arasındaki fark hesaplanır ve bu fark olumsuz ise kâr, olumlu ise zarar olarak yazılır."
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 2,
+      "page": 1,
+      "question": "Malın tesliminden itibaren faturanın 10 gün içinde düzenlenmesi yerine hemen düzenlemek isteyen mükellefler aşağıda verilen hangi belgeyi düzenleyebilirler?",
+      "options": {
+        "A": "İrsaliyeli fatura",
+        "B": "Poliçe",
+        "C": "Tahvil",
+        "D": "Çek",
+        "E": "Perakende satış fişi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 3,
+      "page": 1,
+      "question": "Aşağıdakilerden hangisi bilanço hesap sınıflaması arasında yer almaz?",
+      "options": {
+        "A": "Dönen varlıklar",
+        "B": "Duran varlıklar",
+        "C": "Kısa vadeli yabancı kaynaklar",
+        "D": "Öz kaynaklar",
+        "E": "Nazım hesaplar"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 4,
+      "page": 1,
+      "question": "İşletmenin borçları ve sermayesi işletmenin aşağıdaki hangi yapısını gösterir?",
+      "options": {
+        "A": "Ekonomik yapısını",
+        "B": "Finansal yapısını",
+        "C": "Aktif yapısını",
+        "D": "Bir dönemlik bilançosunu",
+        "E": "Gelir tablosunu"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 5,
+      "page": 1,
+      "question": "I. Söz konusu hesapların ne tür hesap olduğu tespit edilir.\nII. Hesap adları belirlenir.\nIII. Hesabın borcuna veya alacağına kayıt yapılır.\nIV. İşlem sonucunda hesaplarda artış veya azalış olduğuna dikkat edilir.\nBir ticari işletmenin uygulaması gereken kuralların sıralaması aşağıdakilerden hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "II - I - IV - III",
+        "B": "II - IV - I - III",
+        "C": "I - II - III - IV",
+        "D": "IV - III - II - I",
+        "E": "IV - II - I - III"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 6,
+      "page": 1,
+      "question": "İşletme, bir ihaleye girmek için 450 TL teminat yatırmış ise yapacağı kayıtla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Müşteriler hesabına (alıcılar) 450 TL ve borçlu yazılır.",
+        "B": "Alacak senetlerine 450 TL borçlu yazılır.",
+        "C": "Verilen depozito ve teminatlar hesabının alacağına 450 TL yazılır.",
+        "D": "Verilen depozito ve teminatlar hesabının borcuna 450 TL yazılır.",
+        "E": "Alınan depozito ve teminatlar hesabının alacağına 450 TL yazılır."
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 7,
+      "page": 1,
+      "question": "X işletmesi 1.000 liralık posta pulu satın almıştır. Yapılacak kayıtta aşağıdaki hesaplardan hangisi borçlandırılır?",
+      "options": {
+        "A": "Kasa",
+        "B": "Alınan Çekler",
+        "C": "Diğer Hazır Değerler",
+        "D": "Bankalar",
+        "E": "Verilen Çekler ve Ödeme Emirleri"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 8,
+      "page": 1,
+      "question": "Muhasebe kayıt ve raporlama sisteminin her dönemde aynı şekilde uygulanması gerektiğini ifade eden kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Özün önceliği",
+        "B": "Tutarlılık",
+        "C": "Maliyet esası",
+        "D": "Önemlilik",
+        "E": "Parayla ölçme"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 9,
+      "page": 2,
+      "question": "İşletme %10 KDV dâhil 11.000 TL’lik malı aynı tutarda bir çek keşide ederek satın almıştır. Yapılacak kayıtta aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+      "options": {
+        "A": "Kasa hesabı borçlu 11.000 TL",
+        "B": "Ticari Mallar hesabı alacaklı 11.000 TL",
+        "C": "Verilen Çekler ve Ödeme Emirleri hesabı borçlu 11.000 TL",
+        "D": "Verilen Çekler ve Ödeme Emirleri hesabı alacaklı 11.000 TL",
+        "E": "Bankalar hesabı alacaklı 11.000 TL"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 10,
+      "page": 2,
+      "question": "Vergi Usul Kanunu’nun 253’üncü maddesinde, defter tutmak mecburiyetinde olanların tuttukları defterlerle VUK’un üçüncü kısımda yazılı vesikaları, ilgili bulundukları yılı takip eden takvim yılından başlayarak kaç yıl süre ile muhafaza etme zorunluluğu aşağıdakilerden hangisinde doğru olarak ifade edilmiştir?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "7",
+        "E": "10"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 11,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi öz kaynaklar kapsamında yer almaz?",
+      "options": {
+        "A": "Sermaye",
+        "B": "Varlıklar",
+        "C": "Sermaye yedekleri",
+        "D": "Dönem net kârı",
+        "E": "Kâr yedekleri"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 12,
+      "page": 2,
+      "question": "Aşağıdakilerden hangisi işletmenin ana bölümleri arasında yer almaz?",
+      "options": {
+        "A": "Yönetim",
+        "B": "Muhasebe",
+        "C": "Üretim",
+        "D": "Pazarlama",
+        "E": "Satış"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 13,
+      "page": 2,
+      "question": "İşletmenin varlık ve kaynakları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "İşletmenin kuruluşunda ortakların işletmeye bıraktığı para, bina, mal, araç-gereç gibi iktisadi değerlerin tümüne varlıklar denir.",
+        "B": "Üretim faktörleri ise emek, sermaye, toprak ve girişimcidir.",
+        "C": "İşletme sahip ve ortaklarının veya üçüncü kişilerin işletmeye koydukları varlıklar üzerindeki haklarına sermaye denir.",
+        "D": "Pazarlama fonksiyonu, işletmelerde parasal işlemlerin kaydedilmesi, sınıflandırılıp özet rapor şekline dönüştürülmesidir.",
+        "E": "İşletme; üretim faktörlerini bilinçli ve sistemli olarak bir araya toplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da hizmet üreten ekonomik birimlerdir."
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 14,
+      "page": 2,
+      "question": "Senet yenileme işleminde, eski senetle yeni senet arasındaki olumlu fark aşağıdaki hesaplardan hangisinin alacağına kaydedilir?",
+      "options": {
+        "A": "Kasa Hesabı",
+        "B": "Satıştan İadeler Hesabı",
+        "C": "Alıcılar Hesabı",
+        "D": "Faiz Gelirleri Hesabı",
+        "E": "Alacak Senetleri Hesabı"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 15,
+      "page": 2,
+      "question": "İşletme, kasa hesabında 100.000 TL nakit ve banka hesabında 50.000 TL ile kurulmuştur. İşletmenin yaptığı büyük defter kayıtları (T hesapları) ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Kasa hesabının borç tarafında 100.000 TL olur.",
+        "B": "Banka hesabının borç tarafında 50.000 TL olur.",
+        "C": "Sermaye hesabının alacak tarafında 150.000 TL olur.",
+        "D": "Sermaye hesabının borç tarafında 150.000 TL olur.",
+        "E": "İşletmenin toplam sermayesi 150.000 TL olur."
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 16,
+      "page": 2,
+      "question": "İşletme bir kamu ihalesine girmek maksadıyla 5.000 TL teminat ödemiştir. Yapılacak kayıtta aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+      "options": {
+        "A": "Kasa hesabı borçlu 5.000 TL",
+        "B": "Verilen depozito ve teminatlar hesabı borçlu 5.000 TL",
+        "C": "Alınan depozito ve teminatlar hesabı borçlu 5.000 TL",
+        "D": "Verilen depozito ve teminatlar hesabı alacaklı 5.000 TL",
+        "E": "Alınan depozito ve teminatlar hesabı alacaklı 5.000 TL"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 17,
+      "page": 3,
+      "question": "Satılan mal ya da hizmet karşılığında alıcının borçlandığı tutarı göstermek üzere malı satan ya da hizmeti yapan tüccar tarafından alıcıya verilen ticari belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Makbuz",
+        "B": "Çek",
+        "C": "Hisse Senedi",
+        "D": "Fatura",
+        "E": "Gider Pusulası"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 18,
+      "page": 3,
+      "question": "Tek düzen hesap çerçevesinde hesap kodlamasında 1-10 ve 100 sırasıyla hangi kavramları ifade etmektedir?",
+      "options": {
+        "A": "1 Hazır Değerler, 10 Kasa, 100 Dönen Varlıklar",
+        "B": "1 Dönen Varlıklar, 10 Hazır Değerler, 100 Kasa",
+        "C": "1 Kasa, 10 Hazır Değerler, 100 Dönen Varlıklar",
+        "D": "1 Hazır Değerler, 10 Dönen Varlıklar, 100 Kasa",
+        "E": "1 Kasa, 10 Dönen Varlıklar, 100 Hazır Değerler"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 19,
+      "page": 3,
+      "question": "I. Dönem sonu envanteri fiilî durumları ile defter kayıtları karşılaştırılır ve gerekli düzeltme kaydı yapılır.\nII. Duran varlıklar için vergi kanunlarına uygun şekilde, amortisman hesaplanır ve bunlarla ilgili muhasebe kayıtları yapılır. Maddi olmayan duran varlıkların itfa bedelleriyle ilgili muhasebe kayıtları yapılır.\nIII. Gelir ve gider hesaplarının tümü kâr veya zarar hesabına devredilir.\nIV. Mal hesabının alt hesapları varsa bunlar, önce mal hesabına devredilir. Mal hareketlerinin takibinde uygulanan yöntemlere göre mal satışlarından elde edilen kâr veya zarar hesaplanır ve bununla ilgili muhasebe kayıtları yapılır.\nKesin mizan düzenlenmeden önce özel olarak yukarıdaki işlemlerden hangileri yapılmaktadır?",
+      "options": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "II ve IV",
+        "D": "I, II ve III",
+        "E": "I, II, III ve IV"
+      },
+      "correct_answer": "E"
+    },
+    {
+      "question_number": 20,
+      "page": 3,
+      "question": "I. Emniyet amacı\nII. Yararlanma amacı\nIII. Spekülasyon amacı\nYukarıdakilerden hangisi ya da hangileri menkul kıymetlerin edinim amaçları arasında yer alır?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "E"
+    }
+  ]
+}
