@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - "pdf/**/*.pdf"
+      - "pdf/**/*.zip"
+      - "pdf/**/*.ZIP"
   workflow_dispatch:
 
 permissions:
@@ -27,12 +29,10 @@ jobs:
       - name: PDF dosyalarını JSON'a çevir
         run: python scripts/pdf_to_json.py
 
-      - name: JSON dosyalarını depoya kaydet
+      - name: Değişiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sorular/
-          if ! git diff --cached --quiet; then
-            git commit -m "Otomatik: PDF'ler JSON formatına çevrildi"
-            git push
-          fi
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "Otomatik PDF/ZIP güncellemesi"
+          git push
