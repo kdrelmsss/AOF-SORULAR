@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1101",
+  "ders_adi": "Genel Muhasebe",
+  "year": "2018-2019",
+  "examType": "Üç Ders Sınavı",
+  "kaynak_dosya": "ISL1101.ÜÇ DERS18.19.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Yıl sonunda envanter işlemleri öncesinde çıkarılan mizan\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Aylık mizan",
+        "Genel geçici mizan",
+        "Kesin mizan",
+        "Genel kesin mizan",
+        "Envanter mizanı"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Bir yıldan veya bir normal faaliyet döneminden daha uzun\nsürelerle, işletme faaliyetlerinin gerçekleştirilmesi için\nkullanılmak amacıyla elde edilen varlıklar, aşağıdaki\nkavramlardan hangisi ile ifade edilmektedir?",
+      "opts": [
+        "Cari varlıklar",
+        "Dönen varlıklar",
+        "Cari aktifler",
+        "Duran varlıklar",
+        "Dönen aktifler"
+      ],
+      "ans": 3,
+      "aciklama": "Duran varlıklar; bir yıldan veya bir normal faaliyet döneminden daha uzun sürelerle, işletme faaliyetlerinin gerçekleştirilmesi için kullanılmak amacıyla elde edilen varlıkları kapsar"
+    },
+    {
+      "qNum": 3,
+      "q": "Dönem sonunda kayıtlı değeri 40.000 TL olan demirbaşlara %\n20 oranında amortisman ayıran bir işletmenin yapacağı\nyevmiye kaydı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Birikmiş amortismanları hesabına 8.000 TL borç kaydı Genel yönetim giderleri hesabına 8.000 TL alacak kaydı",
+        "Demirbaşlar hesabına 8.000 TL borç kaydı Birikmiş amortismanlar hesabına 8.000 TL alacak kaydı",
+        "Birikmiş amortismanlar hesabına 8.000 TL borç kaydı Demirbaşlar hesabına 8.000 TL alacak kaydı",
+        "Genel yönetim giderleri hesabına 8.000 TL borç kaydı Demirbaşlar hesabına 8.000 TL alacak kaydı",
+        "Genel yönetim giderleri hesabına 8.000 TL borç kaydı Birikmiş amortismanlar hesabına 8.000 TL alacak kaydı"
+      ],
+      "ans": 4,
+      "aciklama": "Genel yönetim giderleri hesabına 8.000 TL borç kaydı Birikmiş amortismanlar hesabına 8.000 TL alacak kaydı Muhasebe"
+    },
+    {
+      "qNum": 4,
+      "q": "I. Ticari bir işletmenin işletilme maksadının olması\nII. Bir ticaret ünvanının bulunması\nIII. Ortaklarının tüzel kişi olması\nYukarıdakilerden hangisi ya da hangileri kolektif şirketin\nözellikleri arasındadır?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I ve III"
+      ],
+      "ans": 3,
+      "aciklama": "Ticari bir işletmenin işletilme maksadının olması ve bir ticaret ünvanının bulunması kolektif şirketin özelliklerindendir."
+    },
+    {
+      "qNum": 5,
+      "q": "Belirli bir süre içerisinde oluşan mali nitelikli olayların\nişletmenin varlık ve kaynak unsurlarında meydana getirdiği\ndeğişmeler hakkında bilgi veren ve işletme faaliyet sonuçlarını\ngösteren tablolar aşağıdakilerden hangisidir?",
+      "opts": [
+        "Mali tablolar",
+        "Envanter tabloları",
+        "İşletme tabloları",
+        "Muhasebe tabloları",
+        "Faaliyet tabloları"
+      ],
+      "ans": 0,
+      "aciklama": "Belirli bir süre içerisinde oluşan mali nitelikli olayların işletmenin varlık ve kaynak unsurlarında meydana getirdiği değişmeler hakkında bilgi veren ve işletme faaliyet sonuçlarını gösteren tablolara, mali tablolar adı verilmektedir."
+    },
+    {
+      "qNum": 6,
+      "q": "Üretim faktörlerini bilinçli ve sistemli olarak bir araya\ntoplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da\nhizmet üreten ekonomik birim aşağıdakilerden hangisidir?",
+      "opts": [
+        "İş gücü",
+        "İnsan",
+        "Girişimci",
+        "Birey",
+        "İşletme"
+      ],
+      "ans": 4,
+      "aciklama": "İşletme; üretim faktörlerini bilinçli ve sistemli olarak bir araya toplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da hizmet üreten ekonomik birimlerdir."
+    },
+    {
+      "qNum": 7,
+      "q": "Tek düzen hesap planındaki hesap kodları dikkate alındığında\ngelir tablosu hesapları hangi rakam ile başlamaktadır?",
+      "opts": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "ans": 3,
+      "aciklama": "Gelir tablosu hesapları 6 ile başlayan kodlarla ifade edilmektedir."
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi bir öz kaynak unsuru değildir?",
+      "opts": [
+        "Dönem net kârı",
+        "Sermaye",
+        "Kâr yedekleri",
+        "Geçmiş yıllar kârları",
+        "Kambiyo kârları"
+      ],
+      "ans": 4,
+      "aciklama": "Kambiyo kârları bir öz kaynak unsuru değildir."
+    },
+    {
+      "qNum": 9,
+      "q": "Peşin fiyatı 13.000 TL. olan ticari bir mal, aylık % 4 vade farkı\nuygulanarak 5 ay vadeli satın alınmıştır. Basit faiz uygulaması\nile vadeli satın alma fiyatı ne kadar olmaktadır?",
+      "opts": [
+        "13.520 TL",
+        "14.040 TL",
+        "14.560 TL",
+        "15.600 TL",
+        "16.120 TL"
+      ],
+      "ans": 3,
+      "aciklama": "Aylık vade farkı = 13.000 x 0,04 = 520 TL 5 aylık vade farkı = 520 x 5 = 2.600 TL Vadeli fiyat = 13.000 +"
+    },
+    {
+      "qNum": 10,
+      "q": "Bir firma % 18 KDV dâhil olmak üzere 6.018 TL tutarında mal\nsatışı gerçekleştirmişse, KDV hariç net satış geliri kaç TL\nolmuştur?",
+      "opts": [
+        "4.800",
+        "5.100",
+        "5.700",
+        "6.200",
+        "6.600"
+      ],
+      "ans": 1,
+      "aciklama": "6.018 / 1,18 = 5.100 TL"
+    },
+    {
+      "qNum": 11,
+      "q": "Sürekli Envanter Yöntemi'nde her satıştan sonra\nborçlandırılan hesap, aşağıdakilerden hangisidir?",
+      "opts": [
+        "153 Ticari Mallar Hesabı",
+        "191 İndirilecek KDV Hesabı",
+        "321 Borç Senetleri Hesabı",
+        "320 Satıcılar Hesabı",
+        "621 Satılan Ticari Mallar Maliyeti Hesabı"
+      ],
+      "ans": 4,
+      "aciklama": "Sürekli envanter yönteminde; her satıştan sonra, satılan malların maliyet bedeli bilindiği için, 621 satılan ticari malların maliyeti hesabına borç kaydı yapılır."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi 157 Diğer Stoklar Hesabına\nkaydedilebilecek stoklar arasında yer almaz?",
+      "opts": [
+        "Fiziksel değer kaybına uğramış mallar",
+        "Komisyoncuya satılması için gönderilmiş mallar",
+        "Ekonomik değer kaybına uğramış mallar",
+        "Üretime gönderilmiş mallar",
+        "Alımı yapılmış ancak henüz işletmeye ulaşmamış mallar"
+      ],
+      "ans": 3,
+      "aciklama": "Fiziksel ya da ekonomik olarak değer kaybına uğramış mallar, komisyoncuya satılması için gönderilen mallar ve alımı yapılmış, henüz yolda olan mallar, 157 diğer stoklar hesabında takip edilirler."
+    },
+    {
+      "qNum": 13,
+      "q": "İşletmenin borçları ve sermayesi işletmenin aşağıdaki hangi\nyapısını gösterir?",
+      "opts": [
+        "Ekonomik yapısını",
+        "Finansal yapısını",
+        "Aktif yapısını",
+        "Bir dönemlik bilançosunu",
+        "Gelir tablosunu"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Kasa hesabı için aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Pasif karakterli bir hesaptır.",
+        "Sadece TL paralar, bu hesapta izlenir.",
+        "Kasaya para girdiğinde alacaklı çalışır.",
+        "Alacak kalanı da vermesi mümkündür.",
+        "Hazır değerler içinde yer alır."
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Ticari mal aldığınızda tüccar tarafından düzenlenen faturanın\niçeriğine kaç gün içinde itiraz edebilirsiniz?",
+      "opts": [
+        "30 gün",
+        "8 gün",
+        "15 gün",
+        "45 gün",
+        "20 gün"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "İmtiyaz, patent, lisans, ticari marka ve unvan gibi bir bedel\nödenerek elde edilen çeşitli haklar, aşağıdaki varlık\ngruplarından hangisi kapsamında yer almaktadır?",
+      "opts": [
+        "Maddi varlıklar",
+        "Mali varlıklar",
+        "Maddi olmayan duran varlıklar",
+        "Maddi duran varlıklar",
+        "Mali duran varlıklar"
+      ],
+      "ans": 2,
+      "aciklama": "İmtiyaz, patent, lisans, ticari marka ve unvan gibi bir bedel ödenerek elde edilen çeşitli haklar, maddi olmayan duran varlıklar kapsamında yer almaktadır."
+    },
+    {
+      "qNum": 17,
+      "q": "Adi komandit şirketlerde alacaklılara karşı sorumlulukları\nbirbirinden farklılaştırılmış kaç ortaklık türü vardır?",
+      "opts": [
+        "Tüm ortakların sorumluluğu eşittir.",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "ans": 1,
+      "aciklama": "Adi komandit şirketlerde sınırlı sorumlu ve sınırsız sorumlu olmak üzere 2 ayrı ortaklık türü vardır."
+    },
+    {
+      "qNum": 18,
+      "q": "Peşin fiyatı 10.000 TL olan bir ticari malın aylık % 5 faiz oranı\nile 2 ay vadeli biçimde satın alınması hâlinde bileşik faiz\nuygulaması ile fiyatı ne kadar olmaktadır?",
+      "opts": [
+        "10.500 TL",
+        "10.775 TL",
+        "10.825 TL",
+        "10.975 TL",
+        "11.025 TL"
+      ],
+      "ans": 4,
+      "aciklama": "Vadeli satış fiyatı = Peşin satış fiyatı x (1 + faiz oranı)vade Vadeli satış fiyatı = 10.000 x (1 + 0,05)2 ="
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi işletmenin temel eşitliklerinden biri\ndeğildir?",
+      "opts": [
+        "Varlıklar = Kaynaklar",
+        "Varlıklar = Borçlar + Sermaye",
+        "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "Sermaye = Varlıklar - Borçlar",
+        "Varlıklar = Alacaklar - Borçlar"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "İşletmenin mali durumunu oluşturan varlıklarının ve\nborçlarının saptanması işlemi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Gelir tablosu çıkarma",
+        "Aylık mizan çıkarma",
+        "Envanter çıkarma",
+        "Bilanço çıkarma",
+        "Muhasebe kaydı yapma"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    }
+  ]
+}
