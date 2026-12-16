@@ -1,12 +1,15 @@
+import asyncio
 import json
 import os
 import re
 import zipfile
 from pathlib import Path
 import pdfplumber
+import edge_tts
 
 PDF_DIR = Path("pdf")
 OUT_DIR = Path("sorular")
+AUDIO_DIR = Path("sesler")
 
 CID_MAP = {
     "(cid:415)": "ti",
@@ -23,16 +26,42 @@ CID_MAP = {
 
 LETTER_TO_IDX = {"A": 0, "B": 1, "C": 2, "D": 3, "E": 4}
 
+MALE_NAMES = {
+    "cem", "ahmet", "mehmet", "mustafa", "ali", "hasan", "huseyin", "ibrahim", "ismail",
+    "osman", "yusuf", "murat", "omer", "ramazan", "halil", "suleyman", "abdullah", "mahmut",
+    "recep", "fatih", "emre", "hakan", "serkan", "burak", "kemal", "enes", "furkan", "kadir",
+    "gokhan", "ugur", "volkan", "erkan", "orhan", "selcuk", "taner", "tarik", "tolga",
+    "tuncay", "turgut", "ufuk", "yasin", "yavuz", "zafer", "zeki", "adnan", "akin", "alper",
+    "arif", "aydin", "ayhan", "bulent", "can", "cemal", "cengiz", "cihan", "coskun", "dogan",
+    "ekrem", "emin", "engin", "erdal", "erdogan", "erol", "ertugrul", "faruk", "ferhat",
+    "fikret", "fuat", "haluk", "hamdi", "harun", "haydar", "hikmet", "ilhan", "irfan", "kaan",
+    "kazim", "kenan", "kerem", "levent", "metin", "muhammet", "naci", "necati", "nevzat",
+    "nihat", "nuri", "oguz", "okan", "onur", "ozgur", "salih", "sedat", "selim", "semih",
+    "sinan", "suat", "sahin", "senol", "sukru", "taha", "tayfun", "tevfik", "turan", "umit",
+    "vedat", "veysel", "yakup", "yasar", "yilmaz", "yunus", "baris", "bekir", "bilal", "celal",
+    "cetin", "davut", "emrah", "ender", "eray", "ercan", "erdem", "eren", "erhan", "eyup",
+    "ferdi", "gurkan", "hamza", "ilker", "ilyas", "koray", "mert", "mesut", "musa", "oktay",
+    "ozcan", "ozkan", "recai", "ridvan", "serdar", "serhat", "soner", "tamer", "tufan"
+}
+
 
 def to_ascii_upper(text: str) -> str:
     return (
         text.upper()
-        .replace("İ", "I")
-        .replace("Ğ", "G")
-        .replace("Ü", "U")
-        .replace("Ş", "S")
-        .replace("Ö", "O")
-        .replace("Ç", "C")
+        .replace("İ", "I").replace("Ğ", "G").replace("Ü", "U")
+        .replace("Ş", "S").replace("Ö", "O").replace("Ç", "C")
+    )
+
+
+def to_ascii_lower(text: str) -> str:
+    return (
+        text.replace("İ", "i").replace("I", "i").replace("ı", "i")
+        .replace("Ğ", "g").replace("ğ", "g")
+        .replace("Ü", "u").replace("ü", "u")
+        .replace("Ş", "s").replace("ş", "s")
+        .replace("Ö", "o").replace("ö", "o")
+        .replace("Ç", "c").replace("ç", "c")
+        .lower()
     )
 
 
@@ -103,6 +132,55 @@ def extract_zips():
                 extracted += 1
         print(f"ZIP AÇILDI: {z_path.name} -> {target_dir} ({extracted} PDF)")
         z_path.unlink()
+
+
+def detect_lecturer_voice(first_pages_text: str) -> str:
+    txt = re.sub(r"\s+", " ", first_pages_text[:3000])
+    m = re.search(
+        r"(?:Prof\.?\s*Dr\.?|Doç\.?\s*Dr\.?|Dr\.?\s*Öğr\.?\s*Üyesi|Yrd\.?\s*Doç\.?\s*Dr\.?|Öğr\.?\s*Gör\.?\s*(?:Dr\.?)?)\s*([A-ZÇĞİÖŞÜa-zçğıöşü]{2,})(?:\s+([A-ZÇĞİÖŞÜa-zçğıöşü]{2,}))?",
+        txt,
+    )
+    if m:
+        for grp in (m.group(1), m.group(2)):
+            if grp and to_ascii_lower(grp) in MALE_NAMES:
+                return "tr-TR-AhmetNeural"
+    return "tr-TR-EmelNeural"
+
+
+async def generate_unit_mp3(pdf_path: Path, course_code: str):
+    audio_dir = AUDIO_DIR / course_code
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    out_mp3 = audio_dir / f"{pdf_path.stem}.mp3"
+    if out_mp3.exists() and out_mp3.stat().st_size > 1024:
+        return
+
+    pages = []
+    with pdfplumber.open(pdf_path) as pdf:
+        for page in pdf.pages[:20]:
+            t = clean_text(page.extract_text() or "")
+            if t.strip():
+                pages.append(t)
+
+    if not pages:
+        return
+
+    full_txt = re.sub(r"\s+", " ", "\n".join(pages)).strip()
+    voice = detect_lecturer_voice(pages[0])
+    sentences = [
+        s.strip()
+        for s in re.split(r"(?<=[.!?])\s+", full_txt)
+        if len(s.strip()) >= 20 and "Atatürk Üniversitesi Açıköğretim" not in s and "yayın hakları" not in s
+    ]
+    if not sentences:
+        return
+
+    step = max(1, len(sentences) // 22)
+    picked = [sentences[i] for i in range(0, len(sentences), step)][:24]
+    speech_text = " ".join(picked)
+
+    communicate = edge_tts.Communicate(speech_text, voice)
+    await communicate.save(str(out_mp3))
+    print(f"OK (SES {voice}): {pdf_path.name} -> {out_mp3}")
 
 
 def extract_questions_from_pdf(pdf_path: Path) -> tuple[str, list]:
@@ -200,11 +278,11 @@ def main():
     extract_zips()
 
     for pdf_path in sorted(PDF_DIR.rglob("*.pdf")):
+        meta = parse_meta_from_filename(pdf_path.name)
         if is_unit_pdf(pdf_path):
-            print(f"ÜNİTE PDF KORUNDU (JSON yapılmadı): {pdf_path}")
+            asyncio.run(generate_unit_mp3(pdf_path, meta["courseCode"]))
             continue
 
-        meta = parse_meta_from_filename(pdf_path.name)
         course_title, questions = extract_questions_from_pdf(pdf_path)
         if not questions:
             print(f"ATLANDI (soru bulunamadı): {pdf_path}")
