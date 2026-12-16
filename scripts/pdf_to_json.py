@@ -71,9 +71,8 @@ def clean_text(text: str) -> str:
     return re.sub(r"\(cid:\d+\)", "", text)
 
 
-def parse_meta_from_filename(filename: str) -> dict:
-    stem = Path(filename).stem
-    ascii_up = to_ascii_upper(stem)
+def parse_meta_from_filename(filepath: str) -> dict:
+    ascii_up = to_ascii_upper(str(filepath))
 
     code_match = re.search(r"([A-Z]{2,5}\d{3,4})", ascii_up)
     course_code = code_match.group(1) if code_match else "GENEL"
@@ -115,7 +114,7 @@ def extract_zips():
     for z_path in sorted(PDF_DIR.rglob("*")):
         if not z_path.is_file() or z_path.suffix.lower() != ".zip":
             continue
-        meta = parse_meta_from_filename(z_path.name)
+        meta = parse_meta_from_filename(str(z_path))
         target_dir = PDF_DIR / meta["courseCode"] if meta["courseCode"] != "GENEL" else z_path.parent
         target_dir.mkdir(parents=True, exist_ok=True)
         extracted = 0
@@ -284,7 +283,7 @@ def main():
     extract_zips()
 
     for pdf_path in sorted(PDF_DIR.rglob("*.pdf")):
-        meta = parse_meta_from_filename(pdf_path.name)
+        meta = parse_meta_from_filename(str(pdf_path))
         if is_unit_pdf(pdf_path):
             asyncio.run(generate_unit_mp3(pdf_path, meta["courseCode"]))
             continue
