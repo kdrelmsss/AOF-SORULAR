@@ -1,0 +1,286 @@
+{
+  "ders": "Hukukun Temel Kavramları",
+  "kurum": "Atatürk Üniversitesi Açıköğretim Fakültesi",
+  "unite_no": 1,
+  "unite_basligi": "Hukuk ve Toplumsal Yaşamı Düzenleyen Diğer Kurallar",
+  "yazar": "Prof. Dr. Cem BAYGIN",
+  "hedefler": [
+    "Hukuk kuralları ile diğer sosyal düzen kuralları arasındaki ilişkileri fark edebilmek",
+    "Hukuk kurallarının niteliklerini ve işlevlerini açıklayabilmek",
+    "Hukukun yazılı ve yazılı olmayan yürürlük kaynaklarını sayabilmek",
+    "Hukuk kurallarının yürürlüğe girmesi ve yürürlükten kaldırılması usullerini öğrenebilmek"
+  ],
+  "icerik": {
+    "hukuk_ve_hukuk_duzeni_kavramlari": {
+      "hukuk_tanimi": "Toplumu oluşturan şahısların davranışlarını ve ilişkilerini düzenleyen ve uyulması devlet zoruna (yaptırıma) bağlanmış kurallar bütünüdür.",
+      "hak_tanimi": "Bir kişinin hukuk düzeni tarafından korunan menfaatidir.",
+      "hukuki_kurum": "Aynı amaca yönelik, bir dizi toplumsal ilişkiyi düzenleyen hukuk kurallarının oluşturduğu gruptur (Örn: Evlilik kurumu).",
+      "hukuk_duzeni": "Mantıksal ve sistematik şekilde bir araya gelen hukuki kurumların oluşturduğu düzendir."
+    },
+    "sosyal_duzen_kurallari": [
+      {
+        "tur": "Ahlak Kuralları",
+        "tanim": "Toplumsal değer yargılarına göre insan davranışlarını iyi veya kötü, doğru ya da yanlış olarak değerlendiren kurallardır.",
+        "alt_turler": {
+          "subjektif_ahlak": "Kişinin kendisine karşı olan ödevlerine ilişkin kurallardır (Örn: Dürüst olmak).",
+          "objektif_ahlak": "Kişinin diğer kişilere karşı olan ödevlerine ilişkin kurallardır (Örn: Yalan söylememek, yoksullara yardım etmek)."
+        },
+        "yaptirim": "Manevi (vicdan azabı, ayıplanma, kınanma).",
+        "hukukla_iliskisi": "Ahlak kuralları iyi davranışın, hukuk kuralları haklı davranışın ne olduğunu gösterir. TBK m.49/2 gibi maddelerle hukuk doğrudan genel ahlaka yollama yapabilir."
+      },
+      {
+        "tur": "Din Kuralları",
+        "tanim": "Evrenin yaratıcısı tarafından konulduğuna ve peygamberler aracılığıyla insanlara ulaştırıldığına inanılan kurallardır.",
+        "kapsam": "Hem uhrevi (Allah-insan) hem de dünyevi (insan-insan) ilişkileri düzenler.",
+        "yaptirim": "Uhrevi / Manevi (günahkâr olma, cehennem azabı).",
+        "hukukla_iliskisi": "Din kuralları statik ve ilahi kaynaklıdır; hukuk kuralları dinamik ve beşerî kaynaklıdır. Hukuk kuralları ile din kuralları arasında yollama biçiminde bir ilişki yoktur."
+      },
+      {
+        "tur": "Görgü Kuralları",
+        "tanim": "Aynı çevreye mensup kişilerin birbirleriyle karşılaştıkları veya belirli bir faaliyete katıldıkları zaman takınmaları gereken davranış biçimlerini gösteren kurallardır.",
+        "yaptirim": "Manevi (görgüsüz, kaba, nezaketsiz olarak nitelendirilme).",
+        "hukukla_iliskisi": "Görgü kuralları sadece yükümlülük yüklerken, hukuk kuralları aynı zamanda yetki verir ve hak bahşeder."
+      },
+      {
+        "tur": "Örf ve Âdet Kuralları",
+        "tanim": "Uzun zamandan beri sürekli şekilde tekrarlanan ve toplumun kendisine uyulmasını zorunlu saydığı davranış kurallarıdır.",
+        "yaptirim": "Manevi (toplumdan dışlanma, kınanma); ancak devlet desteğine sahip olanlar hukuk kuralı niteliği kazanır.",
+        "hukukla_iliskisi": "Yazılı bir hukuk kuralı bulunmaması durumunda ikinci derecede (tali) hukuk kaynağı olarak kanun boşluğunu doldurur (TMK m.1/2)."
+      },
+      {
+        "tur": "Hukuk Kuralları",
+        "yaptirim": "Maddi ve devlet destekli yaptırım (ceza, idari işlemlerde iptal, tazminat, geçersizlik, cebri icra).",
+        "islevleri": [
+          "Toplumda dirlik ve düzeni sağlama",
+          "Adaleti sağlama (Dağıtıcı adalet, Denkleştirici adalet, Sosyal adalet, Hakkaniyet)",
+          "Hukuki güvenliği sağlama",
+          "Toplumun ekonomisini, kültürünü, doğasını ve gelecek kuşakları koruyup geliştirme"
+        ],
+        "nitelikleri": [
+          "Normatiflik (Emir verici, yasaklayıcı, izin verici, yetki verici)",
+          "Soyutluk",
+          "Genellik",
+          "Süreklilik",
+          "İnsan davranışlarını konu alma"
+        ]
+      }
+    ],
+    "hukukun_cesitli_anlamlari": {
+      "muspet_pozitif_hukuk": "Belirli bir zamanda, belirli bir toplumdaki ilişkileri düzenleyen yazılı ve yazılı olmayan tüm yürürlükteki hukuk kurallarıdır.",
+      "mevzu_hukuk_mevzuat": "Bir ülkede yürürlükte bulunan ve yetkili makamlar tarafından konulmuş olan yazılı hukuk kurallarıdır.",
+      "tarihi_hukuk": "Belirli bir ülkede bir süre uygulandıktan sonra yürürlükten kalkmış olan hukuktur.",
+      "ideal_dogal_hukuk": "Pozitif hukukun üstünde olduğu kabul edilen, olması gereken adil ve insancıl hukuk kurallarıdır."
+    },
+    "hukukun_ayrimlari": {
+      "ic_hukuk_uluslararasi_hukuk": {
+        "ic_hukuk": "Belirli bir devletin sınırları içinde uygulanan hukuktur.",
+        "uluslararasi_hukuk": "Devletlerarasındaki veya devletlerle uluslararası kuruluşlar arasındaki ilişkileri düzenleyen hukuktur."
+      },
+      "maddi_hukuk_sekli_hukuk": {
+        "maddi_hukuk": "Kişilerin haklarını tanıyan ve yükümlülüklerini belirleyen hukuktur (Medeni, borçlar, ticaret hukuku).",
+        "sekli_hukuk": "Hakların nasıl korunup sağlanacağını ve yükümlülüklerin nasıl yerine getirileceğini düzenleyen usul hukukudur."
+      },
+      "kamu_ozel_karma_hukuk": {
+        "kamu_hukuku": [
+          "Anayasa Hukuku",
+          "İdare Hukuku",
+          "Ceza Hukuku",
+          "Ceza Usul Hukuku",
+          "Mali Hukuk",
+          "Milletlerarası Hukuk"
+        ],
+        "ozel_hukuk": [
+          "Medeni Hukuk",
+          "Ticaret Hukuku",
+          "Milletlerarası Özel Hukuk"
+        ],
+        "karma_hukuk": [
+          "İş ve Sosyal Güvenlik Hukuku",
+          "Medeni Usul Hukuku",
+          "İcra ve İflâs Hukuku",
+          "Çevre Hukuku",
+          "Hava Hukuku",
+          "Toprak Hukuku"
+        ]
+      }
+    },
+    "hukukun_kaynaklari": {
+      "kaynak_turleri": [
+        "Hukukun yaratıcı kaynakları (TBMM vb.)",
+        "Hukukun yürürlük kaynakları (Kanunlar vb.)",
+        "Hukukun bilgi kaynakları (Mevzuat metinleri, bilimsel eserler vb.)"
+      ],
+      "yururluk_kaynaklari": {
+        "asli_yazili_kaynaklar_normlar_hiyerarsisi": [
+          "Anayasa",
+          "Milletlerarası Antlaşmalar (Temel hak ve özgürlüklere ilişkin olanlar uyuşmazlıkta kanunların üstündedir - AY m.90)",
+          "Kanunlar",
+          "Kanun Hükmünde Kararnameler (2018 değişikliği ile kaldırıldı, mevcutlar yürürlükte)",
+          "Cumhurbaşkanlığı Kararnameleri",
+          "Kanun boşluğunu dolduran Yargıtay İçtihadı Birleştirme Kararları",
+          "Tüzükler (2018 değişikliği ile kaldırıldı, mevcutlar yürürlükte)",
+          "Yönetmelikler"
+        ],
+        "tali_yazili_olmayan_kaynaklar": {
+          "ad": "Örf ve Âdet Hukuku",
+          "unsurlari": [
+            "Süreklilik (Maddi unsur)",
+            "Genel inanç (Manevi unsur)",
+            "Devlet desteği (Hukuki unsur)"
+          ],
+          "islevleri": [
+            "Tamamlayıcı işlev",
+            "Belirtici işlev",
+            "Yorumlayıcı işlev",
+            "Zorlayıcı işlev"
+          ],
+          "turleri": [
+            "Yöresel - Yaygın örf ve âdet hukuku",
+            "Özel - Genel örf ve âdet hukuku",
+            "Adi - Ticari örf ve âdet hukuku"
+          ]
+        }
+      },
+      "hakimin_yarattigi_hukuk": {
+        "tanim": "Özel hukuk uyuşmazlıklarında yazılı hüküm ve örf-âdet kuralı yoksa hâkimin kanun koyucu gibi hareket ederek kural koymasıdır (TMK m.1/2).",
+        "baglayicilik": "Diğer hâkimleri veya sonraki davalarda kendisini dahi bağlamaz.",
+        "istisnalar": "Ceza hukuku (kanunsuz suç ve ceza olmaz), mali hukuk (vergilerin kanuniliği) ve anayasa hukukunda hâkim hukuk yaratamaz."
+      },
+      "yardimci_kaynaklar": {
+        "bilimsel_gorusler_doktrin": "Hukuk bilimi ile uğraşanların eserlerinde açıkladıkları düşüncelerdir (Sistematik eserler, şerhler, monografiler, makaleler vb.). Bağlayıcı değildir.",
+        "yargi_kararlari_ictihatlar": "Mahkemelerin verdiği kararlardır (Olay kararları / Prensip kararları). İçtihadı birleştirme kararları hariç bağlayıcı değildir."
+      }
+    },
+    "yururluge_girme_ve_kalkma": {
+      "yururluge_girme": "Resmî Gazete'de yayımlanmaları gerekir. Metinde özel bir tarih belirtilmemişse yayımlandıkları gün yürürlüğe girerler. Resmî Gazete'de yayımlanmayan yönetmelikler ilgililere duyuruldukları tarihte yürürlüğe girer.",
+      "yururlukten_kalkma_yollari": [
+        "Yeni bir kanun hükmü ile (Açık ilga veya Zımni/Örtülü ilga)",
+        "Kanun metninde öngörülen yürürlük süresinin dolması ile",
+        "Anayasa Mahkemesi'nin iptal kararı ile",
+        "Cumhurbaşkanlığı kararnamesi ile aynı konuda TBMM tarafından kanun çıkarılması (kararname kendiliğinden hükümsüz kalır)"
+      ]
+    }
+  },
+  "degerlendirme_sorulari": [
+    {
+      "soru_no": 1,
+      "soru": "Uzun zamandan beri sürekli şekilde tekrarlanan ve toplumun kendilerine uyulmasını zorunlu saydığı sosyal davranış kuralları aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Ahlak kuralları",
+        "b": "Din kuralları",
+        "c": "Görgü kuralları",
+        "d": "Örf ve âdet kuralları",
+        "e": "Hukuk kuralları"
+      },
+      "dogru_cevap": "d"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi hukuk kurallarının niteliklerinden biri değildir?",
+      "secenekler": {
+        "a": "Normatiflik",
+        "b": "Belirsizlik",
+        "c": "Genellik",
+        "d": "Soyutluk",
+        "e": "Süreklilik"
+      },
+      "dogru_cevap": "b"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi hukukun işlevlerinden biri olarak değerlendirilemez?",
+      "secenekler": {
+        "a": "Adaleti sağlama",
+        "b": "Hukuki güvenliği sağlama",
+        "c": "Refahı sağlama",
+        "d": "Eşitliği sağlama",
+        "e": "Toplumsal düzen ve barışı sağlama"
+      },
+      "dogru_cevap": "c"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Aşağıdakilerden hangisi hukuksal yaptırımlardan birisidir?",
+      "secenekler": {
+        "a": "Ayıplanma",
+        "b": "Günahkâr sayılma",
+        "c": "Dışlanma",
+        "d": "Geçersiz sayılma",
+        "e": "Görgüsüz sayılma"
+      },
+      "dogru_cevap": "d"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Belirli bir zamanda, belirli bir toplumdaki ilişkileri düzenleyen tüm hukuk kurallarına verilen ad aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Müspet hukuk",
+        "b": "Mevzu hukuk",
+        "c": "Tarihi hukuk",
+        "d": "İdeal hukuk",
+        "e": "Doğal hukuk"
+      },
+      "dogru_cevap": "a"
+    },
+    {
+      "soru_no": 6,
+      "soru": "TBMM tarafından Anayasa'da öngörülen usul ve esaslara uygun olarak kabul edilen ve yayımlanarak yürürlüğe konulan yazılı hukuk kurallarına verilen ad aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Cumhurbaşkanlığı kararnamesi",
+        "b": "Yönetmelik",
+        "c": "Kanun",
+        "d": "Kanun hükmünde kararname",
+        "e": "Tüzük"
+      },
+      "dogru_cevap": "c"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi örf ve âdet hukuku kurallarının işlevlerinden biri değildir?",
+      "secenekler": {
+        "a": "Tamamlayıcı işlev",
+        "b": "Belirtici işlev",
+        "c": "Yorumlayıcı işlev",
+        "d": "Zorlayıcı işlev",
+        "e": "Genişletici işlev"
+      },
+      "dogru_cevap": "e"
+    },
+    {
+      "soru_no": 8,
+      "soru": "Hukuk kurallarını, diğer sosyal davranış kurallarından ayıran en önemli fark aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Zamanla değişmeleri",
+        "b": "Normatif olmaları",
+        "c": "Devlet desteğine sahip olmaları",
+        "d": "İnsan davranışlarını konu almaları",
+        "e": "İnsan aklının ürünü olmaları"
+      },
+      "dogru_cevap": "c"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Aşağıdaki yürürlük kaynaklarından hangisi diğerlerine nazaran üstün niteliktedir?",
+      "secenekler": {
+        "a": "Kanun",
+        "b": "Anayasa",
+        "c": "Cumhurbaşkanlığı kararnamesi",
+        "d": "Temel hak ve özgürlüklere ilişkin milletlerarası antlaşmalar",
+        "e": "Yönetmelikler"
+      },
+      "dogru_cevap": "b"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdakilerden hangisi kamu hukukunun dallarından biri değildir?",
+      "secenekler": {
+        "a": "İş ve sosyal güvenlik hukuku",
+        "b": "Anayasa hukuku",
+        "c": "İdare hukuku",
+        "d": "Ceza hukuku",
+        "e": "Mali hukuk"
+      },
+      "dogru_cevap": "a"
+    }
+  ]
+}
