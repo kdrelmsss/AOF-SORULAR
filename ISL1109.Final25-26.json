@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.Final25-26.pdf",
+  "course": "Matematik I",
+  "exam_info": "2025-2026 Final Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "f(x) = (x^2 + 2x + 1) / (2x^2 - 3x + 5) fonksiyonunun yatay asimptotu için aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "y = 1 doğrusu yatay asimptottur.",
+        "B": "Yatay asimptot yoktur.",
+        "C": "y = -3 doğrusu yatay asimptottur.",
+        "D": "y = 2 doğrusu yatay asimptottur.",
+        "E": "y = 1/2 doğrusu yatay asimptottur."
+      },
+      "answer": "E",
+      "explanation": "5. sayfa 2. örnek"
+    },
+    {
+      "number": 2,
+      "question": "f(x) = 2x^3 + 3x^2 - 36x - 10 fonksiyonu hangi apsisli noktada bir yerel minimum noktasına sahiptir?",
+      "options": {
+        "A": "-1",
+        "B": "2",
+        "C": "-2",
+        "D": "3",
+        "E": "1"
+      },
+      "answer": "B",
+      "explanation": "Türev yardımı ile fonksiyonların extremum noktalarının bulunması"
+    },
+    {
+      "number": 3,
+      "question": "Aşağıdakilerden hangisi p(x) = x^3 - x^2 - 5x - 3 polinomunun bir çarpanıdır?",
+      "options": {
+        "A": "(x - 2)",
+        "B": "(x - 1)",
+        "C": "(x + 3)",
+        "D": "(x - 3)",
+        "E": "(x + 2)"
+      },
+      "answer": "D",
+      "explanation": "Polinomları çarpanlarına ayırma"
+    },
+    {
+      "number": 4,
+      "question": "9x = 0 denkleminin kökü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "6",
+        "C": "0",
+        "D": "3",
+        "E": "9"
+      },
+      "answer": "C",
+      "explanation": "x yerine sıfır yazılınca bu eşitlik sıfır olur."
+    },
+    {
+      "number": 5,
+      "question": "Haftanın C harfi ile başlayan günleri kümesi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "{cuma, cumartesi}",
+        "B": "{cumartesi}",
+        "C": "(cuma, cumartesi)",
+        "D": "[cuma, cumartesi]",
+        "E": "{cuma}"
+      },
+      "answer": "A",
+      "explanation": "Haftanın P harfi ile başlayan günlerinin kümesi A olsun. Bu küme liste yöntemi ile; A = {Pazartesi, Perşembe, Pazar} şeklinde gösterilir."
+    },
+    {
+      "number": 6,
+      "question": "log_2(x - 5) = 4 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "9",
+        "B": "5",
+        "C": "21",
+        "D": "20",
+        "E": "4"
+      },
+      "answer": "C",
+      "explanation": "E iken C oldu"
+    },
+    {
+      "number": 7,
+      "question": "f: ℝ \\ {-1} → ℝ, f(x) = x^3 / (x + 1) fonksiyonunun eğri asimptotu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = x^2 + x + 1",
+        "B": "y = -x^2 - x + 1",
+        "C": "y = x^2 + x - 1",
+        "D": "y = x^2 - x + 1",
+        "E": "y = x^2 - x - 1"
+      },
+      "answer": "D",
+      "explanation": "Fonksiyonların varsa eğri asimptotunun bulunması"
+    },
+    {
+      "number": 8,
+      "question": "f(x) = √(x + 1) ise, f'(1) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "√2 / 2",
+        "B": "1/2",
+        "C": "1 / (2√2)",
+        "D": "√2",
+        "E": "2"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "Aşağıdaki fonksiyonlardan hangisi örtendir?",
+      "options": {
+        "A": "f: ℝ → ℝ, f(x) = x^2 - 1",
+        "B": "f: ℝ → ℝ, f(x) = x^2 + 3",
+        "C": "f: ℝ → ℝ, f(x) = |x + 1|",
+        "D": "f: ℝ → ℝ, f(x) = x^2 + 1",
+        "E": "f: ℝ → ℝ, f(x) = x^3 + 1"
+      },
+      "answer": "E",
+      "explanation": "Bir fonksiyonun örten olup olmadığının araştırılması"
+    },
+    {
+      "number": 10,
+      "question": "3x - 9 < 0 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(3, +∞)",
+        "B": "(-∞, 3)",
+        "C": "[3, +∞)",
+        "D": "(-∞, 3]",
+        "E": "(-∞, -3)"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "f(x) = x^3 - 2x + 1 fonksiyonuna x_0 = 2 apsisli noktadan çizilen normal doğrusunun denklemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = -(1/10)x + 26/5",
+        "B": "y = -10x + 26/5",
+        "C": "y = -(1/10)x - 26/25",
+        "D": "y = (1/10)x + 26/5",
+        "E": "y = 10x + 13/5"
+      },
+      "answer": "A",
+      "explanation": "Türev ile eğim bulunarak normal denkleminin oluşturulması"
+    },
+    {
+      "number": 12,
+      "question": "Bir ressam kırmızı, sarı, mavi renkli boyaları k/s = 2/3 ve s/m = 4/3 oranlarında kullanarak bir karışım elde etmek istiyor. Ressam 290 gramlık bir karışım hazırladığına göre, karışımdaki kırmızı boya kaç gramdır?",
+      "options": {
+        "A": "110",
+        "B": "100",
+        "C": "120",
+        "D": "90",
+        "E": "80"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "%30 kârla 390 TL ye satılan bir ürünün maliyet fiyatı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "250 TL",
+        "B": "280 TL",
+        "C": "310 TL",
+        "D": "300 TL",
+        "E": "260 TL"
+      },
+      "answer": "D",
+      "explanation": "Yüzde, Kar, zarar problemlerinin çözümleri konusu"
+    },
+    {
+      "number": 14,
+      "question": "y = -3x^2 + 2x - 1 parabolünün tepe noktası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(1/3, -2/3)",
+        "B": "(1/3, 2/3)",
+        "C": "(-1/3, -2/3)",
+        "D": "(1, -2/3)",
+        "E": "(-1/3, 2/3)"
+      },
+      "answer": "A",
+      "explanation": "Parabol denklemi ve tepe noktasının bulunması"
+    },
+    {
+      "number": 15,
+      "question": "lim_{x→∞} (x - x^3) / (2x^3 + 3x - 1) limit değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "∞",
+        "B": "-1/2",
+        "C": "-1/3",
+        "D": "1/2",
+        "E": "1/3"
+      },
+      "answer": "B",
+      "explanation": "Rasyonel fonksiyonların sonsuzda limitinin bulunması"
+    },
+    {
+      "number": 16,
+      "question": "f(x) = e^x fonksiyonu için f(-1) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-1",
+        "B": "e",
+        "C": "-e",
+        "D": "1/e",
+        "E": "1"
+      },
+      "answer": "D",
+      "explanation": "f(-1) = e^(-1) = 1/e"
+    },
+    {
+      "number": 17,
+      "question": "Bir ürün için kar fonksiyonu p(x) = -2x^2 + 8x + 5 olsun. Bu durumda maksimum kar aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "8",
+        "B": "13",
+        "C": "12",
+        "D": "26",
+        "E": "14"
+      },
+      "answer": "B",
+      "explanation": "Türev ile extremum problemlerin çözümü"
+    },
+    {
+      "number": 18,
+      "question": "A = {1, 2, 3, 4, a, b, c} ve B = {2, 4, c} olmak üzere B kümesinin tümleyeni B^t kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{1, 3, a, b}",
+        "B": "{1, 3, c, b}",
+        "C": "{1, 2, 3, a, b}",
+        "D": "{1, 3, b, c}",
+        "E": "{1, 2, a, b}"
+      },
+      "answer": "A",
+      "explanation": "A^t kümesi, A kümesinde olmayan elemanların oluşturduğu küme olduğundan; A^t = {1, 3, a, b} olur."
+    },
+    {
+      "number": 19,
+      "question": "Çözüm kümesi {4/3, 3/4} olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "12x^2 + 25x + 12 = 0",
+        "B": "12x^2 + 25x - 12 = 0",
+        "C": "12x^2 - 25x + 12 = 0",
+        "D": "-12x^2 - 25x - 12 = 0",
+        "E": "-12x^2 - 25x + 12 = 0"
+      },
+      "answer": "C",
+      "explanation": "İkinci dereceden denklemlerin çözüm kümesinin bulunması"
+    },
+    {
+      "number": 20,
+      "question": "86 °F (Fahrenheit) derece kaç Santigrat derecedir?",
+      "options": {
+        "A": "34",
+        "B": "40",
+        "C": "30",
+        "D": "32",
+        "E": "36"
+      },
+      "answer": "C",
+      "explanation": "Isı birimlerini dönüştürme problemleri"
+    }
+  ]
+}

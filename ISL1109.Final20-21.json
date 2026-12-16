@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.Final20-21.pdf",
+  "course": "Matematik I",
+  "exam_info": "2020-2021 Final Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "f(x) = (1/2)^x fonksiyonu için f(-3) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "4",
+        "B": "-6",
+        "C": "-8",
+        "D": "6",
+        "E": "8"
+      },
+      "answer": "E",
+      "explanation": "f(-3) = (1/2)^(-3) = 2^3 = 8"
+    },
+    {
+      "number": 2,
+      "question": "5 işçi bir işi 12 saate yaparsa, 10 işçi aynı işi kaç saate yapar?",
+      "options": {
+        "A": "12",
+        "B": "10",
+        "C": "5",
+        "D": "6",
+        "E": "3"
+      },
+      "answer": "D",
+      "explanation": "İşçi sayısı arttığında işin yapılma süresi azalacağından bu iki oran arasında ters orantı vardır. 5·12 = 10·x => x = 5·12 / 10 = 6"
+    },
+    {
+      "number": 3,
+      "question": "f(x) = 5x^7 + 8x^5 - 3x^2 + 6x - 25 fonksiyonu kaçıncı dereceden polinom fonksiyondur?",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "6",
+        "D": "7",
+        "E": "3"
+      },
+      "answer": "D",
+      "explanation": "Değişkenin en yüksek derecesi polinomun derecesidir."
+    },
+    {
+      "number": 4,
+      "question": "f(x) = x^3 + 2x ve h(x) = x^2 - 1 ise (f + h)'(1) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "1",
+        "D": "2",
+        "E": "3"
+      },
+      "answer": "B",
+      "explanation": "f'(1) + h'(1) = 5 + 2 = 7"
+    },
+    {
+      "number": 5,
+      "question": "Matematik, Türkçe ve İngilizce derslerinin en az birini alan öğrencilerden oluşan bir sınıfta, üç dersi de alan 5, matematik ve Türkçe dersini alan 8, matematik ve İngilizce dersini alan 7, Türkçe ve İngilizce dersini alan 9 öğrenci vardır. Matematik dersini alan 21, Türkçe dersini alan 32 ve İngilizce dersini alan 36 öğrenci olduğuna göre bu sınıfta kaç öğrenci vardır?",
+      "options": {
+        "A": "33",
+        "B": "55",
+        "C": "65",
+        "D": "70",
+        "E": "80"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "Bir miktar para üç kişi arasında eşit paylaşılacaktır. Bu para beş kişi arasında eşit bir şekilde paylaşılacak olsaydı kişi başı 5000 lira daha az olacaktı. Buna göre paylaşılan para kaç liradır?",
+      "options": {
+        "A": "75 000",
+        "B": "52 500",
+        "C": "50 000",
+        "D": "42 500",
+        "E": "37 500"
+      },
+      "answer": "E",
+      "explanation": "Paylaşılacak para x lira olsun. Denklem x/3 = x/5 - 5000 (veya x/3 - x/5 = 5000) biçiminde kurulur; buradan x = 37 500 bulunur."
+    },
+    {
+      "number": 7,
+      "question": "3x + 2y - 6 = 0 denklemi ile verilen doğrunun eksenleri kestiği noktalar aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(0, 3) ve (-6, 0)",
+        "B": "(0, 3) ve (6, 0)",
+        "C": "(0, -6) ve (2, 0)",
+        "D": "(0, -3) ve (-2, 0)",
+        "E": "(0, 3) ve (2, 0)"
+      },
+      "answer": "İptal",
+      "explanation": "Soru cevap anahtarında İptal olarak işaretlenmiştir."
+    },
+    {
+      "number": 8,
+      "question": "x → 2 için f(x) = x^3 fonksiyonunun limiti aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "D",
+      "explanation": "2^3 = 8"
+    },
+    {
+      "number": 9,
+      "question": "f(x) = (x^2 + 2x + 1) / (2x^2 - 3x + 5) fonksiyonunun yatay asimptotu için aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Yatay asimptot yoktur.",
+        "B": "y = 2 doğrusu yatay asimptottur.",
+        "C": "y = 1/2 doğrusu yatay asimptottur.",
+        "D": "y = 1 doğrusu yatay asimptottur.",
+        "E": "y = -3 doğrusu yatay asimptottur."
+      },
+      "answer": "C",
+      "explanation": "5. sayfa 2. örnek"
+    },
+    {
+      "number": 10,
+      "question": "f(x) = x^2 - x fonksiyonuna x_0 = 3 apsisli noktadan çizilecek teğet doğrunun eğimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "6",
+        "E": "9"
+      },
+      "answer": "C",
+      "explanation": "m = f'(x_0)"
+    },
+    {
+      "number": 11,
+      "question": "f(x) = x^2 - 1 fonksiyonunun x_0 = 3 noktasındaki birinci türevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "3",
+        "D": "5",
+        "E": "6"
+      },
+      "answer": "E",
+      "explanation": "f'(x) = 2x ve f'(3) = 6"
+    },
+    {
+      "number": 12,
+      "question": "a = 7/3, b = 8/5, c = 10/4 sayılarının sıralanışı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "a < b < c",
+        "B": "b < a < c",
+        "C": "c < b < a",
+        "D": "a < c < b",
+        "E": "b < c < a"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "x → 2 iken lim ((x^2 - 4) / (x - 2)) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "-2",
+        "D": "4",
+        "E": "-4"
+      },
+      "answer": "D",
+      "explanation": "(x - 2)(x + 2) / (x - 2) düzenlemesi yapılarak yapılır."
+    },
+    {
+      "number": 14,
+      "question": "Aşağıdakilerden hangisi bir üstel fonksiyon değildir?",
+      "options": {
+        "A": "f(x) = 2^x",
+        "B": "f(x) = e^x",
+        "C": "f(x) = 1^x",
+        "D": "f(x) = 25^x",
+        "E": "f(x) = 3^x"
+      },
+      "answer": "C",
+      "explanation": "Üstel fonksiyonlarda taban sıfırdan büyük ve birden farklı olmalıdır."
+    },
+    {
+      "number": 15,
+      "question": "5 tane sayının aritmetik ortalaması 28'dir. Bu sayılara hangi sayı eklenirse aritmetik ortalaması 30 olur?",
+      "options": {
+        "A": "30",
+        "B": "32",
+        "C": "34",
+        "D": "38",
+        "E": "40"
+      },
+      "answer": "E",
+      "explanation": "5 * 28 = 140, 6 * 30 = 180, 180 - 140 = 40"
+    },
+    {
+      "number": 16,
+      "question": "E = {a, b, c, k, 7, 9}, A = {b, k, 9} ve B = {a, c, k, 9} olduğuna göre A^t ∩ B kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{a, c}",
+        "B": "{a, c, 7}",
+        "C": "{c, 7, 9}",
+        "D": "{a, c, k, 9}",
+        "E": "{c, k, 9}"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "f(x) = 2 / (x^2 - 4) fonksiyonunun düşey asimptotları aşağıdakilerden hangileridir?",
+      "options": {
+        "A": "y = 2 ve y = -2 doğruları",
+        "B": "x = 2 ve x = -2 doğruları",
+        "C": "y = 4 ve y = -4 doğruları",
+        "D": "x = 4 ve x = -4 doğruları",
+        "E": "Asimptot yoktur."
+      },
+      "answer": "B",
+      "explanation": "4. sayfa 1. örnek."
+    },
+    {
+      "number": 18,
+      "question": "f(x) = 3x - 1 fonksiyonu verilsin. x değişkeni 1 sayısına yaklaştığında f(x) hangi değere yaklaşır?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4"
+      },
+      "answer": "C",
+      "explanation": "3 * 1 - 1 = 2"
+    },
+    {
+      "number": 19,
+      "question": "4 yanlışın bir doğruyu götürdüğü 52 soruluk bir sınavda her sorunun değeri 4 puandır. Tüm soruları cevaplayan bir öğrenci 148 puan aldığına göre bu öğrenci kaç soruyu doğru cevaplamıştır?",
+      "options": {
+        "A": "39",
+        "B": "40",
+        "C": "41",
+        "D": "42",
+        "E": "43"
+      },
+      "answer": "B",
+      "explanation": "Doğru cevap sayısına x denirse denklem şöyle kurulur: 4[x - (52 - x)/4] = 148"
+    },
+    {
+      "number": 20,
+      "question": "f(x) = 25 polinom fonksiyonunun derecesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "5",
+        "B": "25",
+        "C": "0",
+        "D": "1",
+        "E": "2"
+      },
+      "answer": "C",
+      "explanation": "Sabit fonksiyonun derecesi sıfırdır."
+    }
+  ]
+}

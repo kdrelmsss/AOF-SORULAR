@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.FİNAL19-20.pdf",
+  "course": "Matematik I - Temel Matematik",
+  "exam_info": "2019-2020 Final Sınavı (Kitapçık A)",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "A = {a, b}, A ∪ B = {a, b, c, d, e} ve A \\ B = {c, d, e} ise B kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{a, b}",
+        "B": "{a, b, c}",
+        "C": "{b}",
+        "D": "{c, d, e}",
+        "E": "{a, b, c, d, e}"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 2,
+      "question": "İki basamaklı en küçük pozitif tamsayı ile iki basamaklı en büyük pozitif tamsayının toplamı kaçtır?",
+      "options": {
+        "A": "109",
+        "B": "100",
+        "C": "0",
+        "D": "-100",
+        "E": "-109"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 3,
+      "question": "x + y = 3 ve x - y = 1 olduğuna göre x^2 - y^2 ifadesinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-4",
+        "B": "-3",
+        "C": "0",
+        "D": "3",
+        "E": "4"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 4,
+      "question": "%20 kârla 120 TL ye satılan bir ürün %40 zararla kaç TL ye satılırdı?",
+      "options": {
+        "A": "20",
+        "B": "40",
+        "C": "60",
+        "D": "80",
+        "E": "100"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 5,
+      "question": "5x - 2y + 10 = 0 lineer denkleminin bir çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(0, 5)",
+        "B": "(0, 2)",
+        "C": "(2, 5)",
+        "D": "(5, 0)",
+        "E": "(2, 0)"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "50 °F (Fahrenheit) kaç °C dir?",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 7,
+      "question": "f(x) = (3x - 3) / (-6 + x) fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "ℝ \\ {3}",
+        "B": "ℝ \\ {6}",
+        "C": "ℝ",
+        "D": "{3}",
+        "E": "{3, 6}"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 8,
+      "question": "(-4, 1) ve (-1, -2) noktalarından geçen doğrunun eğimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1/4",
+        "B": "1/2",
+        "C": "1",
+        "D": "0",
+        "E": "-1"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "log_3(x - 3) = 3 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "30",
+        "B": "27",
+        "C": "19",
+        "D": "9",
+        "E": "0"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 10,
+      "question": "lim_{x→-1} (x^2 - 3x) / (x - 3) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "0",
+        "D": "-1",
+        "E": "-3"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "f(x) = x^3 + 3x^2 - 2x + 100 ise f'(1) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "102",
+        "B": "100",
+        "C": "-100",
+        "D": "-7",
+        "E": "7"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 12,
+      "question": "f(x) = -2x^2 + 8x - 12 fonksiyonunun azalan olduğu aralık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(-∞, -2)",
+        "B": "(-2, 0)",
+        "C": "(-1, 0)",
+        "D": "(0, 2)",
+        "E": "(2, ∞)"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "f(x) = (x^2 - 1) / (x + 1) eğrisinin yatay asimptotu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "0",
+        "D": "-1",
+        "E": "-2"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 14,
+      "question": "Bir ürün için kâr fonksiyonu P(x) = -6x^2 + 12x + 22 olarak veriliyor. Buna göre minimum kâr aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "14",
+        "D": "20",
+        "E": "22"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 15,
+      "question": "Toplamları 200, çarpımları maksimum olan iki pozitif sayı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "99 ve 101",
+        "B": "95 ve 105",
+        "C": "80 ve 120",
+        "D": "60 ve 140",
+        "E": "100 ve 100"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 16,
+      "question": "√(2 + √(2 + √4)) işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "Eğimi 4, geçtiği nokta (-2, 3) olan doğrunun denklemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = 4x - 2",
+        "B": "y = 4x + 3",
+        "C": "y = 4x + 11",
+        "D": "y = 4x - 11",
+        "E": "y = -4x - 11"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 18,
+      "question": "y = -4x^2 + 8x - 2 parabolünün tepe noktası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(1, 1)",
+        "B": "(1, 2)",
+        "C": "(2, 1)",
+        "D": "(-1, -1)",
+        "E": "(-1, -2)"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 19,
+      "question": "f(x) = 2x^2(3x - 1) ise f'(x) türevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "18x^2 - 4x",
+        "B": "18x^3 - 4x^2",
+        "C": "18x^3 - 4x",
+        "D": "18x^2 - 4",
+        "E": "18x - 4"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 20,
+      "question": "x ürün miktarı olmak üzere bir ürün için kâr fonksiyonu P(x) = -4x^2 + 400x olarak veriliyor. Buna göre bu üründen elde edilecek maksimum kâr aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "10000",
+        "B": "20000",
+        "C": "30000",
+        "D": "40000",
+        "E": "50000"
+      },
+      "answer": "A",
+      "explanation": null
+    }
+  ]
+}

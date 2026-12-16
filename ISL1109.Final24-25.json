@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.Final24-25.pdf",
+  "course": "Matematik I",
+  "exam_info": "2024-2025 Güz Dönemi Final Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "a/b = 3/2 olduğuna göre 5ab / (a^2 - b^2) kesrinin değeri kaçtır?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "5",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 2,
+      "question": "Toplamları 100 eden hangi iki sayının çarpımı maksimum kaç olur?",
+      "options": {
+        "A": "99 ve 1",
+        "B": "48 ve 52",
+        "C": "50 ve 50",
+        "D": "49 ve 51",
+        "E": "98 ve 2"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 3,
+      "question": "f(x) = (3x^2 - 1) / (x^2 + 1) fonksiyonunun düşey asimptotu için aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "x = -3 doğrusu düşey asimptottur.",
+        "B": "Düşey asimptot yoktur.",
+        "C": "x = 1 doğrusu düşey asimptottur.",
+        "D": "x = -1 doğrusu düşey asimptottur.",
+        "E": "x = 3 doğrusu düşey asimptottur."
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 4,
+      "question": "f: ℝ → ℝ, f(x) = -x^2 + 3 fonksiyonu için f(-2) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-2",
+        "B": "2",
+        "C": "-1",
+        "D": "1",
+        "E": "3"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 5,
+      "question": "f(x) = 3^(2x) fonksiyonunun 2. mertebeden türevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2(ln 3)^2 · 3^(2x)",
+        "B": "2(ln 3)^2 · 3^x",
+        "C": "2(ln 3) · 3^(2x)",
+        "D": "2^2(ln 3)^2 · 3^(2x)",
+        "E": "2^2(ln 3) · 3^(2x)"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "|2 - |3 - π|| işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "5 - π",
+        "B": "5 + π",
+        "C": "π",
+        "D": "π - 1",
+        "E": "π + 1"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 7,
+      "question": "3x - 2 = 0 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "x = -2/3",
+        "B": "x = 2/3",
+        "C": "x = 3/2",
+        "D": "x = 2",
+        "E": "x = -2"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 8,
+      "question": "log(2 - 5x) - log(x + 1) = 1 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-8/15",
+        "B": "8/15",
+        "C": "-4/5",
+        "D": "4/5",
+        "E": "-8/5"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "%30 kârla 390 TL ye satılan bir ürünün maliyet fiyatı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "250 TL",
+        "B": "310 TL",
+        "C": "300 TL",
+        "D": "260 TL",
+        "E": "280 TL"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 10,
+      "question": "f(x) = (1/2)^x fonksiyonu için f(-3) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-6",
+        "B": "8",
+        "C": "-8",
+        "D": "4",
+        "E": "6"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "Parçalı tanımlı f(x) fonksiyonunun (x ≤ 3 için 2x + 5; x > 3 için ax - 2) x = 3 noktasında sürekli olması için a değeri aşağıdakilerden hangisi olmalıdır?",
+      "options": {
+        "A": "13/3",
+        "B": "-3",
+        "C": "-13/3",
+        "D": "3",
+        "E": "-1"
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 12,
+      "question": "(2, 3) noktasından geçen ve eğimi m = -2 olan doğrunun denklemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = -2x + 2",
+        "B": "y = -2x - 2",
+        "C": "y = 2x - 7",
+        "D": "y = -2x + 7",
+        "E": "y = 2x + 1"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 13,
+      "question": "Çözüm kümesi {4/3, 3/4} olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "12x^2 + 25x - 12 = 0",
+        "B": "12x^2 - 25x + 12 = 0",
+        "C": "12x^2 + 25x + 12 = 0",
+        "D": "-12x^2 - 25x + 12 = 0",
+        "E": "-12x^2 - 25x - 12 = 0"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 14,
+      "question": "Aşağıdakilerden hangisi p(x) = x^3 - x^2 - 5x - 3 polinomunun bir çarpanıdır?",
+      "options": {
+        "A": "(x + 3)",
+        "B": "(x - 2)",
+        "C": "(x + 2)",
+        "D": "(x - 1)",
+        "E": "(x - 3)"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 15,
+      "question": "x → 1 için lim(3x + 2) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "4",
+        "C": "5",
+        "D": "2",
+        "E": "3"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 16,
+      "question": "f(x) = x^2 - 4 fonksiyonunun azalan olduğu aralık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "[-2, 2]",
+        "B": "(0, ∞)",
+        "C": "(-2, 2)",
+        "D": "(0, 4)",
+        "E": "(-∞, 0)"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "A = {a, b, c} ve B = {1, 2, 3, 4} kümeleri veriliyor. Buna göre A×B kümesinin eleman sayısı kaçtır?",
+      "options": {
+        "A": "15",
+        "B": "7",
+        "C": "8",
+        "D": "12",
+        "E": "10"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 18,
+      "question": "f(x) = x^3 + 2x^2 - x + 1 fonksiyonunun büküm noktasının apsisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "-1/3",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "-3/2",
+        "E": "-2/3"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 19,
+      "question": "Karesi ile toplamı en küçük sayı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "0",
+        "B": "1/2",
+        "C": "1",
+        "D": "-1/2",
+        "E": "-1"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 20,
+      "question": "f(x) = x^2 - x fonksiyonuna x_0 = 3 apsisli noktadan çizilecek teğet doğrunun eğimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "6",
+        "E": "9"
+      },
+      "answer": "C",
+      "explanation": null
+    }
+  ]
+}

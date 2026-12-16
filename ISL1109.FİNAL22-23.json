@@ -1,0 +1,268 @@
+{
+  "source_pdf": "ISL1109.FİNAL22-23.pdf",
+  "course": "Matematik I",
+  "exam_info": "2022-2023 Final Sınavı",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "f(x) = -x^2 + 4x - 6 fonksiyonunun azalan olduğu aralık aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "(-∞, 2)",
+        "B": "(-2, 0)",
+        "C": "(-1, 0)",
+        "D": "(2, +∞)",
+        "E": "(0, 2)"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 2,
+      "question": "x ve y sayılarının toplamları 60'tır. (x·y^2) 'nin maksimum değer alabilmesi için x ve y sayıları kaç olmalıdır?",
+      "options": {
+        "A": "15 ve 45",
+        "B": "20 ve 40",
+        "C": "25 ve 35",
+        "D": "10 ve 40",
+        "E": "30 ve 30"
+      },
+      "answer": "B",
+      "explanation": null
+    },
+    {
+      "number": 3,
+      "question": "f(x) = (-x^3 + 1) / (2x^3 - 1) eğrisinin yatay asimptotu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = -1/2",
+        "B": "y = -1/3",
+        "C": "y = -2",
+        "D": "y = 2",
+        "E": "Yatay asimptotu yoktur."
+      },
+      "answer": "A",
+      "explanation": null
+    },
+    {
+      "number": 4,
+      "question": "A = {a, b, c} ve B = {1, 2, 3, 4} kümeleri veriliyor. Buna göre A×B kümesinin eleman sayısı kaçtır?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "10",
+        "D": "12",
+        "E": "15"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 5,
+      "question": "x → 2 için f(x) = x^3 fonksiyonunun limiti aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 6,
+      "question": "lim_{x→2} (3 + x) / (2x + 1) limitinin değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "0",
+        "B": "2/3",
+        "C": "yok",
+        "D": "1",
+        "E": "3/2"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 7,
+      "question": "log_4(x^3) + log_2(√x) = 8 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "16",
+        "E": "32"
+      },
+      "answer": "D",
+      "explanation": null
+    },
+    {
+      "number": 8,
+      "question": "5 tane sayının aritmetik ortalaması 28'dir. Bu sayılara hangi sayı eklenirse aritmetik ortalaması 30 olur?",
+      "options": {
+        "A": "30",
+        "B": "32",
+        "C": "34",
+        "D": "38",
+        "E": "40"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 9,
+      "question": "Aşağıdaki fonksiyonlardan hangisinin grafiği doğru belirtmez?",
+      "options": {
+        "A": "y = 2x",
+        "B": "y = x^2",
+        "C": "y = x - 2",
+        "D": "y = 2",
+        "E": "x = 2"
+      },
+      "answer": "B",
+      "explanation": "y = x^2 ikinci dereceden polinom fonksiyonu olup grafiği paraboldür"
+    },
+    {
+      "number": 10,
+      "question": "f(x) = √(x + 1) ise, f'(1) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1/2",
+        "B": "2",
+        "C": "1 / (2√2)",
+        "D": "√2",
+        "E": "√2 / 2"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 11,
+      "question": "İki şehir arasında gidiş geliş iki farklı yoldan yapılmaktadır. 1. yol 5x km, 2. yol ise x + 20 km dir. İkinci yol daha kısa olduğuna göre x için aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "1 > x",
+        "B": "4 < x < 5",
+        "C": "2 < x < 3",
+        "D": "1 < x < 2",
+        "E": "x > 5"
+      },
+      "answer": "E",
+      "explanation": "5x > x + 20 => 4x > 20 => x > 5"
+    },
+    {
+      "number": 12,
+      "question": "(1, 3) noktasından geçen ve eğimi m = -2 olan doğrunun denklemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "y = -2x + 3",
+        "B": "y = -2x",
+        "C": "y = -2x + 5",
+        "D": "y = 3x - 2",
+        "E": "y = 3x + 1"
+      },
+      "answer": "C",
+      "explanation": "y - y_1 = m(x - x_1) olduğuna göre y - 3 = -2(x - 1) ise y = -2x + 5"
+    },
+    {
+      "number": 13,
+      "question": "x ürün miktarı olmak üzere, bir ürün için toplam maliyet fonksiyonu C(x) = 5x^2 - 20x + 34 olarak verilsin. Buna göre maliyetin en az olduğu ürün miktarı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "10"
+      },
+      "answer": "A",
+      "explanation": "C(x) = 5x^2 - 20x + 34 => C'(x) = 10x - 20 = 0 eşitliğinden x = 2 de işaret tablosu incelendiğinde maliyetin en az olduğu ürün miktarıdır."
+    },
+    {
+      "number": 14,
+      "question": "|x - 1| ≥ 2 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "[-1, 1]",
+        "B": "(-∞, 6) ∪ (6, +∞)",
+        "C": "(-∞, 6)",
+        "D": "(-∞, -1] ∪ [3, +∞)",
+        "E": "[2, +∞)"
+      },
+      "answer": "İptal",
+      "explanation": "Soru cevap anahtarında İptal olarak işaretlenmiştir."
+    },
+    {
+      "number": 15,
+      "question": "log_2(x - 5) = 4 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "21",
+        "B": "20",
+        "C": "9",
+        "D": "5",
+        "E": "4"
+      },
+      "answer": "A",
+      "explanation": "2^4 = x - 5 => 16 = x - 5 => x = 21"
+    },
+    {
+      "number": 16,
+      "question": "f(x) = x^3 + 2x ve h(x) = x^2 - 1 ise (f + h)'(1) değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5",
+        "E": "7"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 17,
+      "question": "x^2 - 13x + 40 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "x + 8",
+        "B": "x - 10",
+        "C": "x + 5",
+        "D": "x - 4",
+        "E": "x - 5"
+      },
+      "answer": "E",
+      "explanation": null
+    },
+    {
+      "number": 18,
+      "question": "Toplamları 20, karelerinin toplamı minimum olan iki pozitif sayı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "10 ve 10",
+        "B": "11 ve 9",
+        "C": "12 ve 8",
+        "D": "13 ve 7",
+        "E": "15 ve 5"
+      },
+      "answer": "A",
+      "explanation": "sayfa 5"
+    },
+    {
+      "number": 19,
+      "question": "3x - 2 = 0 denkleminin çözümü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "x = 2",
+        "B": "x = -2",
+        "C": "x = 2/3",
+        "D": "x = -2/3",
+        "E": "x = 3/2"
+      },
+      "answer": "C",
+      "explanation": null
+    },
+    {
+      "number": 20,
+      "question": "f(x) = (3x + 5) / (x^2 - x - 6) fonksiyonunun tanım kümesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "{2, 3}",
+        "B": "(-2, 3)",
+        "C": "ℝ / {-2, 3}",
+        "D": "(-∞, -2) ∪ (3, ∞)",
+        "E": "{3, 5, -6}"
+      },
+      "answer": "C",
+      "explanation": null
+    }
+  ]
+}
