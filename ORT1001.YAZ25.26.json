@@ -1,0 +1,247 @@
+{
+  "ders": "Temel Bilgi Teknolojileri",
+  "sinav": "2025-2026 Yaz Okulu ve Mezuniyet Üç Ders Sınavı",
+  "soru_sayisi": 20,
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru": "Yeni dosya açma ve kaydetme işlemleri Excel programındaki hangi bileşenden yapılmaktadır?",
+      "secenekler": {
+        "A": "Menü şerit bloğu",
+        "B": "Başlık çubuğu",
+        "C": "Düzenleme alanı",
+        "D": "Dosya menüsü",
+        "E": "Görüntüleme seçenekleri"
+      },
+      "cevap": "D"
+    },
+    {
+      "soru_no": 2,
+      "soru": "Aşağıdakilerden hangisi çevrimiçi öğrenme ortamlarının, gelişen bilgi ve iletişim teknolojilerinin imkânlarıyla birlikte öğrenenlere sunduğu büyük katkı ve avantajlarından biri değildir?",
+      "secenekler": {
+        "A": "Öğrenenleri bağımsız çalışma ortamında pasif bireyler haline getirmek",
+        "B": "Öğrenenlere ulusal veya uluslararası düzeyde eğitim imkanlarından yararlanma fırsatı sunmak",
+        "C": "Öğrenenlere kendi hızında öğrenme imkânı sunmak",
+        "D": "Öğrenenlere farklı ortam ve teknolojik uygulamaları içeren eğitimsel uygulamalar sunmak",
+        "E": "Eğitimin zaman ve mekân kısıtlılığını ortadan kaldırarak öğrenenlere esneklik ve serbestlik sağlamak"
+      },
+      "cevap": "A"
+    },
+    {
+      "soru_no": 3,
+      "soru": "Aşağıdakilerden hangisi bilgisayarlar ve diğer cihazlar aracılığıyla zaman ve mekân kısıtlaması olmadan her türlü bilgi ve kişisel veriye erişmeyi mümkün kılan internet tabanlı veri paylaşma veya depolama sistemleridir?",
+      "secenekler": {
+        "A": "Tartışma forumları",
+        "B": "Bulut teknolojiler",
+        "C": "Sanal sınıflar",
+        "D": "Podcast",
+        "E": "Web konferans sistemleri"
+      },
+      "cevap": "B"
+    },
+    {
+      "soru_no": 4,
+      "soru": "Her bilgisayar için eşsiz özellikte olan adres aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "E-mail adresi",
+        "B": "CD-DVD sürücülerin adresi",
+        "C": "Modem şifresi",
+        "D": "MAC adresi",
+        "E": "Kasa üretici firma adresi"
+      },
+      "cevap": "D"
+    },
+    {
+      "soru_no": 5,
+      "soru": "Word programında bir metni altı çizili hale getirmek için kullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "ALT+SHIFT+Z",
+        "B": "CTRL+SHIFT+A",
+        "C": "ALT+CTRL+Z",
+        "D": "CTRL+SHIFT+Z",
+        "E": "ALT+SHIFT+A"
+      },
+      "cevap": "B"
+    },
+    {
+      "soru_no": 6,
+      "soru": "Aşağıdakilerden hangisi eş zamanlı iletişimin sunduğu avantajlardan değildir?",
+      "secenekler": {
+        "A": "Anlık geribildirim",
+        "B": "Sosyal olarak katılım ve motivasyon",
+        "C": "Aynı yerde ve anda katılma zorunluluğu",
+        "D": "Zaman ve maliyet tasarrufu",
+        "E": "Gerçek zamanlı tartışma ve iş birliği"
+      },
+      "cevap": "C"
+    },
+    {
+      "soru_no": 7,
+      "soru": "Aşağıdakilerden hangisi Word 2021 programı başlatıldığında gelen karşılama ekranında yer almaz?",
+      "secenekler": {
+        "A": "Özgeçmiş",
+        "B": "Broşür",
+        "C": "Takvim",
+        "D": "Rapor",
+        "E": "Yazdır"
+      },
+      "cevap": "E"
+    },
+    {
+      "soru_no": 8,
+      "soru": ".........., kullanıcılar için sık kullanılanlara kaydetmedikleri adresleri veya tekrar ulaşmak istedikleri adresleri bulmaları noktasında kolaylık sağlamaktadır? Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "Araçlar",
+        "B": "Gizli sekme",
+        "C": "Web geçmişi",
+        "D": "Yeni sekme",
+        "E": "Yardım"
+      },
+      "cevap": "C"
+    },
+    {
+      "soru_no": 9,
+      "soru": "Word programında bir metnin yazı tipini değiştirmek için kullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "CTRL+SHIFT+Z",
+        "B": "ALT+SHIFT+Y",
+        "C": "CTRL+ALT+Y",
+        "D": "ALT+SHIFT+P",
+        "E": "CTRL+SHIFT+Y"
+      },
+      "cevap": "E"
+    },
+    {
+      "soru_no": 10,
+      "soru": "Aşağıdakilerden hangisi uygulama yazılımı değildir?",
+      "secenekler": {
+        "A": "Fireworks",
+        "B": "Ms Excel",
+        "C": "Pardus",
+        "D": "Ms Word",
+        "E": "Corel"
+      },
+      "cevap": "C"
+    },
+    {
+      "soru_no": 11,
+      "soru": "Word seçenekleri penceresi kullanılarak aşağıdakilerden hangisi yapılamaz?",
+      "secenekler": {
+        "A": "Belgeye parola eklenebilir",
+        "B": "Yazdırma seçenekleri belirlenebilir",
+        "C": "Şerit otomatik gizlenebilir",
+        "D": "Gizlilik ayarları düzenlenebilir",
+        "E": "Yazım denetleme ayarları yapılabilir"
+      },
+      "cevap": "A"
+    },
+    {
+      "soru_no": 12,
+      "soru": "Aşağıdakilerden hangisi mobil öğrenmede yaşanan sorunların büyük çoğunluğunun mobil cihazlardan kaynaklı olanlarından biri değildir?",
+      "secenekler": {
+        "A": "Mobil cihazların ekran, şarj sorunları",
+        "B": "Teknoloji kaynaklı yazılım sorunu",
+        "C": "İnternet ve altyapı sorunları",
+        "D": "Teknoloji kaynaklı donanım sorunu",
+        "E": "Cihaz güvenliği sorunu"
+      },
+      "cevap": "E"
+    },
+    {
+      "soru_no": 13,
+      "soru": "Günümüzde kullanılan veri işleme evresi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Mekanik veri işleme",
+        "B": "Elektronik veri işleme",
+        "C": "Mantıksal veri işleme",
+        "D": "Elektromekanik veri işleme",
+        "E": "El yordamıyla veri işleme"
+      },
+      "cevap": "B"
+    },
+    {
+      "soru_no": 14,
+      "soru": "Word programında bir tabloya ait tablo tasarımı bağlamsal sekmesinden aşağıdakilerden hangisi yapılamaz?",
+      "secenekler": {
+        "A": "Tablo stilleri belirlenir",
+        "B": "Kenarlık boyacısı kullanılabilir",
+        "C": "Kenarlık stilleri ayarlanabilir",
+        "D": "Tablo hücreleri bölünebilir",
+        "E": "Gölgelendirme yapılabilir"
+      },
+      "cevap": "D"
+    },
+    {
+      "soru_no": 15,
+      "soru": "Aşağıdakilerden hangisi mobil öğrenme teknoloji veya araçlarının bireylere veya süreçlere yönelik sınırlılıklarından biri değildir?",
+      "secenekler": {
+        "A": "Çoklu ortam desteği",
+        "B": "Cihaz güvenliği",
+        "C": "Kısa pil ömrü",
+        "D": "Küçük görüntüleme ekranları",
+        "E": "Maliyet"
+      },
+      "cevap": "A"
+    },
+    {
+      "soru_no": 16,
+      "soru": "Aşağıdakilerden hangisi açık ve uzaktan öğretimin paydaşı olan öğrencinin sorumlulukları arasında değildir?",
+      "secenekler": {
+        "A": "Teknoloji kullanabilme",
+        "B": "Sosyal iletişim becerisi",
+        "C": "Zaman Yönetimi",
+        "D": "Ölçeklenebilirlik",
+        "E": "Kendi öğrenmesini yönetme"
+      },
+      "cevap": "D"
+    },
+    {
+      "soru_no": 17,
+      "soru": "Aşağıdakilerden hangisi Microsoft Windows İşletim sistemlerinden değildir?",
+      "secenekler": {
+        "A": "Windows 2020",
+        "B": "Windows XP",
+        "C": "Windows 2.0",
+        "D": "Windows Me",
+        "E": "Windows 95"
+      },
+      "cevap": "A"
+    },
+    {
+      "soru_no": 18,
+      "soru": "Aşağıdakilerden hangisi üçüncü kuşak bilgisayarların temel özellikleri arasında yer alır?",
+      "secenekler": {
+        "A": "Transistörler",
+        "B": "Entegre devreler",
+        "C": "Vakumlu tüpler",
+        "D": "Delikli kartlar",
+        "E": "Mikroişlemciler"
+      },
+      "cevap": "B"
+    },
+    {
+      "soru_no": 19,
+      "soru": "Hücre içerisine \"=(55-50)*11\" değerini yazan bir kişi B8 hücresinde aşağıdaki sonuçlardan hangisi görüntülenecektir?",
+      "secenekler": {
+        "A": "11",
+        "B": "5*11",
+        "C": "55",
+        "D": "=55-50*11",
+        "E": "=(55-50)*11"
+      },
+      "cevap": "C"
+    },
+    {
+      "soru_no": 20,
+      "soru": "Aşağıdakilerden hangisi Öğrenme Yönetim Sisteminin kurulumunda ihtiyaçları belirlerken sistemi kullanacak kişilerin belirlendiği aşamadır?",
+      "secenekler": {
+        "A": "Kurulum amacı",
+        "B": "Sistem bileşenleri",
+        "C": "Niceliksel veriler",
+        "D": "Yönetim sistemi",
+        "E": "Hedef kitle analizi"
+      },
+      "cevap": "E"
+    }
+  ]
+}
