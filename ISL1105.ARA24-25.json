@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1105.Ara24.25.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Tüketicinin gelirinde ortaya çıkacak değişmelerin onun talebini ne seviyede etkileyeceğini ölçmek için hangi esneklik yöntemi kullanılır?",
+      "opts": [
+        "Arzın gelir esnekliği",
+        "Talebin fiyat esnekliği",
+        "Arzın fiyat esnekliği",
+        "Çapraz fiyat esnekliği",
+        "Talebin gelir esnekliği"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Toplam üretim miktarının 600 birim olduğu bir işletmenin toplam maliyeti 500 TL'dir. İşletmenin toplam sabit maliyeti ise 200 TL'dir. Bu durumda işletme üretilen her bir ürün başına kaç TL ortalama değişken maliyete (AVC) katlanmaktadır?",
+      "opts": [
+        "1 TL",
+        "2,5 TL",
+        "0,5 TL",
+        "2 TL",
+        "1,5 TL"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Her bir fiyattan tüm üreticilerin arz ettikleri mal ve hizmet miktarlarının toplamına ne ad verilir?",
+      "opts": [
+        "Piyasa arz eğrisi",
+        "Üretim olanakları eğrisi",
+        "Dönüşüm eğrisi",
+        "Teklif eğrisi",
+        "Piyasa talep eğrisi"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Endüstri ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Endüstri aynı malı üreten firmalar topluluğuna verilen isimdir.",
+        "Endüstri büyüdükçe daha fazla faktör talep eder.",
+        "Endüstri büyüdükçe faktör fiyatları artar.",
+        "Endüstride kullanılan faktörler sınırsız sayıdadır.",
+        "Endüstri için faktör arz eğrisi pozitif eğimlidir."
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Kayıtsızlık eğrisi üzerinde alınan bir noktanın eğimi, o noktadaki hangi değeri vermektedir?",
+      "opts": [
+        "Marjinal faydayı",
+        "Tüketici dengesini",
+        "Marjinal ikame oranını",
+        "Satın alma gücünü",
+        "Malların fiyatları oranını"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf",
+      "aciklama": "da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi kayıtsızlık eğrilerinin özelliklerinden biri değildir?",
+      "opts": [
+        "Kayıtsızlık eğrisi üzerindeki her bir nokta farklı fayda düzeyini göstermektedir.",
+        "Kayıtsızlık eğrisi üzerindeki her bir nokta, kullanılan malların farklı miktarlarını ihtiva etmektedir.",
+        "Kayıtsızlık eğrilerine eş fayda eğrileri de denilmektedir.",
+        "Kayıtsızlık eğrileri ordinal fayda ölçümünde faydayı göstermek üzere kullanılan eğridir.",
+        "Kayıtsızlık eğrileri negatif eğimlidir."
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi en basit ve soyut hâliyle bir ekonomide belirli bir dönemde üretilen mal ve hizmetlerin toplamını tanımlayan kavramdır?",
+      "opts": [
+        "Fayda",
+        "İstihdam",
+        "Kâr",
+        "Hasıla",
+        "Gelir"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "En az bir üretim faktörünün sabit olduğu süre aşağıdakilerden hangisidir?",
+      "opts": [
+        "Üretim dönemi",
+        "Tüketim dönemi",
+        "Gerekli dönem",
+        "Uzun dönem",
+        "Kısa dönem"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Kıt kaynaklar nedeniyle ortaya çıkan, bir malı üretmek için diğerinden vazgeçilmesi hâli aşağıdakilerden hangisidir?",
+      "opts": [
+        "Artık maliyet",
+        "Fırsat maliyeti",
+        "Maliyet hesabı",
+        "Aşırı maliyet",
+        "Kalan maliyet"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdaki iktisatçılardan hangisi 1930'ların başında makro ve mikro iktisat olarak iktisadı iki ayrı disipline ayırmıştır?",
+      "opts": [
+        "Robert E. Lucas Jr.",
+        "Milton Friedman",
+        "John Stuart Mill",
+        "J. M. Keynes",
+        "Adam Smith"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Kapanma noktasının üzerinde kalan marjinal maliyet eğrisine ne ad verilir?",
+      "opts": [
+        "Firmanın kâr eğrisi",
+        "Firmanın arz eğrisi",
+        "Firmanın fayda eğrisi",
+        "Firmanın talep eğrisi",
+        "Firmanın tüketim eğrisi"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Müteşebbisle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Müteşebbis üretim faaliyetleri sonucunda rant elde etmektedir.",
+        "Müteşebbisin ne piyasası ne de fiyatı vardır.",
+        "Serbest piyasa ekonomilerinde üretimi planlayan, organize eden ve yöneten müteşebbislerdir.",
+        "Müteşebbis dışındaki diğer üretim girdileri alınıp satılabilen faktörlerdir.",
+        "Müteşebbisler, diğer üç üretim faktörünü bir araya getirerek ne üretileceğine; nasıl, nerede, ne kadar ve kimlere üretileceğine karar verirler."
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Tüketicinin çeşitli fiyat seviyelerinde almak isteyeceği mal miktarlarını gösteren doğru aşağıdakilerden hangisidir?",
+      "opts": [
+        "Gelir eğrisi",
+        "Talep eğrisi",
+        "Tüketici tercihleri eğrisi",
+        "Fiyat eğrisi",
+        "Arz eğrisi"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi makro iktisadın kapsamı içinde yer almaz?",
+      "opts": [
+        "Dış açıklar",
+        "Hasıla düzeyi",
+        "Fiyat istikrarı",
+        "Ekonomik büyüme",
+        "Firma dengesi"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Ücret aşağıdaki hangi üretim faktörünün fiyatıdır?",
+      "opts": [
+        "Emek",
+        "Müteşebbis",
+        "Para",
+        "Toprak",
+        "Sermaye"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi monopolü oluşturan engellerden biri değildir?",
+      "opts": [
+        "Ölçek engelleri",
+        "Yasal engeller",
+        "Yakın ikamesi bulunmama",
+        "Anahtar üretim faktörüne sahip olma",
+        "Yenilenebilir enerji kullanılmaması"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi eş ürün eğrilerinin özelliklerinden biri değildir?",
+      "opts": [
+        "Negatif eğimlidir.",
+        "Üstteki eş ürün eğrisi daha az bir üretim seviyesini gösterir.",
+        "N tane eş ürün eğrisi vardır.",
+        "Orijine dış bükeydir.",
+        "Eş ürün eğrileri, birbirlerini kesmez."
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Mal ve hizmetlerin kullanılması sonucu tüketicilerin elde ettiği tatmin (mutluluk) hissi ................ olarak bilinmektedir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "ihtiyaç",
+        "piyasa",
+        "tüketim",
+        "fayda",
+        "üretim"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Aynı mal ve hizmet üreten üreticiler topluluğuna ne ad verilir?",
+      "opts": [
+        "İş gücü",
+        "Üretim faktörleri",
+        "Endüstri",
+        "Sermaye",
+        "Üretim"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Üretimde fırsat maliyetine ilişkin aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Fırsat maliyeti, kaynakların kıt olmasının bir sonucudur.",
+        "Fırsat maliyeti ile devletler bir ekonomide üretilecek mallara karar verebilir.",
+        "Üretimde fırsat maliyeti, tüketicilerin tercihlerini yansıtmaktadır.",
+        "Fırsat maliyeti, bir ekonominin üretim olanakları ile ilişkilidir.",
+        "Fırsat maliyeti, üretimine karar verilen bir mal için vazgeçilen diğer malın miktarıdır."
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara24.25.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2022-2023",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. Talebin fiyat esnekliği, bir malın fiyatında oluşacak %1 değişmenin o maldan talep edilen miktarda oluşturacağı % değişime denir. II. Arzın fiyat esnekliği, bir malın fiyatında oluşacak %1 değişimin o malın arz edilen miktarında oluşturacağı % değişime denir. III. Gelir esnekliği pozitif olan mallar düşük, negatif olan mallar ise normal mallar olarak kabul edilir. Yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I ve III"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 2 Gelir esnekliği pozitif olan mallar normal, negatif olan mallar ise düşük mallar olarak kabul edilir."
+    },
+    {
+      "qNum": 2,
+      "q": "A malının fiyatında %10 artış olduğunda talep edilen miktar %5 düştüğüne göre, A malının talebinin fiyat esnekliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "-0.2",
+        "-0.5",
+        "-1",
+        "-1.5",
+        "-5"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 2 Talep edilen miktarın fiyat değişmelerinden hangi oranda etkilendiğini talebin fiyat esnekliği ile ölçeriz. Talebin fiyat esnekliği, bir malın fiyatında oluşacak %1 değişmenin o maldan talep edilen miktarda oluşturacağı % değişmeye denir. %5 bölü %10 dan; -0.5 bulunur."
+    },
+    {
+      "qNum": 3,
+      "q": "I. Geliri artan tüketiciler normal malları daha fazla satın alırken, düşük malları daha az satın almaktadırlar. II. Geliri artan tüketiciler düşük malları daha az satın almaktadırlar. III. Fiyat değişmeleri tüketicinin parasal gelirini etkilememesine rağmen, satın alma gücünü değiştirmektedir. Yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 3 Maddelerin tamamı doğrudur"
+    },
+    {
+      "qNum": 4,
+      "q": "Firmanın kârını maksimize (ya da zararını minimize) eden üretim miktarına ne ad verilir?",
+      "opts": [
+        "Maksimum üretim miktarı",
+        "Minimum üretim miktarı",
+        "Optimum üretim miktarı",
+        "Toplam üretim miktarı",
+        "Fayda üretim miktarı"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 5 Firmanın kârını maksimize (ya da zararını minimize) eden üretim miktarına optimum üretim miktarı diyoruz. da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "A malının fiyatı arttığında B malının talebi arttığına göre, A ve B mallarına ilişkin olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Tamamlayıcı mallardır.",
+        "İkame mallardır.",
+        "İlişkisiz mallardır.",
+        "Normal mallardır.",
+        "Düşük mallardır."
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 2 B şıkkı olarak güncellenmiştir."
+    },
+    {
+      "qNum": 6,
+      "q": "Toplam ürünün maksimum olduğu noktada marjinal ürün hakkında aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Maksimumdur.",
+        "Minimumdur.",
+        "0’dır.",
+        "1'den büyüktür.",
+        "1’dir."
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 7,
+      "q": "Aynı üretim seviyesinde kalmak kaydıyla iki faktörün birbiri yerine kullanılabilme (ikame edilebilme) derecesini aşağıdakilerden hangisi göstermektedir?",
+      "opts": [
+        "Marjinal ikame oranı",
+        "Marjinal teknik ikame oranı",
+        "Kayıtsızlık eğrisi",
+        "Bütçe doğrusu",
+        "Talep esnekliği"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 4 Aynı üretim seviyesinde kalmak kaydıyla iki faktörün birbiri yerine kullanılabilme (ikame edilme) derecesini marjinal teknik ikame oranı gösterir"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi piyasadaki tüm firmaların toplam emek talebi ile piyasanın toplam emek arzının eşitlendiği noktadaki ücret düzeyini gösterir?",
+      "opts": [
+        "Net ücret",
+        "Görece ücret",
+        "Cari ücret",
+        "Nispi ücret",
+        "Satın alma gücü"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 6 Piyasadaki tüm firmaların toplam emek talebi (DL) ile, piyasanın toplam emek arzı (SL) E noktasında eşitlenmektedir. Dengedeki w0 ücret düzeyi cari ücrettir."
+    },
+    {
+      "qNum": 9,
+      "q": "Ekonomik karar birimlerinin üretim, tüketim, yatırım ve tasarruf gibi kararlarında dikkate almaya gerek duymayacakları ölçüde düşük ve sürdürülebilen enflasyon oranı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Fiyat farkı",
+        "Karar mekanizması",
+        "Para politikası",
+        "Maliye politikası",
+        "Fiyat istikrarı"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 7 Yaygın kullanılan bir tanımlamaya göre fiyat istikrarı, ekonomik karar birimlerinin üretim, tüketim, yatırım, tasarruf gibi kararlarında dikkate almaya gerek duymayacakları ölçüde düşük ve sürdürülebilen bir enflasyon oranını ifade etmektedir."
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdaki kavramlardan hangisi kayıtsızlık (farksızlık, eş fayda) eğrisinin eğimini göstermektedir?",
+      "opts": [
+        "Marjinal Dönüşüm Oranı",
+        "Marjinal İkame Oranı",
+        "Marjinal Tasarruf Oranı",
+        "Tam Kapasite",
+        "Marjinal Teknik İkame Oranı"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 11,
+      "q": "İktisadi olayları neden, nasıl şeklinde bir neden sonuç ilişkisi bakımından ele alan iktisat dalı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Mikro İktisat",
+        "Makro İktisat",
+        "Pozitif İktisat",
+        "Normatif İktisat",
+        "Fırsat Maliyeti"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 1 İktisadi olayları neden, nasıl şeklinde bir neden sonuç ilişkisi bakımından ele alan iktisat dalı pozitif iktisattır."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi monopollü rekabet piyasalarına yöneltilen eleştirilerden biri değildir?",
+      "opts": [
+        "Atıl kapasite sorununa sahiptir.",
+        "Üretim miktarı monopolden fazla, tam rekabetten azdır.",
+        "Fiyat monopolden düşüktür, tam rekabetten fazladır.",
+        "Ekonomik kâr uzun dönemde bulunmamaktadır.",
+        "Reklam gideri söz konusu değildir."
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 5 Monopollü rekabet piyasaları, monopolde olduğu gibi, âtıl kapasite (dolaysıyla etkin faktör kullanımının sağlanamaması) sorununa sahiptir. Bununla birlikte, üretim miktarı monopolden fazla, tam rekabetten azdır. Fiyat ise monopolden düşüktür, tam rekabetten fazladır. Ekonomik kâr da uzun dönemde bulunmamaktadır. Ama tam rekabete göre daha yüksek maliyetlere sahiptir."
+    },
+    {
+      "qNum": 13,
+      "q": "İş gücü, sermaye, toprak ve müteşebbisin üretimden aldıkları paylar aşağıdakilerden hangisinde sırasıyla doğru verilmiştir?",
+      "opts": [
+        "Ücret, faiz, rant ve kâr",
+        "Faiz, rant, ücret ve kâr",
+        "Kâr, faiz, rant ve ücret",
+        "Faiz, ücret, rant ve kâr",
+        "Ücret, faiz, kâr ve rant"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 6 ücret, faiz, rant ve kâr"
+    },
+    {
+      "qNum": 14,
+      "q": "Bir mal veya hizmetin tüketimiyle elde edilen tatmin hissine ne ad verilir?",
+      "opts": [
+        "Talep",
+        "Ekonomi",
+        "Tüketim",
+        "Fayda",
+        "Üretim"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 3 Tüketiciler ihtiyaçlarını tatmin etmek için mal ve hizmetleri kullanırlar. Mal ve hizmetlerin insan ihtiyaçlarını tatmin etme özelliğine malların faydası diyoruz. Bir başka deyişle, fayda bir mal veya hizmetin tüketimiyle elde edilen tatmin hissidir."
+    },
+    {
+      "qNum": 15,
+      "q": "En az bir üretim faktörünün sabit olduğu dönem aşağıdakilerden hangisidir?",
+      "opts": [
+        "Çok kısa dönem",
+        "Kısa dönem",
+        "Uzun dönem",
+        "Çok uzun dönem",
+        "Normal dönem"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 4 En az bir üretim faktörünün sabit olduğu dönem kısa dönemdir."
+    },
+    {
+      "qNum": 16,
+      "q": "Rant aşağıdaki hangi üretim faktörünün fiyatıdır?",
+      "opts": [
+        "Toprak",
+        "Sermaye",
+        "Müteşebbis",
+        "Tüketici",
+        "Emek"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi üretim çeşitlerinden biri değildir?",
+      "opts": [
+        "Şekil yönünden üretim",
+        "Zaman yönünden üretim",
+        "Bölüşüm yönünden üretim",
+        "Mekân yönünden üretim",
+        "Mülkiyet yönünden üretim"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 18,
+      "q": "I. Piyasa faizlerinin yükselmesi II. Özel yatırımların artması III. Toplam gelirin artması Yukarıdakilerden hangisi ya da hangileri artan kamu açıklarının bir sonucu değildir?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 7 Artan kamu açıkları piyasa faizlerini yükseltir, özel yatırımlar ve toplam hasıla/gelir düşer."
+    },
+    {
+      "qNum": 19,
+      "q": "I. Eğri üzerindeki mal bileşimleri, mevcut kaynaklar ile üretilebilecek maksimum mal miktarlarını ifade eder. II. Üretim olanakları eğrisinin üstünde kalan bölgede kaynaklar etkin kullanılmaktadır. III. Üretim olanakları eğrisinin altında kalan bölgede kapasite aşımı söz konusudur. Üretim imkânları eğrisi ile ilgili olarak yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 1 Üretim imkânları eğrisi üzerindeki tüm noktalar kıt kaynakların etkin bir şekilde kullanıldığı bileşimleri gösterir. CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Tam rekabet piyasasında bir firmanın talep eğrisi ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+      "opts": [
+        "Tam rekabet piyasasında bir firmanın talep eğrisi birim esnektir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi fiyat eksenine paraleldir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi ikizkenar hiperbolik şeklindedir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi içbükeydir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi sonsuz esnektir."
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.ARA22.23.pdf",
+      "aciklama": "Unite: 5 Tam rekabet piyasasında bir firmanın talep eğrisi sonsuz esnektir. NAHTARI"
+    }
+  ]
+}

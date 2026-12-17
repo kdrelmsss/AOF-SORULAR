@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2025-2026",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. İş gücü II. Sermaye stoku III. Zihniyet Yukarıdakilerden hangisi ya da hangileri iktisadi gelişmeyi sağlayan maddi unsurlardandır?",
+      "opts": [
+        "Yalnız I",
+        "I, II ve III",
+        "Yalnız II",
+        "I ve II",
+        "Yalnız III"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi Klasik İktisadın temel varsayımlarından biri değildir?",
+      "opts": [
+        "Ekonomi sürekli tam istihdam üretim düzeyinde dengededir.",
+        "Ekonomide rekabetçi piyasalar vardır.",
+        "Ulusların zenginliği reel faktörlere bağlı değildir.",
+        "Her arz kendi talebini yaratır.",
+        "Ücretler ve fiyatlar hem aşağı hem de yukarı yönde esnektir."
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Faizler düştüğünde aşağıdakilerden hangisi olmaz?",
+      "opts": [
+        "Tasarruflar azalır.",
+        "Sermaye arzı azalır.",
+        "Tasarruf talebi artar.",
+        "Sermaye arzı artar.",
+        "İnsanların tasarruf yapma istekleri azalır."
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "I. Resmi ihracat sigortası II. Damping III. Görünmez engeller Yukarıdakilerden hangisi ya da hangileri diğer tarife dışı araçlardan biridir?",
+      "opts": [
+        "I, II ve III",
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "Yalnız III"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Toplam üretim miktarının 600 birim olduğu bir işletmenin toplam maliyeti 500 TL'dir. İşletmenin toplam sabit maliyeti ise 200 TL'dir. Bu koşullarda işletmenin ürettiği her bir ürün başına düşen ortalama değişken maliyet (AVC) kaç TL'dir?",
+      "opts": [
+        "2,5 TL",
+        "2 TL",
+        "0,5 TL",
+        "1 TL",
+        "1,5 TL"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf",
+      "aciklama": "da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Bir ekonominin üretim kapasitesi ve verimliliğinin artmasıyla birlikte önceki dönemlere göre daha fazla mal ve hizmet üretmesine ne ad verilir?",
+      "opts": [
+        "Enflasyon",
+        "Ekonomik büyüme",
+        "Spekülasyon",
+        "Bütçe dengesi",
+        "Devalüasyon"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi toplam talep eğrisini sola doğru kaydıran faktörlerden biri değildir?",
+      "opts": [
+        "Kamu harcamalarının artması",
+        "İhracatın azalması",
+        "Vergi oranlarının artması",
+        "İthalatın artması",
+        "Hane halklarının tüketim harcamalarının azalması"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi maliye politikasının araçlarından biri değildir?",
+      "opts": [
+        "Kamu harcamaları",
+        "Faizlerin yükseltilmesi",
+        "Bütçe",
+        "Borçlanma",
+        "Vergiler"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Serbest ticaret sonucu ülkenin bolca sahip olduğu malların ticareti ve üretimi artacağı için, ilgili malın üretiminde yoğun olarak kullanılan üretim faktörünün millî gelir içerisindeki payının artıracağını ileri süren teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "Yetişkin İşgücü Teorisi",
+        "Rybczynski Teoremi",
+        "Tercihlerde Benzerlik Teoremi",
+        "Mamulün Hayat Seyri Teorisi",
+        "Stolper-Samuelson Teoremi"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Belli miktarda değerli madenin ödeme emrini yazılı olarak ifade eden kâğıt makbuzlara verilen isim aşağıdakilerden hangisidir?",
+      "opts": [
+        "Madeni para",
+        "Hakiki para",
+        "Temsili para",
+        "Kâğıt para",
+        "Somut para"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "İktisat biliminde önemli bir yeri olan \"Ulusların Zenginliği\" adlı kitabın yazarı kimdir?",
+      "opts": [
+        "David Ricardo",
+        "Thomas Malthus",
+        "F. Ysdiro Edgewort",
+        "Alfred Marshall",
+        "Adam Smith"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi senyoraj geliri elde etme imkânı sağlayan para sistemidir?",
+      "opts": [
+        "İtibari para",
+        "Madeni para",
+        "Temsili para",
+        "Metal para",
+        "Mal para"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "I. Devamlı ve geçici mevcudiyet veya mevcudiyetsizlik sonucu ülkenin mal temininde yaşanan zorluklar II. Yerli ve yabancı üreticiler tarafından yapılan pazar bölümlendirilmesi III. Ticarete açılmadan önceki nispi fiyat farklılıkları Yukarıdakilerden hangisi ya da hangileri ülkelerin birbirleri ile ticaret yapmalarına yol açan nedenler arasında yer alır?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "I, II ve III",
+        "II ve III",
+        "Yalnız I"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşğıdakilerden hangisi toplam talebin artması sonucu ekonomide oluşan enflasyonu tanımlamaktadır?",
+      "opts": [
+        "Talep enflasyonu",
+        "Arz enflasyonu",
+        "Yerleşik enflasyon",
+        "Kronik (müzmin) enflasyon",
+        "Maliyet enflasyonu"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Kişisel çıkarların kendiliğinden toplumu da en iyi duruma getireceği varsayımına ne ad verilir?",
+      "opts": [
+        "Fırsat maliyeti",
+        "Fon tasarrufu",
+        "Optimizasyon",
+        "Görünmez el prensibi",
+        "Ceteris paribus"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 16,
+      "q": "Tüketicinin geliri ile satın alınan mal miktarı arasındaki ilişkiyi gösteren eğriye ne ad verilir?",
+      "opts": [
+        "Arz eğrisi",
+        "Engel eğrisi",
+        "Marjinal fayda eğrisi",
+        "Bireysel tüketim eğrisi",
+        "Toplam fayda eğrisi"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi firmanın monopol güce sahip olmasını engeller?",
+      "opts": [
+        "Firmanın anahtar üretim faktörüne sahip olması",
+        "Malın yakın ikamesinin bulunmaması",
+        "Malın kullanımla tükenebilmesi",
+        "Piyasalara giriş çıkışın serbest olması",
+        "Malın depolanabilir olması"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "I. Sosyokültürel koşullar II. Aşiret sistemi III. Kast sistemi Yukarıdakilerden hangisi ya da hangileri pazar ekonomisine geçişi zorlaştırmaktadır?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Q =f(P ) şeklinde tanımlanan talep fonksiyonuna göre, A A A malının fiyatı değişirse talep eğrisi için aşağıdakilerden hangisi doğrudur? (Q=Talep edilen miktar, P=Fiyat)",
+      "opts": [
+        "Dikleşir.",
+        "Eğri üzerinde hareket edilir.",
+        "Yatıklaşır.",
+        "Yukarı paralel kayar.",
+        "Aşağı paralel kayar."
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Bir ülkenin hiç dış ticaret yapmadan tükettiği bütün ürünleri kendisinin karşılamasına ne ad verilir?",
+      "opts": [
+        "Liberalizm",
+        "Korumacılık",
+        "Genç Endüstriler Tezi",
+        "Otokrasi",
+        "Otarşi"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

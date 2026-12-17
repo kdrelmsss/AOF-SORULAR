@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2022-2023",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "İş gücü arzı ile ilgili olarak aşağıdakilerden hangisi söylenebilir?",
+      "opts": [
+        "Bireysel iş gücü arz eğrisi tüm ücret seviyelerinde pozitif eğimlidir.",
+        "Piyasa iş gücü arz eğrisi negatif eğimlidir.",
+        "Bireysel iş gücü arz eğrisi düşük ücret seviyelerinde pozitif, yüksek ücret düzeylerinde negatif eğimlidir.",
+        "İş gücü arzı uzun dönemde sabittir.",
+        "İş gücü arzı kısa dönemde sabittir."
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 2,
+      "q": "Klasik İktisat'ta kısa dönemde üretim düzeyini belirleyen temel değişken aşağıdakilerden hangisidir?",
+      "opts": [
+        "Siyasi partilerin sayısı",
+        "Seçmenlerin sayısı",
+        "İş gücü miktarı",
+        "Talep miktarı",
+        "Ham madde miktarı"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 8 Klasik modelde, kısa dönemde denge üretim düzeyini belirleyen temel değişken iş gücü miktarıdır. Bu nedenle, üretim düzeyi iş gücü piyasasında belirlenmektedir. Bu modele göre, üretim fonksiyonu aşağıdaki gibi yazılabilir."
+    },
+    {
+      "qNum": 3,
+      "q": "Bir ülkede Gayrisafi Millî Hasıla (GSMH) %5 artarken, yıllık ortalama nüfus artış hızı %2 ise kişi başına düşen reel GSMH artış hızı aşağıdakilerden hangisidir?",
+      "opts": [
+        "% 1",
+        "% 2",
+        "% 3",
+        "% 5",
+        "% 6"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 14 GSMH artış hızı- yıllık nüfus artış hızı bize reel GSMH yi verir. Sonuç olarak;0.05-0.03=0.03 bu sonuçta yüzde 3 e tekabül eder."
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi tek üreticili piyasa türüdür?",
+      "opts": [
+        "Tam rekabet",
+        "Monopollü rekabet",
+        "Monopol",
+        "Pür oligopol",
+        "Farklılaştırılmış oligopol"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 5,
+      "q": "Merkez Bankasınca özel olarak açık piyasa işlemlerinde kullanılmak üzere, ihraç edilen menkul kıymet türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Tahvil",
+        "Bono",
+        "Hazine kefaletine haiz bono",
+        "Devlet tahvili",
+        "Likidite senedi"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 11 da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi ihracat vergileri için doğru bir ifadedir?",
+      "opts": [
+        "İhracat vergilerinde temel amaç ihracatı artırmaktır.",
+        "İhracat vergilerinin esas konuluş amacı bütçe gelirlerinin artırılmasıdır.",
+        "Eğer yerli üreticiler iç piyasayı ihmal ediyor ve sürekli olarak dış pazarları dikkate alarak bir üretim ve satış politikası izliyorlarsa ihracat vergilendirilebilir.",
+        "İhracat vergileri ülkenin ticaret hadlerini kötüleştirir.",
+        "İhracat vergileri yurtiçinde mal ve hizmet fiyatlarının düşmesine yol açar."
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi dış ticaret politikasının amaçlarından biri değildir?",
+      "opts": [
+        "Döviz açığının giderilmesi",
+        "İktisadi kalkınma",
+        "Ekonomik istikrar",
+        "Ekonomide kendi kendine yeterliliği sağlayabilmek",
+        "Fiyatlar genel seviyesini düşürülmesi"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 13 fiyatlar genel seviyesinin düşürülmesi dış ticaret politikası amaçlarından biri değildir. fiyatlar genel seviyesi dış ticaretle doğrudan alakalı bir durum değil bilakis ülke içi dinamiklerle alakalıdır."
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi eş ürün eğrisinin özelliklerinden biridir?",
+      "opts": [
+        "Orijine yakınlaştıkça fayda düzeyi artmaktadır.",
+        "Eş ürün eğrileri birbirlerini kesebilir.",
+        "Eş ürün eğrileri orijine göre dış bükeydir.",
+        "Ürün eğrileri pozitif eğimlidir.",
+        "Sınırlı sayıda eş ürün eğrisi vardır."
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 9,
+      "q": "Uzun dönem toplam arz eğrisi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "AS eğrilerinin yatay toplamından elde edilir.",
+        "Fiyat eksenine diktir.",
+        "Ekonomideki tüm birimlerin harcamalarından oluşur.",
+        "Hiçbir zaman yer değiştirmez.",
+        "Üretimin fiyatlardan etkilenmediğini yansıtır."
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi bir ülkede ekonomik büyümeyi belirleyen faktörler arasında yer almaz?",
+      "opts": [
+        "Emek faktörünün azalması",
+        "Sermaye birikiminin artması",
+        "Doğal kaynak kullanımının artması",
+        "Teknolojik gelişme",
+        "Girişimciliğin gelişmesi"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 11,
+      "q": "1969 yılında M. Kemp tarafından özellikle sanayi ürünlerinin ticaretini açıklamak için geliştirilen teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ölçek Ekonomileri Teorisi",
+        "Monopollü Rekabet Teorisi",
+        "Tercihlerde Benzerlik Hipotezi",
+        "Mamulün Hayat Seyri Teorisi",
+        "Teknoloji Açığı Teorisi"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 12 1979 yılında P. Krugman tarafından geliştirilmiştir. Teoriye göre modern ekonomilerde üretimin büyük bir kısmı sadece homojen değil, aynı zamanda farklılaştırılmış ürünlerden oluşur"
+    },
+    {
+      "qNum": 12,
+      "q": "Kaynağında parasal gelirlerin önemli rol oynadığı, genel fiyat düzeyindeki devamlı ve önemli yükselme hareketlerine ne ad verilir?",
+      "opts": [
+        "Enflasyon",
+        "Deflasyon",
+        "Devalüasyon",
+        "Revalüasyon",
+        "Stagflasyon"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 13,
+      "q": "İhtiyaçlar ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Fayda, ihtiyaçların karşılanması amacıyla mal ve hizmetlerin tüketilmesi sonunda elde edilen tatmini ifade etmektedir.",
+        "İhtiyaçlar karşılanmadığında üzüntü ve acı veren, karşılandığında ise mutluluk veren hislerdir.",
+        "İnsan ihtiyaçlarını tatmin etmede kullanılan her şeye mal ve hizmet denmektedir.",
+        "Üretim faktörleri mal ve hizmetleri üretmek için ihtiyaç duyulan kıt kaynakları ifade etmektedir.",
+        "İnsan ihtiyaçlarının tatmin edilmesinde kullanılan mal ve hizmetlerin elde edilmesi işlemine tüketim denmektedir."
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 1 İnsan ihtiyaçlarının tatmin edilmesinde kullanılan mal ve hizmetlerin elde edilmesi işlemlerinin tümü tüketim değil üretim olarak isimlendirilir."
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdaki kavramlardan hangisi kayıtsızlık (farksızlık, eş fayda) eğrisinin eğimini göstermektedir?",
+      "opts": [
+        "Marjinal Dönüşüm Oranı",
+        "Marjinal İkame Oranı",
+        "Marjinal Tasarruf Oranı",
+        "Tam Kapasite",
+        "Marjinal Teknik İkame Oranı"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 15,
+      "q": "I. Uzun dönemde teknolojik yeniliklerin üretim sürecinde kullanılması II. Kaynak miktarındaki artışlar III. Beşeri sermayenin artması IV. Üretim kapasitesindeki ve verimlilikteki azalışlar Yukarıdakilerden hangileri uzun dönemli toplam arz eğrisini sağa kaydırır?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "I, II ve III",
+        "II, III ve IV",
+        "I, II, III ve IV"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 9 Uzun dönemde teknolojik yeniliklerin üretim sürecinde kullanılması, kaynak miktarındaki artışlar gibi nedenlerle daha fazla üretim-çıktı miktarını temsil eden bir düzeye doğru sağa kayabilir. Beşeri Sermayenin artması gibi sebepler de uzun dönem arzı artırır. Üretim kapasitesindeki ve verimlilikteki ARTIŞLAR, uzun dönem arz eğrisini daha yüksek bir üretim miktarına taşıyabilir."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi vergilerin sınıflandırılmasında en fazla kabul gören ve en çok geçerli olan tasnif şeklidir?",
+      "opts": [
+        "Gelir-Harcama-Servet Vergileri",
+        "Subjektif-Objektif Vergiler",
+        "Dolaylı-Dolaysız Vergiler",
+        "Vasıtalı-Vasıtasız Vergiler",
+        "Şahsi-Gayrişahsi Vergiler"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 10 Gelir servet ve harcama vergiler vergilerin sınıflandırılmasında en fazla kabul gören tasniflerdir."
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi Türkiye’de dar kapsamlı para arzı hesaplamasında toplama dahil edilen bir kalem değildir?",
+      "opts": [
+        "Vadeli mevduat",
+        "Yabancı para cinsinden vadesiz mevduat",
+        "Dolaşımdaki para",
+        "Türk Lirası cinsinden vadesiz mevduat",
+        "Cari hesaplar"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 18,
+      "q": "Bireysel talep eğrisinin şekli için aşağıdakilerden hangisi söylenebilir?",
+      "opts": [
+        "Pozitif eğimli bir doğrudur.",
+        "Negatif eğimli bir doğrudur.",
+        "Maksimum yapan paraboldür.",
+        "Minimum yapan paraboldür.",
+        "Yatay eksene paralel doğrudur."
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 19,
+      "q": "Bir ülkenin sınırları içinde, belirli bir yılda üretilen nihai mal ve hizmetlerin, aynı yılın piyasa fiyatları ile hesaplanan toplam parasal değerine ne ad verilir?",
+      "opts": [
+        "Nominal gayrisafi yurt içi hasıla",
+        "Nominal gayrisafi millî hasıla",
+        "Reel gayrisafi millî hasıla",
+        "Reel gayrisafi yurtiçi hasıla",
+        "Safi millî hasıla"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 7 Nominal gayrisafi yurtiçi hasıla CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "1956 yılında Kravis tarafından ortaya atılan ve dış ticaretin nedenini, ihtiyaç duyulan mal ve hizmetlerin çeşitli nedenlerle yurt içinde üretilememesi olarak gören teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "Mamulün Hayat Seyri Teorisi",
+        "Tercihlerde Benzerlik Hipotezi",
+        "Varlık Teorisi",
+        "Ölçek Ekonomileri Teorisi",
+        "Monopollü Rekabet Teorisi"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2223.pdf",
+      "aciklama": "Unite: 12 NAHTARI"
+    }
+  ]
+}

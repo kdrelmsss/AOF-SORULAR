@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi fiyatların değişken olduğu bir ekonomide harcama birimlerinin söz konusu fiyat değişimlerine vermiş oldukları tepkiyi göstermektedir?",
+      "opts": [
+        "Toplam arz",
+        "Toplam gelir",
+        "Toplam kaynak",
+        "Toplam talep",
+        "Toplam fayda"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Ekonomik karar birimlerinin üretim, tüketim, yatırım ve tasarruf gibi kararlarında dikkate almaya gerek duymayacakları ölçüde düşük ve sürdürülebilen enflasyon oranı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Fiyat farkı",
+        "Fiyat istikrarı",
+        "Maliye politikası",
+        "Para politikası",
+        "Karar mekanizması"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "I. Ekonomide enflasyonist dönemlerde toplam talebi tam çalışma seviyesindeki toplam arzla dengelemek II. Ekonominin tam çalışma seviyesinde dengede olduğu dönemlerde bu dengeyi korumak III. Ekonominin deflasyonist dönemlerinde toplam talebi, ekonominin tam çalışma düzeyinde ürettiği mal ve hizmetleri absorbe edecek hâle getirmek Yukarıdakilerden hangisi ya da hangileri iktisadi istikrarın sağlanmasında kamu harcamalarının fonksiyonları arasında yer alır?",
+      "opts": [
+        "I ve III",
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Keynes'in \"Temel Psikolojik Kanunu\" aşağıdakilerden hangisidir?",
+      "opts": [
+        "Gelir düzeyi yükseldikçe tüketim artar, ancak tüketimdeki artış gelirdeki artıştan daha düşük kalır.",
+        "Gelir düzeyi yükseldikçe tüketim etkilenmemektedir.",
+        "Gelir düzeyi yükseldikçe tüketimdeki artış ile gelirdeki artış eşitlenir.",
+        "Gelir düzeyi yükseldikçe yalnızca tasarruflar artar.",
+        "Gelir düzeyi yükseldikçe yatırımlar artar."
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf",
+      "aciklama": "da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Emeğin üretimde kullanılması karşılığında üretimden alacağı paya ne ad verilir?",
+      "opts": [
+        "Faiz",
+        "Kâr",
+        "Ödenek",
+        "Rant",
+        "Ücret"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 6,
+      "q": "Tüketicinin geliri 100 birimden 200 birime çıkarken bir maldan aldığı miktar da 15 birimden 20 birime çıkıyor ise talebin gelir esnekliği nedir?",
+      "opts": [
+        "1.00",
+        "3.00",
+        "0.33",
+        "1.13",
+        "2.33"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "I. Eğer faizler yüksek ise şimdiki harcamalar ertelenir ve daha fazla tasarruf edilir. II. Eğer faizler yüksek ise tasarruf sahipleri, ihtiyaçlarını erteleyerek karşılığında faiz geliri elde ederler. III. Faizlerin düşmesi hâlinde elde edilecek faiz geliri azalacağından dolayı insanlar gelirlerini tasarruf etmek yerine harcamayı tercih edeceklerdir. Faiz ve tasarruf arasındaki ilişkiyle ilgili olarak yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız II",
+        "Yalnız I",
+        "I ve II",
+        "I, II ve III",
+        "II ve III"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Toplam, ortalama ve marjinal ürünle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "opts": [
+        "Marjinal ürün artan bir seyir izliyorsa artan verim kanunu, azalan seyir izliyorsa azalan verim kanunu geçerlidir.",
+        "Ortalama ürün çalışan işçi başına düşen ürün miktarını göstermektedir.",
+        "Marjinal ürün artan bir seyir izliyorsa, üretimdeki artış oranı iş gücündeki artış oranından daha düşüktür.",
+        "Marjinal ürün ilave iş gücünün toplam ürüne yaptığı katkıyı ifade etmektedir.",
+        "Üretim esnekliği (elastikiyeti) marjinal ürünün ortalama ürüne oranlanması ile elde edilmektedir."
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Tam rekabet piyasasında faaliyet gösteren bir firma için kısa dönemde toplam gelirin toplam maliyeti aşan kısmına ne ad verilir?",
+      "opts": [
+        "Aşırı kâr",
+        "Özel maliyet",
+        "Marjinal ürün",
+        "Minimum kâr",
+        "Ekonomik kâr"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi Karşılaştırmalı Üstünlükler Teorisi'nin eksikliklerinden biri değildir?",
+      "opts": [
+        "Emek hareketlerinin ülkeler arasında sınırlanmadığını varsaymıştır.",
+        "Aynı miktar emeği kullanan ülkelerin, neden farklı düzeylerde bir üretim miktarına ulaştığı açıklanamamıştır.",
+        "Üretimin sabit maliyet koşullarında gerçekleşeceğini varsaymıştır.",
+        "Emeğin sektörler arasında tam olarak yer değiştirebileceğini varsaymıştır.",
+        "Tek üretim ve maliyet faktörü olarak emeği esas almaktadır."
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Bir ülkenin hiç dış ticaret yapmadan tükettiği bütün ürünleri kendisinin karşılamasına ne ad verilir?",
+      "opts": [
+        "Liberalizm",
+        "Otarşi",
+        "Otokrasi",
+        "Genç Endüstriler Tezi",
+        "Korumacılık"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdaki nedenlerden hangisi toplam talebin azalarak yer değiştirmesine neden olmaz?",
+      "opts": [
+        "İthalatın artması",
+        "Firmaların yatırım harcamalarının azalması",
+        "İhracatın artması",
+        "Hane halklarının tüketim harcamalarının azalması",
+        "Kamu harcamalarının kısılması"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Monopollü rekabet piyasası ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Piyasa fiyatı tam rekabettekinden düşüktür.",
+        "Piyasada farklılaştırılmış mallar üretilir.",
+        "İki adet talep eğrisi bulunmaktadır.",
+        "Firmalar satışlarını artırmak için reklam yapar.",
+        "Piyasada atıl kapasite bulunmaktadır."
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "I. Bölünebilir olma II. Kolay taşınabilme III. Çabuk deforme olmama Yukarıdakilerden hangisi ya da hangileri paranın sahip olması gereken özellikler arasında yer alır?",
+      "opts": [
+        "Yalnız III",
+        "I ve II",
+        "II ve III",
+        "I, II ve III",
+        "Yalnız I"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Yatırımlar, nüfus artışı ve teknolojik gelişmenin karşılıklı etkileşimlerinin büyüme üzerindeki etkilerini ele alan büyüme modeli aşağıdakilerden hangisidir?",
+      "opts": [
+        "Harrod Domar Modeli",
+        "Sosyalist Büyüme Modeli",
+        "Klasik Büyüme Modeli",
+        "Rostow Modeli",
+        "Solow Modeli"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "I. Geliri artan tüketiciler normal malları daha fazla satın alırken, düşük malları daha az satın almaktadırlar. II. Geliri azalan tüketiciler düşük malları daha az satın almaktadırlar. III. Fiyat değişmeleri tüketicinin parasal gelirini etkilememesine rağmen, satın alma gücünü değiştirmektedir. Yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve III",
+        "Yalnız II",
+        "I ve II"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Üretim faktörleri ve ara girdilerin üreticilere sunulduğu piyasalara ne ad verilir?",
+      "opts": [
+        "Mal ve hizmet piyasaları",
+        "Serbest piyasa",
+        "Döviz piyasası",
+        "Faktör piyasaları",
+        "Geçiş piyasası"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Devletin ekonomiye sistemli olarak müdahale etme fikrini ilk olarak savunan iktisatçı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Keynes",
+        "Ricardo",
+        "Adam Smith",
+        "Say",
+        "Malthus"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi sermayeye ödenen paydır?",
+      "opts": [
+        "Rant",
+        "Faiz",
+        "Amortisman",
+        "Ücret",
+        "Kâr"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi bir üretim faktörü değildir?",
+      "opts": [
+        "Müteşebbis",
+        "Fiyat",
+        "Sermaye",
+        "Toprak",
+        "İş gücü"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2025-2026",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1105.YAZ2526.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi arzı belirleyen faktörlerden biri değildir?",
+      "opts": [
+        "Üretici sayısı",
+        "Tüketicinin zevk ve tercihleri",
+        "Üretim faktörlerinin fiyatları",
+        "Teknolojik gelişmeler",
+        "Malın kendi fiyatı"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "I. Monopoller\nII. Tam rekabet\nIII. Monopollü rekabet\nYukarıdakilerden hangisi ya da hangileri homojen mal üretilen piyasalardandır?",
+      "opts": [
+        "I, II ve III",
+        "Yalnız I",
+        "II ve III",
+        "Yalnız II",
+        "I ve II"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Homojen olmayan mallar ile ölçek ekonomilerinin önemli olduğu endüstriyel ürünlerin dış ticaretini açıklayan yaklaşım aşağıdakilerden hangisidir?",
+      "opts": [
+        "Yetişkin İşgücü Teorisi",
+        "Ölçek Ekonomileri Teorisi",
+        "Tercihlerde Benzerlik Hipotezi",
+        "Teknoloji Açığı Teorisi",
+        "Mamulün Hayat Seyri Teorisi"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Gelir arttığında daha az tüketilen mallar nasıl tanımlanmaktadır?",
+      "opts": [
+        "Düşük mallar",
+        "Kamu malları",
+        "Özel mallar",
+        "Normal mallar",
+        "Tamamlayıcı mallar"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdaki vergilerin hangisi kaynak esaslı vergi tasnifini göstermektedir?",
+      "opts": [
+        "Dolaylı – Dolaysız vergi tasnifi",
+        "Şahsi – Gayrişahsi vergi tasnifi",
+        "Gelir – Harcama – Servet esaslı vergi tasnifi",
+        "Vasıtalı – Vasıtasız tasnif",
+        "Subjektif – Objektif vergi tasnifi"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 6,
+      "q": "Tüketicinin geliri ile satın alınan mal miktarı arasındaki ilişkiyi gösteren eğriler aşağıdakilerden hangisidir?",
+      "opts": [
+        "Gelir Tüketim Eğrisi",
+        "Tüketim Eğrisi",
+        "Fayda Eğrisi",
+        "Gelir Eğrisi",
+        "Engel Eğrisi"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "I. Malın kendi fiyatı\nII. Tekonolojik gelişmeler\nIII. Üretici sayısı\nYukarıdakilerden hangisi ya da hangileri arz edilen miktarı etkileyen faktörlerden biridir?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "Yalnız III",
+        "I, II ve III",
+        "II ve III"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "A malından tüketilen miktar yatay B malından tüketilen miktar düşey eksende olmak üzere bir tüketicinin geliri 10 TL iken A malından tüketebileceği maksimum miktar 5 birim ise A malının fiyatı aşağıdakilerden hangisidir?",
+      "opts": [
+        "0",
+        "0,5",
+        "2",
+        "50",
+        "10"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Tarifelerin belli bir ürün birimi başına uygulanmasına ne ad verilir?",
+      "opts": [
+        "Sabit vergileme",
+        "Klasik vergileme",
+        "Değişken vergileme",
+        "Ürün vergileme",
+        "Spesifik vergileme"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi Keynes'in \"Gelir düzeyi yükseldikçe tüketim artar, ancak tüketimdeki artış gelirdeki artıştan daha düşük kalır.\" değerlendirmesidir?",
+      "opts": [
+        "Durgunluk Tezi",
+        "Ortalama Maliyet Kanunu",
+        "Gelir Artışı Tezi",
+        "Temel Psikolojik Kanun",
+        "Tüketim Artışı Tezi"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "I. Servetteki değişmeler\nII. Tüketicilerin ve firmaların beklentilerindeki değişmeler\nIII. Maliye Politikası\nYukarıdakilerden hangisi ya da hangileri toplam talebin artarak yer değiştirmesine sebep olur?",
+      "opts": [
+        "Yalnız II",
+        "II ve III",
+        "I, II ve III",
+        "Yalnız I",
+        "I ve II"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Tek bir üreticinin tek bir homojen malı sunduğu piyasalara ne ad verilir?",
+      "opts": [
+        "Monopollü rekabet piyasası",
+        "Oligopol piyasası",
+        "Karma piyasa",
+        "Monopol piyasası",
+        "Tam rekabet piyasası"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Bir işletmede çalışan sayısı 10'dan 12'ye yükseltildiğinde, toplam ürünü 100 birimden 200 birime yükseliyorsa, bu işletmenin marjinal ürünü kaçtır?",
+      "opts": [
+        "MP= 65 br",
+        "MP= 52 br",
+        "MP= 62 br",
+        "MP= 60 br",
+        "MP= 50 br"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi dış ticaret politikası açısından yanlıştır?",
+      "opts": [
+        "Gümrük tarifelerinin koruyucu etkisinin firmaları korumacılığa alıştırmaması için geçici olarak uygulanması ve tedricen azaltılmaları gerekir.",
+        "Serbest dış ticaret politikası uygulayan ülkelerde, dış ticarete konu olan ürünleri üreten faktör sahiplerinin gelirleri artar.",
+        "Özellikle gelişmekte olan ülkeler kıt olarak sahip oldukları dövizi tasarruflu kullanmak için üretimde hayati öneme sahip hammadde, aramalı ve teknolojik ürünler dışındaki ürünler üzerine tarife uygularlar.",
+        "Korumacılık yoluyla millî gelirde bir artış sağlanabilmesi, ülkenin dünya ekonomisinde küçük bir ülke olmasına bağlıdır.",
+        "Gümrük tarifelerinin ekonomilerde kaynak etkinsizliğine yol açmaması için, belirli sektörlerin korunmasına öncelik verilmesi gerekir."
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Merkez Bankasının kendisinden kredi kullanan mevduat bankalarına kullandıkları krediler için uyguladığı faiz oranına ne ad verilir?",
+      "opts": [
+        "Reeskont oranı",
+        "Vadeli mevduat oranı",
+        "Karşılık oranı",
+        "Likidite oranı",
+        "Temettü oranı"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi Klasik iktisadın temel varsayımlarından biri olarak görülemez?",
+      "opts": [
+        "Ekonomik birimler rasyoneldir.",
+        "Ücretler ve fiyatlar esnek değildir.",
+        "Ekonomi sürekli tam istihdam üretim düzeyinde dengededir.",
+        "Ekonomiye devlet müdahalesi gereksizdir.",
+        "Her arz kendi talebini yaratır."
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi emeğin marjinal ürün geliri eğrisinin işgücünün ortalama ürün geliri eğrisi ile yatay eksen arasında kalan kısmında yer alır?",
+      "opts": [
+        "Firmanın işgücü talep eğrisi",
+        "Firmanın sermaye talep eğrisi",
+        "Firmanın ürün eğrisi",
+        "Firmanın işgücü arz eğrisi",
+        "Firmanın kar eğrisi"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Bir ekonomide mali, sosyal, ekonomik hedeflere ulaşma ve arzulanan etkilerin meydana getirilebilmesi için mali araçların kullanılması ya da mali araçlarla mali amaçların gerçekleştirilmesine ne ad verilir?",
+      "opts": [
+        "Para politikası",
+        "Maliye politikası",
+        "Harcama politikası",
+        "Dış ticaret politikası",
+        "Gelirler politikası"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Yatırımlar, nüfus artış, amortismanlar ve teknolojinin karşılıklı etkileşimlerinin büyüme üzerindeki etkilerini ele alan ve böylece ülkeler arası refah farklılıklarının nedenleri üzerinde önemli katkılar sağlayan neoklasik model aşağıdakilerden hangisidir?",
+      "opts": [
+        "Solow Modeli",
+        "Beşeri Sermaye Modeli",
+        "Ekonomik Refah Modeli",
+        "Harrod-Domar Modeli",
+        "Ar-Ge Modeli"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Makro ekonomide, ekonomik karar birimlerinin üretim, tüketim, yatırım, tasarruf gibi kararlarında dikkate almaya gerek duymayacakları ölçüde düşük ve sürdürülebilen enflasyon oranı ne olacak adlandırılır?",
+      "opts": [
+        "Sermaye akımlarının istikrarı",
+        "Fiyat istikrarı",
+        "İstihdamın istikrarı",
+        "Dış borçlanmanın istikrarı",
+        "Finansal istikrar"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ2526.pdf"
+    }
+  ]
+}

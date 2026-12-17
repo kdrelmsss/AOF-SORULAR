@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2020-2021",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Makro ve mikro iktisat ayrımı ilk olarak aşağıdaki dönemlerden hangisinde ortaya çıkmıştır?",
+      "opts": [
+        "2000’li yılların başlarında",
+        "İlk insanlarla birlikte",
+        "1750-1800 arası dönemde",
+        "1900-1930’lu yıllarda",
+        "1980’den sonra"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 2,
+      "q": "I. Devamlı ve geçici mevcudiyet veya mevcudiyetsizlik sonucu ülkenin mal temininde yaşanan zorluklar II. Yerli ve yabancı üreticiler tarafından yapılan pazar bölümlendirilmesi III. Ticarete açılmadan önceki nispi fiyat farklılıkları Yukarıdakilerden hangisi ya da hangileri ülkelerin birbirleri ile ticaret yapmalarına yol açan nedenler arasında yer alır?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 12 Bu durumda ülkelerin birbirleri ile ticaret yapmalarına yol açan nedenlerin neler olduğunu sorgulamak gerekir. Bu nedenleri aşağıdaki şekilde sıralayabiliriz: • Devamlı ve geçici mevcudiyet veya mevcudiyetsizlik sonucu ülkenin mal temininde yaşanan zorluklar • Yerli ve yabancı üreticiler tarafından yapılan pazar bölümlendirilmesi • Ticarete açılmadan önceki nispi fiyat farklılıkları"
+    },
+    {
+      "qNum": 3,
+      "q": "Sermaye piyasalarında tasarruf arzı ve talebinin kesiştiği noktada oluşan denge fiyata ne ad verilir?",
+      "opts": [
+        "Kâr",
+        "Rant",
+        "Opsiyon",
+        "Ücret",
+        "Faiz"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 6 Sermaye piyasalarında tasarruf arzı (tasarruf arz edenler tüketicilerdir) ile tasarruf talebi (tasarruf talep edenler üreticilerdir) karşılaşmaktadır. Oluşan denge fiyatı tasarrufların değişim fiyatı olan faizlerdir. da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi bir ülkedeki karar birimlerinin o ülkedeki fiyatlar genel düzeyindeki değişikliklere verdikleri tepkileri analiz eden bir yaklaşımdır?",
+      "opts": [
+        "Toplam Talep ve Toplam Arz Analizi",
+        "Toplam İşsizlik ve Toplam Arz Analizi",
+        "Toplam Gelir ve Toplam Fayda Analizi",
+        "Toplam Esneklik ve Toplam Talep Analizi",
+        "Toplam Gelir ve Toplam Talep Analizi"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 9 Toplam talep ve toplam arz analizi, bir ülkedeki karar birimlerinin o ülkedeki fiyatlar genel düzeyindeki değişikliklere verdikleri tepkileri analiz eden bir yaklaşımdır."
+    },
+    {
+      "qNum": 5,
+      "q": "A malından tüketilen miktar yatay B malından tüketilen miktar düşey eksende olmak üzere, tüketicinin gelirinin azalması durumunda bütçe doğrusu nasıl değişir?",
+      "opts": [
+        "Sağa paralel kayar.",
+        "Sola paralel kayar.",
+        "Dikleşir.",
+        "Yatıklaşır.",
+        "Eğri üzerinde hareket edilir."
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 6,
+      "q": "Ülkedeki üretim faktörlerinin tamamının üretime dâhil olması aşağıdakilerden hangisidir?",
+      "opts": [
+        "İktisadi kalkınma",
+        "İktisadi büyüme",
+        "Fiyat istikrarı",
+        "Ekonomik istikrar",
+        "Tam istihdam"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 10 Geniş anlamda tam istihdam ülkedeki üretim faktörlerinin tamamının üretime dâhil olması anlamına gelirken, dar anlamda tam istihdam üretim faktörlerinden emek üzerinden tanımlanmakta, yani bir ülkedeki çalışma arzu ve iktidarında olan emek birimlerinin tamamını üretime dâhil etmeyi hedeflemektedir."
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi maliye politikası aracı değildir?",
+      "opts": [
+        "Bütçe",
+        "Kamu harcamaları",
+        "Fiyat istikrarı",
+        "Vergileme",
+        "Borçlanma"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 10 Fiyat istikrarı maliye politikasının amçlarındandır."
+    },
+    {
+      "qNum": 8,
+      "q": "Tüketicinin gelirinde ortaya çıkacak değişmelerin onun talebini ne seviyede etkileyeceğini ölçmek için hangi esneklik yöntemi kullanılır?",
+      "opts": [
+        "Talebin fiyat esnekliği",
+        "Arzın fiyat esnekliği",
+        "Talebin gelir esnekliği",
+        "Çapraz fiyat esnekliği",
+        "Arzın gelir esnekliği"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 2 Tüketicinin gelirinde ortaya çıkacak değişmelerin onun talebini ne seviyede etkileyeceğini ölmek için talebin gelir esnekliği kullanılır."
+    },
+    {
+      "qNum": 9,
+      "q": "A malı yatay, B malı düşey eksende gösterilmek üzere, A malının fiyatının artması durumunda bütçe doğrusu nasıl değişir?",
+      "opts": [
+        "Sağa paralel kayar.",
+        "Sola paralel kayar.",
+        "Dikleşir.",
+        "Yatıklaşır.",
+        "Eğri üzerinde hareket edilir."
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 10,
+      "q": "Bir A ülkesinin yıllık ortalama reel büyüme oranı %3 olduğuna göre bu ülke ekonomisinin büyüklüğü kaç yıl sonra iki katına ulaşır?",
+      "opts": [
+        "10",
+        "12",
+        "16",
+        "20",
+        "24"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 14 72 kuralına göre bir sayının 2 katına çıkması için gerekli olan süre 72 sayısının ele alınan dönemin yüzde artış oranına bölünür. 72/3=24 yıl"
+    },
+    {
+      "qNum": 11,
+      "q": "Altın ve gümüş madenlerinden basılmış sikkelerin dolaşımda bulunduğu para sistemi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Tek maden sistemi",
+        "Çift maden sistemi",
+        "Gelir getiren maden sistemi",
+        "Kaynak sistemi",
+        "Çeşitli maden sistemi"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 11 Çift maden sistemi ise hem altın ve hem de gümüş madenlerinden basılmış sikkelerin dolaşımda bulunduğu bir para sistemidir."
+    },
+    {
+      "qNum": 12,
+      "q": "Yerli ürün yerine yabancı ürünün alınmasının ülkeler arası ticari bir işleme yol açması aşağıdakilerden hangisi ile ifade edilmektedir?",
+      "opts": [
+        "Kârlılık prensibi",
+        "Rasyonel davranış prensibi",
+        "Ticaret prensibi",
+        "Satın alma prensibi",
+        "Gelir prensibi"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 12 Rasyonel davranış prensibi gereği, yerli ürün yerine yabancı ürünün alınması ülkeler arası ticari bir işleme yol açar."
+    },
+    {
+      "qNum": 13,
+      "q": "Üretim olanakları eğrisinin altında kalan bölge ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Kaynaklar etkin kullanılmaktadır.",
+        "Kapasite aşımı söz konusudur.",
+        "Âtıl kapasite vardır.",
+        "Fırsat maliyetini vermektedir.",
+        "Yatay eksendeki mal üretimi daha fazladır."
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi sermayeye ödenen paydır?",
+      "opts": [
+        "Ücret",
+        "Kâr",
+        "Rant",
+        "Faiz",
+        "Amortisman"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 15,
+      "q": "I. Değişim aracı olma II. Hesap birimi olma III. Değer biriktirme aracı olma Yukarıdakilerden hangisi ya da hangileri paranın ekonomideki üç önemli işlevinden biridir?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 11 Paranın ekonomide üç önemli işlevi vardır: Değişim Aracı Olma Hesap Birimi Olma Değer Biriktirme Aracı Olma"
+    },
+    {
+      "qNum": 16,
+      "q": "İktisat biliminde önemli bir yeri olan \"Ulusların Zenginliği\" adlı kitabın yazarı kimdir?",
+      "opts": [
+        "Adam Smith",
+        "David Ricardo",
+        "Thomas Malthus",
+        "Alfred Marshall",
+        "F. Ysdiro Edgewort"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 7 Yaşama eşlik eden ekonominin ve onu anlama çabasını içeren iktisadi düşüncenin tarihi, doğası gereği, insanlık kadar eski olmakla birlikte, iktisat, ancak Adam Smith 1776 yılında “Ulusların Zenginliği” adlı kitabını yazdığında bağımsız bir bilim dalı olarak kabul edilmiştir."
+    },
+    {
+      "qNum": 17,
+      "q": "Yatırımlar, nüfus artışı ve teknolojik gelişmenin karşılıklı etkileşimlerinin büyüme üzerindeki etkilerini ele alan büyüme modeli aşağıdakilerden hangisidir?",
+      "opts": [
+        "Klasik Büyüme Modeli",
+        "Harrod Domar Modeli",
+        "Solow Modeli",
+        "Rostow Modeli",
+        "Sosyalist Büyüme Modeli"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 14 Neoklasik modeller içerisinde yer alan Solow modeli ise yatırımlar, nüfus artışı, amortismanlar ve teknolojinin karşılıklı etkileşimlerinin büyüme üzerindeki etkilerini ele almış, temel makro değişken olan kişi başına değerler üzerinden çalışılmış ve böylece ülkeler arası refah farklılıklarının nedenleri üzerinde önemli katkılar sağlamıştır."
+    },
+    {
+      "qNum": 18,
+      "q": "Kullanılan üretim faktörü ölçeğindeki büyüme oranı, üretimdeki artış oranından küçük ise ne tür bir getiriden bahsedilebilir?",
+      "opts": [
+        "Ölçeğe göre azalan getiri",
+        "Ölçeğe göre sabit getiri",
+        "Marjinal getiri",
+        "Minimum getiri",
+        "Ölçeğe göre artan getiri"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 4 Ölçekteki büyüme oranı, üretimdeki artış oranından küçük ise ölçeğe göre artan getiri, eşit ise ölçeğe göre sabit getiri ve büyük ise ölçeğe göre azalan getiri söz konusu olur. CEVAP AN"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi denge kavramı ile ilgili olarak sistemdeki değişkenlerin hepsinin değiştirilemediği en az bir değişkenin sabit kaldığı zaman dilimini ifade etmektedir?",
+      "opts": [
+        "Kısa dönem",
+        "Uzun dönem",
+        "Statik analiz dönemi",
+        "Dinamik analiz dönemi",
+        "Genel denge analizi dönemi"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 8 Kısa dönem, sitemdeki değişkenlerin hepsinin değiştirilemediği en az bir değişkenin sabit kaldığı zaman dilimini ifade eder."
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisinin bir ülkenin mevcut kaynaklarıyla hangi mal ve hizmetleri ürettiğini gösteren şekildir?",
+      "opts": [
+        "Talep eğrisi",
+        "Arz eğrisi",
+        "Üretim olanakları eğrisi",
+        "Kayıtsızlık eğrisi",
+        "Eş ürün eğrisi"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1105.FİNAL2021.pdf",
+      "aciklama": "Unite: 1 NAHTARI"
+    }
+  ]
+}

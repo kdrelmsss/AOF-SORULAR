@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2019-2020",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdaki vergilerin tasnifi yönünden hangisi verginin ekonomik kaynağına göre tasnifini gösterir?",
+      "opts": [
+        "Dolaylı – Dolaysız",
+        "Vasıtalı – Vasıtasız",
+        "Subjektif – Objektif",
+        "Şahsi – Gayrişahsi",
+        "Gelir – Harcama – Servet"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 10 Vergiler en nihayetinde mükelleflerin iktisadi kaynaklarından alınır. Bu kaynaklar gelir, servet ve giderdir. Vergilerin gelir, servet ve harcamalar üzerinden tasnif edilmesi, vergilerin konusu üzerinden yapılan bir tasniftir. Verginin konusu üzerinden tasnif yapıldığında bu konunun kaynağının da bilinmesi gerekir."
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi tam rekabet piyasasını yansıtan özelliklerden biri değildir?",
+      "opts": [
+        "Ekonomik birimler piyasa hakkında tam bilgi sahibidir.",
+        "Piyasaya giriş ve çıkışta engellerle karşılaşılmaz.",
+        "Piyasada az sayıda üretici vardır.",
+        "Piyasada üretime ya da ticarete konu olan mallar homojendir.",
+        "Bireysel ekonomik birimler piyasa fiyatını etkileyemez."
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 5 Piyasada ÇOK SAYIDA üretici bulunduğu için her bir firmanın toplam arz içindeki payı son derece küçüktür."
+    },
+    {
+      "qNum": 3,
+      "q": "Belirli bir fiyat düzeyinde arz, talebi aşıyorsa aşağıdakilerden hangisi gerçekleşir?",
+      "opts": [
+        "Fiyat düşer ve arz azalır.",
+        "Arz artar ve talep azalır.",
+        "Fiyat artar ve talep azalır.",
+        "Fiyat düşer ve arz artar.",
+        "Arz ve talep azalır."
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 2 Herhangi bir fiyatta eğer satıcıların satmak istedikleri miktar alıcıların almak istedikleri miktarı aşıyorsa arz fazlası ortaya çıkacaktır. Bu arz fazlası nedeniyle fiyatlar aşağı yönde baskı altındadır."
+    },
+    {
+      "qNum": 4,
+      "q": "Üretimin gerçekleştirilmesi için toplumun ve çevrenin katlandığı maliyetler hangisidir?",
+      "opts": [
+        "Toplam maliyet",
+        "Özel maliyet",
+        "Sosyal maliyet",
+        "Üretim maliyetleri",
+        "Fırsat maliyeti"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 4 Diğer taraftan, her ne kadar firmalar başka bedel ödemeseler de çoğu zaman bir malın üretimi esnasında ilave başka maliyetler de ortaya çıkar. Bunlar üretici firmayı doğrudan etkilemekle birlikte çoğu zaman çevreye ve topluma bir yük oluşturur. Üretimin çevreye ve topluma yüklediği bu maliyete sosyal maliyet denilmektedir. da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Ortalama büyüme oranı %7 olan bir ekonomide GSYH kaç yıl sonra tam iki katına çıkacaktır?",
+      "opts": [
+        "7",
+        "10",
+        "14",
+        "21",
+        "70"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 7 Ortalama büyüme potansiyeli %7 ise 10 yıl sonra; %1 ise 70 yıl sonra ancak kişi başına gelir iki katına erişebilecektir."
+    },
+    {
+      "qNum": 6,
+      "q": "1979 yılında Paul Krugman tarafından ortaya atılan, sanayileşmiş ülkelerdeki aynı endüstriler arasında gerçekleşen farklılaştırılmış mal ticaretini açıklayan teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "Karşılaştırmalı Üstünlükler",
+        "Faktör Donatımı",
+        "Yetişkin İş Gücü",
+        "Teknoloji Açığı",
+        "Monopolcü Rekabet"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 12 Monopollü Rekabet Teorisi: 1979 yılında P. Krugman tarafından geliştirilmiştir. Teoriye göre modern ekonomilerde üretimin büyük bir kısmı sadece homojen değil, aynı zamanda farklılaştırılmış ürünlerden oluşur."
+    },
+    {
+      "qNum": 7,
+      "q": "Uzun dönem toplam arz eğrisi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "AS eğrilerinin yatay toplamından elde edilir.",
+        "Fiyat eksenine diktir.",
+        "Ekonomideki tüm birimlerin harcamalarından oluşur.",
+        "Hiçbir zaman yer değiştirmez.",
+        "Üretimin fiyatlardan etkilenmediğini yansıtır."
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 9 Uzun Dönem Toplam Arz Eğrisi (LRAS), pozitif eğimli toplam arz eğrisinin aksine, üretim (çıktı) düzeyinin fiyatlardan etkilenmediği bir durumu yansıtmaktadır."
+    },
+    {
+      "qNum": 8,
+      "q": "Hangi üretim faktörünün arzı sürekli sabittir?",
+      "opts": [
+        "Toprak",
+        "İşgücü",
+        "Müteşebbis",
+        "Girişimci",
+        "Sermaye"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 6 Üretim faktörlerinin üçüncüsü olarak ele aldığımız toprak ya da doğal kaynaklar, arzı sabit olan bir üretim faktörüdür."
+    },
+    {
+      "qNum": 9,
+      "q": "Tüketicinin belirli geliri ile elde edebileceği en yüksek fayda düzeyini sağlaması durumu aşağıdakilerden hangisidir?",
+      "opts": [
+        "Tüketim eğilimi",
+        "Tüketici dengesi",
+        "Piyasa dengesi",
+        "Arz talep dengesi",
+        "Marjinal fayda"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 3 Tüketici dengesi, tüketicinin belirli geliri ile elde edebileceği en yüksek fayda düzeyini sağlaması durumunu belirtir. Tüketiciler, bütçe doğrusunun eğimi ile kayıtsızlık eğrisinin eğimi eşit olduğunda faydalarını maksimize etmiş olurlar. Ya da, malların fiyatları oranının marjinal ikame oranına eşit olması hâlinde denge gerçekleşir."
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi iktisat biliminin alt dallarından biri değildir?",
+      "opts": [
+        "Mikro iktisat",
+        "Makro iktisat",
+        "Negatif iktisat",
+        "Normatif iktisat",
+        "Pozitif iktisat"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 1 İktisat biliminin iki alt disiplini olan mikro iktisat ve makro iktisaddan sonra, iktisadi olayları açıklarken iktisatçıların hem pozitif hem de normatif analizler yaptıklarını belirtmeliyiz. Bu ayrım pozitif iktisat- normatif iktisat olarak bilinir."
+    },
+    {
+      "qNum": 11,
+      "q": "Mal olarak değeri olmayan üzerinde yazılı tutar kadar satın alma gücüne sahip kâğıt paralara ne ad verilir?",
+      "opts": [
+        "İtibari para",
+        "Mal para",
+        "Spektrum",
+        "Senyoraj",
+        "Sikke"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 11 Mal olarak değeri bulunmayan ve sadece üzerinde yazılı tutar kadar değeri olan parayı ifade eden kâğıt para (itibari para) sistemine geçiş, devletler için yeni bir gelir kaynağı da teşkil etmiştir."
+    },
+    {
+      "qNum": 12,
+      "q": "Bir ülkenin elindeki kaynaklar ile üretebileceği maksimum mal miktarlarını gösteren eğriye ne ad verilir?",
+      "opts": [
+        "Üretim imkânları eğrisi",
+        "Arz eğrisi",
+        "Talep eğrisi",
+        "Eş maliyet eğrisi",
+        "Toplam ürün eğrisi"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 1 Üretim imkanları eğrisi, ülke ekonomisinin elinde mevcut tüm kaynaklarını kullanarak üretebileceği mal miktarlarını göstermektedir."
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi Keynesyen iktisadın temel varsayımlarından biri olarak görülemez?",
+      "opts": [
+        "Durgunluk dönemlerinde ekonomiye devlet müdahalesi gereklidir.",
+        "Ücret ve fiyatların esnekliği her zaman mümkün olmayabilir.",
+        "Devlet borçlanabilir.",
+        "Para sadece işlem amacıyla talep edilir.",
+        "Piyasa mekanizması kendiliğinden tam istihdam üretim düzeyini sağlamayı garanti edemez."
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 8 Para klasiklerde olduğu gibi sadece işlem amacıyla talep edilmez. Para talep etmenin üç temel gerekçesi vardır. Bunlar; -İşlem amaçlı para talebi -İhtiyat amaçlı para talebi ve -Spekülasyon amaçlı para talebidir. Keynesyen para talebinin en önemli kısmını da spekülasyon amaçlı para talebi oluşturur."
+    },
+    {
+      "qNum": 14,
+      "q": "Faktör piyasalarında alınıp satılmadığı için piyasa fiyatı olmayan faktör aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sermaye",
+        "Doğal kaynak",
+        "İş gücü",
+        "Müteşebbis",
+        "Toprak"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 6 Müteşebbis dışındaki diğer üretim faktörleri alınıp satılabilen faktörlerdir. Dolayısıyla, sermaye, toprak ve işgücü piyasası olan ve fiyatı oluşan üretim faktörleridir. Hâlbuki, herhangi bir girişimci pazarı yoktur. Girişimci fiyatı da yoktur. Diğer üretim faktörlerinin piyasaları ve fiyatları olmasına rağmen, girişimcinin ne piyasası ne de fiyatı yoktur."
+    },
+    {
+      "qNum": 15,
+      "q": "Bir ekonomide belirli bir dönemde üretilen mal ve hizmetlerin toplamını ifade eden kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "İstihdam",
+        "Büyüme",
+        "Hasıla",
+        "Fayda",
+        "Fiyat istikrarı"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 7 Hasıla, en basit ve soyut hâliyle bir ekonomide belirli bir dönemde üretilen mal ve hizmetlerin toplamını tanımlamak üzere kullanılan bir kavramdır."
+    },
+    {
+      "qNum": 16,
+      "q": "Devlet tarafından mal ithalatının miktar ya da değer olarak sınırlandırılmasına ne denir?",
+      "opts": [
+        "Gönüllü ihracat kısıtlaması",
+        "Damping",
+        "İhracat yasağı",
+        "İthalat kotası",
+        "Görünmez engeller"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 13 İthalat kotası devlet tarafından belirlenmiş bazı ithal mallarının sınırlandırılmasını ön gören bir uygulamadır. Burada ülkenin uluslararası ticari ilişkileri doğrudan doğruya kontrol altına alınmış olur."
+    },
+    {
+      "qNum": 17,
+      "q": "Uzun dönemde aşağıdaki maliyet çeşitlerinden hangisi yer almaz?",
+      "opts": [
+        "Marjinal maliyet",
+        "Ortalama değişken maliyet",
+        "Toplam değişken maliyet",
+        "Toplam maliyet",
+        "Ortalama sabit maliyet"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 4 Üretici sabit üretim faktörleri bulunmadığına göre tüm maliyetler değişken maliyetlerden ibarettir."
+    },
+    {
+      "qNum": 18,
+      "q": "Bir ekonominin üretim kapasitesi ve verimliliğinin artmasıyla birlikte önceki dönemlere göre daha fazla mal ve hizmet üretmesine ne ad verilir?",
+      "opts": [
+        "Ekonomik büyüme",
+        "Ekonomik kalkınma",
+        "Verimlilik artışı",
+        "Teknolojik gelişme",
+        "Yatırım artışı"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 14 Ekonomik büyüme bir ekonominin üretim kapasitesi ve verimliliğinin artmasıyla birlikte önceki dönemlere göre daha fazla mal ve hizmet üretmesi anlamına gelir. CEVAP AN"
+    },
+    {
+      "qNum": 19,
+      "q": "Gelir esnekliği -2 olan bir mal için hangisi doğrudur?",
+      "opts": [
+        "Düşük bir maldır.",
+        "Lüks maldır.",
+        "Normal maldır.",
+        "İkame malıdır.",
+        "Tamamlayıcı maldır."
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 2 Eğer tüketici geliri arttığında satın aldığı miktar azalmış olsaydı, bulunacak gelir esnekliği değeri de negatif olacaktı. Gelir esnekliği negatif olduğunda ise bu malın tüketici için düşük mal olduğu söylenecektir."
+    },
+    {
+      "qNum": 20,
+      "q": "Birinci Gossen Kanunu aşağıdakilerden hangisinin diğer adıdır?",
+      "opts": [
+        "Eş-marjinal fayda",
+        "Kardinalist fayda yaklaşımı",
+        "Azalan marjinal fayda",
+        "Kayıtsızlık eğrileri yaklaşımı",
+        "Fiyat tüketim eğrisi"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1105.YAZ1920.pdf",
+      "aciklama": "Unite: 3 Azalan marjinal fayda ilkesini H.H. Gossen 1854’te ortaya koymuştur. Bu nedenle ‘Birinci Gossen Kanunu’ olarak da bilinir. NAHTARI"
+    }
+  ]
+}

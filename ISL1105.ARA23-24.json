@@ -1,0 +1,325 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2023-2024",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1105.Ara2324.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Engel eğrisinin eğiminin pozitif olduğu malların niteliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "Mal, ikame maldır.",
+        "Mal, zorunlu maldır.",
+        "Mal, giffen malıdır.",
+        "Mal, düşük maldır.",
+        "Mal, normal maldır."
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 3 Engel eğrilerinin eğimi malların niteliğini yansıtır. Eğimin pozitif olması malın tüketici açısından normal mal olduğunu ifade eder"
+    },
+    {
+      "qNum": 2,
+      "q": "Devletin ve dış ticaretin olmadığı bir ekonomide aşağıdakilerden hangisi piyasa mekanizmasının içinde yer almaz?",
+      "opts": [
+        "Finansal piyasalar",
+        "Tüketiciler",
+        "Faktör Piyasaları",
+        "Üreticiler",
+        "Mal Piyasaları"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Tüketiciye aynı fayda seviyesini sağlayan farklı mal bileşimlerinin geometrik yerine ne ad verilir?",
+      "opts": [
+        "Fiyat tüketim eğrisi",
+        "Gelir tüketim eğrisi",
+        "Bütçe doğrusu",
+        "Üretim imkanları eğrisi",
+        "Kayıtsızlık eğrisi"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 3 Bir kayıtsızlık eğrisi tüketiciye aynı fayda seviyesini sağlayan farklı mal bileşimlerinin geometrik yeridir. F"
+    },
+    {
+      "qNum": 4,
+      "q": "Üretimin gerçekleştirilmesi için toplumun ve çevrenin katlandığı maliyete ne ad verilir?",
+      "opts": [
+        "Marjinal maliyet",
+        "Özel maliyet",
+        "Arz maliyeti",
+        "Sosyal maliyet",
+        "Ticari maliyet"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 4 Sosyal maliyet, üretimin gerçekleştirilmesi için toplumun ve çevrenin katlandığı maliyettir."
+    },
+    {
+      "qNum": 5,
+      "q": "İş bölümü ve uzmanlaşmanın getirdiği yüksek üretim artışına \"Milletlerin Zenginliği\" isimli eserinde verdiği örnekle dikkat çeken iktisatçılardan biri aşağıdakilerden hangisidir?",
+      "opts": [
+        "John Stuart Mill",
+        "Adam Smith",
+        "Alfred Marshall",
+        "David Ricardo",
+        "John Maynard Keynes"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 1 da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Bir ekonomide hasılanın artması aşağıdakilerden hangisine bağlıdır?",
+      "opts": [
+        "Bütçenin fazla vermesi",
+        "İstihdam düzeyinin artması",
+        "Faiz oranıdaki artış",
+        "Deflasyonist süreç",
+        "Para arzındaki daralma"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Bir ülkenin sınırları içinde, belirli bir yılda üretilen nihai mal ve hizmetlerin, temel alınan yılın piyasa fiyatları ile hesaplanan toplam parasal değerine ne ad verilir?",
+      "opts": [
+        "Reel Gayri Safi Yurtiçi Hasıla",
+        "Üretici fiyat endeksi",
+        "Tüketici fiyat endeksi",
+        "Nominal Gayri Safi Yurtiçi Hasıla",
+        "Reel büyüme oranı"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 7 Bir ülkenin sınırları içinde, belirli bir yılda üretilen nihai mal ve hizmetlerin, temel alınan yılın piyasa fiyatları ile hesaplanan toplam parasal değerine reel gayri safi yurtiçi hasıla denir."
+    },
+    {
+      "qNum": 8,
+      "q": "Bir çalışanın emek arz eğrisinin negatif eğimli olmasının nedeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ücretlerin düşüklüğü",
+        "Çalışanların fazla gelir istemeleri",
+        "Meslek hastalıkları",
+        "Çalışanların motivasyon eksiklikleri",
+        "Çalışanın boş zamanı ilave gelire tercih etmesi"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 9,
+      "q": "Ekonomide fiyatlar genel düzeyinin sürekli artmasına ne ad verilir?",
+      "opts": [
+        "Revalüasyon",
+        "Enflasyon",
+        "Stagflasyon",
+        "Devalüasyon",
+        "Deflasyon"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 7 Ekonomide fiyatlar genel düzeyinin sürekli artmasına enflasyon denir."
+    },
+    {
+      "qNum": 10,
+      "q": "Tüm tüketicilerin çeşitli fiyat seviyelerinde almak istedikleri mal miktarlarını gösteren eğriye ne ad verilir?",
+      "opts": [
+        "Dirsekli talep eğrisi",
+        "Piyasa talep eğrisi",
+        "Kayıtsızlık eğrisi",
+        "Üretim olanakları eğrisi",
+        "Bireysel talep eğrisi"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 2 Tüm tüketicilerin çeşitli fiyat seviyelerinde almak istedikleri mal miktarlarını gösteren eğriye piyasa talep eğrisi denir."
+    },
+    {
+      "qNum": 11,
+      "q": "Endüstri ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Endüstri için faktör arz eğrisi pozitif eğimlidir.",
+        "Endüstri aynı malı üreten firmalar topluluğuna verilen isimdir.",
+        "Endüstri büyüdükçe daha fazla faktör talep eder.",
+        "Endüstri büyüdükçe faktör fiyatları artar.",
+        "Endüstride kullanılan faktörler sınırsız sayıdadır."
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 12,
+      "q": "Tam rekabet piyasasında faaliyet gösteren bir firma için kısa dönem üretimde optimum seviyenin yakalanması aşağıdaki durumların hangisinde geçerli olur?",
+      "opts": [
+        "P < AVC",
+        "MC > TR",
+        "MR < MC",
+        "MR = MC",
+        "P < ATC"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 5 Firmaların marjinal gelirlerini marjinal maliyetlerine eşitleyen üretim miktarları optimum üretim miktarlarıdır."
+    },
+    {
+      "qNum": 13,
+      "q": "Toplam üretim miktarının 600 birim olduğu bir işletmenin toplam maliyeti 500 TL'dir. İşletmenin toplam sabit maliyeti ise 200 TL'dir. Bu durumda işletme üretilen her bir ürün başına kaç TL ortalama değişken maliyete katlanmaktadır?",
+      "opts": [
+        "AVC= 0.5 TL",
+        "AVC= 2.5 TL",
+        "AVC= 1.5 TL",
+        "AVC= 2 TL",
+        "AVC= 1 TL"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 4 Toplam Maliyet= Toplam Sabit Maliyet + Toplam Değişken Maliyet Toplam Değişken Maliyet= Toplam Maliyet-Toplam Sabit Maliyet = 500-200 =300 TL Ortalama Değişken Maliyet= Toplam Değişken Maliyet/ Toplam Üretim Miktarı = 300/600 =0.5 TL"
+    },
+    {
+      "qNum": 14,
+      "q": "Sermaye piyasalarında denge faiz oranı nasıl belirlenmektedir?",
+      "opts": [
+        "Mal arzı ve talebinin eşit olduğu noktada",
+        "Faktör arzı ve talebinin eşit olduğu noktada",
+        "Tasarruf arzı ve talebinin eşit olduğu noktada",
+        "Emek arzı ve talebinin eşit olduğu noktada",
+        "Toprak arzı ve talebinin eşit olduğu noktada"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 6 Sermaye piyasalarında tasarruf arzı (tasarruf arz edenler tüketicilerdir) ile tasarruf talebi (tasarruf talep edenler üreticilerdir) karşılaşmaktadır. Oluşan denge fiyatı tasarrufların değişim fiyatı olan faizlerdir"
+    },
+    {
+      "qNum": 15,
+      "q": "Toplam talep, toplam tasarruflar, enflasyon, işsizlik gibi ülke ekonomisinin toplam değerlerini içeren konuları ele alan disiplin aşağıdakilerden hangisidir?",
+      "opts": [
+        "Pozitif iktisat",
+        "Mikro iktisat",
+        "Makro iktisat",
+        "Mali iktisat",
+        "Normatif iktisat"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 1 Soruda bahsedilen konular, makroiktisat'ın inceleme alanında yer almaktadır."
+    },
+    {
+      "qNum": 16,
+      "q": "Piyasa dengesine ilişkin aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Piyasadaki arz fazlası fiyatlar üzerinde aşağı yönlü baskı oluşturur.",
+        "Herhangi bir fiyatta eğer satıcıların satmak istedikleri miktar alıcıların almak istedikleri miktarı aşıyorsa arz fazlası ortaya çıkar.",
+        "Piyasadaki arz ve talep fazlası sonucunda, fiyatlar asla denge fiyatına yakınsamaz.",
+        "Piyasada arz ve talebin kesiştiği noktada, piyasa fiyatı oluşur.",
+        "Piyasadaki talep fazlası fiyatlar üzerinde yukarı yönlü baskı oluşturur."
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi monopollü rekabet piyasasının özelliklerinden biri değildir?",
+      "opts": [
+        "Mallar homojendir.",
+        "Mallar farklılaştırılmıştır.",
+        "Piyasada reklam maliyetleri bulunmaktadır.",
+        "Piyasaya girişler kolaydır.",
+        "Firma sayısı çoktur."
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Bir mal veya hizmetin tüketimiyle elde edilen tatmin hissine ne ad verilir?",
+      "opts": [
+        "Ekonomi",
+        "Üretim",
+        "Tüketim",
+        "Fayda",
+        "Talep"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 3 Tüketiciler ihtiyaçlarını tatmin etmek için mal ve hizmetleri kullanırlar. Mal ve hizmetlerin insan ihtiyaçlarını tatmin etme özelliğine malların faydası diyoruz. Bir başka deyişle, fayda bir mal veya hizmetin tüketimiyle elde edilen tatmin hissidir."
+    },
+    {
+      "qNum": 19,
+      "q": "A malının fiyatında %10 artış olduğunda talep edilen miktar %5 düştüğüne göre, A malının talebinin fiyat esnekliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "-1",
+        "-10",
+        "-0.5",
+        "-1.5",
+        "-0.2"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 2 Talep edilen miktarın fiyat değişmelerinden hangi oranda etkilendiğini talebin fiyat esnekliği ile ölçeriz. Talebin fiyat esnekliği, bir malın fiyatında oluşacak %1 değişmenin o maldan talep edilen miktarda oluşturacağı % değişmeye denir. %5 bölü %10 dan; -0.5 bulunur."
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi tek üreticili piyasa türüdür?",
+      "opts": [
+        "Pür oligopol",
+        "Farklılaştırılmış oligopol",
+        "Monopollü rekabet",
+        "Monopol",
+        "Tam rekabet"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1105.Ara2324.pdf",
+      "aciklama": "Unite: 5 CEVAP AN NAHTARI"
+    }
+  ]
+}

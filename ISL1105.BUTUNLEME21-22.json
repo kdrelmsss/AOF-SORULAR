@@ -1,0 +1,310 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2021-2022",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Uluslararası ticaretin en önemli nedeni aşağıdakilerden hangisi sayılmaktadır?",
+      "opts": [
+        "Pazar bölümlendirilmesi",
+        "Devamlı veya geçici mevcudiyetsizlik",
+        "Ticarete açılmadan önceki nispi fiyatlar",
+        "Talep farklılıkları",
+        "Asgari ücret farklılıkları"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Bir ülkede üretim sürecine katılan üretim faktörlerinin üretimden almış oldukları pay aşağıdaki gelir dağılımı tanımlarından hangisiyle ifade edilmektedir?",
+      "opts": [
+        "Fonksiyonel gelir dağılımı",
+        "Kişisel gelir dağılımı",
+        "Sektörel gelir dağılımı",
+        "Bölgesel gelir dağılımı",
+        "Hanehalkı gelir dağılımı"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Bir ülkede üretim sürecine katılan üretim faktörlerinin üretimden almış oldukları pay fonksiyonel gelir dağılımını ifade etmektedir."
+    },
+    {
+      "qNum": 3,
+      "q": "Ürün eğrileri ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Ortalama ürün eğrisi, öncelikle artar sonra azalır.",
+        "Marjinal ürün eğrisi, öncelikle artar sonra azalır.",
+        "Toplam ürün eğrisi, sürekli olarak artar.",
+        "Ortalama ürün artarken, marjinal üründen küçük; azalırken, marjinal üründen büyüktür.",
+        "Ortalama ürün marjinal ürünle eşitlendiği durumdan itibaren azalmaya başlar."
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Toplam ürün eğrisi, öncelikle artar sonra azalır"
+    },
+    {
+      "qNum": 4,
+      "q": "Bireysel emek arz eğrisinin belli bir çalışma saatinden sonra negatif eğimli olmasının sebebi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Bireylerin sürekli daha fazla çalışmak istemesi",
+        "Bireylerin sürekli daha çok ücret almak istemesi",
+        "Bireylerin belirli bir gelir seviyesine ulaştıktan sonra ek bir gelir yerine boş zaman tercih etmesi",
+        "Piyasa arz eğrisinin negatif eğimli olması",
+        "Firmaların sürekli daha az ücret vermek istemesi"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Belli bir noktadan sonra işçiye daha fazla ücret önerildiğinde, elde edeceği daha fazla geliri değil daha fazla boş zamanı tercih eder."
+    },
+    {
+      "qNum": 5,
+      "q": "Kaynağında parasal gelirlerin önemli rol oynadığı, genel fiyat düzeyindeki devamlı ve önemli yükselme hareketlerine ne ad verilir?",
+      "opts": [
+        "Enflasyon",
+        "Deflasyon",
+        "Devalüasyon",
+        "Revalüasyon",
+        "Stagflasyon"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "da Giriş İKKAT! esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Toplam arz eğrisi sabitken toplam talep eğrisi sola doğru yer değiştirdiğinde aşağıdakilerden hangisi gerçekleşir?",
+      "opts": [
+        "Toplam talep artar.",
+        "Fiyatlar yükselir.",
+        "Hasıla artar.",
+        "Döviz kuru yükselir.",
+        "Çıktı azalır."
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi monopol piyasasının özelliklerinden biri değildir?",
+      "opts": [
+        "Piyasada tek bir üretici bulunur.",
+        "Tek bir homojen mal üretimi yapılır.",
+        "Piyasaya giriş çıkış engellenmiştir.",
+        "Bilgi eksiklikleri vardır.",
+        "Piyasada tek alıcı vardır."
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Tek bir üreticinin tek bir homojen malı sunduğu piyasalar monopol (tekel) olarak isimlendirilir. Monopollerde tek üreticinin sunduğu malın çok sayıda alıcısı vardır. Piyasaya girişler engelli veya tamamen kapalı olabilir."
+    },
+    {
+      "qNum": 8,
+      "q": "Bir ülkenin, hiç dış ticaret yapmadan tükettiği bütün ürünleri kendisinin karşılaması ve kendi kendine yeterlilik politikası uygulaması durumuna ne ad verilir?",
+      "opts": [
+        "Otarşi",
+        "Otokrasi",
+        "Liberalizm",
+        "Genç Endüstriler Tezi",
+        "Korumacılık"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi Klasik İktisad'ın temel varsayımlarından biri değildir?",
+      "opts": [
+        "Ekonomi sürekli tam istihdam üretim düzeyinde dengededir.",
+        "Yatırım kararı faizden daha çok kullanılabilir gelire bağlıdır.",
+        "Ücretler ve fiyatlar hem aşağı hem de yukarı yönde esnektir.",
+        "Her arz kendi talebini yaratır.",
+        "Denk bütçe politikası kabul edilmektedir."
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Yatırım kararının faziden daha çok kullanılabilir gelire bağlı olma ilkesi klasik iktisadın değil keynesyen iktisadın temel varsayımıdır."
+    },
+    {
+      "qNum": 11,
+      "q": "Fayda ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "İlave tüketimin faydasının sürekli azalmasına azalan marjinal fayda ilkesi denir.",
+        "Marjinal fayda negatif olduğunda toplam fayda maksimuma ulaşır.",
+        "Eş marjinal fayda ilkesi sağlandığında tüketici mevcut geliri ile elde edebileceği en düşük fayda düzeyine ulaşmış olur.",
+        "Marjinal fayda eğrisi sürekli artan bir yapı göstermektedir.",
+        "Malları fiyatları oranının marjinal faydaları oranına eşitlenmesi hâlinde de tüketicinin faydası minimum olur."
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "İlave tüketimin faydasının sürekli azalmasına azalan marjinal fayda ilkesi denir."
+    },
+    {
+      "qNum": 12,
+      "q": "I. Eğri üzerindeki mal bileşimleri, mevcut kaynaklar ile üretilebilecek maksimum mal miktarlarını ifade eder. II. Üretim olanakları eğrisinin üstünde kalan bölgede kaynaklar etkin kullanılmaktadır. III. Üretim olanakları eğrisinin altında kalan bölgede kapasite aşımı söz konusudur. Üretim imkânları eğrisi ile ilgili olarak yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Üretim imkânları eğrisi üzerindeki tüm noktalar kıt kaynakların etkin bir şekilde kullanıldığı bileşimleri gösterir."
+    },
+    {
+      "qNum": 13,
+      "q": "Dışa açık bir ekonomide ekonominin genel dengesini gösteren eşitlik aşağıdakilerden hangisidir?",
+      "opts": [
+        "Y= C+l",
+        "Y= C+l+G",
+        "Y= C+I+G+(X-M)",
+        "Y=C+S",
+        "Y= S+l"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Y=C+I+G+(X-M) ise bir ekonomideki genel denge durumunu ifade etmektedir."
+    },
+    {
+      "qNum": 14,
+      "q": "Bir ekonominin üretim kapasitesi ve verimliliğinin artmasıyla birlikte önceki dönemlere göre daha fazla mal ve hizmet üretmesine ne ad verilir?",
+      "opts": [
+        "Ekonomik büyüme",
+        "Bütçe dengesi",
+        "Enflasyon",
+        "Devalüasyon",
+        "Spekülasyon"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Ekonomik büyüme bir ekonominin üretim kapasitesi ve verimliliğinin artmasıyla birlikte önceki dönemlere göre daha fazla mal ve hizmet üretmesi anlamına gelir."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi senyoraj geliri elde etme imkânı sağlayan para sistemidir?",
+      "opts": [
+        "Mal para",
+        "İtibari para",
+        "Madeni para",
+        "Metal para",
+        "Temsili para"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Mal olarak değeri bulunmayan ve sadece üzerinde yazılı tutar kadar değeri olan parayı ifade eden kâğıt para (itibari para) sistemine geçiş, devletler için yeni bir gelir kaynağı da teşkil etmiştir. Bu gelir kaynağı, senyoraj olarak adlandırılmakta ve maliyeti az olan kâğıt para üretiminden değeri çok yüksek para elde edilmesini, yani para basmak suretiyle elde edilen geliri ifade etmektedir."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi toplam talep eğrisini sola doğru kaydıran faktörlerden biri değildir?",
+      "opts": [
+        "Hane halklarının tüketim harcamalarının azalması",
+        "İthalatın artması",
+        "İhracatın azalması",
+        "Vergi oranlarının artması",
+        "Kamu harcamalarının artması"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Artan kamu harcamalarının çarpan etkisi ile tüm topluma yayılması ve gelirin yükselmesi söz konusudur. Artan gelir ile birlikte toplam harcamaların ve toplam talebin artması beklenir. Bu durumda toplam talep eğrisi artarak sağa kayar."
+    },
+    {
+      "qNum": 17,
+      "q": "Dış ticaretin nedeni olarak ülkelerin sarkan taleplerini gösteren teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "Tercihlerde Benzerlik Teorisi",
+        "Ölçek Ekonomileri Teorisi",
+        "Yetişkin İşgücü Teorisi",
+        "Varlık Teorisi",
+        "Teknoloji Açığı Teorisi"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Tercihlerde Benzerlik Hipotezi: Bu teori 1961 yılında B. Linder tarafından ortaya atılmıştır. Firmalar bu fiyat avantajını benzeri gelir düzeyine sahip ve aynı malları tüketen ülkelere dönük ihracat artışına dönüştürürler. Kısaca dış ticaretin nedeni ülkelerin sarkan talepleridir."
+    },
+    {
+      "qNum": 18,
+      "q": "Bir ekonomide belirli bir dönemde üretilen mal ve hizmetlerin toplamını ifade eden kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "İstihdam",
+        "Büyüme",
+        "Hasıla",
+        "Fayda",
+        "Fiyat istikrarı"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Hasıla, en basit ve soyut hâliyle bir ekonomide belirli bir dönemde üretilen mal ve hizmetlerin toplamını tanımlamak üzere kullanılan bir kavramdır."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi bir ülkede ekonomik büyümeyi belirleyen faktörler arasında yer almaz?",
+      "opts": [
+        "Emek faktörünün azalması",
+        "Sermaye birikiminin artması",
+        "Doğal kaynak kullanımının artması",
+        "Teknolojik gelişme",
+        "Girişimciliğin gelişmesi"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "CEVAP AN 1. C 2. A 3. C 4. C 5. A 6. E 7. E 8. A 9. B 10. Iptal"
+    },
+    {
+      "qNum": 20,
+      "q": "I. Malın kendi fiyatı II. Üretim faktörlerinin fiyatları III. Teknolojik gelişmeler IV. Tüketicilerin malın ilerideki fiyatına ilişkin beklentileri Yukarıdakilerden hangisi ya da hangileri arz edilen miktarı belirleyen faktörlerdendir?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "II ve III",
+        "III ve IV",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1105.BÜTÜNLEME2122.pdf",
+      "aciklama": "Tüketicilerin malın ilerideki fiyatına ilişkin beklentileri Bu madde arzı değil talebi etkiler. NAHTARI l11. A 12. A 13. C 14. A 15. B 16. E 17. A 18. C 19. A 20. E"
+    }
+  ]
+}
