@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1101",
+  "ders_adi": "Genel Muhasebe",
+  "year": "2023-2024",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1101.YAZ23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "İşletmede, üçüncü kişilere karşı bir işin yapılmasının üstlenilmesi\nve bir akdin karşılığı olarak geri alınmak üzere verilen, bir yıldan\nuzun süreli depozito ve teminat niteliğindeki değerlerin izlendiği\nhesaptır.\nYukarıda tanımı yapılan hesap hangisidir?",
+      "opts": [
+        "Ortaklardan Alacaklar",
+        "Alacak Senetleri Reeskontu",
+        "Verilen Depozito ve Teminatlar",
+        "Bağlı Ortaklıklar",
+        "Şüpheli Diğer Alacaklar Karşılığı Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi menkul kıymet kapsamında yer almaz?",
+      "opts": [
+        "Hazine ve finansman bonosu",
+        "Hisse senedi",
+        "Yatırım fonu katılma belgesi",
+        "Tahvil",
+        "Takasbank Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Vergi Usul Kanunu'nun 253'üncü maddesinde, deer tutmak\nmecburiyetinde olanların tuukları deerlerle VUK'un üçüncü\nkısımda yazılı vesikaları, ilgili bulundukları yılı takip eden takvim\nyılından başlayarak kaç yıl süre ile muhafaza etme zorunluluğu\naşağıdakilerden hangisinde doğru olarak ifade edilmiştir?",
+      "opts": [
+        "5",
+        "7",
+        "2",
+        "10",
+        "3 Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "I. Tek düzen muhasebe sisteminde mali borçlar grubu, 3 kısa\nvadeli yabancı kaynaklar ve 4 uzun vadeli yabancı kaynaklar\nsınıfları olmak üzere iki sınıa ele alınmıştır.\nII. Kısa vadeli yabancı kaynaklar sınıfında yer alan mali borçlar,\nkredi kurumlarına olan kısa vadeli borçlar ile kısa vadeli para ve\nsermaye piyasası araçları ile sağlanan krediler ve vadesine bir\nyıldan daha az bir süre kalan uzun vadeli mali borçların anapara\ntaksit ve faizlerini kapsar.\nIII. Kısa vadeli yabancı kaynaklar sınıfında yer alan mali borçlar\ngrubunda yer alan hesaplardan biri 300 Banka Kredileri hesabıdır.\nYukarıda mali borçlarla ilgili verilen bilgilerden hangisi ya da\nhangileri doğrudur?",
+      "opts": [
+        "II ve III",
+        "Yalnız III",
+        "I, II ve III",
+        "I ve III",
+        "I ve II Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "I. Sürekli Envanter Yöntemi; çeşit sayısı az, birim maliyeti yüksek\nmalların alınıp satıldığı (otomobil galerileri, beyaz eşya veya\nmobilya vb. malların satıldığı) işletmelerde uygulanır.\nII. Özellikle satış aşamasında satılan malların maliyeti\nbilindiğinden, ek hesaplamalara gerek kalmaz.\nIII. Sürekli Envanter Yöntemi'nde; her satıştan sonra, satılan\nmalların maliyet bedeli bilindiği için, 621 satılan ticari malların\nmaliyeti hesabına borç, 153 ticari mallar hesabına alacak olarak\nkaydedilir.\nYukarıdaki Sürekli Envanter Yöntemi ile ilgili ifadelerden hangisi\nya da hangileri doğrudur?",
+      "opts": [
+        "II ve III",
+        "I ve II",
+        "I ve III",
+        "Yalnız II",
+        "I, II ve III Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Tedavüldeki finansman bonoları ve banka bonoları gibi kısa\nvadeli para ve sermaye piyasası araçları karşılığında sağlanan\nfonlar hangi hesapta izlenmektedir?",
+      "opts": [
+        "Gider tahakkukları",
+        "Çıkarılmış bonolar ve senetler",
+        "Gelecek aylara ait giderler",
+        "Uzun vadeli kredilerin anapara taksitleri ve faizleri",
+        "Tahvil anapara borç taksit ve faizleri Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "İşletmenin varlık ve kaynakları ile ilgili aşağıdaki ifadelerden\nhangisi yanlıştır?",
+      "opts": [
+        "Üretim faktörleri ise emek, sermaye, toprak ve girişimcidir.",
+        "İşletmenin kuruluşunda ortakların işletmeye bıraktığı para, bina, mal, araç-gereç gibi iktisadi değerlerin tümüne varlıklar denir.",
+        "Pazarlama fonksiyonu, İşletmelerde parasal işlemlerin kaydedilmesi, sınıflandırılıp özet rapor şekline dönüştürülmesidir.",
+        "İşletme; üretim faktörlerini bilinçli ve sistemli olarak bir araya toplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da hizmet üreten ekonomik birimlerdir.",
+        "İşletme sahip ve ortaklarının veya üçüncü kişilerin işletmeye koydukları varlıklar üzerindeki haklarına sermaye denir. Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "I. Hesaplar; “Bilanço hesapları” ile “Gelir tablosu hesapları”,\n“Sonuç hesapları” ve “Nazım hesaplar” diye ana başlıklara\nayrılabilir.\nII. Bilanço hesapları olarak da isimlendirilen hesap sınıfları, varlık\nhesapları kendi arasında (Dönen Varlık, Duran Varlık), kaynak\nhesapları ise yabancı kaynaklar (kısa ve uzun vadeli olarak) ve öz\nkaynaklardan oluşur.\nIII. Mali nitelikli olayların her bir bilanço unsurunda ve faaliyet\nsonucunda oluşturduğu değişikliklerin izlenmesine yarayan\nçizelgeye hesap denir.\nYukarıda hesap ile ilgili verilen ifadelerden hangisi ya da\nhangileri doğrudur?",
+      "opts": [
+        "I ve II",
+        "Yalnız III",
+        "II ve III",
+        "I, II ve III",
+        "I ve III Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "I. Dönem başı envanterinin yapılması\nII. Hesapların açılması\nIII. Oran analizinin yapılması\nYukarıdakilerden hangisi ya da hangileri muhasebe akım\nşemasındaki aşamalardandır?",
+      "opts": [
+        "I, II ve III",
+        "I ve II",
+        "Yalnız II",
+        "II ve III",
+        "Yalnız I Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi öz kaynaklar kapsamında yer almaz?",
+      "opts": [
+        "Kâr yedekleri",
+        "Sermaye",
+        "Dönem net kârı",
+        "Varlıklar",
+        "Sermaye yedekleri Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "I. Finansal kiralama, faaliyet kiralaması (geleneksel kiralama) veya\nfinansal kiralama olmak üzere iki şekilde gerçekleşir.\nII. Finansal kiralamada, on iki ay içinde ödenecek tutarlar 302\nErtelenmiş Finansal Kiralama Borçlanma Maliyeti hesabında\nizlenir.\nIII. Finansal kiralamadan kaynaklanan borçlanma maliyetleri,\nfinansal kiralamanın yapıldığı tarihte kiralama işlemlerinden\ndoğan borçlar ile kiralanan varlığa ilişkin kira ödemelerin bugünkü\ndeğeri arasındaki farkı gösteren henüz ödenmemiş tutarlardır.\nFinansal kiralama ile ilgili yukarıdakilerden hangisi ya da\nhangileri doğrudur?",
+      "opts": [
+        "Yalnız III",
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I,II ve III Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "II. tertip yedek akçe tanımına uygun olan aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Ortaklara dağıtılacak kâr payının 1/15'i kadarının II. tertip yedek akçe olarak ayrılması zorunludur. Bunda üst sınır olmaz.",
+        "Ortakların ödeyeceği kâr payının 1/20'u kadarının II. tertip yedek akçe olarak ayrılması zorunludur. Bunda üst sınır yoktur.",
+        "Ortaklara dağıtılacak kâr payının 1/20'u kadarının II. tertip yedek akçe olarak ayrılması zorunludur. Bunda üst sınır vardır.",
+        "Ortaklara dağıtılacak kâr payının 1/10'u kadarının II. tertip yedek akçe olarak ayrılması zorunludur. Bunda üst sınır yoktur.",
+        "Ortakların ödeyeceği kâr payının 1/10'si kadarının II. tertip yedek akçe olarak ayrılması zorunludur. Bunda üst sınır vardır. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Gelir Vergisi Kanunu'na göre aşağıdakilerden hangisi bir\nfaaliyetin ticari faaliyet olarak değerlendirilebilmesi için\ntaşıması gereken özelliklerden biri değildir?",
+      "opts": [
+        "Devamlılık özelliği",
+        "Sosyal fayda sağlama özelliği",
+        "Gelir ve kazanç elde etme özelliği",
+        "Organizasyon özelliği",
+        "Emek - sermaye özelliği Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "I. İşletmenin doğrudan diğer şirketin yönetimine katılmak üzere\nedindiği hisse senetlerinin izlendiği hesaptır.\nII. Hesabın kaydedilmesinde maliyet yöntemi ve öz kaynak\nyöntemi olmak üzere iki yöntem kullanılmaktadır.\nIII. İştirak ilişkisinden bahsedebilmek için sermaye payı dikkate\nalınmaksızın sahip olunan oy hakkının en az %10 ile %50 arasında\nbulunması gerekir.\nÖzellikleri verilen hesap aşağıdakilerden hangisinde doğru ifade\nedilmiştir?",
+      "opts": [
+        "Bağlı menkul kıymetler",
+        "Diğer mali duran varlıklar",
+        "İştirakler",
+        "Bağlı ortaklıklar",
+        "İştiraklere sermaye taahhütleri Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "İşletme, bir ihaleye girmek için 450 TL teminat yatırmış ise\nyapacağı kayıtla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Müşteriler hesabına (alıcılar) 450 TL ve borçlu yazılır.",
+        "Alınan depozito ve teminatlar hesabının alacağına 450 TL yazılır.",
+        "Verilen depozito ve teminatlar hesabının alacağına 450 TL yazılır.",
+        "Alacak senetlerine 450 TL borçlu yazılır.",
+        "Verilen depozito ve teminatlar hesabının borcuna 450 TL yazılır. Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Muhasebe ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "opts": [
+        "Varlıklar, kısa vadeli yabancı kaynaklar ve uzun vadeli yabancı kaynaklar olmak üzere ikiye ayrılır.",
+        "İşletme sahiplerinin üçüncü şahısların varlıklar üzerindeki haklarına “borçlar” denir.",
+        "Bir işletmenin sahip olduğu tüm ekonomik değerlere “varlıklar” denir.",
+        "Muhasebede, işletme sahiplerinin varlıklar üzerindeki haklarına “sermaye” denir.",
+        "İşletmeler, borç alabildikleri gibi, başkalarına da borç verebilmekte ve bunlar işletmenin alacakları olarak varlıklar arasında yer almaktadır. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi işletmenin temel eşitliklerinden biri\ndeğildir?",
+      "opts": [
+        "Sermaye = Varlıklar - Borçlar",
+        "Varlıklar = Alacaklar - Borçlar",
+        "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "Varlıklar = Kaynaklar",
+        "Varlıklar = Borçlar + Sermaye Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Tek düzen hesap planındaki hesap kodları dikkate alındığında\ngelir tablosu hesapları hangi rakam ile başlamaktadır?",
+      "opts": [
+        "3",
+        "7",
+        "5",
+        "6",
+        "4 Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "I. Ticaret ve sanat erbabı\nII. Ticaret şirketleri\nIII. Serbest meslek erbabı\nIV. İktisadi kamu müesseseleri\nVUK'un “Deer Tutacaklar” başlıklı 172. maddesine göre,\nyukarıda verilen gerçek ve tüzel kişilerden hangilerinin bu\nkanunun esaslarına göre deer tutma zorunlulukları vardır?",
+      "opts": [
+        "I-II-III ve IV",
+        "II ve III",
+        "I ve II",
+        "I-II ve III",
+        "I ve IV Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Muhasebede yevmiye kayıtları yapılırken birkaç hesap\nborçlandırılıp birkaç hesabın da alacaklandırılması\naşağıdakilerden hangisiyle ifade edilir?",
+      "opts": [
+        "Karışık madde",
+        "Düz madde",
+        "Ters madde",
+        "Basit madde",
+        "Birleşik madde Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    }
+  ]
+}

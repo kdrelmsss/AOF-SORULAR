@@ -1,0 +1,256 @@
+{
+  "courseCode": "ISL1101",
+  "ders_adi": "Genel Muhasebe",
+  "year": "2022-2023",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1101.YAZ OKULU22.23.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Muhasebe süreci ile ilgili olarak aşağıdakilerden hangisi\nyanlıştır?",
+      "opts": [
+        "Muhasebe süreci normal muhasebe dönemi olan 1 Ocak ile 31 Aralık arasındadır.",
+        "Muhasebe süreci, ticari işlemlerin tespiti, kaydı, sınıflandırılması, özetlenmesini, analizini ve yorumlanmasını içeren bir süreçtir.",
+        "Faaliyetine devam eden işletmelerde izleyen muhasebe dönemi başında envanter işlemi ve kayıtlarını yeniden yapmaları gerekir.",
+        "Muhasebe süreci dönem başı envanteri ve açılış kaydıyla başlar.",
+        "Muhasebe süreci dönem sonu kapanış kaydıyla son bulur."
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 5 Faaliyetine devam eden işletmelerde izleyen muhasebe dönemi başında envanter işlemi ve kayıtlarını yeniden yapmaları gerekmez"
+    },
+    {
+      "qNum": 2,
+      "q": "Dönem içinde tahakkuk etmiş ancak henüz ödemesi yapılmamış\nolan, son aya ait elektrik, su, telefon ücreti gibi giderler hangi\nhesapta yer alır?",
+      "opts": [
+        "Gelecek Aylara Ait Giderler",
+        "Gelecek Yıllara Ait Giderler",
+        "Gider Tahakkukları",
+        "Gelir Tahakkukları",
+        "Finansman Giderleri"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 13 Dönem içinde tahakkuk etmiş ancak henüz ödemesi yapılmamış olan, son aya ait elektrik, su, telefon ücreti gibi giderler gider tahakkukları grubunda yer alır."
+    },
+    {
+      "qNum": 3,
+      "q": "Kasadaki paranın 30.000 TL'si bankaya yatırılarak vadesiz bir\nmevduat hesabı açtırılıyor.\nBu durumda yapılacak kayıa aşağıdakilerden hangisine borç\nkaydı yapılır?",
+      "opts": [
+        "Kasa",
+        "Bankalar",
+        "Alıcılar",
+        "Satıcılar",
+        "Ticari mallar"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "1 Ocak'tan başlayıp 31 Aralık'a kadar süren zaman aralığına, bir yıl\nolarak ifade edilen süreye muhasebe açısından ……….......…\ndenilmektedir.\nCümlede boş bırakılan yere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "maliyet yılı",
+        "ilan yılı",
+        "denetim yılı",
+        "ticaret yılı",
+        "mali yıl"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 1 7. 1 Ocak'tan başlayıp 31 Aralık'a kadar süren zaman aralığına, bir yıl dediğimiz süreye muhasebe açısından mali yıl denilmektedir."
+    },
+    {
+      "qNum": 5,
+      "q": "Ekonomik ya da fiziksel olarak değer kaybı olmuş mallar,\nkomisyoncuya satılması için gönderilen mallar ve alımı yapılmış\nhenüz yolda olan mallar aşağıdaki hangi hesapta takip edilir?",
+      "opts": [
+        "İlk madde ve malzeme",
+        "Yarı mamuller",
+        "Ticari mallar",
+        "Diğer stoklar",
+        "Alınan siparişler"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 8 Komisyoncuya satılmak üzere gönderilen mallar, diğer stoklar hesabında takip edilir."
+    },
+    {
+      "qNum": 6,
+      "q": "Şüpheli diğer alacağın tahsil edilmesinde, karşılık ayrılmamış\ntutardan daha fazla bir tahsilat yapılırsa karşılık ayrılmayan\ntutarı geçen tahsilat kısmı için aşağıda ifade edilen hangi\nhesabın alacağına kayıt yapılır?",
+      "opts": [
+        "Diğer Çeşitli Alacaklar hesabı",
+        "Konusu Kalmayan Karşılıklar hesabı",
+        "Karşılık Giderleri hesabı",
+        "Şüpheli Ticari Alacaklar hesabı",
+        "Kasa hesabı"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 7 Şüpheli diğer alacağın tahsil edilmesinde, karşılık ayrılmamış tutardan daha fazla bir tahsilat yapılırsa karşılık ayrılmayan tutarı geçen tahsilat kısmı için 644 Konusu kalmayan karşılıklar hesabına alacak kaydı yapılarak eşitlik sağlanır."
+    },
+    {
+      "qNum": 7,
+      "q": "VUK (Vergi Usul Kanunu) 217. maddeye göre yevmiye deeri\nmaddelerinde yapılan yanlışlar aşağıdakilerden hangisi\nyapılarak düzeltilebilir?",
+      "opts": [
+        "Silinerek",
+        "Çizilerek",
+        "Muhasebe kaidelerine göre",
+        "Daksil kullanılarak",
+        "Karalayarak"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Bir işletmede varlıklar toplamı 240.000 TL ve borçlar toplamı da\n140.000 TL ise sermaye aşağıdakilerden hangisidir?",
+      "opts": [
+        "80.000 TL",
+        "100.000 TL",
+        "140.000 TL",
+        "240.000 TL",
+        "380.000 TL"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 1 VARLIKLAR = BORÇLAR + SERMAYE denklemini oluşturulur."
+    },
+    {
+      "qNum": 10,
+      "q": "Statü yedekleri aşağıdaki hangi nedenle ayrılır?",
+      "opts": [
+        "Dönem kârı gereği ayrılır.",
+        "Dönem zararı gereği ayrılır.",
+        "Ana sözleşme gereği ayrılır.",
+        "Firmanın yeni projesi gereği ayrılır.",
+        "Firmanın satışları gereği ayrılır."
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 12"
+    },
+    {
+      "qNum": 11,
+      "q": "Ticari borçlar ve işleyişi ile ilgili olarak aşağıdakilerden hangisi\nyanlıştır?",
+      "opts": [
+        "Ticari borç oluştuğunda hesaba alacak kaydı yapılır.",
+        "Ticari borçlarla ilgili hesaplar ya alacak kalanı verir ya da kalan vermez.",
+        "Ticari borçlarla ilgili hesaplar varlık hesaplarıdır.",
+        "İşletmenin esas faaliyetlerinden doğan borçların izlendiği hesaplardır.",
+        "Ticari borçlarla ilgili hesaplar kaynak hesaplarıdır."
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 11 Borç hesapları varlık hesapları değil, kaynak hesaplarıdır."
+    },
+    {
+      "qNum": 12,
+      "q": "Ticari kazancın elde edilmesi aşağıdaki esaslardan hangisine\nbağlanmıştır?",
+      "opts": [
+        "Maliyet esası",
+        "Tahakkuk esası",
+        "Likidite esası",
+        "Net değer esası",
+        "Tasarruf esası"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 14 Ticari kazancın elde edilmesi, “tahakkuk” esasına bağlanmıştır. Elde etmenin gerçekleşmesi için, ticari işlemin eksiksiz olarak yerine getirilmiş olması gerekir."
+    },
+    {
+      "qNum": 13,
+      "q": "Selim Bey 80.000 TL nakit (Nakit parasının 60.000 TL'sini bankaya\nyatırmıştır.), 25.000 TL'lik ticari mal ve 50.000 TL'lik demirbaş ile\nbir işletme kurmuştur.\nBu bilgilere göre işletme hesaplarıyla ilgili olarak\naşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Kasa hesabının borç tarafına 80.000 TL yazılmalıdır.",
+        "Ticari Mallar hesabının borç tarafına 25.000 TL yazılmalıdır.",
+        "Bankalar hesabının borç tarafına 60.000 TL yazılmalıdır.",
+        "Demirbaşlar hesabının borç tarafında 50.000 TL yazılmalıdır.",
+        "Kasa hesabının borç tarafına 20.000 TL yazılmalıdır."
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 3 Kasa hesabına 80.000 TL yazılamaz çünkü nakit paranın 60.000 TL'si bankaya yatırılmış"
+    },
+    {
+      "qNum": 14,
+      "q": "İşletmede, yapımı süren ve tamamlandığında ilgili maddi duran\nvarlık hesabına aktarılacak olan, her türlü madde ve malzeme\nile işçilik ve genel giderlerle ilgili harcamaların izlendiği hesap\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Yapılmakta Olan Yatırımlar Hesabı",
+        "Demirbaşlar Hesabı",
+        "Yeraltı ve Yerüstü Düzenleri Hesabı",
+        "Tesis, Makine ve Cihazlar Hesabı",
+        "Kuruluş ve Örgütlenme Giderleri"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 9 İşletmede, yapımı süren ve tamamlandığında ilgili maddi duran varlık hesabına aktarılacak olan, her türlü madde ve malzeme ile işçilik ve genel giderlerle ilgili harcamaların izlendiği hesap, Yapılmakta Olan Yatırımlar Hesabıdır."
+    },
+    {
+      "qNum": 15,
+      "q": "Bir çekin, lehine ciro yapılan kişinin adı ve soyadı yazılıp\nimzalanması suretiyle ciro edilmesi durumunda aşağıdaki ciro\ntürlerinden hangisi gerçekleşmiş olur?",
+      "opts": [
+        "Beyaz ciro",
+        "Açık ciro",
+        "Hamiline ciro",
+        "Tam ciro",
+        "Taşıyana ciro"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 4 Bir çekin, lehine ciro yapılan kişinin adı ve soyadı yazılıp imzalanması suretiyle ciro edilmesi, tam ciro olarak nitelendirilmektedir."
+    },
+    {
+      "qNum": 16,
+      "q": "Ödenmiş sermaye ile ilgili olarak aşağıdakilerden\nhangisi yanlıştır?",
+      "opts": [
+        "Tek şahıs işletmelerinde; sahip tek olduğundan sermaye taahhüdü gibi bir işlem olmamakta ve tek sahibin firmaya koyduğu sermaye, ödenmiş sermaye olmaktadır.",
+        "Şirketlerde ödenmiş sermaye, ortakların taahhüt ettikleri sermaye tutarından ödedikleri kısmı gösterir.",
+        "Ödenmiş sermaye, firma ana sözleşmesinde belirtilen esas sermaye ile henüz ödenmemiş kısmı arasındaki farkı gösterir.",
+        "Şirket ana sözleşmesinde ortakların taahhüt ettiği sermayeden ödenmeyen sermaye düşüldüğünde ödenmiş sermaye bulunur.",
+        "Ödenmiş sermaye grubunda sadece ödenmiş sermaye yer alır."
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 12 Bu grupta hem ödenmiş sermaye hem de geriye kalan ödenmemiş sermaye yar alır."
+    },
+    {
+      "qNum": 17,
+      "q": "……...........................………… bir işletmenin elindeki sermayesini\nmala yatırması, bu malı satması ve alacaklarını tahsil edip tekrar\nparaya dönüştürmesidir.\nCümlede boş bırakılan yere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "Ticari döngü",
+        "Mali tablo",
+        "Temel muhasebe eşitliği",
+        "Bilanço",
+        "Nakit akım tablosu"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 2 Ticari döngü, bir işletmenin elindeki sermayesini mala yatırması, bu malı satması ve alacaklarını tahsil edip tekrar paraya dönüştürmesidir."
+    },
+    {
+      "qNum": 18,
+      "q": "I. Araştırma ve Geliştirme Giderleri\nII. Pazarlama Satış ve Dağıtım Giderleri\nIII. Genel Yönetim Giderleri\nIV. Finansman Giderleri\nYukarıdaki giderlerden hangileri faaliyet giderleri arasında yer\nalır?",
+      "opts": [
+        "I ve II",
+        "I ve IV",
+        "II ve III",
+        "I, II ve III",
+        "I, III ve IV"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 13 Faaliyet Giderleri üç alt başlığa ayrılır. Bunlar; • Araştırma ve Geliştirme Giderleri, • Pazarlama Satış ve Dağıtım Giderleri, • Genel Yönetim Giderlerdir."
+    },
+    {
+      "qNum": 19,
+      "q": "Hisse senedinin üzerinde yazılı olan tutara ne ad verilir?",
+      "opts": [
+        "Nominal değer",
+        "Maliyet bedeli",
+        "Borsa rayici",
+        "Rayiç bedel",
+        "Tasarruf değeri"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 6 Nominal değer , hisse senedinin üzerinde yazılı olan değerdir"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi bir işletmenin bankadan aldığı kredinin\nkendi mevduat hesabına aktarılması ile ilgili kaydı\ngöstermektedir?",
+      "opts": [
+        "Banka Kredileri hesabı borçlu, Bankalar hesabı alacaklı",
+        "Kasa hesabı borçlu, Bankalar hesabı alacaklı",
+        "Bankalar hesabı borçlu, Banka Kredileri hesabı alacaklı",
+        "Banka Kredileri hesabı borçlu, Kasa hesabı alacaklı",
+        "Kasa hesabı borçlu, Banka Kredileri hesabı alacaklı"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 10 Alınan kredi mevduat hesabına aktarıldığında Bankalar hesabı borçlanırken, Banka Kredileri hesabı alacaklandırılır."
+    }
+  ]
+}

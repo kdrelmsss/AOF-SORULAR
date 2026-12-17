@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1101",
+  "ders_adi": "Genel Muhasebe",
+  "year": "2020-2021",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1101.YAZ20.21.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Temel muhasebe eşitliği veya bilanço eşitliği olarak\nadlandırılan eşitlik, aşağıdakilerden hangisinde tam olarak\nifade edilmiştir?",
+      "opts": [
+        "Mevcutlar + Alacaklar = Varlıklar + Borçlar",
+        "Mevcutlar + Borçlar = Varlıklar + Sermaye",
+        "Mevcutlar + Alacaklar = Borçlar + Sermaye",
+        "Varlıklar + Alacaklar = Mevcutlar + Borçlar",
+        "Mevcutlar + Alacaklar = Varlıklar + Sermaye"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 2 Mevcutlar + Alacaklar = Borçlar + Sermaye eşitliği, bilanço eşitliği olarak ifade edilmektedir."
+    },
+    {
+      "qNum": 2,
+      "q": "Mal, alacak senedi, tahvil, hisse senedi gibi maddi değerleri\nbankaya rehin verilmesi karşılığı alınan banka kredisi türü\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Açık kredi",
+        "Kapalı kredi",
+        "Kefalet karşılığı kredi",
+        "İpotek karşılığı kredi",
+        "Maddi teminat karşılığı kredi"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 10 Maddi teminat karşılığı kredi: Mal, alacak senedi, tahvil, hisse senedi gibi maddi değerleri bankaya rehin verilmesi karşılığı alınan kredi türüdür. Bunlardan senet, tahvil gibi maddi değerler banka tarafından teslim alınarak kasalarda saklanır. Malların rehininde, banka malları kendi deposunda saklayabileceği gibi, üçüncü kişilerin depolarında saklayabilir veya malların bulunduğu depo banka tarafından kiralanarak yapılır. Maddi teminat karşılığı kredi türünde krediyi veren banka bu varlıklar karşılığında tahsil ettiği tutarları kredi hesabından düşerek işletmenin borcunu kapatır [4, 5, 6, 7]."
+    },
+    {
+      "qNum": 3,
+      "q": "Ticari Mallar hesabı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Ticari mallar hesabı, bir varlık hesabıdır.",
+        "Ticari mallar hesabında bütün artışlar hesabın borcuna yazılır.",
+        "Ticari malların alımının yanı sıra önceki dönemden depoda kalan mal tutarı da hesabın borç tarafına yazılır.",
+        "Ticari mal alımında ödenen bütün nakliye, sigorta ve hamaliye giderleri de o malın maliyetine eklenmek amacıyla ticari mallar hesabının borç tarafına yazılır.",
+        "Ticari mal satışı yapılması hâlinde tekdüzen muhasebe sistemi uygulaması gereği 153 Ticari Mallar hesabı kullanılır."
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 8 Satış yapılması hâlinde tekdüzen muhasebe sistemi uygulaması gereği, 153 Ticari Mallar hesabı kullanılmaz, bunun yerine 600 Yurt İçi Satışlar hesabı kullanılır."
+    },
+    {
+      "qNum": 4,
+      "q": "Her ne şekilde olursa olsun bir vergi tarh edildikten sonra bu\nvergiye dayalı olarak meydana çıkan, deer, kayıt ve belgelere\nveya kanuni ölçülere dayanılarak miktarı tespit olunan bir\nmatrah veya matrah farkı üzerinden alınacak verginin tarh\nedilmesi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Resen vergi tarhı",
+        "İkmalen vergi tarhı",
+        "Matrah",
+        "Dönem kâr veya zararı",
+        "Örtülü kazanç"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıda mizanla ilgili verilen ifadelerden hangisi yanlıştır?",
+      "opts": [
+        "Mizanlar düzenlendiği tarihe kadar yapılmış olan tüm kayıtların son durumunu gösterir.",
+        "Aylık kontrol için çıkarılan mizanlara \"aylık mizan\" denir.",
+        "12. ayın sonunda envanterden sonra düzenlenmiş mizana \"dönem sonu mizanı\" denir.",
+        "12. ayın sonunda envanterden sonra düzenlenmiş mizana \"kesin mizan\" denir.",
+        "Mizanda tutar ve kalan değerlerinde borç ve alacak toplamının birbirine eşit olması gerekir."
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 6,
+      "q": "İşletmelerde hesap dönemi ile ilgili aşağıdaki ifadelerden\nhangisi yanlıştır?",
+      "opts": [
+        "İşletmeler genel olarak faaliyet dönemi için bir yıllık süreyi esas alır.",
+        "Faaliyet dönemi 1 Ocak’ta başlayıp 31 Aralık’ta sona erer.",
+        "Bir hesap döneminin bitiş tarihi kendinden sonraki dönemin başlangıç tarihidir.",
+        "Bir işletme faaliyete başlarken öncelikle dönem başı bilançosunu düzenler.",
+        "Bir işletme faaliyet döneminin en sonunda yapacağı işlem, hesapların kapatılması işlemidir."
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 7,
+      "q": "İşletme sağı mallarla ilgili olarak 2.000 TL reklam harcaması\nyapmıştır.\nYapılacak kayıa aşağıdaki hesaplardan hangisinin kullanımı\ndoğrudur?",
+      "opts": [
+        "770 genel yönetim giderleri hs.borçlu 2.000 TL",
+        "770 genel yönetim giderleri hs.alacaklı 2.000 TL",
+        "100 kasa hs. borçlu 2.000 TL",
+        "760 pazarlama satış ve dağıtım giderleri hs. borçlu 2.000 TL",
+        "760 pazarlama satış ve dağıtım giderleri hs. alacaklı 2.000 TL"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 8 Örneğin firma 18.01.20xx tarihinde %10 KDV dahil 550 TL'lik bir reklam harcaması yapmış ve parasını da bankadaki hesabından ödemiş olsun. 760 PAZARLAMA SATIŞ ve DAĞITIM GİDERLERİ 191 İNDİRİLECEK KDV 500 50 102 BANKALAR Satiş Gideri 550"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdaki hesaplardan hangisi bilançonun aktifinde hem duran\nhem de dönen varlıklar içerisinde aynı ad ile yer alır?",
+      "opts": [
+        "Alıcılar",
+        "Satıcılar",
+        "Borç senetleri",
+        "Demirbaşlar",
+        "Ticari mallar"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 9,
+      "q": "Taşınmaz malların bankaya ipotek ettirilmesiyle alınan kredi\ntürü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kefalet karşılığı kredi",
+        "İpotek karşılığı kredi",
+        "Maddi teminat karşılığı kredi",
+        "Açık kredi",
+        "Konut kredisi"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi bir öz kaynak unsuru değildir?",
+      "opts": [
+        "Dönem net kârı",
+        "Sermaye",
+        "Kâr yedekleri",
+        "Geçmiş yıllar kârları",
+        "Kambiyo kârları"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 12 Kambiyo kârları bir öz kaynak unsuru değildir."
+    },
+    {
+      "qNum": 11,
+      "q": "Bir işletmenin varlıklar toplamı: 250.000 TL, Borçları toplamı\n140.000 TL ise bu işletmenin sermayesi aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "110.000 TL",
+        "250.000 TL",
+        "280.000 TL",
+        "360.000 TL",
+        "390.000 TL"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 12,
+      "q": "I. Satışların maliyeti\nII. Diğer faaliyetlerden olağan gider ve zararlar\nIII. Olağandışı gider ve zararlar\nYukarıdaki maliyet, gider ve zarar hesaplarından hangisi ya da\nhangileri, tek düzen hesap planında yer alan giderleri\noluşturmaktadır?",
+      "opts": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 13 Verilen tüm başlıklar THP'nda sayılan giderlerle uyuşmaktadır."
+    },
+    {
+      "qNum": 13,
+      "q": "Yalnız emekten veya emek ile sermayenin birleşmesinden\nelde edilen hasılat aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kazanç",
+        "Gelir",
+        "İrat",
+        "Gider",
+        "Kâr"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 14 Kazanç: Yalnız emekten veya emek ile sermayenin birleşmesinden elde edilen hâsılar. Bunlar; ücretler, ticari ve zirai kazanç, serbest meslek kazancı, sair kazanç ve iratlardır."
+    },
+    {
+      "qNum": 14,
+      "q": "I. Bağlı menkul kıymetler\nII. Tesis, makine ve cihazlar\nIII. Yer altı ve yer üstü düzenleri\nIV. İştirakler\nYukarıdaki varlıklardan hangileri Mali Duran Varlıklar\ngrubunda yer alır?",
+      "opts": [
+        "I ve III",
+        "I ve IV",
+        "II ve III",
+        "II, III ve IV",
+        "III ve IV"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9 Bağlı menkul kıymetler ve iştirakler mali duran varlıklar grubunda iken, tesis makine ve cihazlar ile yer altı ve yer üstü düzenleri maddi duran varlıkları oluşturmaktadır."
+    },
+    {
+      "qNum": 15,
+      "q": "İşletmelerin gerek yatırım gerekse işletme sermayesi\nihtiyacını karşılamak üzere yaptığı kısa ve uzun vadeli\nborçlanmaların faiz, komisyon ve kur farklarının izlendiği\nhesap aşağıdakilerden hangisidir?",
+      "opts": [
+        "Finansman giderleri",
+        "Kambiyo giderleri",
+        "Genel yönetim giderleri",
+        "Satış giderleri",
+        "AR-GE giderleri"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 13 İşletmelerin gerek yatırım gerekse işletme sermayesi ihtiyacını karşılamak üzere yaptığı kısa ve uzun vadeli borçlanmaların faiz, komisyon ve kur farklarının izlendiği hesap, finansman giderleri hesabıdır."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdaki hesaplardan hangisi ticari alacaklar hesap grubu\niçerisinde yer alır?",
+      "opts": [
+        "Alıcılar",
+        "Satıcılar",
+        "Alınan depozito ve teminatlar",
+        "Borç senetleri",
+        "Bankalar"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 7 Ticari alacaklar hesap grubu aşağıdaki bilanço hesaplarını içermektedir. 120 Alıcılar 121 Alacak Senetleri 122 Alacak Senetleri Reeskontu (-) 126 Verilen Depozito ve Teminatlar 128 Şüpheli Ticari Alacaklar 129 Şüpheli Ticari Alacaklar Karşılığı (-)"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdaki hesaplardan hangisi tek düzen hesap planındaki\nhazır değerler içerisinde yer almaz?",
+      "opts": [
+        "Kasa hesabı",
+        "Alınan çekler",
+        "Bankalar hesabı",
+        "Verilen çekler ve ödeme emirleri (-)",
+        "Hisse senetleri hesabı"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 6 Hazır değerleri izlemek üzere tek düzen hesap planında aşağıdaki hesaplar kullanılır: 100 KASA 101 ALINAN ÇEKLER 102 BANKALAR 103 VERİLEN ÇEKLER ve ÖDEME EMİRLERİ (-) 108 HAZIR DEĞERLER"
+    },
+    {
+      "qNum": 18,
+      "q": "Aynı bankada hesabı bulunan kişilerin hesapları arasında\nyapılan aktarma işlemine ne ad verilir?",
+      "opts": [
+        "Virman",
+        "Bloke",
+        "Plasman",
+        "Adisyon",
+        "Ekstre"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 6 Aynı bankada hesabı bulunan kişilerin hesapları arasında yapılan aktarma işlemine virman denir."
+    },
+    {
+      "qNum": 19,
+      "q": "Uzun vadeli ortak olmak amacıyla alınan hisselerin oranının %\n10 dan az olması hâlinde yatırmaların izlendiği hesap\naşağıdakilerden hangisidir?",
+      "opts": [
+        "İştirakler",
+        "Bağlı ortaklıklar",
+        "Bağlı menkul kıymetler",
+        "Hisse senetleri",
+        "Ortaklardan alacaklar"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 20,
+      "q": "İşletmenin brüt ticari kârdan mali kâra geçiş tablosu\ndüzenlenerek aşağıdakilerden hangisi bulunur?",
+      "opts": [
+        "Ticari kârı",
+        "Mali kârı",
+        "Ticari kazancı",
+        "Ortakların kâr payı",
+        "Sermaye payı"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 12 Gelir ve gider farkı, işletmenin brüt ticari kârını veya zararını gösterirken ticari kârdan mali kâra geçiş ile malî kâr bulunur."
+    }
+  ]
+}

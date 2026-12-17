@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1101",
+  "ders_adi": "Genel Muhasebe",
+  "year": "2019-2020",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1101.YAZ19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Fatura düzenlemek zorunda olmayan çiçilerden alınan\nürünler için tüccar tarafından düzenlenerek çiçiye imzalatılan\nbelge aşağıdakilerden hangisidir?",
+      "opts": [
+        "Poliçe",
+        "Tahvil",
+        "Hisse senedi",
+        "Gider pusulası",
+        "Müstahsil makbuzu"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdaki bilgilerden hangisi bilançoda yer alır?",
+      "opts": [
+        "Faiz gelirleri",
+        "Finansal giderler",
+        "Satılan ticari malların maliyeti",
+        "Dönem net kârı",
+        "Yurt içi satışlar"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 2 Bilanço Bilanço, bir işletmenin belli bir tarihteki varlıklarını, borçlarını ve sermayesini gösteren tablodur. İşletmenin belirli bir tarihteki mali durumunu (mali yapısını) bilanço gösterir. Bir diğer ifadeyle, işletmenin o andaki mali fotoğrafı olup statik (durağan) bir özelliğe sahiptir. Faaliyetine devam eden işletmelerde bilanço düzenleme bilanço tarihi, genellikle 31 Aralık yani yılın son günüdür. Dolayısıyla bilanço günü itibarıyla bir işletmenin sahip olduğu varlıkları ile bu varlıkların kaynaklarını oluşturan borçları ve sermayeyi gösteren bir tablo olarak karşımıza çıkmaktadır [5]. Daha önce de belirtildiği gibi temel muhasebe eşitliği aynı zamanda bilanço eşitliği olup bilanço söz konusu eşitlikten elde edilmektedir. Şöyle ki, VARLIKLAR = BORÇLAR + SERMAYE olup varlıklara “aktif”, kaynaklara (Borç + Sermaye) “pasif” de denilmektedir. Matematiksel bir eşitlik olduğu için VARLIKLAR – BORÇLAR = SERMAYE ya da VARLIKLAR –SERMAYE= BORÇLAR şeklinde amaca göre hesaplama yapmaya elverişlidir. Bu durumda Varlıklar = Kaynaklar olup bilançonun her iki tarafında yer alan kavramlar olmaktadır. Varlıklar, bilançonun sol tarafında, kaynaklar ise bilançonun sağ tarafında yer almaktadır. Basit bir bilanço örneği aşağıda verilmiştir [6]: VARLIKLAR (Aktif) = KAYNAKLAR (Pasif) Mevcutlar + Alacaklar = Borçlar + Sermaye Varlıklar – Borçlar = Sermaye"
+    },
+    {
+      "qNum": 3,
+      "q": "A. AKIN 10.000 TL nakit, 20.000 TL ticari mal ve 5.000 TL\nmüşteri çekini sermaye olarak koyarak AKIN Şirketi’ni\nkurmuştur. Kuruluşa ilişkin yevmiye kaydında aşağıdaki\nhesaplardan hangisinin kullanımı yanlıştır?",
+      "opts": [
+        "Kasa borçlu 10.000 TL",
+        "Ticari Mallar borçlu 20.000 TL",
+        "Alınan Çekler borçlu 5.000 TL",
+        "Ödenmemiş Sermaye borçlu 35.000 TL",
+        "Sermaye alacaklı 35.000 TL"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 12"
+    },
+    {
+      "qNum": 4,
+      "q": "Bir işletmenin esas faaliyet konusuyla ilgili olarak yapmış\nolduğu mal ve hizmet alımlarında ortaya çıkan kısa vadeli ve\nuzun vadeli senetli veya senetsiz borçlarının izlendiği hesap\ngrubu aşağıdakilerden hangisidir?",
+      "opts": [
+        "Mali borçlar",
+        "Ticari borçlar",
+        "Finansal borçlar",
+        "Personele borçlar",
+        "Devlete borçlar"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 11 Ticari borçlar, bir işletmenin esas faaliyet konusuyla ilgili olarak yapmış olduğu mal ve hizmet alımlarında ortaya çıkan kısa vadeli ve uzun vadeli senetli veya senetsiz borçlarının izlendiği hesap grubudur."
+    },
+    {
+      "qNum": 5,
+      "q": "Anonim şirketlerin sermaye payları karşılığı olarak çıkarılan ve\nsermaye temini için ihraç ettikleri ve kâr getirisi olan kıymetli\nevrak aşağıdakilerden hangisidir?",
+      "opts": [
+        "Hisse senedi",
+        "İntifa senedi",
+        "Alacak senedi",
+        "Tahvil",
+        "Çek"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 6,
+      "q": "Nominal değerinin altında ihraç edilen tahvil, senet ve diğer\nmenkul kıymetlerin nominal değeri ile satış fiyatı arasındaki\nfarkın gelecek döneme ait olan kısımları aşağıdaki hesaplardan\nhangisinde izlenir?",
+      "opts": [
+        "Çıkarılmış Bonolar ve Senetler",
+        "Tahvil Anapara Borç Taksit ve Faizleri",
+        "Banka Kredileri",
+        "Menkul Kıymetler İhraç Farkları",
+        "Menkul Kıymetler Değer Düşüklüğü Karşılığı"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 10 -"
+    },
+    {
+      "qNum": 7,
+      "q": "İşletme 3.000 TL değerindeki kredili alacağını nakden tahsil\netmiştir. Yapılacak yevmiye kaydında aşağıdaki hesaplardan\nhangisinin kullanımı doğrudur?",
+      "opts": [
+        "Alacak senetleri borçlu",
+        "Bankalar alacaklı",
+        "Alıcılar borçlu",
+        "Satıcılar alacaklı",
+        "Kasa borçlu"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 6 100 Kasa Hesabı Kasa hesabı işletmenin sahip olduğu nakit hâlindeki ulusal ve yabancı paraların izlendiği hesaptır. Kasaya değişik zamanlarda giren ve çıkan paralar, bu hesapta takip edilir. Kasa hesabı, bilançonun aktifinde ve dönen varlıklar içerisinde yer alır. Bu hesap, kasaya konan paralardan (tahsillerden) dolayı borçlanır, hesabın borç tarafına kaydedilir. Kasadan verilen paralardan (ödemelerden) dolayı alacakların alacak tarafa kaydedilir. Bir hesabın borç ve alacak toplamları arasındaki farka “bakiye” (kalan) adı verilir. Kasa hesabı ya borç bakiyesi (kalanı) verir ya da hiç vermez [1]. Çünkü kasaya giren paradan fazla çıkış yapılamaz. Yabancı ülke paraları, “100 KASA” hesabında açılacak, alt nitelikli bir yardımcı (tali) hesapta izlenir."
+    },
+    {
+      "qNum": 8,
+      "q": "Bilanço hesap sınıflaması içerisinde aşağıdaki hesaplardan\nhangisi yer almaz?",
+      "opts": [
+        "Dönen Varlıklar",
+        "Duran Varlıklar",
+        "Kısa Vadeli Yabancı Kaynaklar",
+        "Öz Kaynaklar",
+        "Nazım Hesaplar"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 9,
+      "q": "I. Genel Yönetim Giderleri\nII. Komisyon Giderleri\nIII. Gelecek Aylara Ait Gİderler\nIV. Pazarlama Satış Dağıtım Giderleri\nYukarıdakilerden hangileri faaliyet giderleridir?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "III ve IV",
+        "I ve IV",
+        "I ve III"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 10,
+      "q": "Dönem sonunda sayarak, ölçerek, tartarak ve değerlendirerek\nişletmenin varlıklarını, alacaklarını ve borçlarını kesin ve\nayrıntılı olarak belirlemesine ne ad verilir?",
+      "opts": [
+        "Muhasebe işlemleri",
+        "Muhasebe içi envanter",
+        "Mizan çıkarmak",
+        "Muhasebe dışı envanter",
+        "Bilanço çıkarmak"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 5 Dönem Sonu Envanteri Genel geçici mizan düzenlendikten sonra, dönem sonu envanterinin yapılması gerekir. Zira genel geçici mizanda yer alan hesapların kalanları, işletmenin o dönem içerisindeki faaliyetlerin sonucunu vermekten uzaktır. Bunun için dönem sonunda ayrıca fiilî durumu sağlamak gerekir. Bu amaçla dönem sonu itibarıyla sayarak, ölçerek, tartarak ve değerlendirerek işletmenin varlıklarını ve borçlarını kesin ve ayrıntılı olarak belirlemeye “Muhasebe Dışı Envanter” denir."
+    },
+    {
+      "qNum": 11,
+      "q": "İşletmenin varlıkları yani kasadaki parası, alacakları, ticari malı,\ndemirbaşları, araçları vb. işletmenin hangi yapısını oluşturur?",
+      "opts": [
+        "Kaynak yapısını",
+        "Finansal yapısını",
+        "Bilanço yapısını",
+        "Mali yapısını",
+        "Ekonomik yapısını"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 12,
+      "q": "İşletmenin değerlerinde azalış meydana getiren işlemlere ne\ndenir?",
+      "opts": [
+        "Gider işlemleri",
+        "Gelir işlemleri",
+        "Mal alış işlemleri",
+        "Duran varlık alış işlemleri",
+        "Banka işlemleri"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 13,
+      "q": "Yalnız emekten veya emek ile sermayenin birleşmesinden\nelde edilen hâsılata ne denir?",
+      "opts": [
+        "Kazanç",
+        "Gelir",
+        "İrat",
+        "Gider",
+        "Kâr"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 14,
+      "q": "Bir işletmede ticari döngüyü oluşturan unsurlar\naşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "opts": [
+        "Para – Ticari Mal – Alacak",
+        "Ticari Mal – Gelir – Borç",
+        "Alacak – Para – Borç",
+        "Borç – Gelir – Para",
+        "Gider – Ticari Mal – Para"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi duran varlık grubunda yer alan\nhesaplardan biridir?",
+      "opts": [
+        "Kasa",
+        "Taşıtlar",
+        "Mamuller",
+        "Komisyon giderleri",
+        "Borç senetleri"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 16,
+      "q": "Sürekli Envanter Yöntemi'nde her satıştan sonra\nborçlandırılan hesap, aşağıdakilerden hangisidir?",
+      "opts": [
+        "153 Ticari Mallar Hesabı",
+        "191 İndirilecek KDV Hesabı",
+        "321 Borç Senetleri Hesabı",
+        "320 Satıcılar Hesabı",
+        "621 Satılan Ticari Mallar Maliyeti Hesabı"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 8 Sürekli envanter yönteminde; her satıştan sonra, satılan malların maliyet bedeli bilindiği için, 621 satılan ticari malların maliyeti hesabına borç kaydı yapılır."
+    },
+    {
+      "qNum": 17,
+      "q": "Üçüncü şahısların işletme varlıkları üzerindeki haklarına ne ad\nverilir?",
+      "opts": [
+        "Sermaye",
+        "Alacaklar",
+        "Borçlar",
+        "Kâr",
+        "Zarar"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 18,
+      "q": "Faaliyetine öteden beri devam eden işletmelerde 1 Ocakta\ndüzenlenen bilançoya ne denir?",
+      "opts": [
+        "İşletme bilançosu",
+        "Dönem başı bilançosu",
+        "Ara bilançosu",
+        "Dönem sonu bilançosu",
+        "Envanter bilançosu"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 19,
+      "q": "Gerçek usule tabi mükellefler tutacakları deerler yönünden\naşağıdaki sınıflardan hangilerine ayrılır?",
+      "opts": [
+        "1. sınıf tacirler - 2. sınıf tacirler",
+        "Tacirler - tüccarlar",
+        "Büyük firmalar - küçük firmalar",
+        "Mal işletmeleri - hizmet işletmeleri",
+        "1., 2. ve 3. sınıf tacirler"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 20,
+      "q": "Bir işletmenin kasasında bulunan alacak senetleri, aşağıdaki\nyardımcı hesaplardan hangisinde izlenmektedir?",
+      "opts": [
+        "Tahsildeki senetler",
+        "Teminaaki senetler",
+        "Takipteki senetler",
+        "Cüzdandaki senetler",
+        "Cirolu senetler"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 7 Bir işletmenin kasasında bulunan alacak senetleri, cüzdandaki senetler yardımcı hesabında izlenmektedir."
+    }
+  ]
+}
