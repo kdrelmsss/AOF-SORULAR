@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1101",
+  "ders_adi": "Genel Muhasebe",
+  "year": "2019-2020",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1101.BÜT19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdaki varlıklardan hangisi bankadan alınan ipotek karşılığı\nkredi için teminat oluşturmaktadır?",
+      "opts": [
+        "Ticari mallar",
+        "Taşınmazlar",
+        "Hisse senetleri",
+        "Tahviller",
+        "Alacak senetleri"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 10 İpotek karşılığı kredi, taşınmazların ipotek ettirilmesi suretiyle alınmaktadır. Diğer unsurlar rehinli kredi için teminata konu olurlar."
+    },
+    {
+      "qNum": 2,
+      "q": "Fatura düzenlemek zorunda olmayan çiçilerden alınan\nürünler için tüccar tarafından düzenlenerek çiçiye imzalatılan\nbelge aşağıdakilerden hangisidir?",
+      "opts": [
+        "Poliçe",
+        "Tahvil",
+        "Hisse senedi",
+        "Gider pusulası",
+        "Müstahsil makbuzu"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi muhasebenin temel kavramlarından\nbiri değildir?",
+      "opts": [
+        "İhtiyatlılık",
+        "Tutarlılık",
+        "Kaydetme",
+        "Sosyal sorumluluk",
+        "Tam açıklama"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi kesin mizan düzenlemeden önce özel\nolarak yapılması gereken işlemlerden biri değildir?",
+      "opts": [
+        "Dönem sonu envanteri ile deer kayıtları karşılaştırılarak gerekli düzenlemeler yapılır.",
+        "Gelir ve gider hesaplarının tümü kâr veya zarar hesabına aktarılır.",
+        "Duran varlıklar için amortisman ayrılır.",
+        "Mal hesabının alt hesapları varsa bunlar önce mal hesabına devredilir.",
+        "Bilanço düzenlenir."
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 5,
+      "q": "Gerçek usule tabi mükellefler tutacakları deerler yönünden\naşağıdaki sınıflardan hangilerine ayrılır?",
+      "opts": [
+        "Mal işletmeleri - hizmet işletmeleri",
+        "Tacirler - tüccarlar",
+        "Büyük firmalar - küçük firmalar",
+        "1. sınıf tacirler - 2. sınıf tacirler",
+        "1., 2. ve 3. sınıf tacirler"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 6,
+      "q": "Yıl sonunda envanter işlemleri öncesinde çıkarılan mizan\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Aylık mizan",
+        "Kesin mizan",
+        "Genel geçici mizan",
+        "Genel kesin mizan",
+        "Envanter mizanı"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 7,
+      "q": "Nominal değerinin altında ihraç edilen tahvil, senet vs. diğer\nmenkul kıymetlerin nominal değeri ile satış fiyatı arasındaki\nfarkın gelecek döneme ait olan kısmı aşağıdaki hangi hesapta\nizlenir?",
+      "opts": [
+        "Gelecek aylara ait giderler",
+        "Gider tahakkukları",
+        "Finansman giderleri",
+        "Menkul kıymet ihraç farkları",
+        "Çıkarılmış bonolar ve senetler"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 8,
+      "q": "Satılan mal veya yapılan iş karşılığında müşterinin borçlandığı\ntutarı göstermek üzere malı satan veya işi yapan tüccar\ntarafından müşteriye verilen ticari belgeye ne ad verilir?",
+      "opts": [
+        "Fatura",
+        "Makbuz",
+        "Senet",
+        "Kefalet",
+        "Beyanname"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 9,
+      "q": "İşletmenin belli bir dönemdeki gelir ve giderlerini gösteren\nmali tablo aşağıdakilerden hangisidir?",
+      "opts": [
+        "Bilanço",
+        "Öz Kaynak Değişim Tablosu",
+        "Nakit Akım Tablosu",
+        "Gelir Tablosu",
+        "Deerikebir"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 2 -"
+    },
+    {
+      "qNum": 10,
+      "q": "Bir işletmeye ait bilgiler şöyledir:\nKasa : 15.000 TL\nAlacaklar : 10.000 TL\nBorçlar : 40.000 TL\nTicari mallar : 30.000 TL\nDemirbaşlar : 20.000 TL\nBu bilgilere göre düzenlenecek olan bilançoda sermaye tutarı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "50.000 TL",
+        "35.000 TL",
+        "75.000 TL",
+        "20.000 TL",
+        "45.000 TL"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 2 -"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi muhasebenin fonksiyonlarından biri\ndeğildir?",
+      "opts": [
+        "Kaydetme",
+        "Sınıflandırma",
+        "Kontrol",
+        "Analiz",
+        "Yorum"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi işletmenin muhasebe verilerine\nihtiyaç duymaz?",
+      "opts": [
+        "Kredi verenler, borçla mal satanlar",
+        "Ortaklar, sahip ve yöneticiler",
+        "Sendikalar, halk ve kamuoyu",
+        "İşletmenin komşuları, yakın işletmeler",
+        "Devlet, maliye, ilgili resmî kuruluşlar"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 13,
+      "q": "Anonim şirketlerin sermaye payları karşılığı olarak çıkarılan ve\nsermaye temini için ihraç ettikleri ve kâr getirisi olan kıymetli\nevrak aşağıdakilerden hangisidir?",
+      "opts": [
+        "Hisse senedi",
+        "İntifa senedi",
+        "Alacak senedi",
+        "Tahvil",
+        "Çek"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 14,
+      "q": "Birim maliyeti yüksek çeşit sayısı az malların satıldığı\nişletmelerde, ticari malların takibinde\n(muhasebeleştirilmesinde) aşağıdaki hangi yöntem kullanılır?",
+      "opts": [
+        "Sürekli Envater Yöntemi",
+        "Aralıklı (Dönem Sonu) Envanter Yöntemi",
+        "Amortisman Yöntemi",
+        "Endirekt Kayıt Yöntemi",
+        "Satış Yöntemi"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 8 Sürekli Envanter Yöntemi Bu yöntem; çeşit sayısı az, birim maliyeti yüksek malların alınıp satıldığı (otomobil galerileri,beyaz eşya veya mobilya vb malların satıldığı) işletmelerde uygulanır. Özellikle satış aşamasında satılan malların maliyeti bilindiğinden, ek hesaplamalara gerek kalmaz [7]."
+    },
+    {
+      "qNum": 15,
+      "q": "İşletmenin varlıkları ve kaynakları üzerinde değişim meydana\ngetiren ve para ile ifade edilen mali nitelikli işlemlere ait\nbilgileri; kaydetmek, sınıflandırmak, özetlemek, analiz etmek\nve yorumlamak suretiyle ilgili kişi ve kurumlara raporlar\nhâlinde sunan bilgi sistemi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kaydetme",
+        "Muhasebe",
+        "Sınıflandırma",
+        "İşletme",
+        "Finans"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 16,
+      "q": "İşletmeye para girişi olduğu zaman düzenlenen belge\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Tediye fişi",
+        "Mahsup fişi",
+        "Tahsil fişi",
+        "Poliçe",
+        "Çek"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 17,
+      "q": "I. Bağlı menkul kıymetler\nII. Tesis, makine ve cihazlar\nIII. Yer altı ve yer üstü düzenleri\nIV. İştirakler\nYukarıdaki varlıklardan hangileri Mali Duran Varlıklar\ngrubunda yer alır?",
+      "opts": [
+        "I ve III",
+        "I ve IV",
+        "II ve III",
+        "II, III ve IV",
+        "III ve IV"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9 Bağlı menkul kıymetler ve iştirakler mali duran varlıklar grubunda iken, tesis makine ve cihazlar ile yer altı ve yer üstü düzenleri maddi duran varlıkları oluşturmaktadır."
+    },
+    {
+      "qNum": 18,
+      "q": "I. Satışların maliyeti\nII. Diğer faaliyetlerden olağan gider ve zararlar\nIII. Olağandışı gider ve zararlar\nYukarıdaki maliyet, gider ve zarar hesaplarından hangisi ya da\nhangileri, tek düzen hesap planında yer alan giderleri\noluşturmaktadır?",
+      "opts": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 13 Verilen tüm başlıklar THP'nda sayılan giderlerle uyuşmaktadır."
+    },
+    {
+      "qNum": 19,
+      "q": "1. tertip yasal yedek akçe ayırma üst sınırı: Ödenmiş Sermaye x\n%20\nADA firmasının 100.000 TL dönem net kârı elde ettiğini\nvarsayalım. ADA firmasının ödenmiş sermayesi 450.000 TL ve\nbugüne kadar toplamda 1. tertip yasal yedek akçe 62.000 TL\nise bu dönem 1. tertip yedek akçe kaç TL ayırmalıdır?",
+      "opts": [
+        "5.000",
+        "10.000",
+        "15.000",
+        "20.000",
+        "25.000"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 12"
+    },
+    {
+      "qNum": 20,
+      "q": "Bir işletmenin yüzde 50 oranından fazla sermaye ortağı\nolduğu için yönetim çoğunluğuna ve seçme hakkına sahip\nolduğu yatırımlarına ilişkin sermaye paylarının izlendiği hesap\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Diğer menkul kıymetler",
+        "İştirakler",
+        "Bağlı menkul kıymetler",
+        "Katılımlar",
+        "Bağlı ortaklıklar"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 9 Bir işletmenin yüzde 50 oranından fazla sermaye ortağı olduğu için yönetim çoğunluğuna ve seçme hakkına sahip olduğu yatırımlarına ilişkin sermaye paylarının izlendiği hesap, bağlı ortaklıklar hesabıdır."
+    }
+  ]
+}
