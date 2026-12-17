@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2024-2025",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1107.FİNAL24.25.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi Schumpeter'e göre yeniliğin özelliklerinden biri değildir?",
+      "opts": [
+        "Yeni bir üretim veya satış yönteminin kullanılmaya başlanması",
+        "Mevcut teknoloji, teknik veya uygulamayı ortadan kaldırması",
+        "Üretim sürecinin yeni bir düzenlemesinin yapılması",
+        "Yeni bir ham madde kaynağının bulunması",
+        "Yeni bir mamulün üretilmesi"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi ülkemizde uygulanan Tek Düzen Muhasebe Sisteminde 3 numara ile başlayan (3. Grup) hesaplardır?",
+      "opts": [
+        "Uzun vadeli yabancı kaynaklar",
+        "Dönen varlıklar",
+        "Öz kaynaklar",
+        "Duran varlıklar",
+        "Kısa vadeli yabancı kaynaklar"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi halkla ilişkiler araçlarından olan kurum içi yayınlar arasında yer almaz?",
+      "opts": [
+        "Afişler",
+        "Kamu spotları",
+        "Pankartlar",
+        "Özel olaylar",
+        "Filmler"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi işbaşında verilen eğitim yöntemlerinden biri değildir?",
+      "opts": [
+        "Çıraklık eğitimi",
+        "Amir nezaretinde eğitim",
+        "İş rotasyonu",
+        "Staj yoluyla eğitim",
+        "Panel, sempozyum ve forum"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Bir işletmede dönem başı stokunun 100.000 TL, dönem sonu stokunun 200.000 TL ve satılan malın maliyetinin 900.000 TL olduğu tespit edildiğine göre, işletmenin stok devir hızı ne kadardır?",
+      "opts": [
+        "4",
+        "12",
+        "8",
+        "6",
+        "9"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi işletmelerin uluslararasılaşma nedenlerinden köken ülkenin itici faktörleri arasında yer almaz?",
+      "opts": [
+        "Yasal düzenlemeler",
+        "Mevcut pazarları koruma endişesi",
+        "Üretilen malın uluslararası niteliğinin olması",
+        "Ücret ve vergilerin yüksek, sosyal hakların gelişmiş olması",
+        "İç piyasa koşullarının yetersizliği"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Millî Piyango İdaresi ve Maden Tetkik ve Arama Enstitüsü aşağıdaki işletme türlerinden hangisine örnek olarak verilebilir?",
+      "opts": [
+        "Kooperatifler",
+        "Özel bütçeli devlet işletmeleri",
+        "Sosyal güvenlik kuruluşları",
+        "Döner sermayeli işletmeler",
+        "Dernek ve vakıf işletmeleri"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi işletmenin kuruluş aşaması sırasında gerçekleştirdiği ön çalışmalardan biri değildir?",
+      "opts": [
+        "Kültürel araştırma",
+        "Teknik araştırma",
+        "Ekonomik araştırma",
+        "Yasal araştırma",
+        "Finansal araştırma"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Bir işletme üretim sırasında belirli bir stok kaleminden yılda 15.000 birim kullanmakta ve stokun sipariş maliyetini 50 TL ve stoklama maliyetini de 1,5 TL olarak hesaplamaktadır. Bu işletmenin ilgili stok kaleminin ekonomik sipariş miktarı kaç birimdir?",
+      "opts": [
+        "707 birim",
+        "1.414 birim",
+        "30 birim",
+        "3.000 birim",
+        "1.000 birim"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Atıl kapasitenin bulunmaması durumunda çalışma derecesi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Çalışma Derecesi = 0",
+        "Çalışma Derecesi < 0",
+        "Çalışma Derecesi > 1",
+        "Çalışma Derecesi = 1",
+        "Çalışma Derecesi < 1"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Çeşitli parçalardan oluşan mamulü tümüyle üretmek yerine bir kısmını başka firmalardan almak, üretim sisteminin hangi temel özelliğini ifade etmektedir?",
+      "opts": [
+        "Sadeleştirme",
+        "Uzmanlaşma",
+        "Çeşitlendirme",
+        "Kapasite esnekliği",
+        "Standartlaşma"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Üretim faktörlerinde emeğin gelirden aldığı pay olarak nitelenebilecek …………, yaptıkları işin karşılığı olarak çalışanlara ödenen paradır. Cümle boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "kira",
+        "kâr",
+        "faiz",
+        "ücret",
+        "rant"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "\"İşletmelerde ücretin sübjektif (hissi) olarak değil, objektif olarak herkesin hak ettiği ölçüde verilmesidir.\" şeklinde tanımlanan ücretlendirmenin temel ilkesi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Açıklık İlkesi",
+        "Eşitlik İlkesi",
+        "Nesnellik İlkesi",
+        "Dengeli Ücret İlkesi",
+        "Bütünlük İlkesi"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi bir paydaş grubu olarak çalışanların amaçlarından biri değildir?",
+      "opts": [
+        "Yüksek ücret",
+        "Sosyal haklar",
+        "Takdir",
+        "Kaliteli ürünü uygun fiyatla almak",
+        "İş garantisi"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "I. Temel Araştırma II. Gözlemsel Araştırma III. Anket Araştırması IV. Deneysel Araştırma Yukarıdakilerden hangisi ya da hangileri araştırma türlerindendir?",
+      "opts": [
+        "I ve IV",
+        "II ve III",
+        "I ve III",
+        "II, III ve IV",
+        "I, II ve IV"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 16,
+      "q": "Bir teşebbüsün aynı iş kolunda veya farklı iş kollarında çalışan birçok işletmenin hisse senetlerini satın almaksızın ele geçirmesine ne ad verilir?",
+      "opts": [
+        "Yatırım tröstleri",
+        "Oy tröstleri",
+        "Kartel",
+        "Ünit tröstleri",
+        "Konsern"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Ürünlerin tasarımının ve fiyatlandırılmasının yapıldığı pazarlama yönetim süreci aşağıdakilerden hangisidir?",
+      "opts": [
+        "Pazar fırsatlarının analizi",
+        "Pazarlama planlaması",
+        "Pazarlama karmasının geliştirilmesi",
+        "Pazarlama çabalarının yürütülmesi",
+        "Hedef pazarların seçimi"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "I. Lider II. Monitör III. Bağlantı kurucu Yukarıdakilerden hangisi ya da hangileri yöneticilerin kişiler arası rollerinden biridir?",
+      "opts": [
+        "II ve III",
+        "I, II ve III",
+        "Yalnız I",
+        "I ve II",
+        "I ve III"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Halka ilişkilerin temel amaçları arasında aşağıdakilerden hangisi yer almaz?",
+      "opts": [
+        "Çalışmaları duyurmak",
+        "Yönetime karşı olumlu hava yaratmak",
+        "Örgütün hisse değerlerini arttırmak",
+        "Örgütün izlemekte olduğu politikayı halka benimsetmek",
+        "Halkın yönetime katılımını sağlanmak"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Yönetsel hiyerarşinin hangi basamağındaki yöneticiler stratejik planlama yaparak örgütün uzun vadeli sorunlarını çözmeye çalışır?",
+      "opts": [
+        "Grup yöneticileri",
+        "Fonksiyonel yöneticiler",
+        "Üst düzey yöneticiler",
+        "Orta düzey yöneticiler",
+        "Alt düzey yöneticiler"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL24.25.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

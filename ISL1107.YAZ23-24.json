@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2023-2024",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1107.YAZ23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi bilançoda bulunan aktif/pasif kalemlerden biri değildir?",
+      "opts": [
+        "Dönen varlıklar",
+        "Brüt satış kârı",
+        "Kısa vadeli borçlar",
+        "Öz kaynaklar",
+        "Duran varlıklar"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "İşletmelerin uzun dönemli ilişkileri sonucunda, uluslararası pazarlarda kendi olanaklarının yanında, iş birliği yaptığı veya ortaklık kurduğu diğer işletmelerin olanaklarını kullanması anlamına gelen uluslararsılaşma süreci modeli aşağıdakilerden hangisidir?",
+      "opts": [
+        "Uluslararasılaşma Ağ (Örgütleme) Modeli",
+        "İç Pazarlama Modeli",
+        "İhracat Modeli",
+        "Upsala Modeli",
+        "Yenilik Modeli"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdaki kavramlardan hangisi kişilerin sahip oldukları para ile mal ve hizmetlerden yararlanabilme düzeyini ifade eder?",
+      "opts": [
+        "Tatmin",
+        "Yaşam kalitesi",
+        "Fayda",
+        "Yaşam standardı",
+        "Tüketim"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "İşletmelerin faaliyette bulunduğu çevredeki nüfusun yapısı, özellikleri ve trendleri ile ilgili unsurları kapsayan çevre kategorisi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Yasal çevre",
+        "Politik çevre",
+        "Demografik çevre",
+        "Sosyokültürel çevre",
+        "Teknolojik çevre"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "\"Planlanan ile uygulamada gerçekleşen arasındaki sapmanın belirlenmesi\" olarak tanımlanan yönetim işlevi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kontrol",
+        "Denetleme",
+        "Planlama",
+        "Yöneltme",
+        "Örgütleme"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "I. Satış Acentesi II. Üretici Acentesi III. Satın Alma Acentesi Yukarıdaki acente türlerinden hangisi ya da hangileri tamamlayıcı hatlarda iki veya daha fazla sayıda üreticiyi temsil edebilir?",
+      "opts": [
+        "Yalnız III",
+        "II ve III",
+        "Yalnız II",
+        "Yalnız I",
+        "I, II ve III"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi işletmelerin halkla ilişkiler politikalarından (faaliyetlerinden) biri değildir?",
+      "opts": [
+        "Satış yapmak",
+        "Medya ile ilişkiler",
+        "Fon tedariki",
+        "Kulis ve lobicilik",
+        "Yayın işlerini yürütmek"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi muhasebe sürecinde elde edilen bilgilerle işletme dışı kullanıcılar grubundaki dolaylı ilgililer arasında yer almaz?",
+      "opts": [
+        "Tüketiciler",
+        "Devlet",
+        "Kredi verenler",
+        "Diğer işletmeler",
+        "Sendikalar"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Tamir, bakım, onarım gibi çeşitli aksamaların ve duraksamaların dikkate alınmasıyla gerçekleşen kapasite türüne ne ad verilir?",
+      "opts": [
+        "Tam kapasite",
+        "Gerçek (fiilî) kapasite",
+        "Teorik kapasite",
+        "Atıl kapasite",
+        "Normal kapasite"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi üretim araçlarının mülkiyetine göre sınıflandırılan işletme türlerinden biri değildir?",
+      "opts": [
+        "Karma İşletmeler",
+        "Özel İşletmeler",
+        "Kamu İşletmeleri",
+        "Ticaret Şirketleri",
+        "Yabancı Sermayeli İşletmeler"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "“Bir ürünün kendinden beklenen işlevleri en üst düzeyde yerine getirmesi” olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "Fiyat",
+        "Kalite",
+        "Fayda",
+        "Katkı",
+        "Değer"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "İhracat satışlarının artırıldığı ve faaliyette bulunulan ülke sayısının çeşitlendirilirdiği uluslararasılaşma aşamasına ne ad verilir?",
+      "opts": [
+        "Aktif katılım aşaması",
+        "İç pazarlama aşaması",
+        "Güçlü katılım aşaması",
+        "Deneysel katılım aşaması",
+        "İhracat öncesi aşama"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdaki yönetim yaklaşımlarından hangisi insan unsurunun psikososyal yönünü inceleme konusu yapan bir anlayışa sahiptir?",
+      "opts": [
+        "Postmodern Yönetim Teorisi",
+        "Neoklasik Yönetim Teorisi",
+        "Fonksiyonel Yönetim Teorisi",
+        "Modern Yönetim Teorisi",
+        "Klasik Yönetim Teorisi"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "İşletme çalışanlarının tatminkâr bir ücret alması, sosyal güvenlik haklarının korunması ve iş güvencelerinin sağlanması gibi konularda önemli bir araç olan işletmenin yakın çevre unsuru aşağıdakilerden hangisidir?",
+      "opts": [
+        "Rakipler",
+        "Müşteriler",
+        "Sendikalar",
+        "Finans kuruluşları",
+        "Tedarikçiler"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "..........................., kişilerin ve örgütlerin amaçlarına uygun şekilde değişimini sağlamak üzere malların, hizmetlerin ve düşüncelerin yaratılması, fiyatlandırılması, dağıtımı ve satış çabalarının planlanması ve uygulanması sürecidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Halkla ilişkiler",
+        "Tedarik",
+        "Yönetim",
+        "Pazarlama",
+        "Üretim"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi performans değerlendirme yöntemleri arasında yer almaz?",
+      "opts": [
+        "Kesin Standartlar Yaklaşımı",
+        "Yetkinlik Bazlı Değerleme Yöntemi",
+        "360 Derece Performans Değerleme Yöntemi",
+        "Karşılaştırmalı Standartlar Yaklaşımı",
+        "Amaç-Sonuç Yönelimli Yaklaşımı"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Bir işletmenin kuruluşuna karar verip bu kararı uygulamaya geçirme aşamalarından ilk dört aşama aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "opts": [
+        "Ön proje aşaması – ön çalışmalar – yatırım düşüncesi – değerlendirme ve yatırım kararı",
+        "Ön çalışmalar – yatırım düşüncesi – ön proje çalışması – değerlendirme ve yatırım kararı",
+        "Ön çalışmalar – ön proje aşaması – yatırım düşüncesi – değerlendirme ve yatırım kararı",
+        "Değerlendirme ve yatırım kararı – ön çalışmalar – ön proje aşaması – yatırım düşüncesi",
+        "Yatırım düşüncesi – ön çalışmalar – ön proje aşaması – değerlendirme ve yatırım kararı"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "I. Tröst anlaşmaları geçici bir nitelik taşırken kartel anlaşmaları geçici nitelikte değildir. II. Karteller aynı iş kolunda çalışan işletmelerin bir araya gelmesiyle oluşurken tröstler aynı iş kolunda olabileceği gibi farklı iş kolundaki işletmelerin birleşmesiyle de oluşturulabilir. III. Kartele üye işletmeler hukuki ve ekonomik bağımsızlıklarını korurken tröstü oluşturan işletmeler bağımsızlıklarını tümüyle yitirir. Yukarıda karteller ve tröstlerin farklılıklarına ilişkin verilen bilgilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız II",
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "I. Diyalog ve basit geliştirme II. Teknolojik geliştirme III. Bilimsel geliştirme IV. Rekabet amaçlı geliştirme Yukarıdakilerden hangisi ya da hangileri geliştirme türleri içinde yer alır?",
+      "opts": [
+        "II ve III",
+        "II ve IV",
+        "Yalnız I",
+        "II, III ve IV",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi işletmelerin sayısal (niceliksel) büyüklük ölçütlerinden biridir?",
+      "opts": [
+        "Pazar yapısı",
+        "İş kolundaki nispi (göreli) durum",
+        "Hukuki şekil",
+        "Yönetim biçimi",
+        "Çalışanların sayısı"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ23.24.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

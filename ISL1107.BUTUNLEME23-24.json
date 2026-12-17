@@ -1,0 +1,319 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2023-2024",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi üretim faaliyetlerinde yer alan geleneksel üretim faktörlerinden biri değildir?",
+      "opts": [
+        "Girişimcilik",
+        "Emek",
+        "Sermaye",
+        "Strateji",
+        "Doğal kaynaklar"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Bir işletmede dönem başı stokunun 100.000 TL, dönem sonu stokunun 200.000 TL ve satılan malın maliyetinin 900.000 TL olduğu tespit edildiğine göre, işletmenin stok devir hızı ne kadardır?",
+      "opts": [
+        "12",
+        "9",
+        "8",
+        "6",
+        "4"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 3,
+      "q": "Ödünç para bulmak amacıyla itibari değerleri eşit, ibareleri aynı olan ve mevzuatımıza göre sadece anonim şirketler ve bazı kamu iktisadi teşekkülleri tarafından çıkarılabilen borçlanma senedine ne ad verilir?",
+      "opts": [
+        "Tahvil",
+        "Factoring",
+        "Finansman bonosu",
+        "Müşteri avansları",
+        "Finansal kiralama"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "I. Kazanç sağlamayı amaç edinmek II. Yüksek maliyet düşük kâr III. Süreklilik niyeti Yukarıdakilerden hangisi ya da hangileri ticari işletmenin özelliklerinden biridir?",
+      "opts": [
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III",
+        "I ve III",
+        "Yalnız I"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Ürünlerin tasarımının ve fiyatlandırılmasının yapıldığı pazarlama yönetim süreci aşağıdakilerden hangisidir?",
+      "opts": [
+        "Pazarlama karmasının geliştirilmesi",
+        "Pazar fırsatlarının analizi",
+        "Pazarlama planlaması",
+        "Hedef pazarların seçimi",
+        "Pazarlama çabalarının yürütülmesi"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 10 Pazarlama Karmasının Geliştirilmesi: 1. Ürünlerin tasarımı 2. Ürünlerin fiyatlandırılması"
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi yatay büyüme şekillerinden biridir?",
+      "opts": [
+        "Dış büyüme",
+        "Dikey büyüme",
+        "Dairesel büyüme",
+        "Çapraz büyüme",
+        "Ürün farklılaştırması"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 7,
+      "q": "I. Kârın en yüksek olduğu kapasitedir. II. İşletme yapısına ve amaçlarına en uygun düşen üretim miktarıdır. III. Fazla stok bulundurulması sonucunu doğurur. Optimum kapasite ile ilgili olarak yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "Yalnız I",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "............................., kurumun insan zihnindeki çağrışımları, kurumla ilgili hisler, algılama biçimleri ve izlenimlerin olumlu veya olumsuz görüntüleridir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Kurumsal imaj",
+        "Kurumsal yapı",
+        "Kurumsal itibar",
+        "Kurumsal kimlik",
+        "Kurumsal kültür"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 14 Kurumsal imaj, kurumun insan zihnindeki çağrışımları, kurumla ilgili hisler, algılama biçimleri ve izlenimlerin olumlu veya olumsuz görüntüleridir. İmaj, insan zihninde oluşan resim veya sembolik anlamlardır"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdaki kavramlardan hangisi işletmenin uzun vadeli zaman yönelimini ifade ederek nasıl bir işletme olmayı arzuladığını ortaya koyar?",
+      "opts": [
+        "Misyon",
+        "Hedef",
+        "Değer",
+        "Amaç",
+        "Vizyon"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 10,
+      "q": "“Bir ürünün kendinden beklenen işlevleri en üst düzeyde yerine getirmesi” olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "Katkı",
+        "Kalite",
+        "Değer",
+        "Fiyat",
+        "Fayda"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerin hangisinde işletmenin gerçekleştireceği faaliyet alanına ya da üreteceği mal ve/veya hizmete ilişkin maliyetler, pazardaki rekabet koşulları, talep ve pazar payının tahmini gibi konular açıklığa kavuşturulmaya çalışılır?",
+      "opts": [
+        "Finansal araştırma",
+        "Yasal araştırma",
+        "Ekonomik araştırma",
+        "Sosyal araştırma",
+        "Teknik araştırma"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Üst düzey yöneticilerle alakalı aşağıdaki ifadelerden hangisi doğrudur?",
+      "opts": [
+        "Üretim sorumlusu, atölye şefi, büro yöneticisi gibi unvanlara sahiptirler.",
+        "İşletmenin stratejik yönünü belirlerler.",
+        "Bölüm başkanı, ürün yöneticisi ya da pazarlama yöneticisi gibi unvanlara sahiptirler.",
+        "İşletme içerisindeki alt düzey yöneticilerin eylemlerini denetlerler.",
+        "Herhangi bir yönetsel unvana sahip olmayan kişileri yönetmektedirler."
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdaki yönetici kesimlerinden hangisi iş gruplarından ve bölümlerden sorumludur?",
+      "opts": [
+        "Orta Düzey Yöneticiler",
+        "Kurmay Yöneticiler",
+        "Üst Düzey Yöneticiler",
+        "Alt Düzey Yöneticiler",
+        "Fonksiyonel Yöneticiler"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 8 Orta düzey yöneticiler, örgütsel hiyerarşi içerisinde orta seviyede yer alırlar ve iş gruplarından ve bölümlerden sorumludurlar."
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi Oslo Kılavuzu'nda ayrımı yapılan yenilik türlerinden biri değildir?",
+      "opts": [
+        "Pazarlama yeniliği",
+        "Oganizasyonel yenilik",
+        "Ürün yeniliği",
+        "Finansal yenilik",
+        "Süreç yeniliği"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "..........................., kişilerin ve örgütlerin amaçlarına uygun şekilde değişimini sağlamak üzere malların, hizmetlerin ve düşüncelerin yaratılması, fiyatlandırılması, dağıtımı ve satış çabalarının planlanması ve uygulanması sürecidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Üretim",
+        "Yönetim",
+        "Pazarlama",
+        "Tedarik",
+        "Halkla ilişkiler"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 10 Pazarlama, kişilerin ve örgütlerin amaçlarına uygun şekilde değişimini sağlamak üzere malların, hizmetlerin ve düşüncelerin yaratılması, fiyatlandırılması, dağıtımı ve satış çabalarının planlanması ve uygulanması sürecidir"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi üretim sisteminin temel özelliklerinden biri değildir?",
+      "opts": [
+        "Uzmanlaşma",
+        "Çeşitlendirme",
+        "Sadeleştirme",
+        "Standartlaşma",
+        "Modernleştirme"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "I. Dürüstlük II. İnandırıcılık III. Yineleme Yukarıdakilerden hangisi ya da hangileri halkla ilişkilerin temel ilkelerindendir?",
+      "opts": [
+        "II ve III",
+        "Yalnız I",
+        "I, II ve III",
+        "Yalnız II",
+        "I ve III"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdaki strateji yöntemlerinden hangisinde işletme bütün enerjisini teknolojik yenilik yapmak yerine, mevcut teknolojik gücünü ve konumunu korumak için harcamaktadır?",
+      "opts": [
+        "Taklitçi Strateji",
+        "Saldırgan Yenilik Stratejisi",
+        "Savunmaya Yönelik Strateji",
+        "Fırsatları İzleme Stratejisi",
+        "Bağımlı Strateji"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "I. İş analizlerinin yapılması II. İnsan kaynaklarının seçimi III. İnsan kaynakları planlaması IV. İnsan kaynakları tedariki (aday havuzu oluşturma) Yukarıdaki insan kaynakları seçimi aşamalarının doğru sıralaması hangisidir?",
+      "opts": [
+        "I - II - IV - III",
+        "I - III - IV - II",
+        "III - II - IV - I",
+        "IV - I - III - II",
+        "II - III - I - IV"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 12 İnsan kaynakları seçiminin aşamaları şunlardır: • İş analizlerinin yapılması, • İnsan kaynakları planlaması, • İnsan kaynakları tedariki (aday havuzu oluşturma), • İnsan kaynaklarının seçimidir. CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi performans değerlendirme yöntemleri arasında yer almaz?",
+      "opts": [
+        "Karşılaştırmalı Standartlar Yaklaşımı",
+        "Kesin Standartlar Yaklaşımı",
+        "Amaç-Sonuç Yönelimli Yaklaşımı",
+        "360 Derece Performans Değerleme Yöntemi",
+        "Yetkinlik Bazlı Değerleme Yöntemi"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME23.24.pdf",
+      "aciklama": "Unite: 12 Performans değerleme yöntemleri aşağıda kısaca açıklanmıştır: Karşılaştırmalı standartlar yaklaşımı Kesin standartlar yaklaşımı Amaç-sonuç yönelimli yaklaşımı Direk indeks yaklaşımı 360 derece performans değerleme yöntemi NAHTARI"
+    }
+  ]
+}

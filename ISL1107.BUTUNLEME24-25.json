@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2024-2025",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Çeşitli şirketlere katılmalarının yanı sıra doğrudan doğruya mal ya da hizmet üretme işlevini de üstlenen holdinglere ne denir?",
+      "opts": [
+        "Basit Holding",
+        "Karma Holding",
+        "Saf Holding",
+        "Çapraz Holding",
+        "Birleşik Holding"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdaki üretim yöntemlerinden hangisi, ham maddelerin birleştirici işlemlerle çeşitli ürünlere dönüştürülmesi şeklinde gerçekleştirilmektedir?",
+      "opts": [
+        "Primer üretim",
+        "Analitik üretim",
+        "Fabrikasyon üretim",
+        "Sentetik üretim",
+        "Birincil üretim"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Optimum işletme kapasitesi, maliyetlerin en ................., kârların ise en ................... olduğu kapasitedir. Cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "sabit - yüksek",
+        "düşük - yüksek",
+        "yüksek - yüksek",
+        "yüksek - düşük",
+        "düşük - düşük"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Bazı ortakları sınırsız bir şekilde sorumlu olurken, diğer bazı ortaklarının ise yalnızca koydukları sermaye kadar sorumlu olduğu şirket türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Komandit Şirket",
+        "Anonim Şirket",
+        "Limitet Şirket",
+        "Kooperatifler",
+        "Dernek ve Vakıf İşletmeleri"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi psikolojik fiyatlandırma türlerinden biri değildir?",
+      "opts": [
+        "Fiyat hattı",
+        "Kalanlı fiyat",
+        "Ortalama fiyat",
+        "İmaj fiyatı",
+        "Alışılmış fiyat"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "İşgörenlerin kendilerinden beklenenleri ne ölçüde gerçekleştirdiklerini tespit etmeye yönelik sürece ne denir?",
+      "opts": [
+        "Performans değerlendirmesi",
+        "Tedarik",
+        "Disiplin",
+        "İnsan kaynakları seçimi",
+        "İnsan kaynakları planlaması"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi halkla ilişkiler politikası çerçevesinde program hazırlama sürecinde yerine getirilecek faaliyetlerden biri değildir?",
+      "opts": [
+        "Eğitim vermek",
+        "Medya ile ilişkiler",
+        "Gerekli malzeme ve araçların tedariki",
+        "Fon tedariki",
+        "İşe alım şartlarını belirlemek"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "I. Oran (rasyo) analizi II. Kaldıraç oranları III. Bilanço Yukarıdakilerden hangisi ya da hangileri finansal analiz teknikleri arasında yer alır?",
+      "opts": [
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "Yalnız II",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi ortak girişim yöntemlerinden biri değildir?",
+      "opts": [
+        "Doğrudan satış ve pazarlama",
+        "Yönetim hizmetleri sözleşmesi",
+        "Sözleşmeli üretim",
+        "Dışarıda doğrudan üretim",
+        "İçeride doğrudan üretim"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "İşletmenin faaliyetlerini gerçekleştirmesine olanak tanıyan tesislerin olduğu yer aşağıdakilerden hangisi ile ifade edilir?",
+      "opts": [
+        "Kuruluş yeri",
+        "Uygulama tesisi",
+        "Fabrika",
+        "Teknoloji üssü",
+        "Genel merkez"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi ürün çeşitliliğine göre perakendeci türleri arasında yer almaz?",
+      "opts": [
+        "Sınırlı türde mal satan mağazalar",
+        "Genel mağazalar",
+        "Departmanlı mağazalar",
+        "İskonto mağazaları",
+        "Özel mağazalar"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi seçim sürecinde aranan niteliklere uygun kişilerin belirlenmesi ve bunlar arasından en iyisinin seçilmesinde uygulanacak aşamalardan biri değildir?",
+      "opts": [
+        "Mülakat",
+        "Ön görüşme",
+        "İş analizi",
+        "Başvuruların kabulü",
+        "Ön eleme"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi halkla ilişkilerin faaliyet alanlarından biri değildir?",
+      "opts": [
+        "Görsel iletişim araçlarını kullanmak",
+        "Çalışanların motivasyonunu artırmak",
+        "Sözlü iletişim araçlarını kullanmak",
+        "Basınla ilişkileri yürütmek",
+        "Sponsorluk faaliyetlerini yürütmek"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi tedarikte uygunluk kriterleri arasında yer almaz?",
+      "opts": [
+        "Miktar uygunluğu",
+        "Fiyat uygunluğu",
+        "Zaman uygunluğu",
+        "Değer uygunluğu",
+        "Kaynak uygunluğu"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi üretim faaliyetlerinde yer alan geleneksel üretim faktörlerinden biri değildir?",
+      "opts": [
+        "Girişimcilik",
+        "Emek",
+        "Doğal kaynaklar",
+        "Sermaye",
+        "Strateji"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdaki yönetici gruplarından hangisi herhangi bir yönetsel ünvana sahip olmayan çalışanların doğrudan muhatabıdır?",
+      "opts": [
+        "Kurmay Yöneticiler",
+        "Fonksiyonel Yöneticiler",
+        "Alt Düzey Yöneticiler",
+        "Üst Düzey Yöneticiler",
+        "Orta Düzey Yöneticiler"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdaki kavramlardan hangisi işletmenin uzun vadeli zaman yönelimini ifade ederek nasıl bir işletme olmayı arzuladığını ortaya koyar?",
+      "opts": [
+        "Amaç",
+        "Değer",
+        "Misyon",
+        "Hedef",
+        "Vizyon"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "İşletmenin nihai ürününü oluşturmakta kullanılan işlenmemiş ya da yarı işlenmiş gider kalemleri aşağıdakilerden hangisi ile ifade edilir?",
+      "opts": [
+        "Yardımcı madde",
+        "Emek",
+        "Yakıt",
+        "Ham madde",
+        "Enerji"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "I. Tröst anlaşmaları geçici bir nitelik taşırken kartel anlaşmaları geçici nitelikte değildir. II. Karteller aynı iş kolunda çalışan işletmelerin bir araya gelmesiyle oluşurken tröstler aynı iş kolunda olabileceği gibi farklı iş kolundaki işletmelerin birleşmesiyle de oluşturulabilir. III. Kartele üye işletmeler hukuki ve ekonomik bağımsızlıklarını korurken tröstü oluşturan işletmeler bağımsızlıklarını tümüyle yitirir. Yukarıda karteller ve tröstlerin farklılıklarına ilişkin verilen bilgilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "I ve II",
+        "Yalnız I",
+        "II ve III",
+        "I, II ve III",
+        "Yalnız II"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi Oslo Kılavuzu'nda ayrımı yapılan yenilik türlerinden biri değildir?",
+      "opts": [
+        "Oganizasyonel yenilik",
+        "Finansal yenilik",
+        "Ürün yeniliği",
+        "Süreç yeniliği",
+        "Pazarlama yeniliği"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME2425.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

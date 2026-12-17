@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2022-2023",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "En basit ve en eski işletme türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Tek kişi işletmesi",
+        "Anonim şirket",
+        "Kooperatif",
+        "Dernek",
+        "Limited şirket"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 3 Tek Kişi İşletmeleri Gerçek hayatta çok görülen bu işletme biçimi, en basit ve en eski işletme türüdür. İşletme sahipliğinin tek bir kişide (Tacir) toplandığı bu işletme türünde, faaliyetlerle ilgili kararlar bir kişi tarafından alınır, uygulanır ve denetlenir. Kâr ve zararın doğrudan bir kişiye ait olduğu ve işletmenin tüzel kişiliğinin söz konusu olmadığı bu tür işletmelerde işletme sahibi ile işletme hukuki açıdan ayrı tutulamamakta ve görece daha az sermayeye ihtiyaç duyulmaktadır. Bu noktada kanun tacir ve esnaf kavramlarını ayrıt ederek, ister gezici olsunlar, ister bir dükkânda veya bir sokağın muayyen yerlerinde sabit bulunsunlar, iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahiplerini tacir olarak değerlendirmemekte, bunları esnaf saymaktadır."
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdaki işletme kurma nedenlerinden hangisi bireylerin diğerlerinin kendilerine yönelik olarak göstereceği ilgi, tanınma, kabul ve takdire duydukları ihtiyaca yönelik olarak ortaya çıkar?",
+      "opts": [
+        "Yüksek kâr ve kazanç sağlamak",
+        "Kendi işinin sahibi olmak",
+        "Sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak",
+        "Başka imkânların yokluğu",
+        "Miras yolu ile işletmeye sahip olmak"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdaki kavramlardan hangisi kişilerin sahip oldukları para ile mal ve hizmetlerden yararlanabilme düzeyini ifade eder?",
+      "opts": [
+        "Yaşam standardı",
+        "Yaşam kalitesi",
+        "Tüketim",
+        "Fayda",
+        "Tatmin"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 4,
+      "q": "Normal kapasite ile gerçek kapasite arasındaki farkı gösteren kapasite aşağıdakilerden hangisidir?",
+      "opts": [
+        "Tam Kapasite",
+        "Aşırı Kapasite",
+        "Teorik Kapasite",
+        "Atıl Kapasite",
+        "Ekonomik Kapasite"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 7 Normal kapasitenin kullanılmayan kısmına atıl (aylak-boş) kapasite denir. Bir başka tanımla atıl kapasite, normal kapasite ile gerçek kapasite arasındaki farktır. mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Aynı iş kolunda faaliyet gösteren iki veya daha fazla işletmenin, hukuksal ve ekonomik bağımsızlıklarını kaybetmeden gerçekleşen birleşme türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Konsorsiyum",
+        "Centilmenlik anlaşması",
+        "Holding",
+        "Kartel",
+        "Tröst"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 5 Karteller, aynı iş kolunda faaliyet gösteren iki veya daha fazla işletmenin, hukuksal ve ekonomik bağımsızlıklarını kaybetmeden gerçekleşen birleşmedir."
+    },
+    {
+      "qNum": 6,
+      "q": "Üretilmiş malların toptancılığını, yarı toptancılığını ve perakendeciliğini yapan işletmeler aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sanayi ya da Endüstri İşletmeleri",
+        "Ticaret İşletmeleri",
+        "Hizmet İşletmeleri",
+        "Özel İşletmeler",
+        "Kamu İşletmeleri"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi üretim araçlarının mülkiyetine göre sınıflandırılan işletme türlerinden biri değildir?",
+      "opts": [
+        "Özel İşletmeler",
+        "Kamu İşletmeleri",
+        "Karma İşletmeler",
+        "Yabancı Sermayeli İşletmeler",
+        "Ticaret Şirketleri"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 3 Üretim araçlarının mülkiyetine göre işletmeler; özel işletmeler, kamu işletmeleri, karma işletmeler ve yabancı sermayeli işletmeler olarak ayrılır."
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdaki dönemlerin hangisinde Henry Ford’un işletmeciliğe getirdiği montaj hattı pek çok endüstride ortak uygulama hâline dönüşmüştür?",
+      "opts": [
+        "Sömürgecilik Dönemi",
+        "Sanayileşme Dönemi",
+        "Üretim Dönemi",
+        "Pazarlama Dönemi",
+        "İlişki Dönemi"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 9,
+      "q": "............................, bir işletmenin sahibi olduğu patent, ticari sırlar, ticari marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanım izni vermesidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Doğrudan dış yatırımlar",
+        "Ortak girişim (Joint venture)",
+        "Lisans ve teknik anlaşmalar",
+        "Franchising",
+        "Stratejik ittifaklar (Stratejik ortaklıklar)"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 6 Lisans ve Teknik Anlaşmalar Lisans anlaşmaları, bir işletmenin sahibi olduğu patent, ticarî sırlar, ticarî marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanma izin vermesidir. Uluslararası lisans anlaşmaları bir işletmenin sahibi bulunduğu maddi olmayan varlıklarını ihraç etmesi anlamına gelmektedir [14]. Bu anlamda lisans verme özellikle patent haklarını, teknolojiyi kullanma haklarını, ticarî marka ve firma unvanı haklarını elinde bulunduran firmaların, bunları devrederek dış pazarlarda faaliyette bulunmasıdır. Küresel işletmelerin, yabancı sermaye getirmeden, ev sahibi ülkedeki firmalara teknoloji satmak için yaptıkları lisans anlaşmaları, küresel ölçekteki faaliyetlerinin önemli bir kısmını oluşturur."
+    },
+    {
+      "qNum": 10,
+      "q": "İşletmenin gelecekte hangi mal ve hizmetleri kimler için, hangi kalitede üreteceğine, ne ölçüde bir kâr beklentisi olduğuna dair standartlar ortaya koyması aşağıdakilerden hangisinin belirlenmesi ile mümkündür?",
+      "opts": [
+        "İşletmenin amaçlarının",
+        "İşletmenin çevresinin",
+        "İşletmenin ekonomik bilgilerinin",
+        "İşletmenin geçmiş deneyimlerinin",
+        "İşletmenin paydaşlarının"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 2 İşletme amaçları, faaliyetler sonucunda elde edilmek istenen sonuçlar olup, yapılan iş ve faaliyetlerin niçin ya da neyi elde etmek için yapıldığını belirtir. İşletmeler amaçlarını belirlediğinde gelecekte hangi mal ve hizmetleri kimler için, hangi kalitede üreteceğine, ne ölçüde bir kâr beklentisi olduğuna dair standartlar ortaya koymuş olmaktadır. İşletmenin açıklanan amaçları tüm çalışanların eylemlerinde belirleyici etkiye sahip olduğundan amaçların belirlenmesi ve açıklanması son derece önemli bir süreçtir. İşletmenin ve çalışanların başarısını belirleyen olgu, bu amaçlara ulaşma derecesidir."
+    },
+    {
+      "qNum": 11,
+      "q": "I. Çalışanların sayısı II. Üretim kapasitesi III. Pazar yapısı Yukarıdakilerden hangisi ya da hangileri işletmelerde sayısal (niceliksel) büyüklük ölçütleri olarak kullanılmaktadır?",
+      "opts": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 5 İşletmelerde sayısal (niceliksel) büyüklük ölçütleri olarak; çalışanların sayısı, belirli bir sürede çalışanlara ödenen ücret ve aylıkların tutarı, belirli bir sürede kullanılan ham madde ve enerji miktarı, arazinin ve binaların büyüklüğü, belirli bir dönemde gerçekleştirilen satış miktarı veya tutarı, üretim kapasitesi, kullanılan makine ve tezgâhların sayısı ve gücü, öz sermaye tutarı veya bileşimi, toplam yatırım tutarı, doğal kaynakların miktarı gibi ölçütleri sayabiliriz."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi işletmenin yakın iş çevresinde yer alan unsurlardan biri değildir?",
+      "opts": [
+        "Ekonomik çevre",
+        "Müşteriler",
+        "Tedarikçiler",
+        "Rakipler",
+        "Finans kurumları"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 2 İşletmenin yakın çevresindeki unsurlar; müşteriler, tedarikçiler, rakipler, sendikalar ve finans kurumları şeklinde sıralanabilir."
+    },
+    {
+      "qNum": 13,
+      "q": "İsim kullandırma yoluyla çeşitli ülkelerde faaliyette bulunmak, küreselleşme sürecinin ortaya çıkardığı aşağıdaki kavramlardan hangisinin bir sonucudur?",
+      "opts": [
+        "Sembol ekonomisi",
+        "Serbest bölge ekonomisi",
+        "Rekabet ekonomisi",
+        "Ölçek ekonomisi",
+        "Entegre ekonomi"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 6 Franchising bir işletme türü olmadığı gibi, hukuksal anlamda bir örgütlenme biçimi de değildir. Belirli bir faaliyette kullanmak için hakların franchise edilerek bir işi yapmaktır. Ortak veya franchisor, diğer bir müteşebbis ile sözleşme yapar, sonra sözleşme hayatta kaldığı sürece belli bir işte sözleşmeden kaynaklanan haklar kullanılmaya devam edilir. Yalnız bu anlaşmada imtiyazı alan firma (franchisee); elde ettiği imtiyaz için bir bedel ödemeli, sözleşme geçerli olduğu sürece franchiseenin hakları korunmalıdır. Franchising yoluyla yabancı pazarlara girmek isteyen ana işletmeler (franchisor) hiçbir maddi yatırım yapmadan, kendi isimlerini kullandırarak işyerleri oluşturmaktadır. İsim kullandırma yoluyla çeşitli ülkelerde faaliyette bulunmak, küreselleşme sürecinin getirdiği “sembol ekonomisi” nin bir sonucudur"
+    },
+    {
+      "qNum": 14,
+      "q": "Tüketicilerin belirli bir ihtiyacı karşılamak amacıyla satın almak istedikleri bir mal ya da hizmetin oluştuğu alanı anlatan kuruluş yeri faktörü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ham madde",
+        "Emek",
+        "Pazar",
+        "Ulaştırma",
+        "Enerji"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 4 Pazar, tüketicilerin belirli bir ihtiyacı karşılamak amacıyla satın almak istedikleri bir mal ya da hizmetin oluştuğu alanı anlatır."
+    },
+    {
+      "qNum": 15,
+      "q": "Verimliliğin farklı disiplinlerle ilişkilendirilen tanımlamaları ile ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "opts": [
+        "Ekonomistler – Üretime katılan girdi ile üretim sürecinin sonunda elde edilen çıktı",
+        "İşletmeciler – Yüksek Performans ve Gelir",
+        "Üretimciler – Kârlılık",
+        "İşletmeciler – Kârlılık",
+        "Ekonomistler – Yüksek Performans ve Gelir"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 7 Verimlilik kavramı farklı disiplinlerde farklı şekillerde tanımlanmaktadır. Verimliliği ekonomistler karlılık ile ilişkilendirirken, işletmeciler yüksek performans ve gelir çerçevesinde değerlendirirler. Üretimciler ise üretime katılan girdi ile üretim sürecinin sonunda elde edilen çıktı arasındaki ilişki açısından değerlendirirler."
+    },
+    {
+      "qNum": 16,
+      "q": "Mal ve hizmetleri ortaya çıkarmak için kullanılan kaynaklara ne ad verilmektedir?",
+      "opts": [
+        "Üretim Faktörleri",
+        "Para",
+        "Mal",
+        "Hizmet",
+        "Beşeri Sermaye"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 1 Üretim faktörleri, mal ve hizmetleri ortaya çıkarmak için kullanılan kaynaklardır. Üretim faktörlerinin verimli bir şekilde kullanımı, işletmelerin aynı kaynaklarla daha fazlı çıktı üretmesine imkân sağlar. Üretim faaliyetinde yer alan dört geleneksel üretim faktörü mevcuttur: Doğal kaynaklar, emek (iş gücü), sermaye ve girişimcilik. Bu sınıflamaya beşinci faktör olarak bilgiyi eklemek mümkündür."
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi işletmelerin uluslararasılaşma nedenlerinden köken ülkenin itici faktörleri arasında yer almaz?",
+      "opts": [
+        "Yasal düzenlemeler",
+        "İç piyasa koşullarının yetersizliği",
+        "Mevcut pazarları koruma endişesi",
+        "Üretilen malın uluslararası niteliğinin olması",
+        "Ücret ve vergilerin yüksek, sosyal hakların gelişmiş olması"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 6 Köken Ülkenin İtici Faktörleri: İç piyasa koşullarının yetersizliği, Mevcut pazarları koruma endişesi, Üretilen malın uluslararası niteliğinin olması, Ücret ve vergilerin yüksek; sosyal hakların gelişmiş olmasıdır. Yasal düzenlemeler ise ev sahibi ülkenin çekici faktörleri arasında yer almaktadır."
+    },
+    {
+      "qNum": 18,
+      "q": "Tedarikçinin çıktısının, onu satın alan işletmenin girdisini oluşturması ne tür birleşmeye örnek olarak gösterilebilir?",
+      "opts": [
+        "Geriye doğru dikey birleşme",
+        "İleriye doğru dikey birleşme",
+        "Yatay birleşme",
+        "Çapraz birleşme",
+        "Karma birleşme"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 5 Geriye doğru dikey büyüme. İşletmenin daha önce tedarikçilerden sağladığı üretim girdilerini kendisinin üretmeye başlaması bir geriye doğru büyüme olduğu gibi, işletmeye ham madde, enerji veya ara mal veren başka bir işletme ile birleşmesi de geriye doğru büyümedir. Örneğin bir yayın evinin kâğıt fabrikasıyla birleşmesi geriye doğru büyümedir."
+    },
+    {
+      "qNum": 19,
+      "q": "Tam tatminin değil yeterli tatminin, tam optimum çözümlerin değil, yeteri kadar optimum çözümlerin altını çizen ve bunları bulduğunda, bu çözümleri kabul eden anlayış aşağıdakilerden hangisidir?",
+      "opts": [
+        "Verimlilik",
+        "Etkinlik",
+        "Örgütsel siyaset",
+        "Rasyonellik",
+        "Kısıtlı rasyonellik"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 2 CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Sosyal saygı kazanma olgusu ve Maslow’un İhtiyaçlar Hiyerarşisi kategorilerindeki beşinci basamak ile ilişkili olarak bireyi işletme kurmaya iten neden aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kâr ve kazanç sağlamak",
+        "Kendi işinin sahibi olmak",
+        "Kendini ispatlamak",
+        "Miras",
+        "Başka fırsatların olmayışı"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA22.23.pdf",
+      "aciklama": "Unite: 4 Bireyler, belirli girişimsel düşünceleri uygulamaya geçirmek suretiyle kendilerini ispat etmeye çalışabilirler. Bu yönelim sosyal saygı kazanma olgusu kadar, belki de daha çok Maslow’un ihtiyaçlar hiyerarşisi kategorilerindeki beşinci basamağı oluşturan kendini gerçekleştirme ihtiyacı ile ilişkilidir. NAHTARI"
+    }
+  ]
+}

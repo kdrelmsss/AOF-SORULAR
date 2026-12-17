@@ -1,0 +1,323 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2021-2022",
+  "examType": "Üç Ders Sınavı",
+  "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "İşletme ekonomisi literatüründe teknik kapasite, ………… kapasite; ekonomik kapasite de …………… kapasite olarak nitelendirilmektedir. Cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "minimum – maksimum",
+        "optimum – maksimum",
+        "maksimum – optimum",
+        "maksimum – minimum",
+        "optimum – minimum"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "İşletme ekonomisi literatüründe teknik kapasite, maksimum kapasite; ekonomik kapasite de optimum kapasite olarak nitelendirilmektedir."
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi fiyatı uyarlama yöntemlerinden biri değildir?",
+      "opts": [
+        "Coğrafik fiyatlandırma",
+        "İskontolar",
+        "Kişisel fiyatlandırma",
+        "Farklılaştırılmış fiyatlandırma",
+        "Ürün karmasını fiyatlandırma"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Geliştirmenin tanımı aşağıdakilerden hangisinde doğru verilmiştir?",
+      "opts": [
+        "Bir işin doğru ve usulüne uygun olarak yapılıp yapılmadığını incelemektir.",
+        "Bilinmeyeni bilmek için öğrenmeye yönelik yapılan bilimsel- teknik çalışmaların tümüdür.",
+        "Bilimsel bir gerçeği göstermek, bir yasayı doğrulamak, bir varsayımı kanıtlamak amacıyla yapılan işlemler.",
+        "Suç niteliğinde bulunan bir sorun üzerine ilgili bulunanlara sorular sormaktır.",
+        "Mevcut bilgiyi ya da teknolojiyi iyileştirmek, fonksiyonelliğini artırmaktır."
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "GİRİŞ Araştırma ve geliştirme (AR-GE), bilgi birikimini, iş yapabilme yeteneğini ve ürün geliştirme amacıyla, sistematik olarak yürütülen, yaratıcı çaba ve bu bilgi birikiminin yeni uygulamalarda kullanımıdır. Burada araştırma, bilinmeyeni bilmeye, öğrenmeye yönelik yapılan bilimsel faaliyetlerdir, geliştirme ise, mevcut bilgiyi ya da teknolojiyi iyileştirmek, fonksiyonelliğini artırmaktır. Teknik anlamda Ar-Ge kavramı, yeni bilgi elde etmek veya mevcut bilgileri geliştirme amacıyla sistematik biçimde veri toplama, analiz etme ve yorumlama faaliyetlerini içeren çalışmadır. İşletmeler rekabet güçlerini artırabilmek için sürekli Ar-Ge çalışmalarına ihtiyaç duyarlar. Aksi hâlde başkasının Ar-Ge faaliyetleri sonucunda geliştirilen teknolojileri yüksek fiyata satın alarak üretim süreçlerinde kullanacak ve onları takip (taklit) etmek durumunda kalacaklardır. mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "Bu işletmelerin gelirleri bağlı bulundukları kuruluşlara esneklik imkânı tanımaktadır, tüzel kişilikleri yoktur ve bağlı bulundukları kurumun tüzel kişiliği ile anılırlar. Cümledeki kamu işletmeleri ile ilgili açıklama aşağıdakilerden hangisine aittir?",
+      "opts": [
+        "Sosyal güvenlik kuruluşları",
+        "Özel bütçeli devlet işletmeleri",
+        "Döner sermayeli işletmeler",
+        "Yerel yönetim işletmeleri",
+        "Yabancı sermayeli işletmeler"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "Döner Sermayeli İşletmeler: Genel ve katma bütçeli kuruluşların genel idare ilkelerine göre yönetilmesi mümkün olmayan üretim, ticaret ve hizmet faaliyetlerini sürdürebilmek ve daha esnek davranabilmek amacıyla kurdukları işletmelerdir. Üniversite hastanelerinin döner sermaye işletmeleri bu gruba verilebilecek bir örnektir. Bu işletmelerin gelirleri bağlı bulundukları kuruluşlara esneklik imkânı tanımaktadır. Bu işletmelerin tüzel kişilikleri yoktur ve bağlı bulundukları kurumun tüzel kişiliği ile anılırlar."
+    },
+    {
+      "qNum": 5,
+      "q": "İletişim literatüründe geri bildirime verilen isim aşağıdakilerden hangisidir?",
+      "opts": [
+        "Dönüt",
+        "Pozitif cevap",
+        "Besleyici yankı",
+        "Akis",
+        "Yapıcı eleştiri"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf"
+    },
+    {
+      "qNum": 6,
+      "q": "I. Satış Acentesi II. Üretici Acentesi III. Satın Alma Acentesi Yukarıdaki acente türlerinden hangisi ya da hangileri tamamlayıcı hatlarda iki veya daha fazla sayıda üreticiyi temsil edebilir?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "I. Birim maliyet daha düşüktür. II. Teknik yenilikleri izleme kapasitesi yüksektir. III. Satış olanaklarında üstünlüklere sahiptirler. IV. Nüfuz/etki yetenekleri yüksektir. Yukarıdakilerden hangileri işletmelerin büyüme nedenleri arasında yer almaktadır?",
+      "opts": [
+        "II ve IV",
+        "I, II ve III",
+        "I, III ve IV",
+        "II, III ve IV",
+        "I, II, III ve IV"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "İşletmeler şu nedenlerle büyümek isterler: Ham madde teminindeki kolaylık, Birim maliyet daha düşüktür, Teknik yenilikleri izleme kapasitesi yüksektir, Satış olanaklarında üstünlüklere sahiptirler, Nüfuz/etki yetenekleri yüksektir."
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi “değişim beklentisi içinde olan tüketicileri tatmin etmek, topluma karşı sosyal sorumluluk ve duyarlılık göstermek” Araştırma-Geliştirme (AR-GE) nedenleri arasında yer alır?",
+      "opts": [
+        "Pazarla ilgili nedenler",
+        "Örgütsel nedenler",
+        "Sosyal nedenler",
+        "Çalışanla ilgili nedenler",
+        "Ticari nedenler"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Kredili bir mal ve hizmet satışından doğan alacak haklarının, bu konuda uzmanlaşmış bir finansman kuruluşuna, rücu hakkı olmaksızın satılmasını içeren genellikle orta vadeli ihracat finansmanı yöntemi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Leasing (Finansal kiralama)",
+        "Forfaiting",
+        "Factoring",
+        "Satıcı krediler (Ticari krediler)",
+        "Tahvil"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "Forfaiting: Kredili bir mal ve hizmet satışından doğan alacak haklarının, bu konuda uzmanlaşmış bir finansman kuruluşuna, rücu hakkı olmaksızın satılmasını içeren genellikle orta vadeli bir ihracat finansmanı yöntemidir."
+    },
+    {
+      "qNum": 10,
+      "q": "Bir işletme, üretim sırasında belirli bir stok kaleminden yılda 15.000 birim kullanmakta ve stokun sipariş maliyetini 50 TL ve stoklama maliyetini de 1,5 TL olarak hesaplamaktadır. Yukarıdaki verilere göre söz konusu stok kalemi için ekonomik sipariş süresi kaç gündür?",
+      "opts": [
+        "10",
+        "15",
+        "18",
+        "24",
+        "30"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "İşletme yönetiminde söz sahibi olmanın ve hiyerarşik yapının içinde yükselmenin belirleyici faktörünün uzmanlık, bilgi, beceri ve yetenek olduğu yönetim türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Fonksiyonel Yönetim",
+        "Ailesel Yönetim",
+        "Siyasal Yönetim",
+        "Profesyonel Yönetim",
+        "Teknik Yönetim"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Çeşitli parçalardan oluşan mamulün tümüyle üretilmesi yerine, bir kısmının başka firmalardan alınmasının, hem ekonomik olması hem de uzmanlaşmaya fırsat vermesi bakımından önemli olduğunu ifade eden üretim sisteminin temel özelliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "Uzmanlaşma",
+        "Sadeleştirme",
+        "Çeşitlendirme",
+        "Standartlaşma",
+        "Kapasite esnekliği"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "Üretim teknolojilerinin gelişmesi ve sanayide işbölümünün artmasıyla, çeşitli parçalardan oluşan mamulü tümüyle üretmek yerine, bir kısmını başka firmalardan almak, hem ekonomik olması, hem de uzmanlaşmaya fırsat vermesi bakımından önemli bir üretim sistemi özelliğidir. Bu özellik sadeleştirme olarak adlandırılmaktadır."
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi muhasebe sürecinde elde edilen bilgilerle işletme dışı kullanıcılar grubundaki dolaylı ilgililer arasında yer almaz?",
+      "opts": [
+        "Kredi verenler",
+        "Devlet",
+        "Sendikalar",
+        "Diğer işletmeler",
+        "Tüketiciler"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "Muhasebe sürecinde elde edilen bilgileri işletme dışı kullanıcılar grubundaki dolaylı ilgililer; devlet, sendikalar, diğer işletmeler ve tüketicilerdir."
+    },
+    {
+      "qNum": 14,
+      "q": "Toplumun değer yargıları, tutumları, davranış biçimleri, kültürel alışkanlıkları, olaylara bakış açıları, yaşam biçimleri işletmenin faaliyetlerine etki eden bir çevresel unsur olarak karşımıza çıkmaktadır. İşletmenin çevresi ile ilgili olarak paragraftaki açıklama aşağıdakilerden hangisini ifade etmektedir?",
+      "opts": [
+        "Ekonomik çevre",
+        "Sosyokültürel çevre",
+        "Teknolojik çevre",
+        "Uluslararası çevre",
+        "Demografik çevre"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "İşletmeler, belirli bir toplumsal yapıda yer alan birey ve kurumlara mal ya da hizmet üretirler. Ayrıca işletmelerde çalışan kişiler de yine belli bir toplumsal yapının fertleridirler. Bu noktada toplumun değer yargıları, tutumları, davranış biçimleri, kültürel alışkanlıkları, olaylara bakış açıları, yaşam biçimleri işletmenin faaliyetlerine etki eden bir çevresel unsur olarak karşımıza çıkmaktadır."
+    },
+    {
+      "qNum": 15,
+      "q": "I. Tayin II. Nakil III. Rotasyon Yukarıdakilerden hangisi ya da hangileri insan kaynağı tedarik yöntemleri arasındadır?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "İşgören arama ve bulma faaliyetleri, kapsamlı bir işgören araştırması gerektirir: Temelde işletmelerin iş gücü temin edebilecekleri iki kaynak vardır. Bunlar işletme içi kaynaklar ve işletme dışı kaynaklardır. İşletme içinden işgören tedariki, örgütte mevcut insan kaynağından yararlanmadır. İşletmede tayin, terfi, nakil, rotasyon gibi yöntemlerle insan kaynağı tedarik edilir."
+    },
+    {
+      "qNum": 16,
+      "q": "“İşletmeyi ilgilendiren yasaların çıkarılmasına yardımcı olmak ve gerekli kamuoyunu oluşturmaya çalışmak” şeklinde yürütülen halkla ilişkiler faaliyeti aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kulis ve lobicilik",
+        "Yayın işlerini yürütmek",
+        "Medya ile ilişkiler",
+        "Toplum katılımı",
+        "Fon tedariki"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "Kulis ve lobicilik: İşletmeyi ilgilendiren yasaların çıkartılmasına yardımcı olmak ve gerekli kamuoyu oluşturmaya çalışmaktır. Bu amaçla kulis ve lobicilik faaliyetinde bulunulur."
+    },
+    {
+      "qNum": 17,
+      "q": "Mal veya hizmetleri satma yoluyla ihtiyaç sahiplerine kazandırılması ile anlatılmak istenen fayda türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Maddi fayda",
+        "Mekân faydası",
+        "Zaman faydası",
+        "Mülkiyet faydası",
+        "Şekil faydası"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "E olan doğru cevap şıkkı D olarak güncellenmiştir. Mal ve hizmetleri satarak ihtiyaç sahiplerine kazandırarak mülkiyet faydası sağlanır."
+    },
+    {
+      "qNum": 18,
+      "q": "I. Yüksek kâr ve kazanç sağlamak. II. Kendi işinin sahibi olmak. III. Kendini ispatlamak. IV. Miras Yukarıdakilerden hangileri işletme kurma nedenleri arasında yer almaktadır?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "I, II ve III",
+        "II, III ve IV",
+        "I, II, III ve IV"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "İşletmelerin kuruluşunda söz konusu olabilecek bir dizi neden bulunmaktadır. Şekil 4.1’de görüldüğü gibi, yüksek kâr ve kazanç sağlamanın temel dayanak olduğu işletmecilik faaliyetine başlamada ayrıca kendi işinin sahibi olmak, sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak, bir düşünceyi gerçekleştirerek kendini ispatlamak, miras yolu ile işletmeye sahip olmak gibi amaçlarla başka fırsatların var olmamasının da etken olduğunu belirtebiliriz."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi işletmelerde İnsan Kaynakları Planlaması'nın nedenleri arasında yer almaz?",
+      "opts": [
+        "İş gücü maliyetlerinde artış",
+        "Teknolojide yaşanan sürekli gelişmeler",
+        "Yönetim değişikliği",
+        "Yasal ve politik gelişmeler",
+        "Ekonomik ve sosyal krizler"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "İşletmelerde İK Planlaması işgücü maliyetinin giderek artması, teknolojide yaşanan sürekli gelişmeler, hızlı toplumsal ve kültürel gelişmeler, yasal ve politik gelişmeler, ekonomik ve sosyal krizler nedeniyle yapılır."
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi doğrudan ihracat konusunda geliştirilmiş yöntemlerden biri değildir?",
+      "opts": [
+        "Yurt içinde örgütlenmiş ihracat departmanı veya bölümünün bu işi yapmasıdır.",
+        "İhracatçı tüccarın, aracı ihracatçının malını satın alıp yurt dışında kendi hesabına satmasıdır.",
+        "İkinci yöntem, deniz aşırı satış şubesi veya bağlı işletme kurmaktır.",
+        "Yurt içinde üstlenmiş gezici dış satış temsilcilikleri kurmaktır.",
+        "Yurt dışında üstlenmiş distribütör veya acenteler eliyle dış satış yapmaktır."
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS21.22.pdf",
+      "aciklama": "CEVAP AN NAHTARI"
+    }
+  ]
+}

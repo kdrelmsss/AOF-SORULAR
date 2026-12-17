@@ -1,0 +1,305 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2022-2023",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi yenilik türlerinden biri değildir?",
+      "opts": [
+        "Değişime yol açan yenilik",
+        "Değişim sonucu ortaya çıkan yenilik",
+        "Organizasyonel yenilik",
+        "Kopyalama tarzı yenilik",
+        "Sentez tarzında yenilik"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 13 Yenilik Türleri Temelde dört tür yenilik vardır. Bunlar değişime yol açan yenilik, değişimin sonucu ortaya çıkan yenilik, kopyalama veya imitasyon ve sentez tarzında yeniliktir."
+    },
+    {
+      "qNum": 2,
+      "q": "I. Diyalog ve basit geliştirme II. Teknolojik geliştirme III. Bilimsel geliştirme IV. Rekabet amaçlı geliştirme Yukarıdakilerden hangisi ya da hangileri geliştirme türleri içinde yer alır?",
+      "opts": [
+        "Yalnız I",
+        "II ve III",
+        "II ve IV",
+        "I, II ve III",
+        "II, III ve IV"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 3,
+      "q": "Dış pazarlara açılmak isteyen işletmelerin izledikleri ikinci grup giriş stratejileri, üretim ve pazarlama tesisi kurmak için yerel işletmelerle ortaklaşa hareket etmektir. Yukarıda verilen açıklama uluslararasılaşma stratejilerinden hangisini tanımlamaktadır?",
+      "opts": [
+        "Franchising",
+        "Dış Satım (İhracat)",
+        "Hisse Senedi Yatırımları",
+        "Doğrudan Dış Yatırımlar",
+        "Ortak Girişim (Joint Venture)"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 6 Ortak Girişim: Dış pazarlara açılmak isteyen işletmelerin izledikleri ikinci grup giriş stratejileri, üretim ve pazarlama tesisi kurmak için yerel işletmelerle ortaklaşa hareket etmektir."
+    },
+    {
+      "qNum": 4,
+      "q": "İşletmenin faaliyet konusu mal ya da hizmetleri üretebilmesi için gerekli araç-gereç, makine ve teçhizatın seçimi ve yerleştirilmesine ilişkin çabalar hangi başlık altında toplanmaktadır?",
+      "opts": [
+        "Ekonomik araştırma",
+        "Teknik araştırma",
+        "Finansal araştırma",
+        "Yasal araştırma",
+        "Sosyal araştırma"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 4 mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Çalışan sayısı 100-499 arasında olan işletmeler hangi sınıfa girmektedir?",
+      "opts": [
+        "Cüce işletmeler",
+        "Küçük işletmeler",
+        "Orta büyüklükteki işletmeler",
+        "Büyük işletmeler",
+        "Dev işletmeler"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi işletmenin uzak çevresindeki unsurlardan biri değildir?",
+      "opts": [
+        "Demografik çevre",
+        "Ekonomik çevre",
+        "Yasal çevre",
+        "Rekabet çevresi",
+        "Teknolojik çevre"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "I. Uzmanlaşma II. Standartlaştırma III. Çeşitlendirme Yukarıdakilerden hangisi ya da hangileri üretim sisteminin temel özellikleri arasında yer alır?",
+      "opts": [
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdaki kavramlardan hangisi üretim ölçeğinde meydana gelen değişmeler sonucu, üretim miktarında meydana gelen değişmelerdir?",
+      "opts": [
+        "Ölçek ekonomisi",
+        "Ölçeğe göre sabit getiri",
+        "Ölçeğe göre azalan getiri",
+        "Ölçeğe göre getiri",
+        "Ölçeğe göre artan getiri"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi iş başında eğitim yöntemlerinden biri değildir?",
+      "opts": [
+        "Yetki devri yoluyla eğitim",
+        "İş rotasyonu",
+        "Grup tartışması",
+        "Staj yoluyla eğitim",
+        "Komiteler yoluyla eğitim"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşırı kapasite ile ilgili aşağıdaki önermelerden hangisi söylenemez?",
+      "opts": [
+        "İşletmenin tam kapasite düzeyinden üretim hacminin üzerine çıkması anlamına gelir.",
+        "Aşırı kapasite düzeyinde ortalama maliyet, tam kapasitedeki ortalama maliyetten daha yüksektir.",
+        "Aşırı kapasite durumu sürdürülebilirdir.",
+        "Aşırı kapasite bir bakıma ihtiyaç fazlası ürün anlamına gelir.",
+        "Aşırı kapasite durumunda makine ve teçhizat normalin üzerinde yıpranacağı için arıza ve aksamalarda artış olur."
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi işletmelerin büyüme nedenlerinden biri olamaz?",
+      "opts": [
+        "Birim maliyetinin daha düşük olması",
+        "Ham madde temininde zorluk yaşaması",
+        "Satış olanaklarında üstünlüklere sahip olması",
+        "Nüfuz/etki yeteneklerinin yüksek olması",
+        "Teknik yenilikleri izleme kapasitesinin yüksek olması"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 5 İşletmeler şu nedenlerle büyürler: Ham madde teminindeki kolaylık, birim maliyet daha düşüktür, teknik yenilikleri izleme kapasitesi yüksektir, satış olanaklarında üstünlüklere sahiptirler, nüfuz/etki yetenekleri yüksektir."
+    },
+    {
+      "qNum": 12,
+      "q": "Yönetimin hangi işlevi çalışanların, yönetimin planlarını ve işletmenin amaçlarını gerçekleştirmelerini mümkün kılacak ilişki yapısının ortaya koyma süreci olarak tanımlanmaktadır?",
+      "opts": [
+        "Planlama",
+        "Örgütleme",
+        "Yöneltme",
+        "Kontrol",
+        "Denetleme"
+      ],
+      "ans": 1,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 8 örgütleme; çalışanların, yönetimin planlarını ve işletmenin amaçlarını gerçekleştirmelerini mümkün kılacak ilişki yapısının ortaya konma sürecidir."
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi iki veya daha fazla kişi tarafından sözlü ya da yazılı bir sözleşmeyle kurulur ve kendini oluşturan kişilerden ayrı bir tüzel kişiliği yoktur?",
+      "opts": [
+        "Adi şirket",
+        "Ticaret şirketi",
+        "Sermaye şirketi",
+        "Şahıs şirketi",
+        "Kolektif şirket"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdaki işletme kurma nedenlerinden hangisi Maslow'un İhtiyaçlar Hiyerarşisi kategorilerindeki beşinci basamağı oluşturan kendini gerçekleştirme ihtiyacı ile ilişkilidir?",
+      "opts": [
+        "Kâr ve kazanç sağlama",
+        "Sosyal saygı kazanma",
+        "Başka fırsatların olmaması",
+        "Miras",
+        "Kendini ispatlamak"
+      ],
+      "ans": 4,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi işletmelerde halka ilişkilerin özelliklerinden biri değildir?",
+      "opts": [
+        "İş görenlere kişisel nitelikli amaçlarına ulaşmada yardımcı olmaktır.",
+        "İşletme yönetimi tarafından yürütülen planlı ve sürekli bir programdır.",
+        "İşletmenin iç çevresi ile arasındaki ilişkilerle ilgilidir.",
+        "İşletmenin dış çevresi ile arasındaki ilişkilerle ilgilidir.",
+        "Kamu yararı ile organizasyonun çıkarını dengeler."
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi pazarlama yönetim süreci içerisinde yer almaz?",
+      "opts": [
+        "Pazarlama planlaması",
+        "Hedef pazar seçimi",
+        "Pazarlama karmasının geliştirilmesi",
+        "Pazarın zenginleştirilmesi",
+        "Pazarlama çabalarının yürütülmesi"
+      ],
+      "ans": 3,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 10 Sayfa 2 dek, kavram ağında sorunun cevabı geçmektedir."
+    },
+    {
+      "qNum": 18,
+      "q": "Her yerde ve her örgütte geçerli olabilecek bir örgütsel tasarım yerine, her örgütün içinde bulunduğu duruma göre en uygun sayılacak bir örgütsel tasarım ortaya çıkarmayı amaçlayan yönetim teorisi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Klasik Yönetim Teorisi",
+        "Neoklasik Yönetim Teorisi",
+        "Modern Yönetim Teorisi",
+        "Postmodern Yönetim Teorisi",
+        "Teknik Yönetim Teorisi"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "Unite: 8 Modern Yönetim Teorisi, her yerde ve her örgütte geçerli olabilecek bir örgütsel tasarım yerine, her örgütün içinde bulunduğu duruma göre en uygun sayılacak bir örgütsel tasarım ortaya çıkarmayı amaçlamaktadır."
+    },
+    {
+      "qNum": 19,
+      "q": "Finansal analizde kullanılan ve bir işletmenin belirli bir tarihte sahip olduğu varlıkları ve bu varlıkların hangi kaynaklardan elde edildiğini sistematik bir biçimde gösteren finansal tablo aşağıdakilerden hangisidir?",
+      "opts": [
+        "Bilanço",
+        "Gelir Tablosu",
+        "Nakit Akım Tablosu",
+        "Kâr Zarar Tablosu",
+        "Fon Akım Tablosu"
+      ],
+      "ans": 0,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "I. Dürüstlük II. Hesap verebilirlik III. Yineleme IV. İnovasyon Halkla ilişkilerin temel ilkeleri olarak değerlendirilen ilkeler arasında yukarıdakilerden hangisi ya da hangileri yer almaz?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız III",
+        "II ve IV",
+        "I, II ve IV",
+        "I, III ve IV"
+      ],
+      "ans": 2,
+      "year": "2022-2023",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ22.23.pdf",
+      "aciklama": "NAHTARI 11. B 12. B 13. A 14. E 15. A 16. D 17. Iptal18. C 19. A 20. C"
+    }
+  ]
+}

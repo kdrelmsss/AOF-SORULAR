@@ -1,0 +1,325 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2018-2019",
+  "examType": "Üç Ders Sınavı",
+  "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdaki uluslararasılaşma sürecine ilişkin modellerden hangisi işletmelerin ortaklarının olanaklarını kullanmaları esasına dayanmaktadır?",
+      "opts": [
+        "Yenilik Modeli",
+        "Uluslararasılaşma Ağ (Örgütleme) Modeli",
+        "Uppsala Modeli",
+        "Pazar Alanı Modeli",
+        "Bağlılık Modeli"
+      ],
+      "ans": 1,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Bu model işletmelerin uzun dönemli ilişkileri sonucunda, uluslararası pazarlarda kendi olanaklarının yanında, iş birliği yaptığı veya ortaklık kurduğu diğer işletmelerin olanaklarını kullanmanı anlamına gelir."
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdaki işletme kurma nedenlerinden hangisi bireylerin diğerlerinin kendilerine yönelik olarak göstereceği ilgi, tanınma, kabul ve takdire duydukları ihtiyaca yönelik olarak ortaya çıkar?",
+      "opts": [
+        "Yüksek kâr ve kazanç sağlamak",
+        "Kendi işinin sahibi olmak",
+        "Sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak",
+        "Başka imkânların yokluğu",
+        "Miras yolu ile işletmeye sahip olmak"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdaki performans değerleme yöntemlerinden hangisi her işgörenin performansını diğer işgörenden bağımsız olarak kendi iş tanımı kapsamında değerlendirir?",
+      "opts": [
+        "360 Derece Performans Değerleme Yöntemi",
+        "Direkt İndeks Yaklaşımı",
+        "Kesin Standartlar Yaklaşımı",
+        "Amaç-Sonuç Yönelimli Yaklaşım",
+        "Karşılaştırmalı Standartlar Yaklaşımı"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Kesin standartlar yaklaşımı: Bu yaklaşım, her işgörenin performansını diğer işgörenden bağımsız olarak kendi iş tanımı kapsamında değerlendirir. Bu yaklaşımda, karşılaştırmalı standartlar yaklaşımının aksine, performans değerleyiciler işgöreni diğer işgörenlerden bağımsız olarak değerlendirirler."
+    },
+    {
+      "qNum": 4,
+      "q": "I. Uygulamalı Araştırma II. Gözlem Yapma III. Deneysel Araştırma Yukarıdakilerden hangisi ya da hangileri işletmelerde araştırma yöntemlerindendir?",
+      "opts": [
+        "I, II ve III",
+        "II ve III",
+        "I ve III",
+        "Yalnız III",
+        "I ve II"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Araştırma türleri şunlardır: Temel araştırma, uygulamalı araştırma, deneysel araştırma. limlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi işletme büyüklüğüne etki eden faktörlerden biri değildir?",
+      "opts": [
+        "Çevresel koşullar",
+        "Tüketici tercihlerinin değişmesi",
+        "Ülke enflasyon oranlarının değişmesi",
+        "Sermaye ve kredi tedarik durumu",
+        "Rakip işletmelerdeki yeni teknolojiler"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Sayfa No:3 Paragraf No:5 Ünite No:5 Açıklama:Sorunun doğru cvp şıkkı '' C'' şıkkı olarak güncellenmiştir."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi hukuki yapı ölçütüne göre yapılan sınıflamada ortaya çıkan işletme türlerinden biri değildir?",
+      "opts": [
+        "Tek kişi işletmeleri",
+        "Şirketler",
+        "Kamu işletmeleri",
+        "Kooperatifler",
+        "Dernek ve vakıf işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdaki yönetsel becerilerden hangisi yöneticinin diğer çalışanlar ile birlikte çalışabilmesini kolaylaştırmaktadır?",
+      "opts": [
+        "Bilişsel beceri",
+        "Beşerî beceri",
+        "Staratejik beceri",
+        "Kavramsal beceri",
+        "Teknik beceri"
+      ],
+      "ans": 1,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Kavramsal beceri, işletmeyi bir bütün olarak görebilmeyi ve sistemin parçaları arasındaki ilişkiyi anlayabilmeyi sağlayan bilişsel yeteneği ifade etmektedir."
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi finansal yöneticilerin görevlerinden biri değildir?",
+      "opts": [
+        "Finansal analiz ve denetim yapmak",
+        "Yatırımlarla ilgili çalışmalar yapmak",
+        "Kısa ve uzun vadeli finansal planlama yapmak",
+        "Kredili alış ve satış politikalarından uzak durmak",
+        "İşletmenin nakit varlıkları ile menkul değerlerini yönetmek"
+      ],
+      "ans": 3,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "şletmelerde finansman bölümünün, dolayısı ile finansal yöneticilerin yürüttüğü görevler ana hatları ile şöyle sıralanabilir[4]: • İşletmenin diğer bölümleri ile temas kurarak, fon ihtiyaçlarını tespit etmek ve tedarik etmek • İşletmenin nakit varlıkları ile menkul değerlerini yönetmek • Piyasanın ve işletmenin şartlarını göz önünde bulundurarak, kredili alış ve satış politikalarını oluşturmak, yürütmek ve denetlemek • Kısa ve uzun vadeli finansal planlama yapmak, bütçeler hazırlamak • Yatırımlarla ilgili çalışmalar yapmak, öneriler getirmek • Finansal analiz ve denetim yapmak"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmanın nedenlerinden biri değildir?",
+      "opts": [
+        "İç rekabetin baskısından kurtulma arzusu",
+        "Personel motivasyonunu artırma arzusu",
+        "Yerel pazarın doyması ile yabancı iş pazarlara açılma isteği",
+        "Ölçek ekonomilerden yararlanarak maliyetleri düşürme",
+        "Yeni ürün geliştirme ve teknolojik gelişmeleri yakından takip etme"
+      ],
+      "ans": 1,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi işletmelerin müşterileri ile ilgili dikkat etmesi gereken hususlardan biri değildir?",
+      "opts": [
+        "Mal ve hizmetlerin kalitesini yükseltici çalışmalar yapmak",
+        "Tüm faaliyet süreci boyunca müşteriyi yanıltıcı, hileli davranışlardan kaçınmak",
+        "Tüketici istek ve ihtiyaçlarında meydana gelen değişmeleri takip etmek",
+        "Tedarikçilerle sağlam ve sağlıklı ilişkiler kurmak",
+        "Satış sonrası müşteri hizmetlerine önem vermek"
+      ],
+      "ans": 3,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "işletmeler müşterilerle ilgili olarak özellikle şu noktalara dikkat etmelidir: • Mal ve hizmetlerin kalitesini yükseltici çalışmalar yapmak • Tüm faaliyet süreci boyunca müşteriyi yanıltıcı, hileli davranışlardan kaçınmak • Tüketici istek ve ihtiyaçlarında meydana gelen değişmeleri takip etmek • Satış sonrası müşteri hizmetlerine önem vermek"
+    },
+    {
+      "qNum": 11,
+      "q": "I. Lider II. Monitör III. Bağlantı kurucu Yukarıdakilerden hangisi ya da hangileri yöneticilerin kişiler arası rollerinden biridir?",
+      "opts": [
+        "Yalnız I",
+        "I ve III",
+        "II ve III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "ans": 1,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Kişiler Arası Roller Yöneticinin doğrudan biçimsel yetkisinden kaynaklanan bu roller, diğer işletme üyeleri ve işletme dışındaki ilgili kişilerle ilişkileri kapsamaktadır. Daha önce açıklanan beşerî becerilerle son derece yakından ilişkili bu roller, mevki sahibi (birinci adam), lider ve bağlantı kurucu rolleri şeklinde ortaya çıkmaktadır."
+    },
+    {
+      "qNum": 12,
+      "q": "İşletmeler için en uygun kuruluş yeri, en az kaynakla en fazla çıktıyı üretmeyi sağlayan yer olmaktadır. Yukarıda ifade edilen görüş hangi akılcılık ilkesine dayanmaktadır?",
+      "opts": [
+        "Kârlılık",
+        "Verimlilik",
+        "Ekonomiklik",
+        "Erkinlik",
+        "Etkililik"
+      ],
+      "ans": 1,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "İşletmeler verimlilik ilkesi gereği, aynı miktar kaynakla daha çok üretmek ya da aynı girdiyle daha çok çıktı elde etmek isterler. Bu ilkeden hareketle işletmeler için en uygun kuruluş yeri, en az kaynakla en fazla çıktıyı üretmeyi sağlayan yer olmaktadır."
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi bir işletmenin fiilî üretim miktarı ile maksimum üretim arasındaki ilişkiyi gösteren kapasite türüdür?",
+      "opts": [
+        "Aşırı kapasite",
+        "Normal (pratik) kapasite",
+        "Teorik kapasite",
+        "Ekonomik kapasite",
+        "Teknik veya mühendislik kapasitesi"
+      ],
+      "ans": 4,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Teknik veya mühendislik kapasitesi: Bir işletmenin fiilî üretim miktarı ile maksimum üretim arasındaki ilişkiyi gösteren kapasitedir [12]. Bu yaklaşıma göre kapasite, maliyetler ve üretim göz önüne alınmadan bir işletmenin birim zamanda üretebileceği maksimum ürün miktarını gösterir."
+    },
+    {
+      "qNum": 14,
+      "q": "I. El Sanayi Sistemi II. Esnek Üretim Sistemleri III. Fabrikasyon Sistemi Yukarıdakilerden hangisi ya da hangileri ileri üretim sistemlerindendir?",
+      "opts": [
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "İleri Üretim Sistemleri Fabrika sisteminde kullanılan makine ve donanım, teknolojide meydana gelen gelişmelere paralel olarak sanayi robotları ve bilgisayar destekli otomasyon sistemleri hâline dönüşünce, ileri üretim sistemleri olarak adlandırılan ve aşağıda çeşitli başlıklar hâlinde verilen yeni bir üretim sistemi ortaya çıkmıştır. Esnek üretim sistemleri Günümüzde piyasa koşullarının sürekli ve hızlı değişimi ve müşterilerin sık değişen farklı talepleri nedeniyle firmalar, müşterilerin taleplerini karşılayabilmek için, faaliyetlerinde geçmişe göre çok daha esnek ve hızlı, dış etkenlere de daha fazla tepkici olmak zorundadırlar. Bu üretim sistemine adını veren esneklik kavramı, çeşitli açılardan ele alınabilir[5]."
+    },
+    {
+      "qNum": 15,
+      "q": "I. Oran (rasyo) Analizi II. Kaldıraç Oranları III. Bilanço Yukarıdakilerden hangisi ya da hangileri finansal analiz tekniklerindendir?",
+      "opts": [
+        "I ve II",
+        "Yalnız II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Bilanço, belirli bir tarihte bir işletmenin sahip olduğu varlıkları ve bu varlıkların hangi kaynaklarla elde edildiğini, sistematik bir biçimde gösteren temel bir finansal tablodur."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi Oslo Kılavuzu'nda yer alan yenilik türlerinden biri değildir?",
+      "opts": [
+        "Ürün yeniliği",
+        "Süreç yeniliği",
+        "Finansal yenilik",
+        "Pazarlama yeniliği",
+        "Organizasyonel yenilik"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Oslo Kılavuzunda dört tür yenilik vardır. Ürün yeniliği, süreç yeniliği, pazarlama yeniliği ve organizasyonel yeniliktir"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi halkla ilişkiler politikasına ilişkin programlar doğrultusunda uygulanan faaliyetlerden biri değildir?",
+      "opts": [
+        "Fon tedariki",
+        "Medya ile ilişkiler",
+        "Çalışanların motive edilmesi",
+        "Eğitim vermek",
+        "Kulis ve lobicilik"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Halkla ilişkiler politikası çerçevesinde hazırlanacak programlar bir süreç şeklinde gerçekleşir. Söz konusu süreçte yerine getirilecek faaliyetler şunlardır: Fon tedariki, medya ile ilişkiler, gerekli malzeme ve araçların tedariki, yayın işlerini yürütmek, eğitim vermek, özel gün, sergi, toplantı, seminer ve konferans düzenlemek, kulis ve lobicilik"
+    },
+    {
+      "qNum": 18,
+      "q": "......................... herhangi bir üretim faktörüne, onu belirli bir istihdam alanında tutmak için gerekli olan miktardan fazla yapılan ödeme veya toprağın ve üzerindekilerin kullanımı için ödenen fiyattır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Faiz",
+        "Rant",
+        "Kâr",
+        "Maliyet",
+        "Gelir"
+      ],
+      "ans": 1,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "Rant, herhangi bir üretim faktörüne, onu belirli bir istihdam alanında tutmak için gerekli olan miktardan fazla yapılan ödeme veya toprağın ve üzerindekilerin kullanımı için ödenen fiyattır. Rant, üretimde kullanılan doğal kaynaklar faktörünün karşılığında elde edilen gelir payıdır. Rant; ücret ve faiz gibi önceden belirlenen bir kıymettir."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi yatay büyüme şeklidir?",
+      "opts": [
+        "Dış büyüme",
+        "Ürün farklılaştırması",
+        "Dikey büyüme",
+        "Dairesel büyüme",
+        "Çapraz büyüme"
+      ],
+      "ans": 1,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi mal veya hizmetlerin üretimi ve müşteriye ulaştırılması sürecinde kullanılan her tür donanımı ifade eder?",
+      "opts": [
+        "Emek",
+        "Doğal kaynaklar",
+        "Sermaye",
+        "Girişimci",
+        "Bilgi"
+      ],
+      "ans": 2,
+      "year": "2018-2019",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.Üç ders18.19.pdf",
+      "aciklama": "CEVAP AN NAHTARI"
+    }
+  ]
+}

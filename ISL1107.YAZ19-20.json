@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2019-2020",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Bir işletmenin kendi gücü ile sermaye yaratmasına ne ad verilir?",
+      "opts": [
+        "İç büyüme",
+        "Dış büyüme",
+        "Oto finansman",
+        "Yatay büyüme",
+        "Dikey büyüme"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 5 İşletmelerin büyümeleri genellikle iki şekilde gerçekleşir. Bunlardan biri iç büyüme, diğeri de dış büyümedir. İç büyüme kendi kaynaklarına özellikle oto finansmana dayanır. İç büyüme hacim büyümesi şeklinde olur. Dış büyüme ise; yatay büyüme, dikey büyüme dairesel büyüme ve çapraz büyüme şeklinde olur. Dış büyüme şirket evlilikleri, stratejik ortaklıklar ve birleşmeler yoluyla gerçekleşir."
+    },
+    {
+      "qNum": 2,
+      "q": "İşletmenin tam kapasite düzeyinden üretim hacminin üzerine çıkmasına ....................... adı verilir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Atıl kapasite",
+        "Aşırı (zorlanmış) kapasite",
+        "Gerçek kapasite",
+        "Teorik kapasite",
+        "Normal kapasite"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi üretim faktörlerinden biri değildir?",
+      "opts": [
+        "Emek",
+        "Doğal Kaynaklar",
+        "Faiz",
+        "Sermaye",
+        "Girişimci"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 1 Üretim faktörleri, mal ve hizmetleri ortaya çıkarmak için kullanılan kaynaklardır. Üretim faktörlerinin verimli bir şekilde kullanımı, işletmelerin aynı kaynaklarla daha fazlı çıktı üretmesine imkân sağlar. Üretim faaliyetinde yer alan dört geleneksel üretim faktörü mevcuttur [5]: Doğal kaynaklar, emek (iş gücü), sermaye ve girişimcilik. Bu sınıflamaya beşinci faktör olarak bilgiyi eklemek mümkündür."
+    },
+    {
+      "qNum": 4,
+      "q": "Üretilmiş malların toptancılığını, yarı toptancılığını ve perakendeciliğini yapan işletmeler aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sanayi ya da endüstri işletmeleri",
+        "Ticaret işletmeleri",
+        "Hizmet işletmeleri",
+        "Özel işletmeler",
+        "Kamu işletmeleri"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 3 mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi stratejik ittifakların oluşma nedenlerinden biri değildir?",
+      "opts": [
+        "Müşteri ihtiyaçlarının ve tercihlerinin benzeşmesi",
+        "Küresel üretimde ölçek ekonomisinden yararlanmak",
+        "Uluslararası ticaret engellerinin azaltılması",
+        "Bölgesel birleşmelerden yararlanmak",
+        "Üretim yeri seçimi ve ürün dolaşımının kolaylaştırılması"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi işletmelerde kullanılan işbaşı eğitim yöntemlerinden biridir?",
+      "opts": [
+        "Anlatma Yöntemi",
+        "Panel",
+        "Seminer",
+        "Yetki devri yoluyla eğitim",
+        "Pratik çalışma"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 12 -"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi işletmelerin yakın iş çevresinde yer almaz?",
+      "opts": [
+        "Müşteriler",
+        "Tedarikçiler",
+        "Sendikalar",
+        "Rakipler",
+        "Politik çevre"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdaki ilkelerden hangisi, muhasebede benzer olay ve işlemlerde kayıt düzenleri ile değerleme ölçülerinin dönemler arasında değişmezliğini, biçim ve içerik yönünden tek düzeni gösterir?",
+      "opts": [
+        "Önemlilik ilkesi",
+        "İhtiyatlılık ilkesi",
+        "Kişilik ilkesi",
+        "Tam açıklama ilkesi",
+        "Tutarlılık ilkesi"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 9,
+      "q": "İşletmeler kendi iç kaynakları yeterli olmadığı zaman, dış kaynaklardan yararlanma yoluna giderek büyüme gerçekleştirirse bu ne tür bir büyümedir?",
+      "opts": [
+        "Dış büyüme",
+        "Yatay büyüme",
+        "Dikey büyüme",
+        "İç büyüme",
+        "Geriye doğru dikey birleşme"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi yatırım düşüncesinin somut açılardan uygulanır olup olmadığının değerlendirilmesinde kaynak teşkil etmektedir?",
+      "opts": [
+        "Yatırım düşüncesi",
+        "Ön çalışmalar",
+        "Ön proje",
+        "Yatırım kararı",
+        "Kesin proje"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 4 Ön Proje Aşaması Yatırım düşüncesine ilişkin olarak gerçekleştirilen ön araştırmalar bir bütünlük içerisinde bir araya getirilerek ön projeye dönüştürülür. Bu ön proje, yatırım düşüncesinin somut açılardan uygulanır olup olmadığının değerlendirilmesinde kaynak teşkil etmektedir. Sonraki aşamalarda yatırım kararının uygulanmasına ya da uygulanmamasına karar verilirken büyük ölçüde hazırlanan ön proje temel alınacaktır. Bu sebeple yapılan çalışmaların derli toplu ve bütünlük arz eden bir şekilde rapora dönüştürülmesi verilen kararın uygun bir karar olmasını sağlaması açısından son derece önemli olmaktadır."
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi hukuki yapı ölçütüne göre yapılan sınıflandırmada ortaya çıkan işletme türlerinden değildir?",
+      "opts": [
+        "Tek kişi işletmeleri",
+        "Şirketler",
+        "Kamu işletmeleri",
+        "Kooperatifler",
+        "Dernek ve vakıf işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 12,
+      "q": "Üretim süreci ile ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "opts": [
+        "El sanayi sistemi-Hizmet",
+        "Çevre unsurları-Sosyal ortam",
+        "Girdiler-Üretim faktörleri",
+        "Üretim sistemi-Girdilerin çıktıya dönüşümü",
+        "Çıktılar-Mamül, hizmet"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 9 ÜRETİM FONKSİYONU Bilindiği gibi işletmeler, kazanç sağlamak amacıyla kurulurlar ve bu amacı gerçekleştirmek için, insan ihtiyaçlarını karşılayacak mal ve hizmet üretirler. Üretim fonksiyonunun, hem kazanç sağlama amacını gerçekleştirmeye çalışan üretenler (işletmeler) açısından hem de ihtiyaçlarını karşılama amacında olan ve kendisi için üretim yapılanlar (tüketiciler) açısından çeşitli yönleri ile ele alınması gerekmektedir. Üretim, “Çeşitli üretim faktörlerini kullanarak, insan ihtiyaçlarını karşılayacak mal ve hizmetlerin meydana getirilmesidir.” şeklinde genel olarak tanımlanabileceği gibi, ekonomik yönü ile “fayda yaratmak”, teknik yönü ile “bir fiziksel varlık üzerinde değişiklik yapmak veya onu kullanılabilir hâle getirmek” şeklinde de ifade edilebilir[3]. Üretim süreci üretim faktörlerinin bir bileşimi olarak da algılanabilir. Doğa ve doğadan elde edilen çeşitli kaynaklar iş gücü kullanılarak, sermaye olarak adlandırabileceğimiz çeşitli makine ve benzeri araçlarla ve girişimcinin yetenekleri ile birleştirilerek mal veya hizmet üretimi gerçekleştirilmektedir"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi işletmelerin uluslararasılaşmasının nedenlerinden biri değildir?",
+      "opts": [
+        "İç rekabetin baskısından kurtulma arzusu",
+        "Yerel pazarın doyması ile yabancı niş pazarlara açılma isteği",
+        "Ölçek ekonomilerden yararlanarak maliyetleri düşürme",
+        "Dış piyasada kullanılabilecek kapasitenin olması",
+        "Nitelikli personelden yararlanma arzusu"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 14,
+      "q": "Bazı endüstrilerin devlet tarafından, bazılarının ise özel sektör tarafından sahiplenilip işletilmesine dayalı ekonomik sistem hangisidir?",
+      "opts": [
+        "Karma Ekonomik Sistem",
+        "Kapitalizm",
+        "Sosyalizm",
+        "Komünizm",
+        "Piyasa Kontrolü"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 1 Karma Ekonomik Sistem Bu sistem, farklı ekonomik sistemlerin birleştirildiği bir yapıya sahiptir. Sistem, bazı endüstrilerin devlet tarafından, bazılarının ise özel sektör tarafından sahiplenilip işletilmesine dayalıdır. Örneğin Kanada’da devlet, iletişim ve ulaşım gibi bazı sektörlerde faaliyet göstermektedir. Karma ekonomik sistem, kapitalizmin ve sosyalizmin iyi yanlarını alıp, aksayan yanlarını saf dışı bırakarak daha iyi bir sistem ortaya koyma çabasının bir ürünüdür. Karma ekonomi düzenini benimseyenlere göre kapitalist düzen liberalizme dayanmaktadır. Bu toplumsal görüşte kişinin hak ve çıkarları ihmal edilebilmektedir. Sosyalizm’de ise toplumun çıkarları her türlü kişisel çıkarın üstünde tutulmaktadır. Oysa karma ekonomik sistemde, kapitalizm ve sosyalizmin taşıdığı temel çelişkiler çözülmüş yani kamu yararı ile kişisel çıkar bağdaştırılmıştır."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi reklamın işlevlerinden biri değildir?",
+      "opts": [
+        "Bilgi verme",
+        "İkna etme",
+        "Tutundurma",
+        "Hatırlatma",
+        "Değer katma"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi yönetimin işlevlerinden biri değildir?",
+      "opts": [
+        "Planlama",
+        "Örgütleme",
+        "Özgünleştirme",
+        "Yöneltme",
+        "Kontrol"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 8 YÖNETİMİN İŞLEVLERİ Yönetimin bir süreç olarak ifade edilmesi, bu süreç bağlamında birtakım adımların ya da yönetimin işlevlerinin varlığına işaret etmektedir. İşletme içerisinde konumu ve bölümü ne olursa olsun tüm yöneticiler, örgütsel amaçların gerçekleşmesini sağlamak amacıyla bu işlevlerden yararlanırlar. Yönetimin işlevlerine ilişkin farklı sınıflamalar olmakla birlikte, en temel şekliyle yönetimin Şekil 8.2’de özetlendiği gibi dört işlevinin olduğu söylenebilir[3] ,[4]: Planlama, örgütleme ya da organize etme, yöneltme ya da yön verme ve kontrol etme. Dairesel bir faaliyet olarak ortaya çıkan yönetim, planlama ile başlayacak, kontrol sonucu ortaya çıkan durumdan hareketle yapılacak yeni bir planla devam edecektir. Bu anlamda yönetim süreci asla bitmeyen bir süreç olarak karşımıza çıkmaktadır."
+    },
+    {
+      "qNum": 17,
+      "q": "Bir işletmenin pazarlama amaçları tarafından yönlendirilmesi olarak tanımlanan .................., problem çözmekten çok, fırsat kollayıcıdır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "reaktif halkla ilişkiler",
+        "pazarlama yönlü halka ilişkiler",
+        "kurumsal imaj",
+        "proaktif halkla ilişkiler",
+        "geri bildirim"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi işletme kurma nedeni değildir?",
+      "opts": [
+        "Miras kalması durumu",
+        "Kendi işinin sahibi olma isteği",
+        "Kendini ispatlama isteği",
+        "Sosyal saygı kazanma isteği",
+        "Emek yoğun kapasite"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 4 İŞLETME KURMA NEDENLERİ İşletmelerin kuruluşunda söz konusu olabilecek bir dizi neden bulunmaktadır. Şekil 4.1’de görüldüğü gibi, yüksek kâr ve kazanç sağlamanın temel dayanak olduğu işletmecilik faaliyetine başlamada ayrıca kendi işinin sahibi olmak, sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak, bir düşünceyi gerçekleştirerek kendini ispatlamak, miras yolu ile işletmeye sahip olmak gibi amaçlarla başka fırsatların var olmamasının da etken olduğunu belirtebiliriz"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi yeni bir ürünün üretilmesinde rakiplerini geride bırakarak teknoloji ve piyasa liderliğini ele geçirmek amacıyla yürütülen stratejidir?",
+      "opts": [
+        "Savunmaya yönelik strateji",
+        "Saldırgan yenilik stratejisi",
+        "Taklitçi strateji",
+        "Bağımlı strateji",
+        "Geleneksel strateji"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 13 -"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi işletmenin koyduğu sermayeye göre pay sahiplerinin elde etmek istediği getiriyi belirtmek için kullanılır?",
+      "opts": [
+        "Büyüme",
+        "Kârlılık",
+        "Süreklilik",
+        "Ekonomik olmayan amaçlar",
+        "Çıkar grupları"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107Yaz19.20.pdf",
+      "aciklama": "Unite: 2 Kârlılık, işletmenin koyduğu sermayeye göre pay sahiplerinin elde etmek istediği getiriyi belirtir. Bu getiri ne ölçüde yüksek olursa işletme o ölçüde kârlı demektir. Bir işletmede dikkate alınacak ilk konu elbette edinilecek kazançtır. Kâr işletme sahiplerini, yöneticileri ve diğer çalışanları harekete geçiren en önemli güdüdür. Çünkü işletme ne ölçüde yüksek bir kârlılığa sahip olursa, işletme sahipleri, yöneticiler ve çalışanların getirileri o kadar artacaktır. Bu nedenle kâr ve kârlılık, işletmelerin hem kuruluşunda hem de faaliyetlerini sürdürmesinde bir neden-sonuç ilişkisi bağlamında ortaya çıkmaktadır. CEVAP AN NAHTARI"
+    }
+  ]
+}

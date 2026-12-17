@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2024-2025",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1107.ARA24.25.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Üretim sürecinde kullanılan her türlü ham madde ve malzemeyi işleyerek bunlarda fiziki nitelik, şekil ve kimyasal özellik yönünden değişiklik meydana getirerek yeni ve farklı bir ürün ortaya çıkaran işletmeler aşağıdakilerden hangisidir?",
+      "opts": [
+        "Hizmet İşletmeleri",
+        "Dernekler",
+        "Kooperatifler",
+        "Sanayi İşletmeleri",
+        "Ticaret İşletmeleri"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Yatırım düşüncesinin geliştirilmesinden sonra bu düşüncenin uygulanabilir özellikte olup olmadığının ortaya konması aşağıdaki aşamalardan hangisinde gerçekleştirilmektedir?",
+      "opts": [
+        "Ön proje aşaması",
+        "Kesin proje",
+        "Ön çalışmalar",
+        "Projenin uygulanması",
+        "Değerlendirme ve yatırım kararı"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi Abraham Maslow'un İhtiyaçlar Hiyerarşisi Piramidi'nde bulunan ihtiyaçlardan biri değildir?",
+      "opts": [
+        "Kendini gerçekleştirme ihtiyacı",
+        "Güvenlik ihtiyacı",
+        "Fizyolojik ihtiyaçlar",
+        "Psikolojik ihtiyaçlar",
+        "Saygı görme ihtiyacı"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi işletmeleri birleşmeye iten nedenlerden biri değildir?",
+      "opts": [
+        "Birleşmenin iç büyümeye göre avantajlarının olması",
+        "Büyüklüğün sağladığı avantajlardan yararlanma",
+        "Finansal nedenler ve vergi avantajı",
+        "Psikolojik nedenler",
+        "Rekabetin artırılması"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "I. Kazanç sağlamayı amaç edinmek II. Süreklilik niyeti III. Esnaf faaliyetleri sınırlarını aşan belli bir büyüklük Yukarıdakilerden hangisi ya da hangileri Ticaret Kanunu'na göre ticari işletmenin özellikleri arasında yer alır?",
+      "opts": [
+        "Yalnız I",
+        "I ve II",
+        "I, II ve III",
+        "Yalnız II",
+        "II ve III"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Bir işletmenin belli bir dönemde, normal aksamalar göz önüne alınarak üretebileceği ürün miktarı 25.000 birim ve gerçekleşen üretim 20.000 birim ise kapasite kullanım oranı kaçtır?",
+      "opts": [
+        "%80",
+        "%78",
+        "%75",
+        "%95",
+        "%90"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Büyük işletmelerin resmî daireler ve yerel yönetimler karşısındaki durumları güçlüdür. Hükûmetlerle kolaylıkla temas kurarlar. Paragrafta verilen açıklama aşağıdaki işletmelerin büyüme nedenlerinden hangisine uygundur?",
+      "opts": [
+        "Satış olanaklarında üstünlüklere sahiptirler.",
+        "Birim maliyet daha düşüktür.",
+        "Ham madde temini kolaydır.",
+        "Teknik yenilikleri izleme kapasitesi yüksektir.",
+        "Nüfuz/etki yetenekleri yüksektir."
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi işletmeleri uluslararasılaşmaya yönlendiren köken ülkenin itici faktörlerinden biridir?",
+      "opts": [
+        "İç piyasa koşullarının yetersizliği",
+        "İş gücünün ucuz olması",
+        "Elverişli rekabet koşulları",
+        "Kamu otoritelerince sağlanan kolaylıklar",
+        "Geniş bir pazara sahip olma"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi Uppsala Modeli'nde uluslararası pazara girişte gerçekleştirilen aşamalardan biri değildir?",
+      "opts": [
+        "Bağımsız temsilciler (aracılar) yoluyla ihracat aşaması",
+        "Yurt dışı satış temsilciliğinin (şubesinin) kurulması aşaması",
+        "Yurt dışı üretim ya da imalat birimlerinin kurulması aşaması",
+        "İhracat faaliyeti ya da düzensiz olduğu aşama",
+        "Resmî makamlardan alınan izin aşaması"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "......................... herhangi bir üretim faktörüne, onu belirli bir istihdam alanında tutmak için gerekli olan miktardan fazla yapılan ödeme veya toprağın ve üzerindekilerin kullanımı için ödenen fiyattır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Gelir",
+        "Rant",
+        "Kâr",
+        "Maliyet",
+        "Faiz"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Ana endüstrilerdeki faaliyetlerin devlet ya da özel sektör tarafından güçlü devlet kontrolü altında gerçekleştirildiği ekonomik sistem aşağıdakilerden hangisidir?",
+      "opts": [
+        "Karma Ekonomik Sistem",
+        "Faşizm",
+        "Güdümlü Ekonomi (Komünizm)",
+        "Kapitalizm",
+        "Sosyalizm"
+      ],
+      "ans": 4,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi işletmeleri büyüklük açısından sınıflandırmada kullanılan niteliksel ölçütlerden biri değildir?",
+      "opts": [
+        "İş bölümü ve uzmanlaşma derecesi",
+        "Hukuki yapısı",
+        "Çalışan sayısı",
+        "Teknolojinin kullanım düzeyi",
+        "Uygulanan yönetim tarzı"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi optimal kapasite düzeyinde çalışmayı ifade eder?",
+      "opts": [
+        "Etkililik",
+        "Üretim",
+        "Verimlilik",
+        "Etkenlik",
+        "Kapasite"
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Birbirini izleyen veya tamamlayan nitelikte mal üreten işletmelerin aralarında kurdukları çeşitli anlaşma ve birleşmelere ne ad verilmektedir?",
+      "opts": [
+        "Dış büyüme",
+        "Çapraz büyüme",
+        "Dikey büyüme",
+        "İç büyüme",
+        "Yatay büyüme"
+      ],
+      "ans": 2,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Tamir, bakım, onarım gibi çeşitli aksamaların ve duraksamaların dikkate alınmasıyla gerçekleşen kapasite türüne ne ad verilir?",
+      "opts": [
+        "Teorik kapasite",
+        "Gerçek (fiilî) kapasite",
+        "Tam kapasite",
+        "Normal kapasite",
+        "Atıl kapasite"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 16,
+      "q": "I. Rakiplerin sayısı, büyüklüğü, sektörde aynı yetenek ve kapasitedeki işletme sayısı II. Pazarın büyüme hızı ve kârlılık seviyesi III. Pazara giriş ve çıkış engelleri IV. İkame ürün ya da hizmetler Rekabete ilişkin analiz yaparken işletmeler açısından birincil derecede önemli olgular ile ilgili yukarıdakilerden hangileri doğrudur?",
+      "opts": [
+        "I ve IV",
+        "I, II, III ve IV",
+        "I ve III",
+        "I ve II",
+        "II, III ve IV"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi kuruluş yeri faktörlerinden biri değildir?",
+      "opts": [
+        "Pazar",
+        "Ham madde",
+        "Emek",
+        "Sermaye",
+        "Ulaştırma"
+      ],
+      "ans": 3,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "İşletmeler aşağıdaki yöntemlerden hangisi ile iç büyümeyi sağlamaktadırlar?",
+      "opts": [
+        "Satışların artması",
+        "Oto finansman",
+        "Yabancı kaynaklardaki artış",
+        "Ürün fiyatlarının artması",
+        "Personel artışı"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi dolaylı dış satımın özelliklerinden biri değildir?",
+      "opts": [
+        "Denizaşırı satış şubesi veya bağlı işletme kurmak dolaylı ihracat için bir yöntemdir.",
+        "Uzmanlaşma söz konusu olduğu için fazla risk yoktur.",
+        "Bu yöntemde fazla yatırıma gerek yoktur.",
+        "İhracat yapan işletme üç tür yurt içi yöntemden yaralanabilir.",
+        "Dolaylı dış satım, daha çok ihracata yeni başlayan firmalar tarafından tercih edilir."
+      ],
+      "ans": 0,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "I. Çıkar Grupları ve Sosyal Paydaş Beklentileri II. Kârlılık III. Süreklilik IV. Büyüme Yukarıdaki işletme amaçlarından hangisi ya da hangileri ekonomik olmayan amaçlar arasında yer almaktadır?",
+      "opts": [
+        "I ve III",
+        "Yalnız I",
+        "I, III ve IV",
+        "III ve IV",
+        "Yalnız II"
+      ],
+      "ans": 1,
+      "year": "2024-2025",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA24.25.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

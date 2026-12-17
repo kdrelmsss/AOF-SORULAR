@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2020-2021",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. Miras II. Kâr ve kazanç sağlama III. Rekabeti zorlaştırma Yukarıdakilerden hangisi ya da hangileri işletme kurma nedenleri arasında yer alır?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "Yalnız II",
+        "I ve III",
+        "I, II, III"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 4 İşletmelerin kuruluşunda, yüksek kâr ve kazanç sağlamanın yanı sıra kendi işinin sahibi olmak, sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak, bir düşünceyi gerçekleştirerek kendini ispatlamak, miras yolu ile işletmeye sahip olmak ve başka fırsatların var olmaması gibi amaçlar etkilidir."
+    },
+    {
+      "qNum": 2,
+      "q": "Çalışan sayısı 500–1999 arasında olan işletmeler aşağıdaki sınıflandırmalardan hangisine girmektedir?",
+      "opts": [
+        "Cüce işletmeler",
+        "Küçük işletmeler",
+        "Orta büyüklükteki işletmeler",
+        "Büyük işletmeler",
+        "Dev işletmeler"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 3 Çalışan sayısı 500–1999 arasında olan işletmeler büyük işletme olarak kabul edilmektedir. Hukuki şekil olarak da genellikle bu işletmelerin anonim şirket olarak kuruldukları gözlenmektedir. Sayıları küçük ve orta büyüklükteki işletmelere kıyasla az olmasına karşın, bu işletmelerin ekonomi içerisindeki rolü büyüktür. Endüstriyel gelişme sürecinde bu işletmeler bir tür lokomotif görevi ifa etmektedir."
+    },
+    {
+      "qNum": 3,
+      "q": "İşletmenin marka değerinin ve itibarının artması aşağıdaki iç büyüme yöntemlerinden hangisi ile ifade edilir?",
+      "opts": [
+        "Ekonomik büyüme",
+        "Fiziksel büyüme",
+        "Sosyal büyüme",
+        "Örgütsel büyüme",
+        "Kurumsal büyüme"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 5 Sosyal büyüme. İşletmenin marka değerinin ve itibarının artmasıdır. Toplumda olumlu bir işletme imajı onun sosyal olarak büyüdüğünü gösterir. mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "Satın alma gücü ve istekliliği ile bu kararı verme gücü ya da otoritesine sahip tüketicilerin oluşturduğu alan aşağıdakilerden hangisidir?",
+      "opts": [
+        "İşletme",
+        "Pazar",
+        "Ekonomi",
+        "Toplum",
+        "Endüstri"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi işletmelerin normal kapasiteyi artırmak için alması gereken önlemlerden biri olamaz?",
+      "opts": [
+        "İş yöntemlerini iyileştirmek",
+        "İşgörenlerin motivasyonunu artırmak",
+        "Üretim süreçlerini iyileştirmek",
+        "Yenilikten kaçınmak",
+        "Standardizasyona dikkat etmek"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 7 şletmelerde normal/pratik kapasiteyi artırmak için alınması gereken tedbirlerden bazıları şunlardır: • İş yöntemlerini iyileştirmek, makine hazırlık sürelerini kısaltmak • • İleri teknoloji kullanmak, sürekli yenilik yapmak • İş görenlerin motivasyonlarını artırmak • Üretim süreçlerini iyileştirmek • Standardizasyona dikkat etmek"
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi bir mal ya da hizmetin üretilmesi ve müşteriye ulaştırılması sürecinde kullanılan unsurların parasal ifadesidir?",
+      "opts": [
+        "Verimlilik",
+        "Etkinlik",
+        "Üretim faktörü",
+        "Gelir",
+        "Maliyet"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 1 MALİYET VE GELİR Maliyet, bir mal ya da hizmetin üretilmesi ve müşteriye ulaştırılması sürecinde kullanılan unsurların parasal ifadesidir. Bu kapsamda kira, maaş, sarf malzemeleri (araç-gereçler), ulaştırma masrafları maliyet unsurlarına örnek olarak verilebilir. Bir işletmenin ürettiği mal ve hizmetler için ortaya çıkan maliyetin iki kaynağı bulunmaktadır: Bunlardan birincisi, sabit maliyetler; ikincisi ise, değişken maliyetlerdir. Sabit maliyet, personel giderleri ya da bina vergisi gibi üretim maliyeti ile doğrudan ilişkisi olmayan maliyettir. Bu maliyetler üretimin en fazla olduğu dönemde de en az olduğu dönemde de yapılması gereken asgari harcamalardır. Değişken maliyet ise üretim miktarı ile birlikte değişen maliyettir. Hammadde ve işçilik maliyetleri değişken maliyet örnekleridir. Toplam maliyet, sabit ve değişken maliyetlerin bileşkesidir."
+    },
+    {
+      "qNum": 7,
+      "q": "Millî Piyango İdaresi aşağıdaki kamu işletmeleri kategorilerinden hangisine girmektedir?",
+      "opts": [
+        "Sosyal Güvenlik Kuruluşları",
+        "Döner Sermayeli İşletmeler",
+        "Yerel Yönetim İşletmeleri",
+        "Özel Bütçeli Devlet İşletmeleri",
+        "Dernek ve Vakıf İşletmeleri"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 3 Özel Bütçeli Devlet İşletmeleri: Özel yasalarla kurulan ve tüzel kişiliğe sahip olan bu işletmelerin yönetim ve denetimleri kendi kuruluş yasalarında belirtilen hükümlere göre yerine getirilir. Millî Piyango İdaresi ve Maden Tetkik ve Arama Enstitüsü bu tür işletmelere ilişkin belli başlı örneklerdir."
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi, iş gücü maliyetlerinin şekillenmesinde, işletmelerde iş gücünün verimliliğinin artırılmasında ve çalışma barışının sağlanmasında önemli bir unsurdur?",
+      "opts": [
+        "Rakipler",
+        "Sendikalar",
+        "Çalışanlar",
+        "Tedarikçiler",
+        "Toplum"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 2 Sendikalar, iş gücü maliyetlerinin şekillenmesinde, işletmelerde iş gücünün verimliliğinin artırılmasında ve çalışma barışının sağlanmasında önemli bir unsurdur. Bu noktadan hareketle, işletme-sendika ilişkilerinin olumlu bir içerikte sürdürülmesi önem arzetmektedir. Şayet bu olumlu ilişki atmosferi sürdürülebilirse bu takdirde işletme amaçları daha etkili ve verimli bir şekilde gerçekleşecek ve işletmenin kurumsal niyetleri uygulamaya geçirilebilecektir."
+    },
+    {
+      "qNum": 9,
+      "q": "Kaynak dağıtımının ve ekonomik karar verme sürecinin merkezî hükûmet planlamasıyla gerçekleştirildiği ekonomik sistem aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kapitalizm",
+        "Güdümlü ekonomi",
+        "Sosyalizm",
+        "Karma ekonomik sistem",
+        "Liberalizm"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi kuruluş yerinin belirlenmesinde göz önünde bulundurulan faktörlerden biri değildir?",
+      "opts": [
+        "Ham madde",
+        "Ulaştırma",
+        "Organizasyon yapısı",
+        "Enerji",
+        "Pazar"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 4 Bir işletmenin en iyi kuruluş yerini seçmesinin stratejik öneminden hareketle, kuruluş yerini belirleme sürecinde bir dizi faktörün varlığından söz edilebilir. Bu faktörler; Ham madde, pazar, emek, ulaştırma, enerji ve diğer faktörler şeklindedir."
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi işletmelerin uluslararasılaşma nedenlerinden biri olamaz?",
+      "opts": [
+        "Yerel pazarın doyması",
+        "Dış piyasada kullanılabilecek kapasitenin olması",
+        "Kaliteyi artırmak amacıyla maliyetleri artırma",
+        "Yeni ürün geliştirme",
+        "Teknolojik gelişmeleri yakından takip etme"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 6 şletmelerin uluslararasılaşmasının nedenleri şunlardır: İç rekabetin baskısından kurtulma arzusu, yerel pazarın doyması ile yabancı iş pazarlara açılma isteği, ölçek ekonomilerden yararlanarak maliyetleri düşürme, dış piyasada kullanılabilecek kapasitenin olması, işletme kârlılık oranlarının daha yüksek olması, yeni ürün geliştirme ve teknolojik gelişmeleri yakından takip etme."
+    },
+    {
+      "qNum": 12,
+      "q": "Üretim maliyetlerinin en düşük, üretim miktarının ise en yüksek ve üretilen ürünün tümünün satıldığı noktayı ifade eden kapasite aşağıdakilerden hangisidir?",
+      "opts": [
+        "Teorik Kapasite",
+        "Aşırı Kapasite",
+        "Fiilî Kapasite",
+        "Tam kapasite",
+        "Normal Kapasite"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmada köken ülkenin itici faktörlerinden biri değildir?",
+      "opts": [
+        "İç piyasa koşullarının yetersizliği",
+        "Mevcut pazarları koruma endişesi",
+        "Üretilen malın uluslararası niteliğinin olması",
+        "Ücret ve vergilerin yüksek; sosyal hakların gelişmiş olması",
+        "Geniş bir pazara sahip olma"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 6 Köken Ülkenin İtici Faktörleri İç piyasa koşullarının yetersizliği: Yerel pazarın işletmenin ürün ve hizmetleri bakımından doygunluğa ulaşması ve yeni üretim teknolojilerini uygulamak için dış piyasalarda daha uygun koşulların bulunması; işletmeleri yeni pazarlar aramaya, dolayısıyla uluslararasılaşmaya yöneltmektedir. Bu amaçla yapılan yatırımlara “taarruz yatırımları” denilmektedir. Mevcut pazarları koruma endişesi: Firmaların pazar paylarının diğer firmalar tarafından tehdit edilmesi durumunda, işletmenin kârlılığını sağlamak ve varlığını korumak için uluslararasılaşma kaçınılmaz olmaktadır. İşletmenin varlığını koruma amacıyla yapılan yatırımlara “savunma yatırımları” adı verilmektedir. Üretilen malın uluslararası niteliğinin olması: Bazı ürün ve hizmetlerin uluslararası piyasada rekabet edebilirliği yüksektir. Petrol, madencilik, organik ürünler, elektronik ürünler gibi. Dolayısıyla bu tür sektörlerde faaliyetler işletmeleri kolaylıkla uluslararasılaşmaya itmektedir. Ücret ve vergilerin yüksek; sosyal hakların gelişmiş olması: İşletmelerin kârlarıyla üretim maliyetleri arasında ters bir ilişki olduğu için, işletmeler kârlarını artırmak için maliyetlerini düşürme gereği duyarlar. Gelişmiş sanayi ülkelerinde işçi ücreti ve sosyal hak giderleri yüksektir. Bu nedenle gelişmiş ülkelerin firmaları gelişmekte olan veya az gelişmiş ülkelerin piyasalarına düşük işgücü maliyetlerinden ve uygun yasal imkânlardan yararlanmak için uluslararasılaşma gereği duyarlar."
+    },
+    {
+      "qNum": 14,
+      "q": "I. İktisat II. Hukuk III. Matematik Yukarıdakilerden hangisi ya da hangileri işletme biliminin ilişkili olduğu bilim dalları arasında yer alır?",
+      "opts": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 1 Bu nedenle işletme bilim dalı, iktisat bilimi, davranış bilimleri, hukuk bilimi, matematik- istatistik bilimi ve bilgi teknolojileri dalları ile yakından ilgilidir."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi işletmelerin faaliyette bulunduğu çevredeki nüfusun yapısı, özellikleri ve eğilimlerini kapsayan genel çevre unsurudur?",
+      "opts": [
+        "Sosyokültürel çevre",
+        "Uluslararası çevre",
+        "Demografik çevre",
+        "Ekonomik çevre",
+        "Yasal çevre"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 2 Demografik çevre işletmelerin faaliyette bulunduğu çevredeki nüfusun yapısı, özellikleri ve eğilimleri ile ilgili unsurları kapsamaktadır. Bu kapsamda, nüfusun sayısal büyüklüğü, kadın-erkek oranları, nüfus içindeki yaş grupları, etnik yapı, nüfusun bölgeler arası coğrafi dağılımı, gelir dağılımı, eğitim durumu gibi unsurlar işletmeler açısından sürece etki eden önemli göstergeler olmaktadır."
+    },
+    {
+      "qNum": 16,
+      "q": "Ayakkabı üreten bir işletme ile kırtasiye malzemeleri üreten bir işletmenin birleşmesi ne tür bir büyümedir?",
+      "opts": [
+        "Yatay büyüme",
+        "Dikey büyüme",
+        "Çapraz büyüme",
+        "Dairesel büyüme",
+        "İç büyüme"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi üretici işletmeler için üretim gerçekleştiren işletmelerdir?",
+      "opts": [
+        "Hizmet işletmeleri",
+        "Ticaret işletmeleri",
+        "Karma işletmeler",
+        "Sanayi malı üreten işletmeler",
+        "Tüketim malı üreten işletmeler"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 3 Sanayi işletmelerini de kendi içlerinde iki ayrı kategoride incelemek mümkündür: • Sanayi Malı Üreten İşletmeler: Üretici işletmeler için üretim gerçekleştiren işletmelerdir. Petro-kimya işletmeleri, rafineriler, demir-çelik işletmeleri gibi. Bu işletmelerin ürünleri başka işletmelerin üretim sürecinde kullanılacak girdileri oluşturmaktadır."
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşma aşamalarından biri değildir?",
+      "opts": [
+        "Kurulum aşaması",
+        "İç pazarlama aşaması",
+        "İhracat öncesi aşama",
+        "Deneysel katılım aşaması",
+        "Aktif katılım aşaması"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 6 İşletmeler uluslararasılaşmayı farklı aşamalarla gerçekleştirirler. Bunlar; işletmenin amacı, faaliyet konusu, büyüklüğü gibi faktörler bakımından farklılaşsa da genellikle şu aşamalarla gerçekleşir: İç pazarlama aşaması: Bu aşamada işletme kendi iç pazarıyla ilgilenir; ihracat yapmaz. İşletme bu aşamada ihracata ilgi duymaz çünkü diğer işlerle meşguldür ve kapasitesi sınırlıdır. İhracat öncesi aşama: Firma fizibilite çalışması yapmak için araştırma yapar fakat karar vermek için maliyetler, kurlar ve dağıtım kanalları konularında firmanın bilgileri yetersizdir. Deneysel katılım aşaması: Bu aşamada işletme küçük oranlarda ihracat faaliyetlerine başlar. Uluslararasılaşma bakımından fiziksel ve kültürel yetersizlikler vardır. İhracat marjinal ve düzensizdir. Aktif katılım aşaması: İhracat satışlarının artırılması ve faaliyette bulunulan ülke sayısı çeşitlendirilir. Bunun için sistematik bir çaba vardır ve bu girişimleri yürütmek için sabit bir örgüt yapısı kurulur. Bu aşamada ihracat/satış oranı % 10- 39 düzeyindedir. Güçlü katılım aşaması: Bu aşamadaki işletmenin dış pazarlara daha fazla açılmış durumdadır. İşletme iç ya da dış pazarlara yönelik faaliyetleri konusunda ayrım yapmayacak kadar dış pazarlara açılma yeteneği kazanmıştır. İşletmeler bu aşamada lisans anlaşmaları veya doğrudan dış yatırımlarla ilgilenir."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi kapasite seçimini etkileyen faktörlerden biri değildir?",
+      "opts": [
+        "Döviz kuru",
+        "Ölçek ekonomileri",
+        "Talep düzeyi",
+        "Maliyetlerin yapısı",
+        "Finansal olanaklar"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 7 CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi işletmenin yakın (iş) çevre unsurlarından biri değildir?",
+      "opts": [
+        "Müşteriler",
+        "Tedarikçiler",
+        "Rakipler",
+        "Teknoloji",
+        "Sendikalar"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara20.21.pdf",
+      "aciklama": "Unite: 2 İşletmenin yakın çevresindeki unsurlar; müşteriler, tedarikçiler, rakipler, sendikalar ve finans kurumları şeklinde sıralanabilir. NAHTARI"
+    }
+  ]
+}

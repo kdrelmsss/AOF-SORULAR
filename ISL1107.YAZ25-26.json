@@ -1,0 +1,309 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2025-2026",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1107.YAZ25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "“Ağırlıklı olarak tesis ve donanım (araç-gereç) faktörlerine dayalı olarak faaliyet gösteren ve toplam maliyetler içerisinde bu unsurların oranı yüksek olan işletmeler sermaye yoğun işletmelerdir.”\nYukarıdaki cümlede yer alan işletme türü aşağıdaki sınıflandırmalardan hangisinde yer almaktadır?",
+      "opts": [
+        "Üretim Araçlarının Mülkiyetine Göre İşletmeler",
+        "Kullandıkları Üretim Teknolojisine Göre İşletmeler",
+        "Faaliyet Alanlarına Göre İşletmeler",
+        "Hukuki Yapılarına Göre İşletmeler",
+        "Büyüklüklerine Göre İşletmeler"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi Maslow’un ihtiyaçlar hiyerarşisi piramidinde dördüncü basamağı oluşturur?",
+      "opts": [
+        "Kendini gerçekleştirme ihtiyacı",
+        "Fizyolojik ihtiyaçlar",
+        "Güvenlik ihtiyacı",
+        "Sevgi ve bağlanma ihtiyacı",
+        "Saygı görme ihtiyacı"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "İşletme faaliyetlerinde varlıkların ne ölçüde etkin kullanıldığını ölçen oranlar (rasyolar) aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kârlılık oranları",
+        "Öz sermaye oranları",
+        "Kaldıraç oranları",
+        "Faaliyet oranları",
+        "Likidite oranları"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi işletmeleri birleşmeye iten nedenlerden biri değildir?",
+      "opts": [
+        "Finansal nedenler ve vergi avantajı",
+        "Birleşmenin iç büyümeye göre avantajlarının olması",
+        "Faaliyet alanlarını daraltarak uzmanlaşma isteği",
+        "Rekabetin azaltılması",
+        "Büyüklüğün sağladığı avantajlardan yararlanma"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Petrol arıtma tesislerinin genellikle liman kentlerinde kurulması aşağıdaki avantajlardan hangisine yöneliktir?",
+      "opts": [
+        "Teknoloji",
+        "Ulaştırma",
+        "Maliyet",
+        "Fizibilite",
+        "Emek"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdaki işlemlerden hangisi zorlanmış kapasiteyi gösterir?",
+      "opts": [
+        "Gerçek kapasite + zorlama",
+        "Gerçek kapasite + aylak kapasite",
+        "Maksimum kapasite + aylak kapasite",
+        "Normal kapasite + zorlama",
+        "Gerçek kapasite + maksimum kapasite"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi Schumpeter’e göre yeniliğin özelliklerinden biri değildir?",
+      "opts": [
+        "Yeni bir mamulün üretilmesi",
+        "Mevcut teknoloji, teknik veya uygulamayı ortadan kaldırması",
+        "Üretim sürecinin yeni bir düzenlemesinin yapılması",
+        "Yeni bir üretim veya satış yönteminin kullanılmaya başlanması",
+        "Yeni bir ham madde kaynağının bulunması"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi aranmayan mallara yönelik bir örnektir?",
+      "opts": [
+        "Deterjan",
+        "Buzdolabı",
+        "Ayakkabı",
+        "Sigorta poliçesi",
+        "Ekmek"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Çeşitli parçalardan oluşan mamulü tümüyle üretmek yerine bir kısmını başka firmalardan almak, üretim sisteminin hangi temel özelliğini ifade etmektedir?",
+      "opts": [
+        "Sadeleştirme",
+        "Çeşitlendirme",
+        "Uzmanlaşma",
+        "Kapasite esnekliği",
+        "Standartlaşma"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "İşletme ekonomisi literatüründe teknik kapasite aşağıdakilerden hangisi ile nitelendirilmektedir?",
+      "opts": [
+        "Pratik Kapasite",
+        "Ekonomik Kapasite",
+        "Optimum Kapasite",
+        "Aylak Kapasite",
+        "Maksimum Kapasite"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi insan kaynakları seçiminin aşamalarından biri değildir?",
+      "opts": [
+        "İş analizlerinin yapılması",
+        "İnsan kaynaklarının seçimi",
+        "İnsan kaynakları tedariki",
+        "Besleyici yankının elde edilmesi",
+        "İnsan kaynakları planlaması"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Johanson ve Wiedersheim-Paul tarafından geliştirilen Uppsala Modeli’nde uluslararası pazara girişte dört farklı pozisyon ileri sürülmüştür.\nAşağıdakilerden hangisi bu pozisyonlardan biri değildir?",
+      "opts": [
+        "Yurt dışı üretim ya da imalat birimlerinin kurulması aşaması",
+        "İhracat faaliyeti ya da düzensiz olduğu aşama",
+        "Yurt dışı satış temsilciliğinin (şubesinin) kurulması aşaması",
+        "Bağımsız temsilciler (aracılar) yoluyla ihracat aşaması",
+        "Deneysel katılım aşaması"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi yöneticinin karar almaya ilişkin rollerinden biri değildir?",
+      "opts": [
+        "Girişimci",
+        "Kaynak dağıtıcı",
+        "Monitör",
+        "Müzakereci",
+        "Uyuşmazlıkları çözücü"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi iç büyüme şekillerinden biri değildir?",
+      "opts": [
+        "Örgütsel büyüme",
+        "Dikey büyüme",
+        "Ekonomik büyüme",
+        "Fiziksel büyüme",
+        "Sosyal büyüme"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi geleneksel stratejiler ile ilgili doğru bir açıklamadır?",
+      "opts": [
+        "Diğer işletmelerdeki en iyi uygulamaları kendi işletmelerine uyarlamaktır.",
+        "Yeni ürünlerin ortaya çıkarılması konusunda rakiplerini geride bırakarak teknoloji ve piyasa liderliğini ele geçirmek amacıyla yürütülen stratejidir.",
+        "Bu stratejiyi izleyen işletmeler pazarda herhangi bir değişiklik talebi olması durumunda buna uymaya çalışırlar.",
+        "Bu stratejiyi izleyen işletmeler için fırsatları izleme ve bunları değerlendirme temel stratejidir.",
+        "Belirli bir teknolojik yenilikle ilgili bilgi ve tekniği, iş görenlerin işletmeye uyarlamaya çalıştıkları bir stratejidir"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "Mal ve hizmetlerin uygun miktarda, kalitede, fiyatta ve zamanda üretilmesini sağlayacak biçimde, üretim faktörlerinin planlanması, örgütlenmesi, koordine edilmesi ve denetlenmesi işlevlerini kapsayan bir süreç olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "Üretim yönetimi",
+        "Realizasyon",
+        "Planlama",
+        "Organizasyon",
+        "Kaynak yönetimi"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "İşletmenin faaliyette bulunduğu ülkede, merkezî ve yerel resmî makamların ve bunlara bağlı kuruluşların siyasi otoritesini sağladığı ve kullandığı ortam aşağıdakilerden hangisidir?",
+      "opts": [
+        "Teknolojik çevre",
+        "Sosyokültürel çevre",
+        "Politik çevre",
+        "Yasal çevre",
+        "Demografik çevre"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi halkla ilişkilerin özellikleri arasında yer almaz?",
+      "opts": [
+        "İletişim; anlayış, kabul ve iş birliğidir.",
+        "Halkla ilişkiler örgütlere özgü bir faaliyettir.",
+        "Halkla ilişkiler ilgili çevrelere yönelik bir faaliyettir.",
+        "Halkla ilişkiler bir yönetim fonksiyonudur.",
+        "Halkla ilişkiler üretim maliyetlerini en aza indirmeyi amaçlamaktadır."
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "I. Kuruluş yeri seçiminde en önemli konu, bu seçimin ekonomik amaçlara uygun bir yer olmasıdır.\nII. Her işletme, kuruluş yeri açısından değerlendirmeyi, diğer pek çok olgu için söz konusu olduğu gibi, maliyet-kâr ekseninde yapar.\nIII. Doğru kuruluş yerinin seçimi, işletme kurmada öncelik sırasına göre ikincil öneme sahiptir.\nYukarıda işletmenin kuruluş yeri ile ilgili verilen bilgilerden hangisi veya hangileri yanlıştır?",
+      "opts": [
+        "Yalnız III",
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "Yalnız II"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi işletmenin uzak çevresinde yer alan unsurlardan biri değildir?",
+      "opts": [
+        "Sendikalar",
+        "Demografik Çevre",
+        "Uluslararası Çevre",
+        "Sosyokültürel Çevre",
+        "Teknolojik Çevre"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ25.26.pdf"
+    }
+  ]
+}

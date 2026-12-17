@@ -1,0 +1,308 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2021-2022",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi algılama yönetimi sürecini oluşturan unsurlar arasında yer almaz?",
+      "opts": [
+        "Hedef kitlenin değerleri ile uyumlu davranmak.",
+        "Görselliği yönetmek.",
+        "Ölçülebilir standartlar koymak.",
+        "Yeniliği (innovation) yönetmek.",
+        "Verimliliği sağlamak."
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Algılama yönetimi sürecini oluşturan söz konusu unsurları aşağıdaki gibi sıralayabiliriz: -Hedef kitlenin değerleri ile uyumlu davranmak -Ölçülebilir standartlar koymak -Yeniliği (innovation) yönetmek -Görselliği yönetmek"
+    },
+    {
+      "qNum": 2,
+      "q": "Uluslararası çevrenin işletmecilik açısından önemli etki oluşturan boyutları ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Ülkeler arasında serbest ticaret bölgeleri",
+        "Ülkelerin küreselleşme düzeyleri",
+        "Gümrük birlikleri ve ortak pazarlar",
+        "Ticari kaynaklı ambargolar ya da kotalar",
+        "Ekonomik iş birliği anlaşmaları"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Uluslararası çevrenin işletmecilik açısından önemli etki oluşturan boyutlarını şu şekilde sıralayabiliriz: • Ülkeler arasında serbest ticaret bölgeleri • Gümrük birlikleri ve ortak pazarlar • Ticari kaynaklı ambargolar ya da kotalar • Ekonomik iş birliği anlaşmaları. Bu tür oluşumların yanı sıra uluslararası"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi fiyatı uyarlama yöntemlerinden biri değildir?",
+      "opts": [
+        "Coğrafik fiyatlandırma",
+        "İskontolar",
+        "Kişisel fiyatlandırma",
+        "Farklılaştırılmış fiyatlandırma",
+        "Ürün karmasını fiyatlandırma"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "I. Birim maliyet daha düşüktür. II. Teknik yenilikleri izleme kapasitesi yüksektir. III. Satış olanaklarında üstünlüklere sahiptirler. IV. Nüfuz/etki yetenekleri yüksektir. Yukarıdakilerden hangileri işletmelerin büyüme nedenleri arasında yer almaktadır?",
+      "opts": [
+        "II ve IV",
+        "I, II ve III",
+        "I, III ve IV",
+        "II, III ve IV",
+        "I, II, III ve IV"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "İşletmeler şu nedenlerle büyümek isterler: Ham madde teminindeki kolaylık, Birim maliyet daha düşüktür, Teknik yenilikleri izleme kapasitesi yüksektir, Satış olanaklarında üstünlüklere sahiptirler, Nüfuz/etki yetenekleri yüksektir."
+    },
+    {
+      "qNum": 5,
+      "q": "Geliştirmenin tanımı aşağıdakilerden hangisinde doğru verilmiştir?",
+      "opts": [
+        "Bir işin doğru ve usulüne uygun olarak yapılıp yapılmadığını incelemektir.",
+        "Bilinmeyeni bilmek için öğrenmeye yönelik yapılan bilimsel- teknik çalışmaların tümüdür.",
+        "Bilimsel bir gerçeği göstermek, bir yasayı doğrulamak, bir varsayımı kanıtlamak amacıyla yapılan işlemler.",
+        "Suç niteliğinde bulunan bir sorun üzerine ilgili bulunanlara sorular sormaktır.",
+        "Mevcut bilgiyi ya da teknolojiyi iyileştirmek, fonksiyonelliğini artırmaktır."
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "GİRİŞ Araştırma ve geliştirme (AR-GE), bilgi birikimini, iş yapabilme yeteneğini ve ürün geliştirme amacıyla, sistematik olarak yürütülen, yaratıcı çaba ve bu bilgi birikiminin yeni uygulamalarda kullanımıdır. Burada araştırma, bilinmeyeni bilmeye, öğrenmeye yönelik yapılan bilimsel faaliyetlerdir, geliştirme ise, mevcut bilgiyi ya da teknolojiyi iyileştirmek, fonksiyonelliğini artırmaktır. Teknik anlamda Ar-Ge kavramı, yeni bilgi elde etmek veya mevcut bilgileri geliştirme amacıyla sistematik biçimde veri toplama, analiz etme ve yorumlama faaliyetlerini içeren çalışmadır. İşletmeler rekabet güçlerini artırabilmek için sürekli Ar-Ge çalışmalarına ihtiyaç duyarlar. Aksi hâlde başkasının Ar-Ge faaliyetleri sonucunda geliştirilen teknolojileri yüksek fiyata satın alarak üretim süreçlerinde kullanacak ve onları takip (taklit) etmek durumunda kalacaklardır."
+    },
+    {
+      "qNum": 6,
+      "q": "İşletme yönetiminde söz sahibi olmanın ve hiyerarşik yapının içinde yükselmenin belirleyici faktörünün uzmanlık, bilgi, beceri ve yetenek olduğu yönetim türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Fonksiyonel Yönetim",
+        "Ailesel Yönetim",
+        "Siyasal Yönetim",
+        "Profesyonel Yönetim",
+        "Teknik Yönetim"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "I. Anlatma (konferans) yöntemi II. İş rotasyonu III. Komiteler yoluyla eğitim IV. Duyarlılık eğitimi V. Rol oynama Yukarıdakilerden hangileri iş dışı eğitim yöntemleri arasında yer alır?",
+      "opts": [
+        "II ve III",
+        "IV ve V",
+        "I, II ve III",
+        "I, IV ve V",
+        "III, IV ve V"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Üretim faktörlerinde emeğin gelirden aldığı pay olarak nitelenebilecek …………, yaptıkları işin karşılığı olarak çalışanlara ödenen paradır. Maliyet ve gelir kavramları ile ilgili cümlede boş bırakılan yere hangisi getirilmelidir?",
+      "opts": [
+        "kira",
+        "kâr",
+        "rant",
+        "faiz",
+        "ücret"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Üretim faktörlerinde emeğin gelirden aldığı pay olarak nitelenebilecek ücret, yaptıkları işin karşılığı olarak çalışanlara ödenen paradır."
+    },
+    {
+      "qNum": 9,
+      "q": "I. Diyalog ve basit geliştirme II. Teknolojik geliştirme III. Bilimsel geliştirme IV. Rekabet amaçlı geliştirme Yukarıdakilerden hangisi ya da hangileri geliştirme türleri içinde yer alır?",
+      "opts": [
+        "Yalnız I",
+        "II ve III",
+        "II ve IV",
+        "I, II ve III",
+        "II, III ve IV"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Toplumsal kültür içerisinde sorun çözme, bireysellik, yenilik yapma ve benzeri eğilimlerin değer verilen bakış açılarını ortaya koyması durumunda aşağıdaki işletme kurma nedenlerinden hangisi söz konusu olmaktadır?",
+      "opts": [
+        "Yüksek kâr veya kazanç sağlamak.",
+        "Sosyal saygı kazanmak.",
+        "Miras",
+        "Kendi işinin sahibi olmak.",
+        "Başka fırsatların olmayışı."
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Kendi işinin sahibi ya da patronu olma isteği pek çok kişi açısından işletme kurmanın önemli nedenlerinden biridir. Bu noktada kişinin başkalarının emri ya da otoritesi altında çalışma durumunu kabullenmede zorlanması bağımsız iş yapma isteği olarak açığa çıkmakta ve bu da işletme kurma eğiliminde artış olarak uygulamaya yansımaktadır. Bu noktada toplumsal kültür içerisinde sorun çözme, bireysellik, yenilik yapma ve benzeri eğilimlerin değer verilen bakış açılarını ortaya koyması durumunda da kendi işinin sahibi olmak şeklindeki yönelimde artış gözlenmektedir."
+    },
+    {
+      "qNum": 11,
+      "q": "İşletme ekonomisi literatüründe teknik kapasite, ………… kapasite; ekonomik kapasite de …………… kapasite olarak nitelendirilmektedir. Cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "minimum – maksimum",
+        "optimum – maksimum",
+        "maksimum – optimum",
+        "maksimum – minimum",
+        "optimum – optimum"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "İşletme ekonomisi literatüründe teknik kapasite, maksimum kapasite; ekonomik kapasite de optimum kapasite olarak nitelendirilmektedir."
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi kalite kontrolünde örnek muayenesi yönteminin uygulanmasına uygundur?",
+      "opts": [
+        "Otomobil",
+        "Televizyon",
+        "Mobilya",
+        "Buzdolabı",
+        "Çimento"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Örnek muayenesi Bazı ürünlerin tamamının yüzde yüz muayene yöntemi ile kalite kontrolünün yapılması mümkün değildir. Yığın hâlde üretilen gıda, temizlik, inşaat malzemesi veya tekstil ürünlerinin tek tek kontrol edilmesi, pahalı, zaman alıcı hatta bazıları için özellikleri gereği imkânsızdır. Böylesi ürünler, toplam üretimin belirli bir kısmı üzerinde yapılan kalite kontrolü ile muayene edilir. Örneğin üretimin % 2-3-5 gibi bir bölümü kalite kontrolüne tabi tutulur, standartlara uygun olduğu anlaşılırsa, kontrolü yapılmamış bölümün de uygun olduğu kabul edilerek süreç tamamlanır."
+    },
+    {
+      "qNum": 14,
+      "q": "Kredili bir mal ve hizmet satışından doğan alacak haklarının, bu konuda uzmanlaşmış bir finansman kuruluşuna, rücu hakkı olmaksızın satılmasını içeren genellikle orta vadeli ihracat finansmanı yöntemi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Leasing (Finansal kiralama)",
+        "Forfaiting",
+        "Factoring",
+        "Satıcı krediler (Ticari krediler)",
+        "Tahvil"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Forfaiting: Kredili bir mal ve hizmet satışından doğan alacak haklarının, bu konuda uzmanlaşmış bir finansman kuruluşuna, rücu hakkı olmaksızın satılmasını içeren genellikle orta vadeli bir ihracat finansmanı yöntemidir."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi yönetsel roller adı altında yer almaz?",
+      "opts": [
+        "Temsilcilik rolü",
+        "Baskı rolü",
+        "Liderlik rolü",
+        "İrtibat kurma rolü",
+        "Girişimcilik rolü"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Mintzberg ve diğer bazı yazarlar, yöneticilerin rollerini “yönetsel roller” adı altında şu şekilde saymışlardır [3]: Temsilcilik rolü, liderlik rolü, irtibat kurma rolü, bilgi toplama rolü, bilgi dağıtma rolü, sözcülük rolü, girişimcilik rolü, kaynak dağıtımı rolü, problem çözücülük rolü, ara buluculuk rolü."
+    },
+    {
+      "qNum": 16,
+      "q": "Bir işletme, üretim sırasında belirli bir stok kaleminden yılda 15.000 birim kullanmakta ve stokun sipariş maliyetini 50 TL ve stoklama maliyetini de 1,5 TL olarak hesaplamaktadır. Yukarıdaki verilere göre söz konusu stok kalemi için ekonomik sipariş süresi kaç gündür?",
+      "opts": [
+        "10",
+        "15",
+        "18",
+        "24",
+        "30"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi işletmelerde İnsan Kaynakları Planlaması'nın nedenleri arasında yer almaz?",
+      "opts": [
+        "İş gücü maliyetlerinde artış",
+        "Teknolojide yaşanan sürekli gelişmeler",
+        "Yönetim değişikliği",
+        "Yasal ve politik gelişmeler",
+        "Ekonomik ve sosyal krizler"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "İşletmelerde İK Planlaması işgücü maliyetinin giderek artması, teknolojide yaşanan sürekli gelişmeler, hızlı toplumsal ve kültürel gelişmeler, yasal ve politik gelişmeler, ekonomik ve sosyal krizler nedeniyle yapılır."
+    },
+    {
+      "qNum": 18,
+      "q": "I. Özel İşletmeler II. Kamu İşletmeleri III. Kooperatifler IV. Karma İşletmeler V. Yabancı Sermayeli İşletmeler Yukarıdakilerden hangisi ya da hangileri üretim araçlarının mülkiyetine göre işletmeler arasında yer almaz?",
+      "opts": [
+        "Yalnız III",
+        "I ve II",
+        "I, II ve IV",
+        "III, IV, V",
+        "I, III, IV ve V"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Üretim araçlarının mülkiyetine göre işletmeler; özel işletmeler, kamu işletmeleri, karma işletmeler ve yabancı sermayeli işletmeler olarak ayrılır."
+    },
+    {
+      "qNum": 19,
+      "q": "Tek Düzen Muhasebe Sistemi’nde 2. grupta yer alan hesaplar aşağıdakilerden hangisidir?",
+      "opts": [
+        "Dönen varlıklar",
+        "Kısa vadeli borçlar",
+        "Öz kaynaklar",
+        "Duran varlıklar",
+        "Uzun vadeli borçlar"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Dış pazarlara açılmak isteyen işletmelerin izledikleri ikinci grup giriş stratejileri, üretim ve pazarlama tesisi kurmak için yerel işletmelerle ortaklaşa hareket etmektir. Yukarıdaki verilen açıklama uluslararasılaşma stratejilerinden hangisini tanımlamaktadır?",
+      "opts": [
+        "Franchising",
+        "Dış Satım (İhracat)",
+        "Hisse Senedi Yatırımları",
+        "Doğrudan Dış Yatırımlar",
+        "Ortak Girişim (Joint Venture)"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.Büt21.22.pdf",
+      "aciklama": "Ortak Girişim: Dış pazarlara açılmak isteyen işletmelerin izledikleri ikinci grup giriş stratejileri, üretim ve pazarlama tesisi kurmak için yerel işletmelerle ortaklaşa hareket etmektir. CEVAP AN NAHTARI 11. C 12. Iptal13. E 14. B 15. B 16. D 17. C 18. A 19. D 20. E"
+    }
+  ]
+}

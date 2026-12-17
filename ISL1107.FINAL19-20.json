@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2019-2020",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1107.Final19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi işletmelerin uluslararasılaşmasının nedenlerinden biri değildir?",
+      "opts": [
+        "İç rekabetin baskısından kurtulma arzusu",
+        "Yerel pazarın doyması ile yabancı niş pazarlara açılma isteği",
+        "Ölçek ekonomilerden yararlanarak maliyetleri düşürme",
+        "Dış piyasada kullanılabilecek kapasitenin olması",
+        "Nitelikli personelden yararlanma arzusu"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 2,
+      "q": "İşletmeler kendi iç kaynakları yeterli olmadığı zaman, dış kaynaklardan yararlanma yoluna giderek büyüme gerçekleştirirse bu ne tür bir büyümedir?",
+      "opts": [
+        "Dış büyüme",
+        "Yatay büyüme",
+        "Dikey büyüme",
+        "İç büyüme",
+        "Geriye doğru dikey birleşme"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi işletmelerin büyüme nedenlerinden biri değildir?",
+      "opts": [
+        "Çalışma tatminini artırma",
+        "Birim maliyetin daha düşük olması",
+        "Ham madde teminindeki kolaylık",
+        "Teknik yenilikleri izleme kapasitesinin yüksek olması",
+        "Satış olanaklarında üstünlüklere sahip olma"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi stratejik ittifakların oluşma nedenlerinden biri değildir?",
+      "opts": [
+        "Müşteri ihtiyaçlarının ve tercihlerinin benzeşmesi",
+        "Küresel üretimde ölçek ekonomisinden yararlanmak",
+        "Uluslararası ticaret engellerinin azaltılması",
+        "Üretim yeri seçimi ve ürün dolaşımının kolaylaştırılması",
+        "Bölgesel birleşmelerden yararlanmak"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi yeni bir ürünün üretilmesinde rakiplerini geride bırakarak teknoloji ve piyasa liderliğini ele geçirmek amacıyla yürütülen stratejidir?",
+      "opts": [
+        "Savunmaya yönelik strateji",
+        "Saldırgan yenilik stratejisi",
+        "Taklitçi strateji",
+        "Bağımlı strateji",
+        "Geleneksel strateji"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 13 - mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdaki yönetim teorilerinden hangisi örgütleri mekanik sistemler olarak görüp insan unsurunu ikinci planda bırakmıştır?",
+      "opts": [
+        "Davranışçı Yönetim Yaklaşımı",
+        "Modern Yönetim Yaklaşımı",
+        "Postmodern Yönetim Yaklaşımı",
+        "Klasik Yönetim Yaklaşımları",
+        "Neoklasik Yönetim Yaklaşımı"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 8 Örgütleri mekanik sistemler olarak gören klasik yönetim anlayışı, insan unsurunu ikinci planda bırakarak bu sistemin işletilmesi için gereken ilke ve prensipler üzerinde durmaktadır."
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi işletmelerin yakın iş çevresinde yer almaz?",
+      "opts": [
+        "Müşteriler",
+        "Tedarikçiler",
+        "Sendikalar",
+        "Rakipler",
+        "Politik çevre"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi işletmelerde kullanılan işbaşı eğitim yöntemlerinden biridir?",
+      "opts": [
+        "Anlatma Yöntemi",
+        "Panel",
+        "Seminer",
+        "Yetki devri yoluyla eğitim",
+        "Pratik çalışma"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 12 -"
+    },
+    {
+      "qNum": 9,
+      "q": "İşletmenin faaliyet konusu mal ya da hizmetleri üretebilmesi için gerekli araç gereç, makine ve teçhizatın seçimi ve yerleştirilmesine ilişkin çabaların tamamı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ekonomik araştırma",
+        "Sosyal araştırma",
+        "Finansal araştırma",
+        "Yasal araştırma",
+        "Teknik araştırma"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi işletme bilim dalının, insan unsurunun davranışını anlamada yararlandığı bilim dallarından biri değildir?",
+      "opts": [
+        "Hukuk",
+        "Sosyoloji",
+        "Psikoloji",
+        "Antropoloji",
+        "Örgütsel davranış"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi işletmeleri yenilik yapmaya zorlayan nedenlerden biri değildir?",
+      "opts": [
+        "Mal ve hizmetlerin ömrünün kısalması",
+        "Rekabetin azalması",
+        "Ülkeler arası sınırların gevşemesi",
+        "Üretim girdilerindeki farklılaşma",
+        "Tüketicilerin gelirlerinin artması"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 13 Bir işletmeyi yenilik yapmaya zorlayan nedenler şunlardır: Araştırma kurumları ve çalışanlarının sayısındaki artış, mal ve hizmetlerin ömrünün kısalması, yeniliğin uygulamaya konulma süresinin kısalması, ülkeler arası sınırların gevşemesi, otomasyon uygulamalarının yaygınlaşması, üretim girdilerindeki farklılaşma, rekabetin artması, tüketicilerin artan gelirleri."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdaki stok kontrolü yöntemlerinden hangisinde stoklar belli aralıklarla, bu konuda deneyimli bir görevli tarafından gözden geçirilir?",
+      "opts": [
+        "Çift Kutu Yöntemi",
+        "Gözle Kontrol Yöntemi",
+        "ABC Yöntemi",
+        "Sabit Sipariş Miktarı Yöntemi",
+        "Ekonomik Sipariş Miktarı Yöntemi"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 9 Gözle kontrol yöntemi Stoklar belli aralıklarla, bu konuda deneyimli bir görevli tarafından gözden geçirilir. Belirli bir düzeyin altına inmiş stok kalemleri için sipariş verilir. Özellikle küçük üretim işletmelerinde, perakende satış mağazalarında, gıda marketlerinde, gözle kontrol yöntemi sıklıkla uygulanan bir yöntemdir."
+    },
+    {
+      "qNum": 13,
+      "q": "Belediye ekmek fabrikası, üretim araçlarının mülkiyetine göre hangi tür işletmedir?",
+      "opts": [
+        "Sosyal güvenlik kuruluşu",
+        "Döner sermayeli işletme",
+        "Özel bütçeli devlet işletmesi",
+        "Yerel yönetim işletmesi",
+        "Özel işletme"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi işletmelerde pratik kapasiteyi artırma yollarından biri değildir?",
+      "opts": [
+        "İş yöntemlerini iyileştirmek",
+        "İleri teknoloji kullanmak",
+        "İşgörenlerin sayısını artırmak",
+        "Üretim süreçlerini iyileştirmek",
+        "Standardizasyona dikkat etmek"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 15,
+      "q": "Genel anlamda bir faaliyet, hareket ya da davranışın amacına ulaşma derecesini niteleyen kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "Etkinlik",
+        "Verimlilik",
+        "Üretkenlik",
+        "Kârlılık",
+        "Başarı"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi üretim yöntemine göre üretim tiplerinden biri değildir?",
+      "opts": [
+        "Birincil üretim",
+        "Standartlaştırılmış üretim",
+        "Analitik üretim",
+        "Sentetik üretim",
+        "Montaj üretimi"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 9 -"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi ürün yaşam sürecinin olgunluk safhasında karşılaşılan durumlardan biri değildir?",
+      "opts": [
+        "Aşırı rekabet ortaya çıkar.",
+        "Küçük işletmeler güçlerini kaybederler.",
+        "Satışlar yavaş yavaş yükselir.",
+        "Pazarın büyüme hızı düşer.",
+        "Kâr oranı azalır."
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 10 Olgunluk safhası: Bu safhada aşırı rekabet vardır. Küçük işletmeler güçlerini kaybederler. Pazarın büyüme hızı düşer. Kâr oranı azalır. Doyma safhası: Bu safhada pazarın özellikleri değişir. Pazara girme güçleşir."
+    },
+    {
+      "qNum": 18,
+      "q": "İşletmenin tam kapasite üretim hacminin üzerine çıkmasına ne ad verilir?",
+      "opts": [
+        "Maksimum kapasite",
+        "Teknik kapasite",
+        "Aşırı (Zorlanmış) kapasite",
+        "Optimum kapasite",
+        "İşletme kapasitesi"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 19,
+      "q": "Yöneticinin aşağıdaki rollerinden hangisi, yöneticinin kendisinde toplanan bilginin büyük bir bölümünü ilgili kişilerle paylaşması gerekliliğini ortaya koymaktadır?",
+      "opts": [
+        "Monitör",
+        "Girişimci",
+        "Dağıtıcı",
+        "Uyuşmazlıkları çözücü",
+        "Resmî konuşmacı"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 8 Dağıtıcı rolü ise, yöneticinin kendisinde toplanan bilginin büyük bir bölümünü ilgili kişilerle paylaşması gerekliliğini ortaya koymaktadır. Bu kapsamda yöneticiler önemli ve gerekli bilgileri iş gruplarındaki çalışanlara aktarırlar. Bilginin doğasına bağlı olarak yöneticiler bazen de ilgili bilginin iş gruplarına ulaşmasına engel olurlar. En önemlisi yöneticiler sorumlulukları altındaki kişileri, işlerini etkili ve verimli bir şekilde yapabilmeleri için ihtiyaç duydukları bilgi ile donatmak zorundadırlar. CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi oryantasyon programının konusu değildir?",
+      "opts": [
+        "Çalışma arkadaşlarına uyum ve çalışma ortamının benimsetilmesi",
+        "Alacağı görevin niteliğini ve kendinden ne beklendiğinin açıkça belirtilmesi",
+        "Verilen görevi başarabilecek bilgi ve beceriye sahip olduğuna dair moral verilmesi",
+        "Gerekli malzeme ve araçların tedarik edilmesi",
+        "Örgüt kurallarının ve şirket kültürünün net bir şekilde anlatılması"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final19.20.pdf",
+      "aciklama": "Unite: 12 NAHTARI"
+    }
+  ]
+}

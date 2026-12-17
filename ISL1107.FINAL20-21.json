@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2020-2021",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1107.Final20.21.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Âtıl kapasitenin bulunmaması durumunda çalışma derecesi kaçtır?",
+      "opts": [
+        "Çalışma Derecesi < 1",
+        "Çalışma Derecesi = 1",
+        "Çalışma Derecesi = 0",
+        "Çalışma Derecesi < 0",
+        "Çalışma Derecesi > 1"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 2,
+      "q": "İşletmenin faaliyetlerinden etkilenen ve bu faaliyetleri etkileyen en önemli çevre unsuru aşağıdakilerden hangisidir?",
+      "opts": [
+        "Müşteriler",
+        "Çalışanlar",
+        "Tedarikçiler",
+        "Satıcılar",
+        "Rakipler"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 2 mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdaki becerilerden hangisi uzmanlaşma sağlanmış bir alanda bilgi, yetenek ve deneyime sahip olunmasını ve bu bilginin uygulamaya yansıtılmasını ifade etmektedir?",
+      "opts": [
+        "Teknik yetenek",
+        "Beşerî yetenek",
+        "Kavramsal yetenek",
+        "Sosyal yetenek",
+        "Stratejik yetenek"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 8 Teknik Beceriler Uzmanlaşma sağlanmış bir alanda bilgi, yetenek ve deneyime sahip olunması ve bu bilginin uygulamaya yansıtılması ile teknik beceriler ortaya çıkmaktadır. Teknik beceriler, yöneticilerin belirli bir konu ya da alanda söz konusu araç, teknik, usul ya da işlemlere ilişkin bilgilerini uygulamaya geçirmelerini sağlar. Bu beceriler genellikle öğretilebilir becerilerdir. Dolayısıyla bu tür beceriler gerektiğinde ilgili çalışanlara kazandırılabilir. Mali tablolar hazırlama, bilgisayar programlama, bir inşaatın tasarımını gerçekleştirme, ya da pazar araştırması raporu hazırlama teknik beceri gerektiren konulara örnek olarak verilebilir. Bu doğrultuda örneğin cerrahlar, sekreterler, otomotiv işçileri ve bilgisayar programcıları teknik becerilerini yaptıkları işte her gün kullanmaktadırlar. Teknik beceriler özellikle alt düzey yöneticiler için son derece önemlidir. Çünkü alt düzey yöneticiler, işletmenin ürün ya da hizmetini doğrudan üretmekle görevli çalışanlara en yakın çalışan yönetici grubudur. Alt düzey yöneticiler, görev yaptıkları bölüm içerisindeki özel üretim ya da faaliyete ilişkin araç, teknik ve yöntemlerine hâkim olmak zorundadırlar. Böylelikle hem yeni çalışanların işe alıştırma eğitimlerini gerçekleştirebilir hem de çalışanların sorunları çözmelerine yardımcı olabilirler. Teknik beceriler ayrıca alt düzey yöneticilerin, çalışanlar tarafından çözülemeyen sorunların üstesinden gelmelerini de sağlamaktadır. Tüm bu içerik, yönetsel hiyerarşik bütün içerisinde aşağıdan yukarıya doğru ilerlendikçe teknik becerilerin öneminin azaldığı anlamını taşımaktadır."
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi bir paydaş grubu olarak çalışanların amaçlarından biri değildir?",
+      "opts": [
+        "Yüksek ücret",
+        "İş garantisi",
+        "Sosyal haklar",
+        "Takdir",
+        "Kaliteli ürünü uygun fiyatla almak"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 2 Çalışanlar, öncelikle yüksek ücret, daha sonra bir iş garantisi, iyi çalışma koşulları, yükselme, takdir ve ödüllendirme olanaklarını arzu ederler. Bu amaçların işletmenin ekonomik amaçları ile çelişir nitelikte olduğu açıktır. Çünkü bu amaçların gerçekleştirilmesi için kullanılacak kaynaklar, işletmenin ekonomik amaçlarının gerçekleşme derecesini düşürecektir. Ancak bu amaçlar, çalışanların verim ve moralini yükselterek, toplam performansı olumlu bir şekilde etkileyecektir. Ayrıca teşvikli ücret sistemleri ile üretim ve satılan mallara ilişkin bir prim sistemi geliştirilmesi bu amaçların ekonomik amaçlarla uyumlaştırılmasını sağlayacaktır. Bunun yanı sıra çalışanların eğitim geliştirme faaliyetleriyle meslekte ilerlemelerinin sağlanması da bu sürece katkı sağlayacak diğer bir önemli konudur."
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi yöneticinin kişiler arası rollerinden biri değildir?",
+      "opts": [
+        "Mevki sahibi",
+        "Birinci adam",
+        "Monitör",
+        "Lider",
+        "Bağlantı kurucu"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 8 Kişiler Arası Roller Yöneticinin doğrudan biçimsel yetkisinden kaynaklanan bu roller, diğer işletme üyeleri ve işletme dışındaki ilgili kişilerle ilişkileri kapsamaktadır. Daha önce açıklanan beşerî becerilerle son derece yakından ilişkili bu roller, mevki sahibi (birinci adam), lider ve bağlantı kurucu rolleri şeklinde ortaya çıkmaktadır. Mevki sahibi rolü, yöneticinin işletme içerisinde bulunduğu mevki nedeniyle yer alması gereken tören ve sembolik faaliyetlere dikkat çekmektedir. Biriminin en yetkili kişisi olarak yöneticiler, doğası gereği törensel birtakım faaliyetlere katılmak zorundadırlar. Örneğin yöneticiler sosyal faaliyetlere katılmak ya da gelen misafirleri ağırlamak durumunda kalabilirler. Birimdeki bir çalışanın yüksek performans nedeniyle aldığı bir ödül ona muhtemelen birim yöneticisi tarafından takdim edilecektir. Bu tür faaliyetler içinde yer aldıklarında yöneticiler, mevki sahibi ya da birinci adam rolünü gerçekleştirmektedirler. Lider rolü, motivasyon, iletişim ve etkileme çabalarıyla çalışanlarla yakın ilişki oluşturulmasını içermektedir. Yöneticiler başında bulundukları birimin başarı ya da başarısızlığının nihai sorumlusu olduklarından, bu başarıyı gerçekleştirmek için birlikte çalıştıkları gruba liderlik etmek zorundadırlar. Bu sıfatla yöneticiler, çalışanları ile birlikte ve onlar aracılığı ile örgütsel amaçlara ulaşmak için çaba gösterirler. Yöneticilerin kişilerarası rollerinin sonuncusu olan bağlantı kurucu rolü, yöneticinin hem işletme içerisinde diğerleri ile birlikte çalışırken kurmaları gereken temasa hem de işletme dışındaki taraflarla olumlu ilişkiler oluşturabilmelerinin gerekliliğine dikkat çekmektedir. Yöneticiler önemli örgütsel konulara hassasiyet göstererek hem kurum içinde hem de kurum dışında kurumsal amaçların gerçekleştirilmesini kolaylaştırıcı şebekeler kurmalıdırlar."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi temel araştırmanın tanımıdır?",
+      "opts": [
+        "Ürün ve üretim süreçleri üzerinde yapılan ve yeni bilgilerin elde edilmesini sağlayan çalışmalar",
+        "Üretilmiş olanları büyük ölçüde iyileştirmeye yönelik sistemli çalışmalar",
+        "Dönemin dokümanlarını dikkatlice okuyarak problemi anlama çalışmaları",
+        "Bir grubun davranışını doğrudan gözlemleyerek bu gruba ilişkin betimleme yapma çalışmaları",
+        "Yeni bilgi, teknik ve yöntem geliştirmek amacıyla yürütülen araştırmalar"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 13 Temel araştırma: Temel araştırma var olan bilgiye yenilerini katmaktır. Temel araştırma; ticari bir amaç gütmek yerine, bilim ve teknolojiye objektif esaslar getirmeyi ve bilimin sınırlarını genişletmeyi amaçlayan bilimsel çaba olarak tanımlanabilir [8]. Temel araştırmalar yeni bilgi, teknik ve yöntem geliştirmek amacıyla yürütülen araştırmalardır. Temel araştırma, incelenen konunun anlaşılması ve tam bilginin üretilmesi amacıyla yapılır."
+    },
+    {
+      "qNum": 7,
+      "q": "I. Uygulamalı Araştırma II. Gözlem Yapma III. Deneysel Araştırma Yukarıdakilerden hangisi ya da hangileri işletmelerdeki araştırma yöntemler arasında yer alır?",
+      "opts": [
+        "I, II ve III",
+        "II ve III",
+        "I ve III",
+        "Yalnız III",
+        "I ve II"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 13 Araştırma türleri şunlardır: Temel araştırma, uygulamalı araştırma, deneysel araştırma."
+    },
+    {
+      "qNum": 8,
+      "q": "Belirli nitelikleri ya da markaları nedeniyle tüketicilerin satın almak için özel çaba harcamaktan çekinmedikleri tüketim malı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Aranmayan mallar",
+        "Beğenmeli mallar",
+        "Özellikli mallar",
+        "Kolayda mallar",
+        "Donatım mallar"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 10 Özelliği Olan Mallar: Belirli nitelikleri ya da markaları nedeniyle tüketiciler bu malları satın almak için özel çaba harcamaktan kaçınmazlar. Tüketiciler bu ürünlere ilişkin tüm bilgilere sahiptirler ve ele geçirmek isterler. Bu ürünlere örnek olarak bazı ilaçlar, giysiler, yiyecekler, fotoğraf araç ve gereçleri sayılabilir."
+    },
+    {
+      "qNum": 9,
+      "q": "I. Borçlar – öz sermaye oranı II. Hassas oran III. Cari oran IV. Kaldıraç oranı Yukarıdaki oranlardan hangisi ya da hangileri likidite oranları grubunda yer alır?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve IV",
+        "II ve III",
+        "III ve IV"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 11 Likidite oranları Bir işletmenin kısa vadeli yükümlülüklerini ödeyebilme yeteneğini ölçmekte kullanılan bu oranlar, temelde dönen varlık kalemleri ile kısa vadeli borçları, dönen varlıkların likit niteliklerini de dikkate alarak farklı derecelerde karşılaştırmaktadır. Bu oranlardan ilki, cari orandır ve şöyle hesaplanır. Cari Oran = Dönen varlıklar / Kısa vadeli borçlar Cari rasyo, özellikle işletmeye borç verenler tarafından dikkate alınan ve bu nedenle çok kullanılan bir orandır. Genel olarak cari rasyonun 2 veya civarında olmasının yeterli olduğu kabul edilir. Likidite durumunu ölçen oranlardan bir diğeri de nakde dönüştürülmesi diğer varlıklara göre daha uzun zaman alan stokları, dönen varlıklar içinden çıkararak hesaplama yapan ve hassas oran ya da asit test oranı olarak adlandırılan ölçüdür [2]. Hassas Oran = (Dönen varlıklar – Stoklar) / Kısa vadeli borçlar Bu ölçü, kısa vadeli borçların ödenmesi konusunda stokları hariç tutup, hazır değerleri, menkul varlıkları ve alacakları hesaba kattığından, cari rasyoya göre daha hassastır ve bu nedenle 1 civarında olması yeterli kabul edilmektedir."
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi yatay büyüme şeklidir?",
+      "opts": [
+        "Dış büyüme",
+        "Ürün farklılaştırması",
+        "Dikey büyüme",
+        "Dairesel büyüme",
+        "Çapraz büyüme"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi sınırlı hizmet veren toptancılar arasında yer almaz?",
+      "opts": [
+        "Öde götür toptancıları",
+        "Kamyonlu toptancılar",
+        "Masa başı toptancıları",
+        "Komisyoncu",
+        "Raf toptancıları"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 10 Tüccar toptancı: Tüccar toptancı başlıca işi toptancılık olan bağımsız bir işletmedir ve dağıtılacak olan ürünün sahipliğini alır. Bu tür işletmeler tam hizmet veren toptancılar ve sınırlı hizmet veren toptancılar olarak iki gruba ayrılır. • Tam Hizmet Veren Toptancılar: Bütün toptancılık faaliyetlerini yerine getiren bağımsız tüccar toptancılardır. • Sınırlı Hizmet Veren Toptancılar: Bazı pazarlama hizmetleri sunan ve bu hizmetlerde uzmanlaşan bağımsız tüccar toptancılardır. Bunlar, öde götür toptancıları, kamyonlu toptancılar, masa başı toptancıları, raf toptancıları, üretici kooperatifleri şeklinde sınıflandırılabilir."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi ekonomik ve hukuki bağımsızlığı kaybettiren birleşmelerdendir?",
+      "opts": [
+        "Centilmenlik anlaşması",
+        "Tröst",
+        "Konsorsiyum",
+        "Kartel",
+        "Holding"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 5 Ekonomik ve Hukuki Bağımsızlığı Kaybettiren Birleşmeler: İşletmelerin ekonomik ve hukuki bağımsızlıkları tamamen ortadan kalkarak işletmeler yeni bir tüzel kişilik altında faaliyette bulunurlar. Tröst: İki veya daha fazla işletmenin ekonomik çıkarları için, hukuksal ve ekonomik bağımsızlıklarını yitirerek, sermaye ve yönetimlerini birleştirmeleri şeklinde gerçekleşen birleşmedir. Tröst türleri vardır: Ünit tröstleri, yatırım tröstleri, oy tröstleri. Tam birleşme: Tam birleşmeler genellikle büyük işletmelerin küçük işletmeleri satın almasıyla gerçekleşen birleşme türüdür."
+    },
+    {
+      "qNum": 13,
+      "q": "............................., kurumun insan zihnindeki çağrışımları, kurumla ilgili hisler, algılama biçimleri ve izlenimlerin olumlu veya olumsuz görüntüleridir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Kurumsal imaj",
+        "Kurumsal kimlik",
+        "Kurumsal kültür",
+        "Kurumsal itibar",
+        "Kurumsal yapı"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 14 Kurumsal imaj, kurumun insan zihnindeki çağrışımları, kurumla ilgili hisler, algılama biçimleri ve izlenimlerin olumlu veya olumsuz görüntüleridir. İmaj, insan zihninde oluşan resim veya sembolik anlamlardır"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi yönetsel roller adı altında yer almaz?",
+      "opts": [
+        "Temsilcilik rolü",
+        "Baskı rolü",
+        "Liderlik rolü",
+        "İrtibat kurma rolü",
+        "Girişimcilik rolü"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 14 Mintzberg ve diğer bazı yazarlar, yöneticilerin rollerini “yönetsel roller” adı altında şu şekilde saymışlardır [3]: Temsilcilik rolü, liderlik rolü, irtibat kurma rolü, bilgi toplama rolü, bilgi dağıtma rolü, sözcülük rolü, girişimcilik rolü, kaynak dağıtımı rolü, problem çözücülük rolü, ara buluculuk rolü."
+    },
+    {
+      "qNum": 15,
+      "q": "Müşterilere sağlanan mal ve hizmet akışından elde edilen varlık akışı aşağıdakilerden hangisi ile ifade edilir?",
+      "opts": [
+        "Maliyet",
+        "Gelir",
+        "Kâr",
+        "Rant",
+        "Faiz"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdaki kavramlardan hangisi kişilerin sahip oldukları para ile mal ve hizmetlerden yararlanabilme düzeyini ifade eder?",
+      "opts": [
+        "Yaşam standardı",
+        "Yaşam kalitesi",
+        "Tüketim",
+        "Fayda",
+        "Tatmin"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi bir işletmenin fiilî üretim miktarı ile maksimum üretim arasındaki ilişkiyi gösteren kapasite türüdür?",
+      "opts": [
+        "Aşırı kapasite",
+        "Normal (pratik) kapasite",
+        "Teorik kapasite",
+        "Ekonomik kapasite",
+        "Teknik veya mühendislik kapasitesi"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 7 Teknik veya mühendislik kapasitesi: Bir işletmenin fiilî üretim miktarı ile maksimum üretim arasındaki ilişkiyi gösteren kapasitedir [12]. Bu yaklaşıma göre kapasite, maliyetler ve üretim göz önüne alınmadan bir işletmenin birim zamanda üretebileceği maksimum ürün miktarını gösterir."
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi seçim sürecinde aranan niteliklere uygun kişilerin belirlenmesi ve bunlar arasından en iyisinin seçilmesinde uygulanacak aşamalardan biri değildir?",
+      "opts": [
+        "İş analizi",
+        "Başvuruların kabulü",
+        "Ön eleme",
+        "Ön görüşme",
+        "Mülakat"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 12 Seçim sürecinde aranan niteliklere uygun kişilerin belirlenmesi ve bunlar arasından en iyisinin seçilmesi aşağıdaki aşamalarda gerçekleşir: Başvuruların kabulü: Bu aşamada, açık pozisyon için iş şartları ve temel vasıflara göre başvurular kabul edilir. İş gereklerini karşılamayanların başvuruları zaman kaybetmemek için kabul edilmez. Ön eleme: Öz geçmiş elemesinden geçen adayları ön görüşmeye davet etmeden önce gerçekleştirilen telefon görüşmesidir. Telefon görüşmesi gereksiz bürokrasi azaltır. Adayın iletişim yeteneği ve işe ilgisi ölçülür. Ön görüşme: Genellikle İKP departmanında çalışan bir yetkili tarafından yapılan kısa görüşmelerdir. Ön görüşmede, ayrıntılara girmeden aranan niteliklere sahip olmayan adaylar elenir; elenmeyenlere başvuru formu doldurtulur. İşe giriş testleri: Ön görüşmeyi geçen adaylara bazı genel ve mesleki bilgi ve beceri testleri uygulanır. Testin amacı, kişisel özellik ve yeteneklerin ölçülmesi için objektif veriler sağlamaktır. Mülâkat: Adayın belli bir pozisyon için uygun olup olmadığını belirlemek amacıyla yapılan bir seçim yöntemidir [9]. Mülâkatın üç temel amacı vardır. İlki adayın görev için doğru kişi olup olmadığını belirlemek, ikincisi adaya işin kendisi için uygun olup olmadığını değerlendirme olanağı tanımak, üçüncüsü olumlu bir işletme imajı oluşturmaktır. Referans kontrolü: Son kararı vermeden önce adayın verdiği bilgilerin doğruluğunu belirlemedir. Sağlık kontrolü: İşe alma kararı vermeden önce, adayın sağlık kontrolü yapılarak işin fiziksel ve sağlık gereklerini karşılayıp karşılayamadığı tespit edilir. İş teklifi: İşe alınacak kişi belirlendikten sonra başvuru sahibi, kendisine iş teklifi yapılmak üzere tekrar görüşmeye çağrılır. İş teklifi, sözlü ya da yazılı olabilir. İşe yerleştirme: İşe alınmasına karar verilen işgören işletmeye alınır ve belirli bir süre deneme çalışması için işe yerleştirilir [10]. Bu deneme sürecinde işgörenin yeteneğini ortaya koyma ve işletme ile bütünleşmesi için fırsat tanınır. Deneme süresi tamamlanan işgören değerlendirmeye alınır."
+    },
+    {
+      "qNum": 19,
+      "q": "Stok kontrolü sürecinde kullanılan yöntemlerin en büyük sorunu aşağıdakilerden hangisidir?",
+      "opts": [
+        "Fiyat",
+        "Maliyet",
+        "Belirsizlik",
+        "Enflasyon",
+        "Faiz"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 9 Ekonomik sipariş miktarı yöntemi Uygulanan stok kontrol yöntemlerinin en büyük sorunu belirsizliktir. Eğer belirsizliğin olmadığı kabul edilir ve bazı varsayımlardan hareket edilirse, bu konuda geliştirilen matematik modellerin uygulanması mümkün olmaktadır. Ekonomik sipariş miktarı yöntemi de, stok kaleminin bir dönemlik tüketiminin bilindiği, tedarik süresinin değişmediği ve verilen sipariş miktarının aynı kaldığı varsayımları altında bir model geliştirmiştir CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "İhtiyaç duyulan insan kaynağı özelliklerinin panolara asılıp ilan edilerek iç kaynaklardan yararlanma yöntemi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Terfi",
+        "İç duyurular",
+        "Nakil",
+        "İş zenginleştirme",
+        "Tayin"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.Final20.21.pdf",
+      "aciklama": "Unite: 12 İç duyurular: Bu yöntemde ihtiyaç duyulan insan kaynağı özellikleri panolara asılarak ilân edilir ve bu yolla işletmede çalışan işgörenlerin başvurusu sağlanır. NAHTARI"
+    }
+  ]
+}

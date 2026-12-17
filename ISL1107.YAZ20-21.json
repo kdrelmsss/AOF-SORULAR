@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2020-2021",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi oryantasyon programının konusu değildir?",
+      "opts": [
+        "Çalışma arkadaşlarına uyum ve çalışma ortamının benimsetilmesi",
+        "Alacağı görevin niteliğini ve kendinden ne beklendiğinin açıkça belirtilmesi",
+        "Verilen görevi başarabilecek bilgi ve beceriye sahip olduğuna dair moral verilmesi",
+        "Gerekli malzeme ve araçların tedarik edilmesi",
+        "Örgüt kurallarının ve şirket kültürünün net bir şekilde anlatılması"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 12"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdaki ihtiyaçlardan hangisi kişisel bütünlükle ilişkilidir?",
+      "opts": [
+        "Fizyolojik ihtiyaçlar",
+        "Güvenlik ihtiyaçları",
+        "Sevgi ve bağlanma ihtiyacı",
+        "Saygı görme ihtiyacı",
+        "Kendini gerçekleştirme ihtiyacı"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 3,
+      "q": "I. Yayılabilme özelliği II. Daha geniş ifade gücü III. Bireysel olma özelliği Yukarıdakilerden hangisi ya da hangileri reklamın karakteristik özelliklerindendir?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "Yalnız I",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 10 Reklamın karakteristik özellikleri [19]: • Yayılabilme Özelliği • Geniş Kitleye Sunulabilme Özelliği • Daha Geniş İfade Gücü • Bireysel olmama özelliğ"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi İKY’nin yerine getirmesi gereken işlevlerden biri değildir?",
+      "opts": [
+        "Kurumsal yayınların kaynağı olmak",
+        "İş analizi yapmak",
+        "Performansı ölçmek ve değerlendirmek",
+        "Ödüllendirmek",
+        "Motivasyonlarını artırmak"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 12 mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Tedarik edilecek malzemenin, işletmenin üretmeyi planladığı ürünün niteliği ile uyumlu olması, aşağıdaki uygunluk kriterlerinden hangisi ile ifade edilmektedir?",
+      "opts": [
+        "Fiyat",
+        "Zaman",
+        "Kaynak",
+        "Kalite",
+        "Miktar"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 9 Kalite uygunluğu Tedarik edilecek malzemenin, işletmenin üretmeyi planladığı ürünün kalitesi ile uyumlu olması gerekir."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi halkla ilişkiler politikasına ilişkin programlar doğrultusunda uygulanan faaliyetlerden biri değildir?",
+      "opts": [
+        "Fon tedariki",
+        "Medya ile ilişkiler",
+        "Çalışanların motive edilmesi",
+        "Eğitim vermek",
+        "Kulis ve lobicilik"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 14 Halkla ilişkiler politikası çerçevesinde hazırlanacak programlar bir süreç şeklinde gerçekleşir. Söz konusu süreçte yerine getirilecek faaliyetler şunlardır: Fon tedariki, medya ile ilişkiler, gerekli malzeme ve araçların tedariki, yayın işlerini yürütmek, eğitim vermek, özel gün, sergi, toplantı, seminer ve konferans düzenlemek, kulis ve lobicilik"
+    },
+    {
+      "qNum": 7,
+      "q": "I. Çalışanların sayısı II. Üretim kapasitesi III. Pazar yapısı Yukarıdakilerden hangisi ya da hangileri işletmelerde sayısal (niceliksel) büyüklük ölçütleri olarak kullanılmaktadır?",
+      "opts": [
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III",
+        "Yalnız I"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 5 İşletmelerde sayısal (niceliksel) büyüklük ölçütleri olarak; çalışanların sayısı, belirli bir sürede çalışanlara ödenen ücret ve aylıkların tutarı, belirli bir sürede kullanılan ham madde ve enerji miktarı, arazinin ve binaların büyüklüğü, belirli bir dönemde gerçekleştirilen satış miktarı veya tutarı, üretim kapasitesi, kullanılan makine ve tezgâhların sayısı ve gücü, öz sermaye tutarı veya bileşimi, toplam yatırım tutarı, doğal kaynakların miktarı gibi ölçütleri sayabiliriz."
+    },
+    {
+      "qNum": 8,
+      "q": "İşletmelerde kısa vadeli borç ödeme yeteneğini ölçen oranlar aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kaldıraç oranları",
+        "Likidite oranları",
+        "Kârlılık oranları",
+        "Faaliyet oranları",
+        "Değerleme oranları"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 11 Likidite oranları Bir işletmenin kısa vadeli yükümlülüklerini ödeyebilme yeteneğini ölçmekte kullanılan bu oranlar, temelde dönen varlık kalemleri ile kısa vadeli borçları, dönen varlıkların likit niteliklerini de dikkate alarak farklı derecelerde karşılaştırmaktadır. Bu oranlardan ilki, cari orandır ve şöyle hesaplanır. Cari Oran = Dönen varlıklar / Kısa vadeli borçlar"
+    },
+    {
+      "qNum": 9,
+      "q": "I. Ön çalışmalar II. Ön proje aşaması III. Projenin uygulanması IV. Değerlendirme ve yatırım kararı Yukarıdaki işletmelerin kuruluş aşamalarından hangileri kesin proje aşamasından önce gerçekleştirilir?",
+      "opts": [
+        "I, II ve III",
+        "I, II ve IV",
+        "II, III ve IV",
+        "III ve IV",
+        "I ve II"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 4 Bir işletmenin kuruluşuna karar verip bu kararı uygulamaya geçirmede yedi aşamadan söz edilebilir: Yatırım düşüncesi ya da işletme kurma fikri, ön çalışmalar, ön proje aşaması, değerlendirme ve yatırım kararı, kesin proje, projenin uygulanması ve faaliyete başlama."
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi üretim araçlarının mülkiyetine göre yapılan sınıflamada ortaya çıkan işletme türlerinden biri değildir?",
+      "opts": [
+        "Özel işletmeler",
+        "Kamu işletmeleri",
+        "Karma işletmeler",
+        "Yabancı sermayeli işletmeler",
+        "Hizmet işletmeleri"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 3 \"Şekil 3.2.Üretim Araçlarının Mülkiyetine Göre İşletmeler\" sayfasında gerekli bilgi verilmiştir."
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi günümüzde üretim planlaması yapmanın zorunluluğunu ifade etmekten uzaktır?",
+      "opts": [
+        "Malzeme, zaman ve iş gücü kayıplarını azaltma isteği",
+        "Tüketici zevklerinin kısa sürede değişebilmesi",
+        "İşletme faaliyetleri arasındaki koordinasyon güçlüğü",
+        "Üretim sistemlerinin basitleşmesi",
+        "İşletmeler arası rekabetin artması"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 12,
+      "q": "I. Kârın en yüksek olduğu kapasitedir. II. İşletme yapısına ve amaçlarına en uygun düşen üretim miktarıdır. III. Fazla stok bulundurulması sonucunu doğurur. Optimum kapasite ile ilgili olarak yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 7 Optimum kapasite, belli bir amacı maksimum kârlılık, minimum maliyetle gerçekleştirebilmeyi mümkün kılan kapasitedir. Diğer bir tanımla birim başına maliyetin en düşük, kârların ise en yüksek olduğu kapasiteye “optimum kapasite” denir. Optimum kapasite, bir işletmenin minimum maliyet düzeyinde üretebileceği ürün miktarıdır veya optimum kapasite, işletmenin yapısına, büyüklüğüne ve amaçlarına en uygun düşen üretim miktarıdır. İşletmeler için optimum kapasite bulundukları sektörün ortalamasına göre değişir. Bir işletme, optimum büyüklükte olsun veya olmasın, kapasitesinin maliyet giderlerini minimum düzeyde tutarak kullanabileceği bir sınırı vardır. İşletme kapasitesinin bu sınırı, optimum kapasiteyi ifade eder"
+    },
+    {
+      "qNum": 13,
+      "q": "OECD’nin AR-GE tanımlaması aşağıdakilerden hangisidir?",
+      "opts": [
+        "Bilgi dağarcığını artırmak amacıyla, sistematik olarak sürdürülen yaratıcı çalışmalar ve bunların yeni uygulamalar yaratmak için kullanılmasıdır.",
+        "AR-GE yeni bir ürün üretmek için bilimsel çalışmalar yapılmasıdır.",
+        "Daha düşük maliyetle mal ve hizmet üretmek için çalışmalar yapılmasıdır.",
+        "AR-GE, verimliliği, etkinliği ve iktisadiliği artırmaya, daha iyiye ve gelişmiş olana ulaşmanın aracıdır.",
+        "İşletme faaliyetlerini karlı bir şekilde sürdürmenin, rekabet güçlerini korumanın veya artırmanın aracıdır."
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıda verilen yönetim işlevlerinden hangisi çalışanların örgütsel amaçlar doğrultusunda motive edilmesini amaçlamaktadır?",
+      "opts": [
+        "Örgütleme",
+        "Planlama",
+        "Yöneltme",
+        "Kontrol",
+        "Denetleme"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 8 Yöneltme, çalışanların örgütsel amaçları başarma yolunda motive edilebilmesi için etki olgusundan yararlanılmasıdır. Her işletme içerisinde çalışanlar mevcuttur ve yöneticilerin en önemli mücadele alanlarından biri, çalışanların eylemlerinin örgütsel amaçlar doğrultusunda yönlendirilmesidir."
+    },
+    {
+      "qNum": 15,
+      "q": "Mal veya hizmetleri satma yolu ile ihtiyaç sahiplerine kazandırılması ile anlatılmak istenen fayda türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Maddi fayda",
+        "Mekân faydası",
+        "Zaman faydası",
+        "Mülkiyet faydası",
+        "Şekil faydası"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi işletmeleri yenilik yapmaya zorlayan nedenlerden biri değildir?",
+      "opts": [
+        "Mal ve hizmetlerin ömrünün kısalması",
+        "Rekabetin azalması",
+        "Ülkeler arası sınırların gevşemesi",
+        "Üretim girdilerindeki farklılaşma",
+        "Tüketicilerin gelirlerinin artması"
+      ],
+      "ans": 1,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 13 Bir işletmeyi yenilik yapmaya zorlayan nedenler şunlardır: Araştırma kurumları ve çalışanlarının sayısındaki artış, mal ve hizmetlerin ömrünün kısalması, yeniliğin uygulamaya konulma süresinin kısalması, ülkeler arası sınırların gevşemesi, otomasyon uygulamalarının yaygınlaşması, üretim girdilerindeki farklılaşma, rekabetin artması, tüketicilerin artan gelirleri."
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmada ev sahibi ülkenin çekici faktörlerinden biri değildir?",
+      "opts": [
+        "Sosyal hakların gelişmiş olması",
+        "Geniş bir pazara sahip olma",
+        "Koruma tedbirleri",
+        "İşgücünün ucuz olması",
+        "Elverişli rekabet koşulları"
+      ],
+      "ans": 0,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 18,
+      "q": "Birçok ürünün sınırlı çeşidini satan mağazalara ne ad verilir?",
+      "opts": [
+        "Özel mağazalar",
+        "Departmanlı mağazalar",
+        "Hipermarketler",
+        "Sınırlı türde ürün satan mağazalar",
+        "Genel mağazalar"
+      ],
+      "ans": 4,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi yöneticinin kişiler arası rollerinden biri değildir?",
+      "opts": [
+        "Mevki sahibi",
+        "Birinci adam",
+        "Monitör",
+        "Lider",
+        "Bağlantı kurucu"
+      ],
+      "ans": 2,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 8 Kişiler Arası Roller Yöneticinin doğrudan biçimsel yetkisinden kaynaklanan bu roller, diğer işletme üyeleri ve işletme dışındaki ilgili kişilerle ilişkileri kapsamaktadır. Daha önce açıklanan beşerî becerilerle son derece yakından ilişkili bu roller, mevki sahibi (birinci adam), lider ve bağlantı kurucu rolleri şeklinde ortaya çıkmaktadır. Mevki sahibi rolü, yöneticinin işletme içerisinde bulunduğu mevki nedeniyle yer alması gereken tören ve sembolik faaliyetlere dikkat çekmektedir. Biriminin en yetkili kişisi olarak yöneticiler, doğası gereği törensel birtakım faaliyetlere katılmak zorundadırlar. Örneğin yöneticiler sosyal faaliyetlere katılmak ya da gelen misafirleri ağırlamak durumunda kalabilirler. Birimdeki bir çalışanın yüksek performans nedeniyle aldığı bir ödül ona muhtemelen birim yöneticisi tarafından takdim edilecektir. Bu tür faaliyetler içinde yer aldıklarında yöneticiler, mevki sahibi ya da birinci adam rolünü gerçekleştirmektedirler. Lider rolü, motivasyon, iletişim ve etkileme çabalarıyla çalışanlarla yakın ilişki oluşturulmasını içermektedir. Yöneticiler başında bulundukları birimin başarı ya da başarısızlığının nihai sorumlusu olduklarından, bu başarıyı gerçekleştirmek için birlikte çalıştıkları gruba liderlik etmek zorundadırlar. Bu sıfatla yöneticiler, çalışanları ile birlikte ve onlar aracılığı ile örgütsel amaçlara ulaşmak için çaba gösterirler. Yöneticilerin kişilerarası rollerinin sonuncusu olan bağlantı kurucu rolü, yöneticinin hem işletme içerisinde diğerleri ile birlikte çalışırken kurmaları gereken temasa hem de işletme dışındaki taraflarla olumlu ilişkiler oluşturabilmelerinin gerekliliğine dikkat çekmektedir. Yöneticiler önemli örgütsel konulara hassasiyet göstererek hem kurum içinde hem de kurum dışında kurumsal amaçların gerçekleştirilmesini kolaylaştırıcı şebekeler kurmalıdırlar."
+    },
+    {
+      "qNum": 20,
+      "q": "Ağırlıklı olarak tesis ve donanım (araç-gereç) faktörlerine dayalı olarak faaliyet gösteren işletmeler aşağıdakilerden hangisi ile ifade edilir?",
+      "opts": [
+        "Teknolojik işletmeler",
+        "Büyük işletmeler",
+        "Emek yoğun işletmeler",
+        "Sermaye yoğun işletmeler",
+        "Sermaye şirketleri"
+      ],
+      "ans": 3,
+      "year": "2020-2021",
+      "examType": "Yaz Okulu",
+      "kaynak_dosya": "ISL1107.YAZ20.21.pdf",
+      "aciklama": "Unite: 3 CEVAP AN NAHTARI"
+    }
+  ]
+}

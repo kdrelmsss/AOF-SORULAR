@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2021-2022",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. Tayin II. Nakil III. Rotasyon Yukarıdakilerden hangisi ya da hangileri insan kaynağı tedarik yöntemleri arasındadır?",
+      "opts": [
+        "Yalnız I",
+        "I ve III",
+        "Yalnız III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 12 İşgören arama ve bulma faaliyetleri, kapsamlı bir işgören araştırması gerektirir: Temelde işletmelerin iş gücü temin edebilecekleri iki kaynak vardır. Bunlar işletme içi kaynaklar ve işletme dışı kaynaklardır. İşletme içinden işgören tedariki, örgütte mevcut insan kaynağından yararlanmadır. İşletmede tayin, terfi, nakil, rotasyon gibi yöntemlerle insan kaynağı tedarik edilir."
+    },
+    {
+      "qNum": 2,
+      "q": "I. İç piyasa koşullarının yetersizliği II. Mevcut pazarları koruma endişesi III. Üretilen malın uluslararası niteliğinin olması IV. İş gücünün ucuz olması V. Ücret ve vergilerin yüksek; sosyal hakların gelişmiş olması Yukarıdakilerden hangisi ya da hangileri uluslararasılaşma nedenlerinden köken ülkenin itici faktörleri arasında yer almaz?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız IV",
+        "Yalnız V",
+        "I ve V",
+        "II ve III"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 6 Köken Ülkenin İtici Faktörleri şunlardır: İç piyasa koşullarının yetersizliği, Mevcut pazarları koruma endişesi, Üretilen malın uluslararası niteliğinin olması, Ücret ve vergilerin yüksek; sosyal hakların gelişmiş olması. İş gücünün ucuz olması ise ev sahibi ülkenin çekici faktörleri arasında yer almaktadır."
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi işletmenin yakın iş çevresinde yer alan unsurlardan biri değildir?",
+      "opts": [
+        "Ekonomik Çevre",
+        "Müşteriler",
+        "Tedarikçiler",
+        "Rakipler",
+        "Finans Kurumları"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 2 İşletmenin yakın çevresindeki unsurlar; müşteriler, tedarikçiler, rakipler, sendikalar ve finans kurumları şeklinde sıralanabilir. mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "“İşletmeyi ilgilendiren yasaların çıkarılmasına yardımcı olmak ve gerekli kamuoyunu oluşturmaya çalışmak” şeklinde yürütülen halkla ilişkiler faaliyeti aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kulis ve lobicilik",
+        "Yayın işlerini yürütmek",
+        "Medya ile ilişkiler",
+        "Toplum katılımı",
+        "Fon tedariki"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 14 Kulis ve lobicilik: İşletmeyi ilgilendiren yasaların çıkartılmasına yardımcı olmak ve gerekli kamuoyu oluşturmaya çalışmaktır. Bu amaçla kulis ve lobicilik faaliyetinde bulunulur."
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi “değişim beklentisi içinde olan tüketicileri tatmin etmek, topluma karşı sosyal sorumluluk ve duyarlılık göstermek” Araştırma-Geliştirme (AR-GE) nedenleri arasında yer alır?",
+      "opts": [
+        "Pazarla ilgili nedenler",
+        "Örgütsel nedenler",
+        "Sosyal nedenler",
+        "Çalışanla ilgili nedenler",
+        "Ticari nedenler"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdaki yönetici kesimlerinden hangisi iş gruplarından ve bölümlerden sorumludur?",
+      "opts": [
+        "Üst Düzey Yöneticiler",
+        "Orta Düzey Yöneticiler",
+        "Alt Düzey Yöneticiler",
+        "Kurmay Yöneticiler",
+        "Fonksiyonel Yöneticiler"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 8 Orta düzey yöneticiler, örgütsel hiyerarşi içerisinde orta seviyede yer alırlar ve iş gruplarından ve bölümlerden sorumludurlar."
+    },
+    {
+      "qNum": 7,
+      "q": "I. Devlet, ulaşım ve iletişim gibi kilit öneme sahip büyük ölçekli endüstrilerin kontrolünü elinde tutar. II. Küçük işletmeler açısından özel mülkiyete izin verilebilir. III. Devlet değişen derecelerde işletme amaçlarını, mal ve hizmetlerin seçimini, fiyatlarını ve çalışan haklarını belirler. IV. Vergiler de işsizlik de oldukça yüksek olabilir. V. Mal edinme ya da özel mülkiyet, kâr elde etme, özgür seçim yapma ve rekabet edebilme gibi haklar sağlanmaktadır. Sosyalizm ve sosyal devlet anlayışı ile ilgili yukarıdaki ifadelerden hangisi ya da hangileri yanlıştır?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız V",
+        "III ve IV",
+        "I, II ve III"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 1 Sosyalist bir devlet, ulaşım ve iletişim gibi kilit öneme sahip büyük ölçekli endüstrilerin kontrolünü elinde tutar. Küçük işletmeler açısından özel mülkiyete izin verilebilir. Bu sistemde devlet ayrıca değişen derecelerde işletme amaçlarını, mal ve hizmetlerin seçimini, fiyatlarını ve çalışan haklarını belirler. Sosyalist devletler, vatandaşlarına sağlık ve işsizlik ödemesi gibi birtakım konularda, kapitalist devletlerin pek çoğundan daha fazla olanak sağlar. Bunun sonucunda da sosyalist devletlerde vergiler de işsizlik de oldukça yüksek olabilir. Kapitalizm ise, belli ekonomik hakları sağlayan bir sistemdir. Bu haklar mal edinme ya da özel mülkiyet, kâr elde etme, özgür seçim yapma ve rekabet edebilme şeklindedir."
+    },
+    {
+      "qNum": 8,
+      "q": "Mali niteliğe sahip bilgilerin üretilmesinde ve ilgililere sunulmasında uyulması gereken genel kuralları gösteren ve genel kabul görmüş muhasebe ilkelerini uygulamaya geçiren evrensel kurallar olarak tarif edilen kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "Mali tablo kuralları",
+        "Muhasebe prensipleri",
+        "Ulusal kurallar",
+        "Uluslararası kurallar",
+        "Muhasebe standartları"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 9,
+      "q": "Namına hareket ettiği kişi ya da kuruluş adına mülkiyete sahip olmaksızın malın alım ya da satımında aracılık eden acente ve komisyoncu toptancı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Üretici acentesi",
+        "Satış acentesi",
+        "Komisyoncu",
+        "Satın alma acentesi",
+        "Simsar (Broker)"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 10 Simsarlar(Brokerler): Namına hareket ettiği kişi ya da kuruluş adına mülkiyete sahip olmaksızın malın alım ya da satımında aracılık eder."
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi muhasebe sürecinde elde edilen bilgilerle işletme dışı kullanıcılar grubundaki dolaylı ilgililer arasında yer almaz?",
+      "opts": [
+        "Kredi verenler",
+        "Devlet",
+        "Sendikalar",
+        "Diğer işletmeler",
+        "Tüketiciler"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 11 Muhasebe sürecinde elde edilen bilgileri işletme dışı kullanıcılar grubundaki dolaylı ilgililer; devlet, sendikalar, diğer işletmeler ve tüketicilerdir."
+    },
+    {
+      "qNum": 11,
+      "q": "Çeşitli parçalardan oluşan mamulün tümüyle üretilmesi yerine, bir kısmının başka firmalardan alınmasının, hem ekonomik olması hem de uzmanlaşmaya fırsat vermesi bakımından önemli olduğunu ifade eden üretim sisteminin temel özelliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "Uzmanlaşma",
+        "Sadeleştirme",
+        "Çeşitlendirme",
+        "Standartlaşma",
+        "Kapasite esnekliği"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 9 Üretim teknolojilerinin gelişmesi ve sanayide işbölümünün artmasıyla, çeşitli parçalardan oluşan mamulü tümüyle üretmek yerine, bir kısmını başka firmalardan almak, hem ekonomik olması, hem de uzmanlaşmaya fırsat vermesi bakımından önemli bir üretim sistemi özelliğidir. Bu özellik sadeleştirme olarak adlandırılmaktadır."
+    },
+    {
+      "qNum": 12,
+      "q": "İşletmenin başka bir işletmeyi satın alması veya işletmenin başka bir işletmeyle birleşmesi şeklinde olan büyüme türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "İç Büyüme",
+        "Ürün Farklılaştırması",
+        "Dış Büyüme",
+        "Örgütsel Büyüme",
+        "Pazar Farklılaştırması"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 5 İşletmeler iç kaynakları yeterli olmadığı zaman, dış kaynaklardan yararlanmak isterler. Bu nedenle dış büyüme yoluna giderler. Dış büyüme, bir işletmenin başka bir işletmeyi satın alması veya işletmenin başka bir işletmeyle birleşmesi şeklinde olur."
+    },
+    {
+      "qNum": 13,
+      "q": "I. Satış Acentesi II. Üretici Acentesi III. Satın Alma Acentesi Yukarıdaki acente türlerinden hangisi ya da hangileri tamamlayıcı hatlarda iki veya daha fazla sayıda üreticiyi temsil edebilir?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 14,
+      "q": "Çalışanların performansına yön veren ve işletmenin faaliyet konusunu oluşturan mal ya da hizmetlerin üretiminden doğrudan sorumlu olan yönetici kesimi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Üst düzey yöneticiler",
+        "Orta düzey yöneticiler",
+        "Alt düzey yöneticiler",
+        "Teknik yöneticiler",
+        "Uzman yöneticiler"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 8 Alt düzey yöneticiler, yönetsel bir unvana sahip olmayan, çalışanların performansına yön veren ve işletmenin faaliyet konusunu oluşturan mal ya da hizmetlerin üretiminden doğrudan sorumlu olan yöneticilerdir."
+    },
+    {
+      "qNum": 15,
+      "q": "İletişim literatüründe geri bildirime verilen isim aşağıdakilerden hangisidir?",
+      "opts": [
+        "Dönüt",
+        "Pozitif cevap",
+        "Besleyici yankı",
+        "Akis",
+        "Yapıcı eleştiri"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi doğrudan ihracat konusunda geliştirilmiş yöntemlerden biri değildir?",
+      "opts": [
+        "Yurt içinde örgütlenmiş ihracat departmanı veya bölümünün bu işi yapmasıdır.",
+        "İhracatçı tüccarın, aracı ihracatçının malını satın alıp yurt dışında kendi hesabına satmasıdır.",
+        "İkinci yöntem, deniz aşırı satış şubesi veya bağlı işletme kurmaktır.",
+        "Yurt içinde üstlenmiş gezici dış satış temsilcilikleri kurmaktır.",
+        "Yurt dışında üstlenmiş distribütör veya acenteler eliyle dış satış yapmaktır."
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 6 CEVAP AN"
+    },
+    {
+      "qNum": 17,
+      "q": "İşletme kurma nedenleri olarak ifade edilen aşağıdaki olgulardan hangisi işletme oluşturmanın en temel sebebidir?",
+      "opts": [
+        "Yüksek kâr ve kazanç sağlamak.",
+        "Kendi işinin sahibi olmak.",
+        "Sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak.",
+        "Bir düşünceyi gerçekleştirerek kendini ispatlamak.",
+        "Miras yoluyla işletmeye sahip olmak."
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi kapasite kullanım oranı ile aynı anlama gelmektedir?",
+      "opts": [
+        "Çalışma derecesi",
+        "Doluluk oranı",
+        "Rasyonel yönetim oranı",
+        "Makul üretim derecesi",
+        "Verimli kapasite"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi işletmeleri büyüklük açısından sınıflandırmada kullanılan niteliksel ölçütlerden biri değildir?",
+      "opts": [
+        "Çalışan sayısı",
+        "Uygulanan yönetim tarzı",
+        "Hukuki yapısı",
+        "İş bölümü ve uzmanlaşma derecesi",
+        "Teknolojinin kullanım düzeyi"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi Araştırma-Geliştirme (AR-GE) yapmanın amaçları arasında yer almaz?",
+      "opts": [
+        "Geleneksel üretim tekniklerini kullanmak.",
+        "Yeni ürün ve süreçleri geliştirmek.",
+        "Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak.",
+        "İşletmede verimliliği artırmak.",
+        "Üretim maliyetlerinin düşürülmesini sağlamak."
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL21.22.pdf",
+      "aciklama": "Unite: 13 İşletmelerde Ar-Ge yapmanın amaçları şunlardır: • Yeni ürün ve süreçleri geliştirmek • Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak • Yeni teknikler bulmak veya mevcut üretim tekniklerini geliştirmek • Rakip işletmeler karşısında rekabet gücünü korumak • İşletmede verimliliği artırmak • Üretim maliyetlerinin düşürülmesini sağlamak NAHTARI"
+    }
+  ]
+}

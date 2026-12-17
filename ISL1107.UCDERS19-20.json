@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2019-2020",
+  "examType": "Üç Ders Sınavı",
+  "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi işletmelerin birleşme nedenlerinden biri değildir?",
+      "opts": [
+        "Küçüklüğün avantajlarından yararlanma",
+        "Rekabeti azaltma",
+        "Birleşmenin iç büyümeye göre avantajlarının olması",
+        "Vergi avantajı elde etme",
+        "Psikolojik nedenler"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 5 İşletmelerin Birleşme Nedenleri İşletmeler arası birleşmelerin temel amacı; işletmelerin pazara daha çok egemen olma, tek başlarına gerçekleştiremeyecekleri işleri ortaklaşa gerçekleştirme, daha fazla olanaklara kavuşma ve nihayet daha yüksek kâr sağlama amacıyla aralarında gizli veya açık anlaşmalar yaparlar. Birleşme anlaşmalarından açık olanlar işletmelere yeni bir hukuksal yapı kazandırır. Gizli olanlar ise, ilgili mevzuatı göz ardı ettikleri için, bu birleşme şeklinde yeni bir hukuksal yapı söz konusu olmadığı gibi, bu tür bir birleşme, hukuksal sistemin tanıdığı bir birleşme değildir. Büyümek zorunda olan işletmeler farklı nedenlerle birleşme yoluna giderler. Bu nedenlerin sayısı ve önem derecesi, ülkelerin sosyo-ekonomik koşullarına, işletmelerin özelliklerine, ait olunan toplumun özelliklerine ve zamana göre farklılık gösterir [16]. Birleşme aynı zamanda firmalar açısından bir büyüme aracı olduğu için firmaları büyümeye iten faktörler, birleşme için de geçerlidir. Birleşmede temel neden büyüme olmakla birlikte, büyüme gerçekleştirilirken başka amaçlara da ulaşılmaktadır. Birleşme sonucunda ulaşılan yeni ekonomik güç, doğal olarak sinerjik bir etki yarattığı için, birleşen firmaların ekonomik değeri, varlıklarının tek tek toplamından daha yüksek olabilir. Eğer birleşme sonucunda birleşen işletmelerin değeri, tek tek firmaların toplam değerinin üzerinde ise, iki veya daha fazla firmayı birleştirmek için bu durum teşvik edici olabilir. Katma değer yaratma isteği de, işletme birleşmelerini teşvik eder. İşletmeleri birleşmeye iten nedenler şunlardır: • Büyüklüğün sağladığı avantajlardan yararlanma, • Birleşmenin iç büyümeye göre avantajlarının olması, • Finansal nedenler ve vergi avantajı, • Rekabetin azaltılması, • Psikolojik nedenler. İşletmeleri birleşmeye iten bu özel nedenleri genel olarak ifade edersek, işletmelerin genellikle iki nedene bağlı olarak birleştiği görülür. Bunlardan biri; pay sahiplerinin elindeki pay senetlerinin piyasa değerini yükseltmek, diğeri de mevcut yönetim kademesinin refah düzey ve itibarını yükseltmektir."
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi yeni bir ürünün üretilmesinde rakiplerini geride bırakarak teknoloji ve piyasa liderliğini ele geçirmek amacıyla yürütülen stratejidir?",
+      "opts": [
+        "Savunmaya yönelik strateji",
+        "Saldırgan yenilik stratejisi",
+        "Taklitçi strateji",
+        "Bağımlı strateji",
+        "Geleneksel strateji"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 13 - mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 3,
+      "q": "Tedarik edilecek malzemenin, işletmenin üretmeyi planladığı ürünün niteliği ile uyumlu olması, aşağıdaki uygunluk kriterlerinden hangisi ile ifade edilmektedir?",
+      "opts": [
+        "Fiyat",
+        "Zaman",
+        "Kaynak",
+        "Kalite",
+        "Miktar"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 9 Kalite uygunluğu Tedarik edilecek malzemenin, işletmenin üretmeyi planladığı ürünün kalitesi ile uyumlu olması gerekir."
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi ürün yaşam sürecinin olgunluk safhasında karşılaşılan durumlardan biri değildir?",
+      "opts": [
+        "Aşırı rekabet ortaya çıkar.",
+        "Küçük işletmeler güçlerini kaybederler.",
+        "Satışlar yavaş yavaş yükselir.",
+        "Pazarın büyüme hızı düşer.",
+        "Kâr oranı azalır."
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 10 Olgunluk safhası: Bu safhada aşırı rekabet vardır. Küçük işletmeler güçlerini kaybederler. Pazarın büyüme hızı düşer. Kâr oranı azalır. Doyma safhası: Bu safhada pazarın özellikleri değişir. Pazara girme güçleşir."
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi işletmelerde araştırma ve geliştirme faaliyetlerinin amaçlarından biri değildir?",
+      "opts": [
+        "Mevcut üretim tekniklerini korumak",
+        "Yeni ürün ve süreçleri geliştirmek",
+        "İşletmede verimliliği artırmak",
+        "Üretim maliyetlerinin düşürülmesini sağlamak",
+        "Rakip işletmeler karşısında rekabet gücünü korumak"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 13 AR-GE, sürekli değişen bir çevrede faaliyette bulunan işletmelerin, bu değişimlere ayak uydurmalarını sağlamak, gelişme ve büyümelerine yardım etmek ve bunun sonucunda canlılıklarının sürekliliğini sağlamak amacıyla yapılmaktadır. İşletmelerde Ar-Ge yapmanın amaçları şunlardır: • Yeni ürün ve süreçleri geliştirmek • Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak • Yeni teknikler bulmak veya mevcut üretim tekniklerini geliştirmek • Rakip işletmeler karşısında rekabet gücünü korumak • İşletmede verimliliği artırmak • Üretim maliyetlerinin düşürülmesini sağlamak"
+    },
+    {
+      "qNum": 6,
+      "q": "I. Yayılabilme özelliği II. Daha geniş ifade gücü III. Bireysel olma özelliği Yukarıdakilerden hangisi ya da hangileri reklamın karakteristik özelliklerindendir?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "Yalnız I",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 10 Reklamın karakteristik özellikleri [19]: • Yayılabilme Özelliği • Geniş Kitleye Sunulabilme Özelliği • Daha Geniş İfade Gücü • Bireysel olmama özelliğ"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi hukuki yapı ölçütüne göre yapılan sınıflandırmada ortaya çıkan işletme türlerinden değildir?",
+      "opts": [
+        "Tek kişi işletmeleri",
+        "Şirketler",
+        "Kamu işletmeleri",
+        "Kooperatifler",
+        "Dernek ve vakıf işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmada yer alan ortaklık tiplerinden biri değildir?",
+      "opts": [
+        "Hisse senedi yatırımları",
+        "Lisans anlaşmaları",
+        "Şirket bölünmeleri",
+        "Montaj operasyonları",
+        "Konsorsiyum"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 6 İşletmelerin uluslararası pazarlara girmeleri için önlerinde diğer seçenekler, ihracat aşamasından sonra gelen ileri ticaret teknikleridir [11]. Burada şirket ürettiği malların uluslararası pazarlarda satılması dışında ürettiği hizmetleri de pazarlama imkânına sahip olmaktadır. Ayrıca pazarlayacağı malları hedef ülkede üretme olanağına sahip olacağı ortaklık tipleri kurar. Söz konusu ortaklık tipleri şunlardır: Hisse Senedi Yatırımları, Lisans Anlaşmaları, Franchising, Sözleşmeli Üretim, Yönetim Sözleşmesi, Montaj Operasyonları, Joint Venture, Konsorsiyum, Anahtar Teslim Projeler, Yap-İşlet-Devret Sözleşmesi ve Direkt Yabancı Yatırım vb."
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi pazarlama yönlü halkla ilişkilerin temel faaliyetlerinden biri değildir?",
+      "opts": [
+        "Ürün tanıtımına yardımcı olmak",
+        "Çalışanlarla sık toplantılar yapmak",
+        "Tüketicilerin ürüne olan ilgisini pekiştirmek güvenlerini kazanmak",
+        "Ürüne destek veren güçlü kurum imajını yaratmak",
+        "İşletmeyi uzman ve lider olarak konumlandırmak"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 10,
+      "q": "...............; hedefleri, beklentileri, standartları, ilgileri ile bağlantılı olarak kişilerin yaşadıkları kültür ve değer yargılarının bütünü içinde durumlarını algılama biçimidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Yaşam standardı",
+        "Yaşam kalitesi",
+        "Yaşam gücü",
+        "Yaşama algısı",
+        "Yaşam lüksü"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 1 Şekil 1.1.’in de ortaya koyduğu gibi işletmeler, topluma mal, hizmet ve iş sağlayarak toplumun yaşam kalitesi açısından belirleyici bir role sahiptir. Dünya Sağlık Örgütü Yaşam kalitesini; hedefleri, beklentileri, standartları, ilgileri ile bağlantılı olarak, kişilerin yaşadıkları kültür ve değer yargılarının bütünü içinde durumlarını algılama biçimi şeklinde tanımlamaktadır[4]. Bir başka ifadeyle yaşam kalitesi, insanların algıladığı mutluluk derecesidir ve alım gücü, eğitim standartları, sağlık hizmetleri, dinlenme ve boş zaman olanakları gibi ölçütleri vardır."
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdaki yöneticilerden hangisi işletmenin stratejik yönünü belirler?",
+      "opts": [
+        "Üst düzey yöneticiler",
+        "Orta düzey yöneticiler",
+        "Alt düzey yöneticiler",
+        "Fonksiyonel yöneticiler",
+        "Kurmay yöneticiler"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 8 Üst Düzey Yöneticiler Üst düzey yöneticiler bir işletmenin hiyerarşik yapılanması içerisinde en üst noktada bulunan ve bir bütün olarak tüm işletmeden sorumlu olan kişilerdir. Bu seviyedeki yöneticiler işletmenin stratejik yönünü belirler. Tepe yöneticisi (CEO), başkan ve başkan yardımcısı gibi unvanlara sahip olan işletmenin en üst kademesindeki bu kişiler stratejik planlama yaparak, hangi endüstride yatırım yapılacağı, pazar payının nasıl elde edileceği ve faaliyetler sonucu oluşan kârın nasıl değerlendirileceği gibi uzun vadeli soru ve sorunlara çözüm üretmeye çalışırlar. Bu yöneticiler işletmenin temel politikalarını tasarlar, geliştirir, onaylarlar ve işletmeyi diğer kişi ve kuruluşlarla ilişkilerde temsil ederler. Üst düzey yöneticiler ayrıca şirket değerlerini ve ahlaki davranış standartlarını tayin ve tespit ederek çalışan davranışının standartlarını ortaya koyarlar."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi AR-GE (Araştırma ve Geliştirme)'nin amaçlarından biri değildir?",
+      "opts": [
+        "Üretim maliyetlerinin düşürülmesini sağlamak",
+        "Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak",
+        "Kaynaklara veya pazara yakınlığı tespit etmek",
+        "Rakip işletmeler karşısında rekabet gücünü korumak",
+        "İşletmede verimliliği artırmak"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 13 AR-GE, sürekli değişen bir çevrede faaliyette bulunan işletmelerin, bu değişimlere ayak uydurmalarını sağlamak, gelişme ve büyümelerine yardım etmek ve bunun sonucunda canlılıklarının sürekliliğini sağlamak amacıyla yapılmaktadır. İşletmelerde Ar-Ge yapmanın amaçları şunlardır: • Yeni ürün ve süreçleri geliştirmek • Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak • Yeni teknikler bulmak veya mevcut üretim tekniklerini geliştirmek • Rakip işletmeler karşısında rekabet gücünü korumak • İşletmede verimliliği artırmak • Üretim maliyetlerinin düşürülmesini sağlamak"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi optimal kapasite düzeyinde çalışmayı ifade eder?",
+      "opts": [
+        "Verimlilik",
+        "Etkililik",
+        "Kapasite",
+        "Üretim",
+        "Etkenlik"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 7 İşletme çalışanlarının verimliliklerini artırmanın en etkin araçlarından biri, onlarda “iş yapma arzusu” ve “örgütsel hedeflere bağlanma” hissi oluşturmaktır. Bu arzu işi ilginç hâle getirerek, zenginleştirerek, genişleterek, başarı güdüsü yaratarak, katılımı ve yetki devri vererek sağlanabilir [7]. Örgütsel kaynakların rasyonel kullanımının sağlanması ise uygun kapasite düzeyinde çalışma anlamına gelir. Bu aynı zamanda örgütsel etkililiğin de bir koşuludur. Bilindiği gibi etkililik, örgütsel çabaların hedefleri gerçekleştirme derecesidir. Etkililik yöntem, teknik, kişisel beceri, bilgi, davranış ve yeteneğin bir fonksiyonu olduğu gibi, uygun araç ve gereçlerin ve insan kaynaklarının doğru yerde ve doğru ölçüde kullanılması anlamına gelir. Aynı zamanda optimal kapasite düzeyinde çalışmak demektir."
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdaki finansal analiz tekniklerinden hangisi işletme faaliyetlerinde varlıkların ne ölçüde etkin kullanıldığını ölçmektedir?",
+      "opts": [
+        "Kaldıraç oranları",
+        "Faaliyet oranları",
+        "Kârlılık oranları",
+        "Likidite oranları",
+        "Maliyet oranları"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 11 Faaliyet oranları İşletme faaliyetlerinde varlıkların ne ölçüde etkin kullanıldığını ölçen rasyolardır. Devir hızı oranları olarak da ifade edilen faaliyet oranlarının yüksek olması, işletmenin faaliyetlerini etkin bir biçimde gerçekleştirdiği şeklinde yorumlanır. B"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdaki yönetim teorilerinden hangisi örgütleri mekanik sistemler olarak görüp insan unsurunu ikinci planda bırakmıştır?",
+      "opts": [
+        "Davranışçı Yönetim Yaklaşımı",
+        "Modern Yönetim Yaklaşımı",
+        "Postmodern Yönetim Yaklaşımı",
+        "Klasik Yönetim Yaklaşımları",
+        "Neoklasik Yönetim Yaklaşımı"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 8 Örgütleri mekanik sistemler olarak gören klasik yönetim anlayışı, insan unsurunu ikinci planda bırakarak bu sistemin işletilmesi için gereken ilke ve prensipler üzerinde durmaktadır."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi işletmelerin ekonomik amaçlarından biridir?",
+      "opts": [
+        "Süreklilik",
+        "Vizyon",
+        "Misyon",
+        "Strateji",
+        "Taktik"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 2 Ekonomik Amaçlar Ekonomik amaçlar, işletmenin pay sahiplerinin elde etmek istediği amaçlardır. Bu amaçların belirlenmesinde işletme sahiplerinin beklentileri etkin rol oynar. Genel olarak tüm işletmelerin sahip olduğu ekonomik amaçları üç başlık altında toplamak mümkündür: • Kârlılık, işletmenin koyduğu sermayeye göre pay sahiplerinin elde etmek istediği getiriyi belirtir. Bu getiri ne ölçüde yüksek olursa işletme o ölçüde kârlı demektir. Bir işletmede dikkate alınacak ilk konu elbette edinilecek kazançtır. Kâr işletme sahiplerini, yöneticileri ve diğer çalışanları harekete geçiren en önemli güdüdür. Çünkü işletme ne ölçüde yüksek bir kârlılığa sahip olursa, işletme sahipleri, yöneticiler ve çalışanların getirileri o kadar artacaktır. Bu nedenle kâr ve kârlılık, işletmelerin hem kuruluşunda hem de faaliyetlerini sürdürmesinde bir neden-sonuç ilişkisi bağlamında ortaya çıkmaktadır. • Büyüme, işletmecilikte sayısal ve nitelik olarak bir gelişimi ifade eder. Birbaşka ifade ile büyüme ya üretim miktarında, satış gelirlerinde, ürün çeşitliliğinde, çalışan sayısında ve sermaye büyüklüğünde rakamsal bir artış olarak ya da işletme unsurlarının kalite olarak gelişimi ile ilgilidir. Ne şekilde olursa olsun büyüme günümüz işletmeciliğinde başarı için temel gerekliliklerden biridir. Sürekli değişen ve gelişen bir çevrede faaliyette bulunan işletmeler, bu değişen ve gelişen çevresel koşullarla birlikte büyümek ve gelişmek zorundadır. Aksi durumda işletmeler, farkında olmadan küçülecek ve rekabet edemez hâle geleceklerdir. Bu nedenle büyüme, işletmelerin varlıklarını devam ettirmede önemli bir araçtır. • Süreklilik, işletmenin uzun dönemde varlığını sürdürebilmesi ile ilgilidir. Bir işletmenin nihai amacı varlığını devam ettirmektir. Süreklilik göstermeyen hiçbir işletme, hiç kimse için güvenli bir gelir kaynağı olamaz. Ancak sadece kârlılık ve büyüme ile süreklilik sağlanamaz. Rekabet koşulları içerisinde, sürekli değişen koşullar altında faaliyette bulunan bir işletme diğerlerine kıyasla kârlılığını daha az artırdığında ve daha az büyüme gerçekleştirdiğinde, rakipleriyle baş edemeyecek ve iş hayatını terk etme noktasına gelebilecektir. Ayrıca süreklilik, işletmenin nitelikli iş gücüne sahip olması açısından da önemli bir ölçüttür. Zira her çalışan iş güvencesi olan bir işyerinde çalışmayı arzu eder. Bunun yanı sıra, işletmelerin mal ve hizmet sağlamada odak noktasını oluşturan müşteriler de değişimi takip edip yenilikler yaparak sürekliliğini koruyan işletmeleri tercih edeceklerdir."
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi işletmelerde kullanılan işbaşı eğitim yöntemlerinden biridir?",
+      "opts": [
+        "Anlatma Yöntemi",
+        "Panel",
+        "Seminer",
+        "Yetki devri yoluyla eğitim",
+        "Pratik çalışma"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 12 -"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi üretim yöntemine göre üretim tiplerinden biri değildir?",
+      "opts": [
+        "Birincil üretim",
+        "Standartlaştırılmış üretim",
+        "Analitik üretim",
+        "Sentetik üretim",
+        "Montaj üretimi"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 9 -"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi tüketicilerin üründen algıladıkları potansiyel tatminler demetidir?",
+      "opts": [
+        "Somut ürün",
+        "Öz ürün",
+        "Zenginleştirilmiş ürün",
+        "Beklenen ürün",
+        "Fiilî ürün"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 10 Öz Ürün: Tüketicinin, ihtiyaçlarını giderme açısından, üründe algıladığı potansiyel tatminler demetidir. Alıcının bir ürünü satın alırken neyi aldığını ifade eder."
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerin hangisinde işletmenin gerçekleştireceği faaliyet alanına ya da üreteceği mal ve/veya hizmete ilişkin maliyetler, pazardaki rekabet koşulları, talep ve pazar payının tahmini gibi konular açıklığa kavuşturulmaya çalışılır?",
+      "opts": [
+        "Yasal araştırma",
+        "Sosyal araştırma",
+        "Ekonomik araştırma",
+        "Teknik araştırma",
+        "Finansal araştırma"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Üç Ders Sınavı",
+      "kaynak_dosya": "ISL1107.ÜÇ DERS19.20.pdf",
+      "aciklama": "Unite: 4 Ekonomik araştırma İşletme kuruluşundan önce yapılması gereken en önemli ön çalışma alanlarından biri ekonomik araştırmadır. Burada işletme kurmanın ekonomik açıdan ne ölçüde doğru bir karar olduğu sorusuna cevap aranır. Bu kapsamda işletmenin gerçekleştireceği faaliyet alanına ya da üreteceği mal ve/veya hizmete ilişkin maliyetler, pazardaki rekabet koşulları, talep ve pazar payının tahmini gibi konular açıklığa kavuşturulmaya çalışılır. Ayrıca işletme yeri ve büyüklüğü ile ilgili çalışmalar da ekonomik araştırmalar başlığı altında ifade edilebilir. CEVAP AN NAHTARI"
+    }
+  ]
+}

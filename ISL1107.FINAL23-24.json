@@ -1,0 +1,309 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2023-2024",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. Diyalog ve basit geliştirme II. Teknolojik geliştirme III. Bilimsel geliştirme IV. Rekabet amaçlı geliştirme Yukarıdakilerden hangisi ya da hangileri geliştirme türleri içinde yer alır?",
+      "opts": [
+        "II ve III",
+        "Yalnız I",
+        "II ve IV",
+        "I, II ve III",
+        "II, III ve IV"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Bir işletme, üretim sırasında belirli bir stok kaleminden yılda 15.000 birim kullanmakta ve stokun sipariş maliyetini 50 TL ve stoklama maliyetini de 1,5 TL olarak hesaplamaktadır. Yukarıdaki verilere göre söz konusu stok kalemi için ekonomik sipariş süresi kaç gündür? (Bir yılda 360 gün olduğunu farzediniz)",
+      "opts": [
+        "30",
+        "18",
+        "10",
+        "24",
+        "15"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi kısa vadeli yabancı kaynak finansmanı yöntemlerinden biridir?",
+      "opts": [
+        "Satıcı kredileri (Ticari krediler)",
+        "Leasing",
+        "Orta ve uzun vadeli banka kredisi",
+        "Tahvil",
+        "Forfaiting"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Kısa vadeli yabancı kaynak finansmanı yöntemleri Dönen varlıkların finansmanı, başka bir deyişle işletme sermayesi ihtiyacının karşılanması amacıyla çeşitli kısa vadeli finansman yöntemleri uygulanması mümkündür. Başlıca kısa vadeli yabancı kaynak finansmanı yöntemlerini şöyle sıralamak mümkündür: Satıcı kredileri (Ticari krediler) Satıcı kredisi, bir firmanın bir mal veya hizmeti, satıcıdan bedelini ileriki bir tarihte ödeme vaadi ile satın alması işlemidir. Böylece satıcı, alıcı firmaya bir fon veya ödeme imkânı sağlamış olmaktadır. Müşteri avansları Bir firmanın bir mal ya da hizmeti teslim etmeden önce, müşteriden bedelinin tamamını veya bir kısmını tahsil etmesi olarak tanımlanabilecek müşteri avansları, ticari yaşamda genellikle kısa vadeli bir yöntemidir. Kısa vadeli banka kredileri İşletmelerin kısa süreli nakit ihtiyaçlarını gidermede çok sıklıkla başvurdukları, geleneksel yabancı kaynak finansmanı yöntemlerinden biri de ticari banka kredileridir. Finansman bonosu Finansman bonosu, genellikle büyük ve güçlü şirketler tarafından, sigorta şirketleri, tasarruf ve emekli sandıkları ve bankalar gibi kurumsal tasarrufçulara satılan, banka kredilerine göre nispeten daha düşük maliyetli ve daha kısa zamanda fonlara ulaşılmasını sağlayan bir finansman yöntemidir. Factoring Factoring, buraya kadar değinilen yabancı kaynak finansmanı yöntemleri ile karşılaştırıldığında daha az uygulanan ve belki de bu nedenle daha az bilinen bir yöntemdir. Factoring, vadeli satış yapan firmaların, bu satıştan doğan alacak haklarının finansman kuruluşları (factoring şirketleri) tarafından satın alınması şeklinde özetlenebilecek bir finansman yöntemidir. Başka bir ifade ile factoring, her türlü mal ve hizmet satışından doğan, fatura veya fatura yerine geçen belgelere dayalı vadeli alacakların, factoring şirketine temliki (devredilmesi) karşılığında finansman ve tahsilât hizmetlerinin sağlanmasını ifade eden bir yöntemdir[2.3]"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi araştırma geliştirme (Ar-Ge) yapmanın amaçlarından biri değildir?",
+      "opts": [
+        "Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak",
+        "Yeni ürün ve süreçleri geliştirmek",
+        "İşletmede verimliliği artırmak",
+        "Üretim maliyetlerinin düşürülmesini sağlamak",
+        "Pazardaki mevcut rekabeti artırmak"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "AR-GE, sürekli değişen bir çevrede faaliyette bulunan işletmelerin, bu değişimlere ayak uydurmalarını sağlamak, gelişme ve büyümelerine yardım etmek ve bunun sonucunda canlılıklarının sürekliliğini sağlamak amacıyla yapılmaktadır. İşletmelerde Ar-Ge yapmanın amaçları şunlardır: • Yeni ürün ve süreçleri geliştirmek • Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak • Yeni teknikler bulmak veya mevcut üretim tekniklerini geliştirmek • Rakip işletmeler karşısında rekabet gücünü korumak • İşletmede verimliliği artırmak • Üretim maliyetlerinin düşürülmesini sağlamak"
+    },
+    {
+      "qNum": 5,
+      "q": "Namına hareket ettiği kişi ya da kuruluş adına mülkiyete sahip olmaksızın malın alım ya da satımında aracılık eden acente ve komisyoncu toptancı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Satın alma acentesi",
+        "Komisyoncu",
+        "Satış acentesi",
+        "Simsar (Broker)",
+        "Üretici acentesi"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Simsarlar(Brokerler): Namına hareket ettiği kişi ya da kuruluş adına mülkiyete sahip olmaksızın malın alım ya da satımında aracılık eder."
+    },
+    {
+      "qNum": 6,
+      "q": "............................, bir işletmenin sahibi olduğu patent, ticari sırlar, ticari marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanım izni vermesidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Lisans ve teknik anlaşmalar",
+        "Franchising",
+        "Ortak girişim (Joint venture)",
+        "Stratejik ittifaklar (Stratejik ortaklıklar)",
+        "Doğrudan dış yatırımlar"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Lisans ve Teknik Anlaşmalar Lisans anlaşmaları, bir işletmenin sahibi olduğu patent, ticarî sırlar, ticarî marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanma izin vermesidir. Uluslararası lisans anlaşmaları bir işletmenin sahibi bulunduğu maddi olmayan varlıklarını ihraç etmesi anlamına gelmektedir [14]. Bu anlamda lisans verme özellikle patent haklarını, teknolojiyi kullanma haklarını, ticarî marka ve firma unvanı haklarını elinde bulunduran firmaların, bunları devrederek dış pazarlarda faaliyette bulunmasıdır. Küresel işletmelerin, yabancı sermaye getirmeden, ev sahibi ülkedeki firmalara teknoloji satmak için yaptıkları lisans anlaşmaları, küresel ölçekteki faaliyetlerinin önemli bir kısmını oluşturur."
+    },
+    {
+      "qNum": 7,
+      "q": "Yeni bilgilerin yaratıldığı ve her ortamda uygulanarak ürün ve süreçlerde gelişmelere yol açan faaliyetlerin oluşturulduğu platform aşağıdakilerden hangisi ile ifade edilmektedir?",
+      "opts": [
+        "Teknolojik çevre",
+        "Yasal çevre",
+        "Sosyokültürel çevre",
+        "Demografik çevre",
+        "Politik çevre"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "I. Oran (rasyo) analizi II. Kaldıraç oranları III. Bilanço Yukarıdakilerden hangisi ya da hangileri finansal analiz tekniklerindendir?",
+      "opts": [
+        "I, II ve III",
+        "Yalnız II",
+        "I ve III",
+        "I ve II",
+        "II ve III"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Bilanço, belirli bir tarihte bir işletmenin sahip olduğu varlıkları ve bu varlıkların hangi kaynaklarla elde edildiğini, sistematik bir biçimde gösteren temel bir finansal tablodur."
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi stok kontrol yöntemlerinden biri değildir?",
+      "opts": [
+        "Gözle Kontrol Yöntemi",
+        "Kâr Miktarı Yönetimi",
+        "Çift Kutu Yöntemi",
+        "Sabit Sipariş Miktarı Yöntemi",
+        "ABC Yöntemi"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Stok kontrol yöntemleri Stok kontrolünün amacı, piyasa taleplerini ve siparişleri yeterince ve zamanında karşılayabilmek ve bunu en ekonomik şekilde yapabilmektir. Stokların en ekonomik düzeyde bulundurulması, yani en düşük maliyetle stok bulundurulması, az önce sözü edilen maliyetler arasında denge kurulmasına ve değişen koşullara uygun yeni denge noktaları tespit edilmesine bağlıdır. Stok kontrolünde kullanılan yöntemler belli başlıklar altında şöyle ifade edilebilir [1]. Gözle kontrol yöntemi Stoklar belli aralıklarla, bu konuda deneyimli bir görevli tarafından gözden geçirilir. Belirli bir düzeyin altına inmiş stok kalemleri için sipariş verilir. Özellikle küçük üretim işletmelerinde, perakende satış mağazalarında, gıda marketlerinde, gözle kontrol yöntemi sıklıkla uygulanan bir yöntemdir. Çift kutu yöntemi Bu yöntemde stok kalemleri, iki bölmeli bir kutuda bulundurulur. Birinci kutu boşaldığında sipariş verilir ve sipariş edilen miktar işletmeye teslim edilinceye kadar, ikinci kutudaki stok kullanılır. ABC yöntemi Bir stok kontrol yöntemi olarak ABC yöntemi, stok kalemlerinin toplam içindeki yüzdelerine göre A, B, C gibi sınıflara ayrılması prensibine dayanır. Sabit sipariş miktarı yöntemi Bu yöntemde stok miktarı belirli bir düzeye indiğinde, toplam stok maliyetini minimize edecek şekilde önceden saptanmış olan sabit bir miktar sipariş edilir. Ayrıca her stok kalemi için toplam stok maliyetini minimum yapan bir sipariş miktarı, sipariş noktası düzeyi ve stoksuz kalma riskinden korunmak için emniyet stoku miktarının hesaplanması gerekir. Tedarik süresi de her sipariş için sabit bir süre olarak bilinebiliyorsa, özellikle s"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi algılama yönetimi sürecini oluşturan unsurlar arasında yer almaz?",
+      "opts": [
+        "Yeniliği (innovation) yönetmek",
+        "Görselliği yönetmek",
+        "Hedef kitlenin değerleri ile uyumlu davranmak",
+        "Ölçülebilir standartlar koymak",
+        "Verimliliği sağlamak"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Algılama yönetimi sürecini oluşturan söz konusu unsurları aşağıdaki gibi sıralayabiliriz: -Hedef kitlenin değerleri ile uyumlu davranmak -Ölçülebilir standartlar koymak -Yeniliği (innovation) yönetmek -Görselliği yönetmek"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi işletmelerde verimliliği artırmanın tekniklerinden biri değildir?",
+      "opts": [
+        "Nominal grup çalışması",
+        "Mülakat",
+        "İş genişletme",
+        "Zaman ve hareket etütleri",
+        "Duyarlılık eğitimi"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi Weber’in ideal bürokrasisinin niteliklerinden biri değildir?",
+      "opts": [
+        "Biçimsel seçim süreci",
+        "İş bölümü",
+        "Gayrışahsi ilişkiler",
+        "Yetki hiyerarşisi",
+        "Adil ücretlendirme"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Tablo 8.2. Weber’in İdeal Bürokrasisi 18. sayfa sayfanın başı."
+    },
+    {
+      "qNum": 13,
+      "q": "Tüketicilerin belirli bir ihtiyacı karşılamak amacıyla satın almak istedikleri bir mal ya da hizmetin oluştuğu alanı anlatan kuruluş yeri faktörü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ulaştırma",
+        "Emek",
+        "Pazar",
+        "Ham madde",
+        "Enerji"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Pazar, tüketicilerin belirli bir ihtiyacı karşılamak amacıyla satın almak istedikleri bir mal ya da hizmetin oluştuğu alanı anlatır."
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdaki performans değerleme yöntemlerinden hangisi her işgörenin performansını diğer işgörenden bağımsız olarak kendi iş tanımı kapsamında değerlendirir?",
+      "opts": [
+        "Karşılaştırmalı Standartlar Yaklaşımı",
+        "360 Derece Performans Değerleme Yöntemi",
+        "Kesin Standartlar Yaklaşımı",
+        "Direkt İndeks Yaklaşımı",
+        "Amaç-Sonuç Yönelimli Yaklaşım"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Kesin standartlar yaklaşımı: Bu yaklaşım, her işgörenin performansını diğer işgörenden bağımsız olarak kendi iş tanımı kapsamında değerlendirir. Bu yaklaşımda, karşılaştırmalı standartlar yaklaşımının aksine, performans değerleyiciler işgöreni diğer işgörenlerden bağımsız olarak değerlendirirler."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi işletmelerin halkla ilişkiler politikalarından (faaliyetlerinden) biri değildir?",
+      "opts": [
+        "Satış yapmak",
+        "Kulis ve lobicilik",
+        "Fon tedariki",
+        "Medya ile ilişkiler",
+        "Yayın işlerini yürütmek"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "konusu süreçte yerine getirilecek faaliyetleri aşağıdaki gibi açıklanabilir: Fon tedariki: İşletmelerin gerek mevcut hizmetlerini sürdürebilmesi, gerekse yeni hizmet alanlarının oluşturulması, ihtiyaç duyulan araç ve gereçlerin alınması ve yeni yatırımların yapabilmesi için kaynağa ihtiyacı vardır. Söz konusu kaynaklar özel veya kamu kaynaklarından elde edilebilir. Medya ile ilişkiler: Medya ilişkileri, işletmelerin halkla ilişkiler açısından en önemli ilişkileri arasındadır. İşletmenin plan ve projeleri konusunda eksik veya yanlış bir bilginin topluma sızması işletme hakkındaki kanaati ve işletme imajını olumsuz yönde etkiler. Bu çerçevede halkla ilişkiler uzmanı medya ile iletişim kurarak işletme ile ilgili haberleri doğru bir biçimde yayımlatabilmelidir. Gerekli malzeme ve araçların tedariki: İşletmenin toplumda pozitif imajına katkı sağlayabilecek, görsel-işitsel yeteneklerini artıran araç ve malzemeleri tedarik etmektir. Özellikle okumaya ilgi duymayan insanları işletme faaliyetleri konusunda bilgilendirmek için görsel yayınlar daha etkili olacaktır. Yayın işlerini yürütmek: İşletmenin tanıtımı ve müşterilerin bilgilendirilmesi konusunda hazırlanan haberler, bültenler, yıllık raporlar, broşürler, kitapçıklar, el ilanları gibi dokümanların hazırlanması ve dağıtılması halkla ilişkiler departmanının faaliyetleri arasındadır. Halkla ilişkiler departmanı, basın bültenleri ve yıllık faaliyet raporları hazırlayarak kamuoyunu bilgilendirebilir. Eğitim vermek: Halkla ilişkiler yöneticileri işlerini en etkin bir şekilde yapabilmek için, sosyoloji, sosyal psikoloji, siyaset bilimi, iletişim, kültürel antropoloji gibi sosyal bilimlerin farklı alanlarında kendini ve çalışanlarını eğiterek halkla ilişki kanallarını güçlendirebilir. Toplum katılımı: İşletmeler toplum içinde faaliyette bulunur. İşletmenin kuruluş amaçlarından biri de topluma hizmet sunmaktır. Bu nedenle her tür faaliyetlerinde amaçlarına ulaşabilmek için hizmet verdiği toplumla iç içe olmalı, onların kanaatlerini açıklamalarına fırsat sağlamalıdır. Özel gün, sergi, toplantı, seminer ve konferans düzenlemek: Özellik arz eden durumları planlamak ve uygulamak halkla ilişkiler bölümünün görevleri arasındadır. İşletmenin yıl dönümü kutlamaları, toplum bilgilendirme programları, çeşitli tanıtıcı ve bilgilendirici faaliyetler, halkla ilişkiler adına yapılabilecek bazı uygulamalardır. Ayrıca bu amaçla, seminer, konferans ve workshop gibi eğitsel toplantılar organize edilmelidir. Kulis ve lobicilik: İşletmeyi ilgilendiren yasaların çıkartılmasına yardımcı olmak ve gerekli kamuoyu oluşturmaya çalışmaktır. Bu amaçla kulis ve lobicilik faaliyetinde bulunulur. Diğer işletmelerle ilişki geliştirmek, tüketici ve meslek birlikleriyle ilişki kurmak, halkla ilişkiler faaliyetleri arasında yer alır."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi mal veya hizmetlerin üretimi ve müşteriye ulaştırılması sürecinde kullanılan her tür donanımı ifade eder?",
+      "opts": [
+        "Girişimci",
+        "Doğal kaynaklar",
+        "Sermaye",
+        "Bilgi",
+        "Emek"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Yönetim işlevlerinden hangisi, çalışanları örgütsel amaçları başarma yolunda motive etmeyi amaçlar?",
+      "opts": [
+        "Planlama",
+        "Yöneltme",
+        "Kontrol",
+        "Denetim",
+        "Örgütleme"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Yöneltme Yöneltme, çalışanların örgütsel amaçları başarma yolunda motive edilebilmesi için etki olgusundan yararlanılmasıdır. Her işletme içerisinde çalışanlar mevcuttur ve yöneticilerin en önemli mücadele alanlarından biri, çalışanların eylemlerinin örgütsel amaçlar doğrultusunda yönlendirilmesidir. Planlar hazırlandıktan, yapı belirlendikten ve “doğru” insanlar işe alındıktan sonra yapılması gereken, tüm bu oluşumun amaçlara yönelik olarak harekete geçirilmesidir. Büyük ölçüde liderlik becerisi gerektiren bu işlevi yerine getirebilmek için yöneticilerin bireysel temelde ve grup bazında davranışın dinamiklerini anlayabilmeleri, çalışanları motive edebilmeleri ve etkin birer iletişimci olmaları gerekmektedir."
+    },
+    {
+      "qNum": 18,
+      "q": "I. Satışları artırma II. İkna etme III. Bilgi verme Yukarıdakilerden hangisi ya da hangileri reklamın işlevlerindendir?",
+      "opts": [
+        "I, II ve III",
+        "II ve III",
+        "I ve II",
+        "Yalnız I",
+        "Yalnız III"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "Cevap şıkkı A olarak güncellenmiştir. (Önceki C)"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi bir sermaye şirketidir?",
+      "opts": [
+        "Kolektif Şirket",
+        "Anonim Şirket",
+        "Komandit Şirket",
+        "Adi Şirket",
+        "Kooperatifler"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL23.24.pdf",
+      "aciklama": "NAHTARI 11. B 12. E 13. C 14. C 15. A 16. C 17. B 18. A 19. Iptal20. B"
+    }
+  ]
+}

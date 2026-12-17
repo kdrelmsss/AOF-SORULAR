@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2025-2026",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1107.FİNAL25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Yatırım düşüncesinin geliştirilmesinden sonra bu düşüncenin uygulanabilir özellikte olup olmadığının ortaya konması aşağıdaki aşamalardan hangisinde gerçekleştirilmektedir?",
+      "opts": [
+        "Değerlendirme ve yatırım kararı",
+        "Kesin proje",
+        "Ön proje aşaması",
+        "Projenin uygulanması",
+        "Ön çalışmalar"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Bir otomobil firmasının farklı model otomobiller üretmesi, ürünlerinin kalitesini, tasarımını veya rengini değiştirmesi hangi tür büyüme yöntemine örnektir?",
+      "opts": [
+        "Geriye doğru dikey büyüme",
+        "Örgütsel büyüme",
+        "Ürün farklılaştırması",
+        "İleri doğru dikey büyüme",
+        "Pazar farklılaştırması"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi işbaşı eğitim yöntemlerinden biri değildir?",
+      "opts": [
+        "Yetki devri yoluyla eğitim",
+        "Seminer",
+        "Staj yoluyla eğitim",
+        "İş rotasyonu",
+        "Çıraklık eğitimi"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdaki işletme kurma nedenlerinden hangisi Maslow'un İhtiyaçlar Hiyerarşisi kategorilerindeki beşinci basamağı oluşturan kendini gerçekleştirme ihtiyacı ile ilişkilidir?",
+      "opts": [
+        "Kendini ispatlamak",
+        "Başka fırsatların olmaması",
+        "Sosyal saygı kazanma",
+        "Miras",
+        "Kâr ve kazanç sağlama"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Aynı iş kolunda faaliyet gösteren iki veya daha fazla işletmenin, hukuksal ve ekonomik bağımsızlıklarını kaybetmeden gerçekleşen birleşme türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Konsorsiyum",
+        "Kartel",
+        "Centilmenlik anlaşması",
+        "Tröst",
+        "Holding"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "I. Rakiplerin sayısı, büyüklüğü, sektörde aynı yetenek ve kapasitedeki işletme sayısı II. Pazarın büyüme hızı ve kârlılık seviyesi III. Pazara giriş ve çıkış engelleri IV. İkame ürün ya da hizmetler Rekabete ilişkin analiz yaparken işletmeler açısından birincil derecede önemli olgular ile ilgili yukarıdakilerden hangileri doğrudur?",
+      "opts": [
+        "I ve IV",
+        "I ve III",
+        "I ve II",
+        "II, III ve IV",
+        "I, II, III ve IV"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": ".................................... bir ekonomik varlığın kullanım haklarının belirli bir süre ile ve belirli ekonomik koşullarla, kiralayandan kiracıya devredilmesini öngören, orta ve uzun vadeli bir yabancı kaynak finansmanı yöntemidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Finansman bonosu",
+        "Factoring",
+        "Leasing (Finansal kiralama)",
+        "Tahvil",
+        "Forfaiting"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Belirli bir çıktının, bu çıktının ortaya çıkarılmasında kullanılan girdilere oranı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Verimlilik",
+        "Optimum nokta",
+        "Gelir",
+        "Maliyet",
+        "Etkinlik"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdaki yönetim teorilerinden hangisinin odak sorunsalı farklılaşmayı sağlamaktır?",
+      "opts": [
+        "Geleneksel Yönetim Teorisi",
+        "Klasik Yönetim Teorisi",
+        "Postmodern Yönetim Teorisi",
+        "Modern Yönetim Teorisi",
+        "Çağdaş Yönetim Teorisi"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi yenilik yapmaya zorlayan nedenlerden biri değildir?",
+      "opts": [
+        "Ülke içi kültüre bağlılık",
+        "Ülkeler arası sınırların gevşemesi",
+        "Mal ve hizmetlerin ömrünün kısalması",
+        "Otomasyon uygulamalarının yaygınlaşması",
+        "Araştırma kurumları ve çalışanlarının sayısındaki artış"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi sınırlı hizmet veren toptancılar arasında yer almaz?",
+      "opts": [
+        "Kamyonlu toptancılar",
+        "Komisyoncu",
+        "Masa başı toptancıları",
+        "Öde götür toptancıları",
+        "Raf toptancıları"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Halkla ilişkilerin temelinde aşağıdakilerden hangisi yatar?",
+      "opts": [
+        "Örgütlenme",
+        "Geri bildirim",
+        "Süreklilik",
+        "İletişim",
+        "Kâr"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "İşletmeyi bir bütün olarak görebilmeyi ve sistemin parçaları arasındaki ilişkiyi anlayabilmeyi sağlayan bilişsel yeteneği ifade eden kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sosyal yetenek",
+        "Kavramsal yetenek",
+        "Doğal yetenek",
+        "Beşerî yetenek",
+        "Teknik yetenek"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi üretim yöntemine göre üretim tiplerinden biridir?",
+      "opts": [
+        "Parti üretimi",
+        "Sürekli üretim",
+        "Proje üretimi",
+        "Sipariş üzerine üretim",
+        "Sentetik üretim"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Üretim faktörlerinde emeğin gelirden aldığı pay olarak nitelenebilecek …………, yaptıkları işin karşılığı olarak çalışanlara ödenen paradır. Cümle boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "kâr",
+        "kira",
+        "faiz",
+        "ücret",
+        "rant"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 16,
+      "q": "Üretim sürecinde kullanılan her türlü ham madde ve malzemeyi işleyerek bunlarda fiziki nitelik, şekil ve kimyasal özellik yönünden değişiklik meydana getirerek yeni ve farklı bir ürün ortaya çıkaran işletmeler aşağıdakilerden hangisidir?",
+      "opts": [
+        "Özel işletmeler",
+        "Ticaret işletmeleri",
+        "Sanayi ya da endüstri işletmeleri",
+        "Kamu işletmeleri",
+        "Hizmet işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "I. Kârlılık II. Büyüme III. Müşteriler Yukarıdakilerden hangisi ya da hangileri işletmelerin ekonomik amaçları arasında yer alır?",
+      "opts": [
+        "Yalnız III",
+        "I, II ve III",
+        "I ve III",
+        "I ve II",
+        "II ve III"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi işletmelerin normal kapasiteyi artırmak için alması gereken önlemlerden biri olamaz?",
+      "opts": [
+        "Yenilikten kaçınmak",
+        "Üretim süreçlerini iyileştirmek",
+        "Standardizasyona dikkat etmek",
+        "İş görenlerin motivasyonunu artırmak",
+        "İş yöntemlerini iyileştirmek"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Bir ürün ya da hizmet üzerinde imtiyaz hakkı olan özel ya da tüzel kişinin, bir başka üretici ya da tacire bu ürün veya hizmeti belirli bir bölge ve süre ile sınırlı olmak üzere üretmek ya da satmak hakkını bir bedel karşılığında vermesine ne denir?",
+      "opts": [
+        "Stratejik ittifaklar (Stratejik ortaklıklar)",
+        "Doğrudan dış yatırımlar",
+        "Ortak girişim (Joint Venture)",
+        "Franchising",
+        "Lisans ve teknik anlaşmalar"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi doğrudan pazarlama araçları arasında yer almaz?",
+      "opts": [
+        "Tele pazarlama",
+        "Yüz yüze satış",
+        "Kioks pazarlama",
+        "Katalog pazarlaması",
+        "Kurumsal reklamlar"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Final (Dönem Sonu)",
+      "kaynak_dosya": "ISL1107.FİNAL25.26.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

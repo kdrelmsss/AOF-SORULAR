@@ -1,0 +1,329 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2019-2020",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Bazı ortakları sınırsız bir şekilde sorumlu olurken, bazı ortaklarının ise yalnızca koydukları sermaye kadar sorumlu olduğu şirket türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Anonim Şirket",
+        "Limitet Şirket",
+        "Kooperatifler",
+        "Dernek ve vakıf işletmeleri",
+        "Komandit Şirket"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 2,
+      "q": "Üretilmiş malların toptancılığını, yarı toptancılığını ve perakendeciliğini yapan işletmeler aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sanayi ya da endüstri işletmeleri",
+        "Hizmet işletmeleri",
+        "Ticaret işletmeleri",
+        "Özel işletmeler",
+        "Kamu işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi tüketicilerin üründen algıladıkları potansiyel tatminler demetidir?",
+      "opts": [
+        "Somut ürün",
+        "Öz ürün",
+        "Zenginleştirilmiş ürün",
+        "Beklenen ürün",
+        "Fiilî ürün"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 10 Öz Ürün: Tüketicinin, ihtiyaçlarını giderme açısından, üründe algıladığı potansiyel tatminler demetidir. Alıcının bir ürünü satın alırken neyi aldığını ifade eder. mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "İşletme bir bütün olarak incelendiğinde, işletmenin üretim gücü aşağıdakilerden hangisidir?",
+      "opts": [
+        "İşletme kapasitesi",
+        "Genel kapasite",
+        "Maksimum kapasite",
+        "Atıl kapasite",
+        "Gerçek kapasite"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi işletmelerde araştırma ve geliştirme faaliyetlerinin amaçlarından biri değildir?",
+      "opts": [
+        "Mevcut üretim tekniklerini korumak",
+        "Yeni ürün ve süreçleri geliştirmek",
+        "İşletmede verimliliği artırmak",
+        "Üretim maliyetlerinin düşürülmesini sağlamak",
+        "Rakip işletmeler karşısında rekabet gücünü korumak"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 13 AR-GE, sürekli değişen bir çevrede faaliyette bulunan işletmelerin, bu değişimlere ayak uydurmalarını sağlamak, gelişme ve büyümelerine yardım etmek ve bunun sonucunda canlılıklarının sürekliliğini sağlamak amacıyla yapılmaktadır. İşletmelerde Ar-Ge yapmanın amaçları şunlardır: • Yeni ürün ve süreçleri geliştirmek • Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak • Yeni teknikler bulmak veya mevcut üretim tekniklerini geliştirmek • Rakip işletmeler karşısında rekabet gücünü korumak • İşletmede verimliliği artırmak • Üretim maliyetlerinin düşürülmesini sağlamak"
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdaki yöneticilerden hangisi işletmenin stratejik yönünü belirler?",
+      "opts": [
+        "Üst düzey yöneticiler",
+        "Orta düzey yöneticiler",
+        "Alt düzey yöneticiler",
+        "Fonksiyonel yöneticiler",
+        "Kurmay yöneticiler"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 8 Üst Düzey Yöneticiler Üst düzey yöneticiler bir işletmenin hiyerarşik yapılanması içerisinde en üst noktada bulunan ve bir bütün olarak tüm işletmeden sorumlu olan kişilerdir. Bu seviyedeki yöneticiler işletmenin stratejik yönünü belirler. Tepe yöneticisi (CEO), başkan ve başkan yardımcısı gibi unvanlara sahip olan işletmenin en üst kademesindeki bu kişiler stratejik planlama yaparak, hangi endüstride yatırım yapılacağı, pazar payının nasıl elde edileceği ve faaliyetler sonucu oluşan kârın nasıl değerlendirileceği gibi uzun vadeli soru ve sorunlara çözüm üretmeye çalışırlar. Bu yöneticiler işletmenin temel politikalarını tasarlar, geliştirir, onaylarlar ve işletmeyi diğer kişi ve kuruluşlarla ilişkilerde temsil ederler. Üst düzey yöneticiler ayrıca şirket değerlerini ve ahlaki davranış standartlarını tayin ve tespit ederek çalışan davranışının standartlarını ortaya koyarlar."
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi pazarlama yönlü halkla ilişkilerin temel faaliyetlerinden biri değildir?",
+      "opts": [
+        "Ürün tanıtımına yardımcı olmak",
+        "Çalışanlarla sık toplantılar yapmak",
+        "Tüketicilerin ürüne olan ilgisini pekiştirmek güvenlerini kazanmak",
+        "Ürüne destek veren güçlü kurum imajını yaratmak",
+        "İşletmeyi uzman ve lider olarak konumlandırmak"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi ev sahibi ülkenin çekici faktörlerinden biri değildir?",
+      "opts": [
+        "Ev sahibi ülkenin geniş bir pazara sahip olması",
+        "Ev sahibi ülkenin himayeci tedbirleri",
+        "Ev sahibi ülkede işgücünün ucuz olması",
+        "Ev sahibi ülkede üretim maliyetinin yüksek olması",
+        "Kamu otoritelerince sağlanan kolaylıklar"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi işletmelerin ileri doğru dikey büyüme nedenlerinden biri değildir?",
+      "opts": [
+        "Üretilen mallar için dağıtım kanallarını genişletmek",
+        "Pazarlama kanalı çok uzun ve yüksek fiyat artışına neden olması",
+        "Dağıtım kanallarında gecikmeler",
+        "İşletmenin ürettiği ürünlerin dağıtıcısı yoksa",
+        "İstihdam olanaklarını artırmak"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdaki finansal analiz tekniklerinden hangisi işletme faaliyetlerinde varlıkların ne ölçüde etkin kullanıldığını ölçmektedir?",
+      "opts": [
+        "Kaldıraç oranları",
+        "Faaliyet oranları",
+        "Kârlılık oranları",
+        "Likidite oranları",
+        "Maliyet oranları"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 11 Faaliyet oranları İşletme faaliyetlerinde varlıkların ne ölçüde etkin kullanıldığını ölçen rasyolardır. Devir hızı oranları olarak da ifade edilen faaliyet oranlarının yüksek olması, işletmenin faaliyetlerini etkin bir biçimde gerçekleştirdiği şeklinde yorumlanır. B"
+    },
+    {
+      "qNum": 11,
+      "q": "Tedarik edilecek malzemenin, işletmenin üretmeyi planladığı ürünün niteliği ile uyumlu olması, aşağıdaki uygunluk kriterlerinden hangisi ile ifade edilmektedir?",
+      "opts": [
+        "Fiyat",
+        "Zaman",
+        "Kaynak",
+        "Kalite",
+        "Miktar"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 9 Kalite uygunluğu Tedarik edilecek malzemenin, işletmenin üretmeyi planladığı ürünün kalitesi ile uyumlu olması gerekir."
+    },
+    {
+      "qNum": 12,
+      "q": "I. Yayılabilme özelliği II. Daha geniş ifade gücü III. Bireysel olma özelliği Yukarıdakilerden hangisi ya da hangileri reklamın karakteristik özelliklerindendir?",
+      "opts": [
+        "I ve II",
+        "II ve III",
+        "Yalnız I",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 10 Reklamın karakteristik özellikleri [19]: • Yayılabilme Özelliği • Geniş Kitleye Sunulabilme Özelliği • Daha Geniş İfade Gücü • Bireysel olmama özelliğ"
+    },
+    {
+      "qNum": 13,
+      "q": "Kaynak dağıtımının ve ekonomik karar verme sürecinin merkezî hükûmet planlamasıyla gerçekleştirildiği ekonomik sistem aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kapitalizm",
+        "Sosyalizm",
+        "Güdümlü ekonomi",
+        "Karma ekonomik sistem",
+        "Liberalizm"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi AR-GE (Araştırma ve Geliştirme)'nin amaçlarından biri değildir?",
+      "opts": [
+        "Üretim maliyetlerinin düşürülmesini sağlamak",
+        "Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak",
+        "Kaynaklara veya pazara yakınlığı tespit etmek",
+        "Rakip işletmeler karşısında rekabet gücünü korumak",
+        "İşletmede verimliliği artırmak"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 13 AR-GE, sürekli değişen bir çevrede faaliyette bulunan işletmelerin, bu değişimlere ayak uydurmalarını sağlamak, gelişme ve büyümelerine yardım etmek ve bunun sonucunda canlılıklarının sürekliliğini sağlamak amacıyla yapılmaktadır. İşletmelerde Ar-Ge yapmanın amaçları şunlardır: • Yeni ürün ve süreçleri geliştirmek • Mevcut ürün ve malzemeler için yeni kullanım alanları bulmak • Yeni teknikler bulmak veya mevcut üretim tekniklerini geliştirmek • Rakip işletmeler karşısında rekabet gücünü korumak • İşletmede verimliliği artırmak • Üretim maliyetlerinin düşürülmesini sağlamak"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi mal veya hizmetlerin üretimi ve müşteriye ulaştırılması sürecinde kullanılan her tür donanımı ifade eder?",
+      "opts": [
+        "Emek",
+        "Doğal kaynaklar",
+        "Sermaye",
+        "Girişimci",
+        "Bilgi"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 16,
+      "q": "Elde edilen kazancın bu kazancı sağlamak için kullanılan sermayeye oranı olarak tanımlanan akılcılık ilkesi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Verimlilik",
+        "Prodüktivite",
+        "Etkinlik",
+        "Ekonomiklik",
+        "Kârlılık"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi üretimde kullanılan sermaye faktörü ile ilgilidir?",
+      "opts": [
+        "Ham madde",
+        "Enerji",
+        "İşçinin çalışması",
+        "Makine",
+        "Yönetim tarzı"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 1 CEVAP AN"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi ortak girişim yöntemlerinden biri değildir?",
+      "opts": [
+        "Sözleşmeli üretim",
+        "Maliyet paylaşımı",
+        "Doğrudan satış ve pazarlama",
+        "Dışarıda ortak üretim",
+        "Dışarıda doğrudan üretim"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 19,
+      "q": "Normal kapasitenin kullanılmayan kısmına ne ad verilir?",
+      "opts": [
+        "Teknik kapasite",
+        "Maksimum kapasite",
+        "Normal kapasite",
+        "Atıl (aylak-boş) kapasite",
+        "Aşırı kapasite"
+      ],
+      "ans": 3,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdaki kavramlardan hangisi, kişilerin sahip oldukları para ile mal ve hizmetlerden yararlanabilme düzeyini ifade eder?",
+      "opts": [
+        "Tatmin",
+        "Yaşam kalitesi",
+        "Tüketim",
+        "Fayda",
+        "Yaşam standardı"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME19.20.pdf",
+      "aciklama": "Unite: 1 NAHTARI"
+    }
+  ]
+}

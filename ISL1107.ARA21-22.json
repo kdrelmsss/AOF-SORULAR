@@ -1,0 +1,325 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2021-2022",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. Yüksek kâr ve kazanç sağlamak. II. Kendi işinin sahibi olmak. III. Kendini ispatlamak. IV. Miras V. Güvenlik ihtiyacını karşılamak. Yukarıdakilerden hangileri işletme kurma nedenleri arasında yer almaktadır?",
+      "opts": [
+        "I, II, III ve V",
+        "I, II, III ve IV",
+        "II ve III",
+        "IV ve V",
+        "I, II, III, IV ve V"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "İşletmelerin kuruluşunda söz konusu olabilecek bir dizi neden bulunmaktadır. Şekil 4.1’de görüldüğü gibi, yüksek kâr ve kazanç sağlamanın temel dayanak olduğu işletmecilik faaliyetine başlamada ayrıca kendi işinin sahibi olmak, sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak, bir düşünceyi gerçekleştirerek kendini ispatlamak, miras yolu ile işletmeye sahip olmak gibi amaçlarla başka fırsatların var olmamasının da etken olduğunu belirtebiliriz."
+    },
+    {
+      "qNum": 2,
+      "q": "Âtıl kapasitenin bulunmaması durumunda çalışma derecesi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Çalışma Derecesi < 1",
+        "Çalışma Derecesi = 1",
+        "Çalışma Derecesi = 0",
+        "Çalışma Derecesi < 0",
+        "Çalışma Derecesi > 1"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi stratejik ittifakların oluşma nedenlerinden biri değildir?",
+      "opts": [
+        "Müşteri ihtiyaçlarının ve tercihlerinin benzeşmesi",
+        "Küresel üretimde ölçek ekonomisinden yararlanmak.",
+        "Uluslararası ticaret engellerinin azaltılması.",
+        "Bölgesel birleşmelerden yararlanmak.",
+        "Üretim yeri seçimi ve ürün dolaşımının kolaylaştırılması."
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "Verimliliğin farklı disiplinlerle ilişkilendirilen tanımlamaları ile ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "opts": [
+        "Ekonomistler – Üretime katılan girdi ile üretim sürecinin sonunda elde edilen çıktı",
+        "İşletmeciler – Yüksek Performans ve Gelir",
+        "Üretimciler – Kârlılık",
+        "İşletmeciler – Kârlılık",
+        "Ekonomistler – Yüksek Performans ve Gelir"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Verimlilik kavramı farklı disiplinlerde farklı şekillerde tanımlanmaktadır. Verimliliği ekonomistler karlılık ile ilişkilendirirken, işletmeciler yüksek performans ve gelir çerçevesinde değerlendirirler. Üretimciler ise üretime katılan girdi ile üretim sürecinin sonunda elde edilen çıktı arasındaki ilişki açısından değerlendirirler."
+    },
+    {
+      "qNum": 5,
+      "q": "Tam tatminin değil yeterli tatminin, tam optimum çözümlerin değil, yeteri kadar optimum çözümlerin altını çizen ve bunları bulduğunda, bu çözümleri kabul eden anlayış aşağıdakilerden hangisidir?",
+      "opts": [
+        "Verimlilik",
+        "Etkinlik",
+        "Örgütsel siyaset",
+        "Rasyonellik",
+        "Kısıtlı rasyonellik"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf"
+    },
+    {
+      "qNum": 6,
+      "q": "Yatırım yapılan ülke, geniş kapsamda ithal ikamesine dayalı bir sanayileşme politikası izliyorsa, bu durum yabancı firmaların oraya akın etmesini sağlayacak, daha uygun piyasa koşullarında mal ve hizmet üretme isteklerini artıracaktır. Yukarıdaki cümlede verilen açıklama ev sahibi ülkenin çekici faktörlerinden hangisini ifade etmektedir?",
+      "opts": [
+        "Elverişli rekabet koşulları",
+        "Yasal düzenlemeler",
+        "Kamu otoritelerince sağlanan kolaylıklar",
+        "İş gücünün ucuz olması",
+        "Koruma tedbirleri"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Koruma tedbirleri: Yatırım yapılan ülke, geniş kapsamda ithal ikamesine dayalı bir sanayileşme politikası izliyorsa, bu durum yabancı firmaların oraya akın etmesini sağlayacak, daha uygun piyasa koşullarında mal ve hizmet üretme isteklerini artıracaktır.)"
+    },
+    {
+      "qNum": 7,
+      "q": "Bir işletme farklı faaliyet kolundaki başka bir işletme ile birleşirse ……............…. gerçekleşmiş olur. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "dikey birleşme",
+        "yatay birleşme",
+        "ileriye doğru dikey birleşme",
+        "geriye doğru dikey birleşme",
+        "çapraz (karma) birleşme"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Adından da anlaşılacağı üzere bir işletme farklı faaliyet kolundaki başka bir işletme ile birleşirse çapraz birleşme gerçekleşmiş olur. Yatay ve dikey birleşmede, bir iş genişletmesi şeklinde gerçekleşirken, çapraz birleşme iş zenginleştirmesi şeklinde olur."
+    },
+    {
+      "qNum": 8,
+      "q": "I. Rakiplerin sayısı, büyüklüğü, sektörde aynı yetenek ve kapasitedeki işletme sayısı II. Pazarın büyüme hızı ve kârlılık seviyesi III. Pazara giriş ve çıkış engelleri IV. İkame ürün ya da hizmetler Rekabete ilişkin analiz yaparken işletmeler açısından birincil derecede önemli olgular ile ilgili yukarıdakilerden hangileri doğrudur?",
+      "opts": [
+        "I ve II",
+        "I ve III",
+        "II, III ve IV",
+        "I, II, III ve IV",
+        "I ve IV"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Rekabete ilişkin analiz yaparken işletmeler açısından birincil derecede önemli olguları şu başlıklar altında toplayabiliriz: • Rakiplerin sayısı, büyüklüğü, sektörde aynı yetenek ve kapasitedeki işletme sayısı • Pazarın büyüme hızı ve kârlılık seviyesi • Pazarın ne ölçüde standartlaştırılmış ya da farklılaştırılmış ürün ya da hizmetlere dayalı olduğu • Pazara giriş ve çıkış engelleri • İkame ürün ya da hizmetler • İşletmelerin gelişmesindeki genel eğilimler"
+    },
+    {
+      "qNum": 9,
+      "q": "Toplumun değer yargıları, tutumları, davranış biçimleri, kültürel alışkanlıkları, olaylara bakış açıları, yaşam biçimleri işletmenin faaliyetlerine etki eden bir çevresel unsur olarak karşımıza çıkmaktadır. İşletmenin çevresi ile ilgili olarak paragrfataki açıklama aşağıdakilerden hangisini ifade etmektedir?",
+      "opts": [
+        "Ekonomik çevre",
+        "Sosyokültürel çevre",
+        "Teknolojik çevre",
+        "Uluslararası çevre",
+        "Demografik çevre"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "İşletmeler, belirli bir toplumsal yapıda yer alan birey ve kurumlara mal ya da hizmet üretirler. Ayrıca işletmelerde çalışan kişiler de yine belli bir toplumsal yapının fertleridirler. Bu noktada toplumun değer yargıları, tutumları, davranış biçimleri, kültürel alışkanlıkları, olaylara bakış açıları, yaşam biçimleri işletmenin faaliyetlerine etki eden bir çevresel unsur olarak karşımıza çıkmaktadır."
+    },
+    {
+      "qNum": 10,
+      "q": "Mal veya hizmetleri satma yoluyla ihtiyaç sahiplerine kazandırılması ile anlatılmak istenen fayda türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Maddi fayda",
+        "Mekân faydası",
+        "Zaman faydası",
+        "Mülkiyet faydası",
+        "Şekil faydası"
+      ],
+      "ans": 4,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "E şıkkı olarak güncellenmiştir."
+    },
+    {
+      "qNum": 11,
+      "q": "İşletmelerle görev yapan yöneticilerin düzeyleri ile ilgili olarak aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "opts": [
+        "Şirket veya Grup Sorumluları – Orta Düzey",
+        "Genel Müdür – Üst Düzey",
+        "Bölüm Şefleri – Orta Düzey",
+        "Bölüm Müdür ve Yardımcıları – Alt Düzey",
+        "Başkan Yardımcıları – Orta Düzey"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Yönetim kurulu başkanı, genel müdür, şirket veya grup sorumluları, başkan yardımcıları üst düzey yöneticilerdir. Bölüm müdürleri ve yardımcıları, bölge müdürleri orta düzey yöneticilere örnek olarak verilebilir. Bölüm şefleri ve ustabaşılar alt düzey yönetici örnekleridir."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi yatay büyüme şekillerinden biridir?",
+      "opts": [
+        "Dış büyüme",
+        "Ürün farklılaştırması",
+        "Dikey büyüme",
+        "Dairesel büyüme",
+        "Çapraz büyüme"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Yatırım düşüncesinin geliştirilmesinden sonra bu düşüncenin uygulanabilir özellikte olup olmadığının ortaya konması aşağıdaki aşamalardan hangisinde gerçekleştirilmektedir?",
+      "opts": [
+        "Ön çalışmalar",
+        "Ön proje aşaması",
+        "Değerlendirme ve yatırım kararı",
+        "Kesin proje",
+        "Projenin uygulanması"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Ön Çalışmalar Yatırım düşüncesinin geliştirilmesinden sonraki aşama bu düşüncenin uygulanabilir özellikte olup olmadığının ortaya konmasıdır. Buna yönelik olarak Şekil 4.3’te ifade edildiği gibi, yatırım düşüncesine ilişkin ekonomik, teknik, finansal ve yasal açılardan ön çalışmalar yapılması gerekliliği söz konusu olmaktadır."
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi optimal kapasite düzeyinde çalışmayı ifade eder?",
+      "opts": [
+        "Verimlilik",
+        "Etkililik",
+        "Kapasite",
+        "Üretim",
+        "Etkenlik"
+      ],
+      "ans": 1,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "İşletme çalışanlarının verimliliklerini artırmanın en etkin araçlarından biri, onlarda “iş yapma arzusu” ve “örgütsel hedeflere bağlanma” hissi oluşturmaktır. Bu arzu işi ilginç hâle getirerek, zenginleştirerek, genişleterek, başarı güdüsü yaratarak, katılımı ve yetki devri vererek sağlanabilir [7]. Örgütsel kaynakların rasyonel kullanımının sağlanması ise uygun kapasite düzeyinde çalışma anlamına gelir. Bu aynı zamanda örgütsel etkililiğin de bir koşuludur. Bilindiği gibi etkililik, örgütsel çabaların hedefleri gerçekleştirme derecesidir. Etkililik yöntem, teknik, kişisel beceri, bilgi, davranış ve yeteneğin bir fonksiyonu olduğu gibi, uygun araç ve gereçlerin ve insan kaynaklarının doğru yerde ve doğru ölçüde kullanılması anlamına gelir. Aynı zamanda optimal kapasite düzeyinde çalışmak demektir."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi hukuki yapı ölçütüne göre yapılan sınıflamada ortaya çıkan işletme türlerinden biri değildir?",
+      "opts": [
+        "Tek kişi işletmeleri",
+        "Şirketler",
+        "Kamu işletmeleri",
+        "Kooperatifler",
+        "Dernek ve vakıf işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "Ünlü Psikolog Abraham Maslow’un ihtiyaçlar hiyerarşisi piramidinde en alt seviyeden üst seviyeye kadar yer alan ihtiyaçları gösteren sırlama aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "opts": [
+        "Fizyolojik – Güvenlik – Sevgi ve Bağlanma – Saygı Görme – Kendini Gerçekleştirme",
+        "Güvenlik – Fizyolojik – Sevgi ve Bağlanma – Kendini Gerçekleştirme – Saygı Görme",
+        "Fizyolojik – Sevgi ve Bağlanma – Güvenlik – Saygı Görme – Kendini Gerçekleştirme",
+        "Fizyolojik – Sevgi ve Bağlanma – Saygı Görme – Güvenlik – Kendini Gerçekleştirme",
+        "Sevgi ve Bağlanma – Saygı Görme – Fizyolojik – Kendini Gerçekleştirme – Güvenlik"
+      ],
+      "ans": 0,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Şekil 1.2. İhtiyaçlar Hiyerarşisi Piramidinde yer alan ve en temel seviyeden başlayan sıralama: Fizyolojik – Güvenlik – Sevgi ve Bağlanma – Saygı Görme – Kendini Gerçekleştirme şeklindedir."
+    },
+    {
+      "qNum": 17,
+      "q": "I. Kazanç sağlamayı amaç edinmek II. Yüksek maliyet düşük kâr III. Süreklilik niyeti Yukarıdakilerden hangisi ya da hangileri ticari işletmenin özelliklerinden biridir?",
+      "opts": [
+        "I ve II",
+        "Yalnız III",
+        "I ve III",
+        "I, II ve III",
+        "Yalnız I"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Ticaret Kanunu, “ticarethane veya fabrika yahut ticari şekilde işletilen diğer kuruluşlar ticari işletme sayılırlar” ifadesinden sonra Ticari İşletme’nin özelliklerini şu şekilde saymıştır[6]: • Kazanç sağlamayı amaç edinmek • Süreklilik niyeti • Esnaf faaliyetleri sınırlarını aşan belli bir büyüklük • Ticari yöntem ve örgütlenmeye dayalı çalışmayı gerektiren büyüklük ve önemde faaliyet."
+    },
+    {
+      "qNum": 18,
+      "q": "İhracat satışlarının artırıldığı ve faaliyette bulunulan ülke sayısının çeşitlendirilirdiği uluslararasılaşma aşamasına ne ad verilir?",
+      "opts": [
+        "İç pazarlama aşaması",
+        "İhracat öncesi aşama",
+        "Deneysel katılım aşaması",
+        "Aktif katılım aşaması",
+        "Güçlü katılım aşaması"
+      ],
+      "ans": 3,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Aktif katılım aşaması: İhracat satışlarının artırılması ve faaliyette bulunulan ülke sayısı çeşitlendirilir. Bunun için sistematik bir çaba vardır ve bu girişimleri yürütmek için sabit bir örgüt yapısı kurulur. Bu aşamada ihracat/satış oranı % 10-39 düzeyindedir."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdaki işletme kurma nedenlerinden hangisi bireylerin diğerlerinin kendilerine yönelik olarak göstereceği ilgi, tanınma, kabul ve takdire duydukları ihtiyaca yönelik olarak ortaya çıkar?",
+      "opts": [
+        "Yüksek kâr ve kazanç sağlamak.",
+        "Kendi işinin sahibi olmak.",
+        "Sosyal amaçları gerçekleştirmek ya da bu anlamda saygı kazanmak.",
+        "Başka imkânların yokluğu.",
+        "Miras yolu ile işletmeye sahip olmak."
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Bu işletmelerin gelirleri bağlı bulundukları kuruluşlara esneklik imkânı tanımaktadır, tüzel kişilikleri yoktur ve bağlı bulundukları kurumun tüzel kişiliği ile anılırlar. Cümledeki kamu işletmeleri ile ilgili açıklama aşağıdakilerden hangisine aittir?",
+      "opts": [
+        "Sosyal güvenlik kuruluşları",
+        "Özel bütçeli devlet işletmeleri",
+        "Döner sermayeli işletmeler",
+        "Yerel yönetim işletmeleri",
+        "Yabancı sermayeli işletmeler"
+      ],
+      "ans": 2,
+      "year": "2021-2022",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara21.22.pdf",
+      "aciklama": "Döner Sermayeli İşletmeler: Genel ve katma bütçeli kuruluşların genel idare ilkelerine göre yönetilmesi mümkün olmayan üretim, ticaret ve hizmet faaliyetlerini sürdürebilmek ve daha esnek davranabilmek amacıyla kurdukları işletmelerdir. Üniversite hastanelerinin döner sermaye işletmeleri bu gruba verilebilecek bir örnektir. Bu işletmelerin gelirleri bağlı bulundukları kuruluşlara esneklik imkânı tanımaktadır. Bu işletmelerin tüzel kişilikleri yoktur ve bağlı bulundukları kurumun tüzel kişiliği ile anılırlar. NAHTARI"
+    }
+  ]
+}

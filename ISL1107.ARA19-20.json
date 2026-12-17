@@ -1,0 +1,323 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2019-2020",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Yatırım kararına yönelik verilecek olumlu kararla birlikte daha somut ve ayrıntılı bir şekilde düzenlenerek ortaya çıkan işletme kuruluş aşaması aşağıdakilerden hangisidir?",
+      "opts": [
+        "Yatırım düşüncesi",
+        "Ön çalışmalar",
+        "Ön proje",
+        "Yatırım kararı",
+        "Kesin proje"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "İşletmenin tam kapasite düzeyinden üretim hacminin üzerine çıkmasına ....................... adı verilir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Atıl kapasite",
+        "Aşırı (zorlanmış) kapasite",
+        "Gerçek kapasite",
+        "Teorik kapasite",
+        "Normal kapasite"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi bir paydaş grubu olarak çalışanların amaçlarından biri değildir?",
+      "opts": [
+        "Yüksek ücret",
+        "İş garantisi",
+        "Sosyal haklar",
+        "Takdir",
+        "Kaliteli ürünü uygun fiyatla almak"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Çalışanlar, öncelikle yüksek ücret, daha sonra bir iş garantisi, iyi çalışma koşulları, yükselme, takdir ve ödüllendirme olanaklarını arzu ederler. Bu amaçların işletmenin ekonomik amaçları ile çelişir nitelikte olduğu açıktır. Çünkü bu amaçların gerçekleştirilmesi için kullanılacak kaynaklar, işletmenin ekonomik amaçlarının gerçekleşme derecesini düşürecektir. Ancak bu amaçlar, çalışanların verim ve moralini yükselterek, toplam performansı olumlu bir şekilde etkileyecektir. Ayrıca teşvikli ücret sistemleri ile üretim ve satılan mallara ilişkin bir prim sistemi geliştirilmesi bu amaçların ekonomik amaçlarla uyumlaştırılmasını sağlayacaktır. Bunun yanı sıra çalışanların eğitim geliştirme faaliyetleriyle meslekte ilerlemelerinin sağlanması da bu sürece katkı sağlayacak diğer bir önemli konudur."
+    },
+    {
+      "qNum": 4,
+      "q": "I. Kârın en yüksek olduğu kapasitedir. II. İşletme yapısına ve amaçlarına en uygun düşen üretim miktarıdır. III. Fazla stok bulundurulması sonucunu doğurur. Optimum kapasite ile ilgili olarak yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Optimum kapasite, belli bir amacı maksimum kârlılık, minimum maliyetle gerçekleştirebilmeyi mümkün kılan kapasitedir. Diğer bir tanımla birim başına maliyetin en düşük, kârların ise en yüksek olduğu kapasiteye “optimum kapasite” denir. Optimum kapasite, bir işletmenin minimum maliyet düzeyinde üretebileceği ürün miktarıdır veya optimum kapasite, işletmenin yapısına, büyüklüğüne ve amaçlarına en uygun düşen üretim miktarıdır. İşletmeler için optimum kapasite bulundukları sektörün ortalamasına göre değişir. Bir işletme, optimum büyüklükte olsun veya olmasın, kapasitesinin maliyet giderlerini minimum düzeyde tutarak kullanabileceği bir sınırı vardır. İşletme kapasitesinin bu sınırı, optimum kapasiteyi ifade eder"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi işletmenin niteliksel büyüklük ölçütlerinden biridir?",
+      "opts": [
+        "İş kolundaki göreceli durum",
+        "Çalışanların sayısı",
+        "Üretim kapasitesi",
+        "Öz sermaye tutarı",
+        "Doğal kaynakların miktarı"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Sayısal olmayan (niteliksel) ölçüler ise daha çok örgütün üretim yeteneğini belirten ölçütlerdir. Niteliksel ölçütleri aşağıdaki gibi sayabiliriz [21]: Yönetim biçimi: Küçük işletmelerde yönetim işletme sahibindedir. Büyük işletmelerde ise işletme sahipleri ile yönetim kadrosu birbirinden ayrılmış, yönetim profesyonel yöneticiler tarafından yürütülen bir meslektir. Sermaye koyanların sayısı: Küçük işletmelerde sermaye sahipleri bir kişi veya küçük bir gruptur (Adî şirket gibi). Büyük işletmelerde ise çok sayıda hissedar vardır (Anonim ve Limitet şirket gibi). Pazar yapısı: Küçük işletmeler genellikle kendi bölge ve çevrelerine yönelik faaliyetlerini sürdürürler. Büyük işletmeler ise sadece belli bir bölgeye değil, bütün ülkeye hatta uluslararası pazara yönelik faaliyette bulunurlar. Hukuki şekil: Bağımsız bir sınıflandırma ölçüsü olmamakla birlikte genellikle adî şirketler ticaret şirketlerinden, şahıs şirketleri sermaye şirketlerinden, limitet şirketler sermaye şirketi olan anonim şirketlerden daha küçüktürler. İş kolundaki nispî (göreli) durum: İşletmelerin işkolundaki durumları görecelidir. Kendi alanlarındaki en büyük işletmelerle karşılaştıklarında büyük olan bir işletme, başka bir iş kolunda küçük kalabilir."
+    },
+    {
+      "qNum": 6,
+      "q": "............................, bir işletmenin sahibi olduğu patent, ticari sırlar, ticari marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanım izni vermesidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Doğrudan dış yatırımlar",
+        "Ortak girişim (Joint venture)",
+        "Lisans ve teknik anlaşmalar",
+        "Franchising",
+        "Stratejik ittifaklar (Stratejik ortaklıklar)"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Lisans ve Teknik Anlaşmalar Lisans anlaşmaları, bir işletmenin sahibi olduğu patent, ticarî sırlar, ticarî marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanma izin vermesidir. Uluslararası lisans anlaşmaları bir işletmenin sahibi bulunduğu maddi olmayan varlıklarını ihraç etmesi anlamına gelmektedir [14]. Bu anlamda lisans verme özellikle patent haklarını, teknolojiyi kullanma haklarını, ticarî marka ve firma unvanı haklarını elinde bulunduran firmaların, bunları devrederek dış pazarlarda faaliyette bulunmasıdır. Küresel işletmelerin, yabancı sermaye getirmeden, ev sahibi ülkedeki firmalara teknoloji satmak için yaptıkları lisans anlaşmaları, küresel ölçekteki faaliyetlerinin önemli bir kısmını oluşturur."
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi satın alma gücü ve istekliliği ile bu kararı verme gücü ya da otoritesine sahip tüketicilerin oluşturduğu alandır?",
+      "opts": [
+        "İşletme",
+        "Pazar",
+        "Ekonomi",
+        "Toplum",
+        "Endüstri"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmada yer alan ortaklık tiplerinden biri değildir?",
+      "opts": [
+        "Hisse senedi yatırımları",
+        "Lisans anlaşmaları",
+        "Şirket bölünmeleri",
+        "Montaj operasyonları",
+        "Konsorsiyum"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "İşletmelerin uluslararası pazarlara girmeleri için önlerinde diğer seçenekler, ihracat aşamasından sonra gelen ileri ticaret teknikleridir [11]. Burada şirket ürettiği malların uluslararası pazarlarda satılması dışında ürettiği hizmetleri de pazarlama imkânına sahip olmaktadır. Ayrıca pazarlayacağı malları hedef ülkede üretme olanağına sahip olacağı ortaklık tipleri kurar. Söz konusu ortaklık tipleri şunlardır: Hisse Senedi Yatırımları, Lisans Anlaşmaları, Franchising, Sözleşmeli Üretim, Yönetim Sözleşmesi, Montaj Operasyonları, Joint Venture, Konsorsiyum, Anahtar Teslim Projeler, Yap-İşlet-Devret Sözleşmesi ve Direkt Yabancı Yatırım vb."
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi işletmelerin birleşme nedenlerinden biri değildir?",
+      "opts": [
+        "Küçüklüğün avantajlarından yararlanma",
+        "Rekabeti azaltma",
+        "Birleşmenin iç büyümeye göre avantajlarının olması",
+        "Vergi avantajı elde etme",
+        "Psikolojik nedenler"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi kişisel bütünlükle ilişkilidir?",
+      "opts": [
+        "Fizyolojik ihtiyaçlar",
+        "Güvenlik ihtiyaçları",
+        "Sevgi ve bağlanma ihtiyacı",
+        "Saygı görme ihtiyacı",
+        "Kendini gerçekleştirme ihtiyacı"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi doğrudan ya da işlenerek dolaylı bir şekilde üretim sürecinde girdi olarak kullanılabilen maddeler arasında yer alır?",
+      "opts": [
+        "Emek",
+        "Sermaye",
+        "Doğal kaynaklar",
+        "Teknoloji",
+        "Girişim"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Doğal kaynaklar: Doğada bulunan ve doğrudan ya da işlenerek dolaylı bir şekilde üretim sürecinde girdi olarak kullanılabilen maddelerdir. Toprak, su, bitkiler ve mineral maddeler temel doğal kaynaklardır. Bugün şehirleşmenin artışı, çevre kirliliği gibi sorunlar, zaten kıt olan doğal kaynakların kullanımına ilişkin sorunları daha da artırmıştır. Pek çok ülkede kaynakların kullanımı konusunda daha hassas ve korumacı birtakım kanunlar yürürlüğe sokulmaktadır."
+    },
+    {
+      "qNum": 12,
+      "q": "...............; hedefleri, beklentileri, standartları, ilgileri ile bağlantılı olarak kişilerin yaşadıkları kültür ve değer yargılarının bütünü içinde durumlarını algılama biçimidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Yaşam standardı",
+        "Yaşam kalitesi",
+        "Yaşam gücü",
+        "Yaşama algısı",
+        "Yaşam lüksü"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Şekil 1.1.’in de ortaya koyduğu gibi işletmeler, topluma mal, hizmet ve iş sağlayarak toplumun yaşam kalitesi açısından belirleyici bir role sahiptir. Dünya Sağlık Örgütü Yaşam kalitesini; hedefleri, beklentileri, standartları, ilgileri ile bağlantılı olarak, kişilerin yaşadıkları kültür ve değer yargılarının bütünü içinde durumlarını algılama biçimi şeklinde tanımlamaktadır[4]. Bir başka ifadeyle yaşam kalitesi, insanların algıladığı mutluluk derecesidir ve alım gücü, eğitim standartları, sağlık hizmetleri, dinlenme ve boş zaman olanakları gibi ölçütleri vardır."
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerin hangisinde işletmenin gerçekleştireceği faaliyet alanına ya da üreteceği mal ve/veya hizmete ilişkin maliyetler, pazardaki rekabet koşulları, talep ve pazar payının tahmini gibi konular açıklığa kavuşturulmaya çalışılır?",
+      "opts": [
+        "Yasal araştırma",
+        "Sosyal araştırma",
+        "Ekonomik araştırma",
+        "Teknik araştırma",
+        "Finansal araştırma"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Ekonomik araştırma İşletme kuruluşundan önce yapılması gereken en önemli ön çalışma alanlarından biri ekonomik araştırmadır. Burada işletme kurmanın ekonomik açıdan ne ölçüde doğru bir karar olduğu sorusuna cevap aranır. Bu kapsamda işletmenin gerçekleştireceği faaliyet alanına ya da üreteceği mal ve/veya hizmete ilişkin maliyetler, pazardaki rekabet koşulları, talep ve pazar payının tahmini gibi konular açıklığa kavuşturulmaya çalışılır. Ayrıca işletme yeri ve büyüklüğü ile ilgili çalışmalar da ekonomik araştırmalar başlığı altında ifade edilebilir."
+    },
+    {
+      "qNum": 14,
+      "q": "I. Ön çalışmalar II. Ön proje aşaması III. Projenin uygulanması IV. Değerlendirme ve yatırım kararı Yukarıdaki işletmelerin kuruluş aşamalarından hangileri kesin proje aşamasından önce gerçekleştirilir?",
+      "opts": [
+        "I, II ve III",
+        "I, II ve IV",
+        "II, III ve IV",
+        "III ve IV",
+        "I ve II"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Bir işletmenin kuruluşuna karar verip bu kararı uygulamaya geçirmede yedi aşamadan söz edilebilir: Yatırım düşüncesi ya da işletme kurma fikri, ön çalışmalar, ön proje aşaması, değerlendirme ve yatırım kararı, kesin proje, projenin uygulanması ve faaliyete başlama."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi hukuki yapı ölçütüne göre yapılan sınıflamada ortaya çıkan işletme türlerinden biri değildir?",
+      "opts": [
+        "Tek kişi işletmeleri",
+        "Şirketler",
+        "Kamu işletmeleri",
+        "Kooperatifler",
+        "Dernek ve vakıf işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi dış büyüme türlerinden biri değildir?",
+      "opts": [
+        "Fiziksel büyüme",
+        "Dairesel büyüme",
+        "Çapraz (karma) büyüme",
+        "Dikey büyüme",
+        "Yatay büyüme"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "İşletmelerin büyümeleri genellikle iki şekilde gerçekleşir. Bunlardan biri iç büyüme, diğeri de dış büyümedir. İç büyüme kendi kaynaklarına özellikle oto finansmana dayanır. İç büyüme hacim büyümesi şeklinde olur. Dış büyüme ise; yatay büyüme, dikey büyüme dairesel büyüme ve çapraz büyüme şeklinde olur. Dış büyüme şirket evlilikleri, stratejik ortaklıklar ve birleşmeler yoluyla gerçekleşir."
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi işletmelerin ekonomik amaçlarından biridir?",
+      "opts": [
+        "Süreklilik",
+        "Vizyon",
+        "Misyon",
+        "Strateji",
+        "Taktik"
+      ],
+      "ans": 0,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Ekonomik Amaçlar Ekonomik amaçlar, işletmenin pay sahiplerinin elde etmek istediği amaçlardır. Bu amaçların belirlenmesinde işletme sahiplerinin beklentileri etkin rol oynar. Genel olarak tüm işletmelerin sahip olduğu ekonomik amaçları üç başlık altında toplamak mümkündür: • Kârlılık, işletmenin koyduğu sermayeye göre pay sahiplerinin elde etmek istediği getiriyi belirtir. Bu getiri ne ölçüde yüksek olursa işletme o ölçüde kârlı demektir. Bir işletmede dikkate alınacak ilk konu elbette edinilecek kazançtır. Kâr işletme sahiplerini, yöneticileri ve diğer çalışanları harekete geçiren en önemli güdüdür. Çünkü işletme ne ölçüde yüksek bir kârlılığa sahip olursa, işletme sahipleri, yöneticiler ve çalışanların getirileri o kadar artacaktır. Bu nedenle kâr ve kârlılık, işletmelerin hem kuruluşunda hem de faaliyetlerini sürdürmesinde bir neden- sonuç ilişkisi bağlamında ortaya çıkmaktadır. • Büyüme, işletmecilikte sayısal ve nitelik olarak bir gelişimi ifade eder. Birbaşka ifade ile büyüme ya üretim miktarında, satış gelirlerinde, ürün çeşitliliğinde, çalışan sayısında ve sermaye büyüklüğünde rakamsal bir artış olarak ya da işletme unsurlarının kalite olarak gelişimi ile ilgilidir. Ne şekilde olursa olsun büyüme günümüz işletmeciliğinde başarı için temel gerekliliklerden biridir. Sürekli değişen ve gelişen bir çevrede faaliyette bulunan işletmeler, bu değişen ve gelişen çevresel koşullarla birlikte büyümek ve gelişmek zorundadır. Aksi durumda işletmeler, farkında olmadan küçülecek ve rekabet edemez hâle geleceklerdir. Bu nedenle büyüme, işletmelerin varlıklarını devam ettirmede önemli bir araçtır. • Süreklilik, işletmenin uzun dönemde varlığını sürdürebilmesi ile ilgilidir. Bir işletmenin nihai amacı varlığını devam ettirmektir. Süreklilik göstermeyen hiçbir işletme, hiç kimse için güvenli bir gelir kaynağı olamaz. Ancak sadece kârlılık ve büyüme ile süreklilik sağlanamaz. Rekabet koşulları içerisinde, sürekli değişen koşullar altında faaliyette bulunan bir işletme diğerlerine kıyasla kârlılığını daha az artırdığında ve daha az büyüme gerçekleştirdiğinde, rakipleriyle baş edemeyecek ve iş hayatını terk etme noktasına gelebilecektir. Ayrıca süreklilik, işletmenin nitelikli iş gücüne sahip olması açısından da önemli bir ölçüttür. Zira her çalışan iş güvencesi olan bir işyerinde çalışmayı arzu eder. Bunun yanı sıra, işletmelerin mal ve hizmet sağlamada odak noktasını oluşturan müşteriler de değişimi takip edip yenilikler yaparak sürekliliğini koruyan işletmeleri tercih edeceklerdir."
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi yöneticilerin yatırım kararı verebilmesi için kapasite seçimini etkileyen faktörlerden biri değildir?",
+      "opts": [
+        "Ölçek ekonomileri",
+        "Talep",
+        "Maliyetler",
+        "Teknik imkânlar",
+        "Demografik faktörler"
+      ],
+      "ans": 4,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi optimal kapasite düzeyinde çalışmayı ifade eder?",
+      "opts": [
+        "Verimlilik",
+        "Etkililik",
+        "Kapasite",
+        "Üretim",
+        "Etkenlik"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "İşletme çalışanlarının verimliliklerini artırmanın en etkin araçlarından biri, onlarda “iş yapma arzusu” ve “örgütsel hedeflere bağlanma” hissi oluşturmaktır. Bu arzu işi ilginç hâle getirerek, zenginleştirerek, genişleterek, başarı güdüsü yaratarak, katılımı ve yetki devri vererek sağlanabilir [7]. Örgütsel kaynakların rasyonel kullanımının sağlanması ise uygun kapasite düzeyinde çalışma anlamına gelir. Bu aynı zamanda örgütsel etkililiğin de bir koşuludur. Bilindiği gibi etkililik, örgütsel çabaların hedefleri gerçekleştirme derecesidir. Etkililik yöntem, teknik, kişisel beceri, bilgi, davranış ve yeteneğin bir fonksiyonu olduğu gibi, uygun araç ve gereçlerin ve insan kaynaklarının doğru yerde ve doğru ölçüde kullanılması anlamına gelir. Aynı zamanda optimal kapasite düzeyinde çalışmak demektir. CEVAP AN"
+    },
+    {
+      "qNum": 20,
+      "q": "Faaliyette bulunulan ülkede, merkezî ve yerel resmî makamların ve bunlara bağlı kuruluşların siyasi otoritesini sağladığı ve kullandığı ortam aşağıdakilerden hangisidir?",
+      "opts": [
+        "Uluslararası çevre",
+        "Politik çevre",
+        "Yasal çevre",
+        "Ekonomik çevre",
+        "Sendikalar"
+      ],
+      "ans": 1,
+      "year": "2019-2020",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.Ara19.20.pdf",
+      "aciklama": "Politik çevre İşletmeler belirli bir yönetsel sistem ve siyasal oyunculardan oluşan bir ortamda faaliyette bulunmaktadır. Politik çevre olarak adlandırılan bu unsur, faaliyette bulunulan ülkede, merkezî ve yerel resmî makamların ve bunlara bağlı kuruluşların siyasi otoritesini sağladığı ve kullandığı ortam şeklinde tanımlanabilir. NAHTARI"
+    }
+  ]
+}

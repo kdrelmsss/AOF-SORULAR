@@ -1,0 +1,312 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2025-2026",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1107.ARA25-26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi ekonomik kapasitenin diğer karşılığıdır?",
+      "opts": [
+        "Optimum kapasite",
+        "Maksimum kapasite",
+        "Teorik kapasite",
+        "Teknik kapasite",
+        "Mühendislik kapasitesi"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi üretici işletmeler için üretim gerçekleştiren işletmelerdir?",
+      "opts": [
+        "Ticaret işletmeleri",
+        "Karma işletmeler",
+        "Sanayi malı üreten işletmeler",
+        "Tüketim malı üreten işletmeler",
+        "Hizmet işletmeleri"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "I. Kârlılık II. Büyüme III. Süreklilik Yukarıdakilerden hangisi ya da hangileri işletmelerin ekonomik amaçlarındandır?",
+      "opts": [
+        "I ve II",
+        "I, II ve III",
+        "Yalnız III",
+        "I ve III",
+        "Yalnız II"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi doğrudan ya da işlenerek dolaylı bir şekilde üretim sürecinde girdi olarak kullanılabilen maddeler arasında yer alır?",
+      "opts": [
+        "Teknoloji",
+        "Girişim",
+        "Doğal kaynaklar",
+        "Sermaye",
+        "Emek"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Oto finansman düzeyi aşağıdakilerden hangisi dikkate alınarak tespit edilir?",
+      "opts": [
+        "Yıllık üretim hacmi",
+        "Kredi maliyet oranları",
+        "Yıllık satış hacmi",
+        "Güvenilirlik oranı",
+        "Asit-test oranı"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "I. Fizyolojik İhtiyaçlar II. Güvenlik İhtiyaçları III. Seyahat Etme İhtiyacı IV. Saygı Görme İhtiyacı Yukarıdakilerden hangisi ya da hangileri Maslow'un İhtiyaçlar Hiyerarşisi'nde yer almaz?",
+      "opts": [
+        "Yalnız I",
+        "II ve IV",
+        "I ve II",
+        "Yalnız III",
+        "Yalnız II"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmanın ilk aşamasında işletmelerin hedef pazar seçiminde kullandıkları ölçütlerden biri değildir?",
+      "opts": [
+        "Yasal mevzuatın yabancı sermayeyi koruma yeteneği",
+        "Hanehalkının refah düzeyi",
+        "Politik anlamda istikrar",
+        "Coğrafi yakınlık",
+        "Ekonomik gelişmişlik düzeyi"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Hukuki yapılarına göre işletmelerin şahıs veya sermaye şirketi olmaları ile ilgili aşağıda verilen eşleştirmelerden hangisi doğrudur?",
+      "opts": [
+        "Limited Şirket – Şahıs Şirketleri",
+        "Kolektif Şirketler – Sermaye Şirketleri",
+        "Sermayesi Paylara Bölünmüş Komandit Şirket – Şahıs Şirketleri",
+        "Anonim Şirket – Şahıs Şirketleri",
+        "Komandit Şirket – Şahıs Şirketleri"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi niceliksel büyüklük ölçütlerinden biridir?",
+      "opts": [
+        "Pazar yapısı",
+        "Yönetim biçimi",
+        "Üretim kapasitesi",
+        "Sermayedar sayısı",
+        "Hukuki şekil"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Yeni bilgilerin yaratıldığı ve her ortamda uygulanarak ürün ve süreçlerde gelişmelere yol açan faaliyetlerin oluşturulduğu platform aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sosyokültürel çevre",
+        "Teknolojik çevre",
+        "Yasal çevre",
+        "Politik çevre",
+        "Demografik çevre"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "I. Yüksek kâr ve kazanç sağlamak II. Kendi işinin sahibi olmak III. Kendini ispatlamak IV. Miras Yukarıdakilerden hangileri işletme kurma nedenleri arasında yer almaktadır?",
+      "opts": [
+        "II ve III",
+        "I, II ve III",
+        "I, II, III ve IV",
+        "I ve II",
+        "II, III ve IV"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmada köken ülkenin itici faktörlerinden biri değildir?",
+      "opts": [
+        "İç piyasa koşullarının yetersizliği",
+        "Üretilen malın uluslararası niteliğinin olması",
+        "Ücret ve vergilerin yüksek; sosyal hakların gelişmiş olması",
+        "Mevcut pazarları koruma endişesi",
+        "Geniş bir pazara sahip olma"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi bir işletmenin fiilî üretim miktarı ile maksimum üretim arasındaki ilişkiyi gösteren kapasite türüdür?",
+      "opts": [
+        "Teorik kapasite",
+        "Aşırı kapasite",
+        "Normal (pratik) kapasite",
+        "Teknik veya mühendislik kapasitesi",
+        "Ekonomik kapasite"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "İşletmelerle görev yapan yöneticilerin düzeyleri ile ilgili olarak aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "opts": [
+        "Bölüm Müdür ve Yardımcıları – Alt Düzey",
+        "Şirket veya Grup Sorumluları – Orta Düzey",
+        "Bölüm Şefleri – Orta Düzey",
+        "Başkan Yardımcıları – Orta Düzey",
+        "Genel Müdür – Üst Düzey"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "Tamir, bakım, onarım gibi çeşitli aksamaların ve duraksamaların dikkate alınmasıyla gerçekleşen kapasite türüne ne ad verilir?",
+      "opts": [
+        "Normal kapasite",
+        "Tam kapasite",
+        "Teorik kapasite",
+        "Atıl kapasite",
+        "Gerçek (fiilî) kapasite"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf",
+      "aciklama": "CEVAP AN"
+    },
+    {
+      "qNum": 16,
+      "q": "Bir işletmenin mallarını satan ve dağıtan işletmeyi satın alması ne tür büyümedir?",
+      "opts": [
+        "Geriye doğru dikey birleşme",
+        "İleriye doğru dikey birleşme",
+        "Yatay büyüme",
+        "İleriye doğru dikey büyüme",
+        "Geriye doğru yatay birleşme"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "I. Kazanç sağlamayı amaç edinmek II. Yüksek maliyet düşük kâr III. Süreklilik niyeti Yukarıdakilerden hangisi ya da hangileri ticari işletmenin özelliklerinden biridir?",
+      "opts": [
+        "I ve II",
+        "Yalnız I",
+        "Yalnız III",
+        "I, II ve III",
+        "I ve III"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Satın alma gücü ve istekliliği ile bu kararı verme gücü ya da otoritesine sahip tüketicilerin oluşturduğu alan aşağıdakilerden hangisidir?",
+      "opts": [
+        "Pazar",
+        "Ekonomi",
+        "Endüstri",
+        "Toplum",
+        "İşletme"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "I. İç piyasa koşullarının yetersizliği II. Mevcut pazarları koruma endişesi III. Üretilen malın uluslararası niteliğinin olması IV. İş gücünün ucuz olması V. Ücret ve vergilerin yüksek; sosyal hakların gelişmiş olması Yukarıdakilerden hangisi ya da hangileri uluslararasılaşma nedenlerinden köken ülkenin itici faktörleri arasında yer almaz?",
+      "opts": [
+        "Yalnız V",
+        "Yalnız I",
+        "I ve V",
+        "Yalnız IV",
+        "II ve III"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "Pek çok küresel şirketin, Çin'de yatırım gerçekleştirmesinin en önemli dayanağı aşağıdaki kuruluş yeri faktörlerinden hangisidir?",
+      "opts": [
+        "Emek",
+        "Enerji",
+        "Ulaştırma",
+        "Teknoloji",
+        "Pazar"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA25-26.pdf",
+      "aciklama": "NAHTARI"
+    }
+  ]
+}

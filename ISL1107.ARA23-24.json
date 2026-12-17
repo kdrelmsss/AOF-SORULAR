@@ -1,0 +1,309 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2023-2024",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi işletmenin yakın (iş) çevre unsurlarından biri değildir?",
+      "opts": [
+        "Müşteriler",
+        "Teknoloji",
+        "Tedarikçiler",
+        "Rakipler",
+        "Sendikalar"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "İşletmenin yakın çevresindeki unsurlar; müşteriler, tedarikçiler, rakipler, sendikalar ve finans kurumları şeklinde sıralanabilir."
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi kapasite seçimini etkileyen faktörlerden biri değildir?",
+      "opts": [
+        "Ölçek ekonomileri",
+        "Maliyetlerin yapısı",
+        "Döviz kuru",
+        "Finansal olanaklar",
+        "Talep düzeyi"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "Tamir, bakım, onarım gibi çeşitli aksamaların ve duraksamaların dikkate alınmasıyla gerçekleşen kapasite türüne ne ad verilir?",
+      "opts": [
+        "Atıl kapasite",
+        "Teorik kapasite",
+        "Normal kapasite",
+        "Gerçek (fiilî) kapasite",
+        "Tam kapasite"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Normal Kapasite Normal (pratik) kapasite; tamir, bakım, onarım gibi çeşitli aksamaların ve duraksamaların dikkate alınmasıyla gerçekleşen kapasitedir. Şu hâlde normal kapasitede makinelerin, diğer üretim araçlarının ve iş gücünün teorik kapasite düzeyinde çalışamayacağı baştan kabul edilmektedir. Üretimde koruyucu bakım, makine hazırlık gibi faaliyetler için zaman gerekebilir. Ayrıca işgörenlerin çalışma ortamına ve kullanılan teknolojiye uyum sağlaması (oryantasyon) zaman alabilir. İşgören devamsızlığı, malzeme yetersizliği, elektrik kesintileri gibi durumlarla karşılaşılabilir. Bütün bu nedenlerden dolayı üretim genellikle maksimum kapasitenin altında gerçekleşebilir. Söz konusu plan dışı gelişmelerden dolayı maksimum kapasitenin altında gerçekleşen kapasiteye “normal kapasite” denir. mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi yatırım düşüncesinin somut açılardan uygulanır olup olmadığının değerlendirilmesinde kaynak teşkil etmektedir?",
+      "opts": [
+        "Yatırım düşüncesi",
+        "Ön proje",
+        "Yatırım kararı",
+        "Ön çalışmalar",
+        "Kesin proje"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Başkalarının emri ya da otoritesi altında çalışmayı kabullenmeme veya bağımsız iş yapma isteği duyma gibi nedenlerle işletmeler kurulabilmektedir. Aşağıdaki işletme kurma nedenlerinden hangisi bu motivasyonla gerçekleştirilir?",
+      "opts": [
+        "Başka fırsatların olmayışı",
+        "Kendini ispatlamak",
+        "Sosyal saygı kazanma",
+        "Kendi işinin sahibi olmak",
+        "Kâr ve kazanç sağlama"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Kendi İşinin Sahibi Olmak Kendi işinin sahibi ya da patronu olma isteği pek çok kişi açısından işletme kurmanın önemli nedenlerinden biridir. Bu noktada kişinin başkalarının emri ya da otoritesi altında çalışma durumunu kabullenmede zorlanması bağımsız iş yapma isteği olarak açığa çıkmakta ve bu da işletme kurma eğiliminde artış olarak uygulamaya yansımaktadır. Bu noktada toplumsal kültür içerisinde sorun çözme, bireysellik, yenilik yapma ve benzeri eğilimlerin değer verilen bakış açılarını ortaya koyması durumunda da kendi işinin sahibi olmak şeklindeki yönelimde artış gözlenmektedir."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi ortak girişim yöntemlerinden biri değildir?",
+      "opts": [
+        "Sözleşmeli üretim",
+        "Dışarıda doğrudan üretim",
+        "Dış satım (İhracat)",
+        "Doğrudan satış ve pazarlama",
+        "Yönetim hizmetleri sözleşmesi"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Ortak girişim aşağıdaki yöntemlerle yapılır: Sözleşmeli üretim: İşletme yabancı bir işletmeye malının üretim ve pazarlama yetkisini vermek yerine, pazarlama sorumluluğunu kendisinde tutmayı tercih edebilir. İşletme dışarıda üretim yapmaya hazır olmayabilir. Örneğin, ABD’nin ünlü bölümlü mağazalar zinciri Sears, Meksika, İspanya vb. ülkelerde bölümlü mağaza açmak için bu yöntemi uygulamıştır Yönetim hizmetleri sözleşmesi: Bu yöntemde ev sahibi ülkedeki yerel işletme, sermaye veren yabancı işletmeye yönetim know-how’ı sağlar. Böylece, yerel işletme maddi ürünler yerine, (yönetim hizmetleri) ihraç eder. Hilton oteller zincirinin bütün dünyada uyguladığı yöntem, yönetim hizmetleri sözleşmesidir. Doğrudan satış ve pazarlama: İhracat yoluyla dış pazarlara giren firmalar, yabancı ülkelerde satış veya pazarlama birimleri açmak isterler ya da ürettiklerini pazarlayacak işletmelerle anlaşmalar yaparak satış ve pazarlama faaliyetinde bulunurlar. Ev sahibi ülkede pazarlama birimleri kullanmanın iki önemli avantajı olabilir: bunlardan ilki, açılacak olan şubelerin yerel arz ve talep koşulları konusundaki tecrübeleri, ikincisi ise ticarî ilişkilerin geliştirilmesine katkıdır. Dışarıda ortak üretim: İşletmelerin uluslararasılaşma çabalarında kullandıkları yöntemlerden biri de dışarıda ortak üretim yapmaktır. Dış bir ülkede ortak üretim yaparak firmalar uluslararasılaşma sürecinde önemli bir adım atmış olacaklardır. Böylece üretim sürecinin bir kısmı ev sahibi ülkeden yabancı bir ülkeye transfer edilmiş olmaktadır. Dışarıda doğrudan üretim: Bu ortak yatırımlara girişmiş olan işletmelerin şartlar oluştuğunda tercih ettikleri bir yöntemdir. Dışarıda doğrudan üretim çok uluslu işletme, dış ülkede kendi üretim birimlerini kurmakta, üretim faaliyetlerinde bulunmakta ve kendi ülkesindeki kadar geniş bir üretim esnekliği kazanmaktadır."
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi işletmelerin sayısal (niceliksel) büyüklük ölçütlerinden biridir?",
+      "opts": [
+        "Çalışanların sayısı",
+        "Yönetim biçimi",
+        "Hukuki şekil",
+        "Pazar yapısı",
+        "İş kolundaki nispi (göreli) durum"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "şletmelerde sayısal (niceliksel) büyüklük ölçütleri olarak; çalışanların sayısı, belirli bir sürede çalışanlara ödenen ücret ve aylıkların tutarı, belirli bir sürede kullanılan ham madde ve enerji miktarı, arazinin ve binaların büyüklüğü, belirli bir dönemde gerçekleştirilen satış miktarı veya tutarı, üretim kapasitesi, kullanılan makine ve tezgâhların sayısı ve gücü, öz sermaye tutarı veya bileşimi, toplam yatırım tutarı, doğal kaynakların miktarı gibi ölçütleri sayabiliriz."
+    },
+    {
+      "qNum": 8,
+      "q": "Bir otomobil firmasının farklı model otomobiller üretmesi, ürünlerinin kalitesini, tasarımını veya rengini değiştirmesi hangi tür büyüme yöntemine örnektir?",
+      "opts": [
+        "Pazar farklılaştırması",
+        "Ürün farklılaştırması",
+        "İleri doğru dikey büyüme",
+        "Geriye doğru dikey büyüme",
+        "Örgütsel büyüme"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Ürün farklılaştırması. Aynı ürünün biçim ve boyut değiştirerek değişik özelliklerde piyasaya sürülmesidir. Bir otomobil firmasının farklı model otomobiller üretmesi, ürünün kalitesinin, ambalâjının veya renginin değiştirilmesi örnek olarak verilebilir."
+    },
+    {
+      "qNum": 9,
+      "q": "İşletmelerin tüketici ihtiyaçlarını karşılamak için sağladıkları taşınamayan, dokunulamayan, biriktirilemeyen, bir başka anlatımla somut olmayan araç ya da varlıklar aşağıdakilerden hangisi ile ifade edilir?",
+      "opts": [
+        "Ticari mal",
+        "Hizmet",
+        "Tüketim malı",
+        "Sermaye",
+        "Sanayi malı"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "İşletmelerin kuruluşuna karar verilirken birtakım aşamalardan geçilerek yatırım kararı verilmektedir. Bu kapsamda yatırım düşüncesi ortaya çıktıktan sonra bu düşüncenin uygulanabilir olup olmadığını test etmek için bazı ön çalışma araştırmaları yapılmaktadır. Aşağıdakilerden hangisi bu araştırmalardan biri değildir?",
+      "opts": [
+        "Ekonomik araştırma",
+        "Finansal araştırma",
+        "Yasal araştırma",
+        "Teknik araştırma",
+        "Sosyal araştırma"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Ön Çalışmalar Yatırım düşüncesinin geliştirilmesinden sonraki aşama bu düşüncenin uygulanabilir özellikte olup olmadığının ortaya konmasıdır. Buna yönelik olarak Şekil 4.3’te ifade edildiği gibi, yatırım düşüncesine ilişkin ekonomik, teknik, finansal ve yasal açılardan ön çalışmalar yapılması gerekliliği söz konusu olmaktadır."
+    },
+    {
+      "qNum": 12,
+      "q": "......................................, bir işletmenin sahibi olduğu patent, ticari sırlar, ticari marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanma izni vermesidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Lisans anlaşması",
+        "Hisse senedi yatırımı",
+        "Ortak girişim",
+        "Dış satım (ihracat)",
+        "Doğrudan dış yatırım"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Lisans ve Teknik Anlaşmalar Lisans anlaşmaları, bir işletmenin sahibi olduğu patent, ticarî sırlar, ticarî marka, teknoloji, teknik bilgi (know-how) firma ismi veya pazarlama teknikleri gibi maddi olmayan varlıklarını bir anlaşma dâhilinde ve bir ücret karşılığında başka bir ülkede faaliyette bulunan bir işletmeye kullanma izni vermesidir. Uluslararası lisans anlaşmaları bir işletmenin sahibi bulunduğu maddi olmayan varlıklarını ihraç etmesi anlamına gelmektedir [14]. Bu anlamda lisans verme özellikle patent haklarını, teknolojiyi kullanma haklarını, ticarî marka ve firma unvanı haklarını elinde bulunduran firmaların, bunları devrederek dış pazarlarda faaliyette bulunmasıdır. Küresel işletmelerin, yabancı sermaye getirmeden, ev sahibi ülkedeki firmalara teknoloji satmak için yaptıkları lisans anlaşmaları, küresel ölçekteki faaliyetlerinin önemli bir kısmını oluşturur."
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi işletmelerin ekonomik çevresinde yer alan önemli unsurlardan biridir?",
+      "opts": [
+        "Konjonktür devreleri",
+        "Değer yargıları",
+        "Yaşam biçimleri",
+        "Davranış biçimleri",
+        "Tutumlar"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Şekil sorusu. Sayfa 13 te şekil 2.2"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi uluslararasılaşmada yer alan ortaklık tiplerinden biri değildir?",
+      "opts": [
+        "Lisans anlaşmaları",
+        "Montaj operasyonları",
+        "Hisse senedi yatırımları",
+        "Konsorsiyum",
+        "Şirket bölünmeleri"
+      ],
+      "ans": 4,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "İşletmelerin uluslararası pazarlara girmeleri için önlerinde diğer seçenekler, ihracat aşamasından sonra gelen ileri ticaret teknikleridir [11]. Burada şirket ürettiği malların uluslararası pazarlarda satılması dışında ürettiği hizmetleri de pazarlama imkânına sahip olmaktadır. Ayrıca pazarlayacağı malları hedef ülkede üretme olanağına sahip olacağı ortaklık tipleri kurar. Söz konusu ortaklık tipleri şunlardır: Hisse Senedi Yatırımları, Lisans Anlaşmaları, Franchising, Sözleşmeli Üretim, Yönetim Sözleşmesi, Montaj Operasyonları, Joint Venture, Konsorsiyum, Anahtar Teslim Projeler, Yap-İşlet-Devret Sözleşmesi ve Direkt Yabancı Yatırım vb."
+    },
+    {
+      "qNum": 15,
+      "q": "Üretim maliyetlerinin en düşük, üretim miktarının ise en yüksek ve üretilen ürünün tümünün satıldığı noktayı ifade eden kapasite aşağıdakilerden hangisidir?",
+      "opts": [
+        "Fiilî Kapasite",
+        "Normal Kapasite",
+        "Teorik Kapasite",
+        "Tam kapasite",
+        "Aşırı Kapasite"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "Müşteriler tarafından arzu edilen ürün ve hizmetleri sağlayarak kâr elde etmeyi amaçlayan kuruluşa ne ad verilir?",
+      "opts": [
+        "İşletme",
+        "Pazarlama",
+        "Yönetim",
+        "Denetim",
+        "Muhasebe"
+      ],
+      "ans": 0,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "İşletme, müşteriler tarafından arzu edilen ürün ve hizmetleri sağlayarak kâr elde etmeyi amaçlayan bir kuruluştur[1]. İşletmeler; otomobil, yiyecek-içecek, sağlık hizmeti, film ve sayısız diğer ürün ve hizmeti sağlayarak tüketicilerin ihtiyaçlarını karşılar."
+    },
+    {
+      "qNum": 17,
+      "q": "Aynı iş kolunda faaliyet gösteren iki veya daha fazla işletmenin, hukuksal ve ekonomik bağımsızlıklarını kaybetmeden gerçekleşen birleşme türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Holding",
+        "Tröst",
+        "Konsorsiyum",
+        "Kartel",
+        "Centilmenlik anlaşması"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Karteller, aynı iş kolunda faaliyet gösteren iki veya daha fazla işletmenin, hukuksal ve ekonomik bağımsızlıklarını kaybetmeden gerçekleşen birleşmedir."
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi üretim araçlarının mülkiyetine göre yapılan sınıflamada ortaya çıkan işletme türlerinden biri değildir?",
+      "opts": [
+        "Karma işletmeler",
+        "Yabancı sermayeli işletmeler",
+        "Kamu işletmeleri",
+        "Hizmet işletmeleri",
+        "Özel işletmeler"
+      ],
+      "ans": 3,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "\"Şekil 3.2.Üretim Araçlarının Mülkiyetine Göre İşletmeler\" sayfasında gerekli bilgi verilmiştir. CEVAP AN 1. B 2. C 3. C 4. B 5. D 6. C 7. A 8. B 9. B 10. Iptal"
+    },
+    {
+      "qNum": 19,
+      "q": "I. Endüstri İşletmeleri II. Kamu İşletmeleri III. Sanayi İşletmeleri IV. Ticaret İşletmeleri Yukarıdakilerden hangisi ya da hangileri faaliyet alanına göre işletme türlerinden değildir?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve IV",
+        "III ve IV"
+      ],
+      "ans": 1,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "İşletmelerin faaliyet alanı bir mal üretip bunu pazarlamaya dayalı olabileceği gibi, başka bir işletme tarafından üretilmiş varlıkları satmak da bir işletme faaliyeti olabilir. Diğer taraftan işletme faaliyetleri insanların ihtiyaç duyduğu hizmetleri karşılama olgusuna yönelik bir içeriği de kapsayabilir. Faaliyet alanı ya da üretilen mal veya hizmet türü açısından işletmeler Şekil 3.1’de görüldüğü gibi; sanayi ya da endüstri işletmeleri, ticaret işletmeleri ve hizmet işletmeleri olarak ayırt edilebilir"
+    },
+    {
+      "qNum": 20,
+      "q": "Ana endüstrilerdeki faaliyetlerin devlet ya da özel sektör tarafından güçlü devlet kontrolü altında gerçekleştirildiği ekonomik sistem aşağıdakilerden hangisidir?",
+      "opts": [
+        "Güdümlü Ekonomi (Komünizm)",
+        "Kapitalizm",
+        "Sosyalizm",
+        "Faşizm",
+        "Karma Ekonomik Sistem"
+      ],
+      "ans": 2,
+      "year": "2023-2024",
+      "examType": "Ara Sınav (Vize)",
+      "kaynak_dosya": "ISL1107.ARA23.24.pdf",
+      "aciklama": "Sosyalizm, ana endüstrilerdeki faaliyetlerin devlet ya da özel sektör tarafından güçlü devlet kontrolü altında gerçekleştirildiği bir sistemdir. Sosyalist bir devlet, ulaşım ve iletişim gibi kilit öneme sahip büyük ölçekli endüstrilerin kontrolünü elinde tutar. Küçük işletmeler açısından özel mülkiyete izin verilebilir. NAHTARI l11. E 12. A 13. A 14. E 15. D 16. A 17. D 18. D 19. B 20. C"
+    }
+  ]
+}

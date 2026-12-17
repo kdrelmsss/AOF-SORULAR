@@ -1,0 +1,311 @@
+{
+  "courseCode": "ISL1107",
+  "ders_adi": "İşletme Bilimlerine Giriş",
+  "year": "2025-2026",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. Lider II. Monitör III. Bağlantı kurucu Yukarıdakilerden hangisi ya da hangileri yöneticilerin kişiler arası rollerinden biridir?",
+      "opts": [
+        "II ve III",
+        "I, II ve III",
+        "I ve III",
+        "I ve II",
+        "Yalnız I"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 2,
+      "q": "Halka ilişkilerin temel amaçları arasında aşağıdakilerden hangisi yer almaz?",
+      "opts": [
+        "Halkın yönetime katılımını sağlamak",
+        "Örgütün hisse değerlerini arttırmak",
+        "Yönetime karşı olumlu hava yaratmak",
+        "Çalışmaları duyurmak",
+        "Örgütün izlemekte olduğu politikayı halka benimsetmek"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 3,
+      "q": "...............; hedefleri, beklentileri, standartları, ilgileri ile bağlantılı olarak kişilerin yaşadıkları kültür ve değer yargılarının bütünü içinde durumlarını algılama biçimidir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "Yaşam gücü",
+        "Yaşama algısı",
+        "Yaşam kalitesi",
+        "Yaşam lüksü",
+        "Yaşam standardı"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 4,
+      "q": "Bir işletmede geçmiş yıllarda elde edilmiş ancak ortaklara dağıtılmamış kâr paylarının ve serbest yedeklerin, öz sermayeye eklenmesi uygulamasına ne ad verilmektedir?",
+      "opts": [
+        "Otofinansman",
+        "Plasman",
+        "Yabancı kaynak finansmanı",
+        "Forfaiting",
+        "Kredibilite"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi işletmelerin müşterileri ile ilgili dikkat etmesi gereken hususlardan biri değildir?",
+      "opts": [
+        "Mal ve hizmetlerin kalitesini yükseltici çalışmalar yapmak",
+        "Tüketici istek ve ihtiyaçlarında meydana gelen değişmeleri takip etmek",
+        "Tedarikçilerle sağlam ve sağlıklı ilişkiler kurmak",
+        "Tüm faaliyet süreci boyunca müşteriyi yanıltıcı, hileli davranışlardan kaçınmak",
+        "Satış sonrası müşteri hizmetlerine önem vermek"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf",
+      "aciklama": "mlerine Giriş İKKAT! rine Giriş testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi üretim yöntemine göre üretim tiplerinden biridir?",
+      "opts": [
+        "Parti üretimi",
+        "Proje üretimi",
+        "Sipariş üzerine üretim",
+        "Sentetik üretim",
+        "Sürekli üretim"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdaki finansal analiz tekniklerinden hangisi işletme faaliyetlerinde varlıkların ne ölçüde etkin kullanıldığını ölçmektedir?",
+      "opts": [
+        "Likidite oranları",
+        "Kârlılık oranları",
+        "Faaliyet oranları",
+        "Maliyet oranları",
+        "Kaldıraç oranları"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi genel ve katma bütçeli kuruluşların genel idare ilkelerine göre yönetilmesi mümkün olmayan üretim, ticaret ve hizmet faaliyetlerini sürdürebilmek ve daha esnek davranabilmek amacıyla kurdukları işletmelerdir?",
+      "opts": [
+        "Ticaret işletmeleri",
+        "Sermaye şirketleri",
+        "Sosyal güvenlik kuruluşları",
+        "Karma işletmeler",
+        "Döner sermayeli işletmeler"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi psikolojik fiyatlandırma türlerinden biri değildir?",
+      "opts": [
+        "İmaj fiyatı",
+        "Fiyat hattı",
+        "Kalanlı fiyat",
+        "Ortalama fiyat",
+        "Alışılmış fiyat"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 10,
+      "q": "Oslo Klavuzunda yer alan yenilik ayrımı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Süreç yeniliği, değişimin sonucu olan yenilik, ürün yeniliği, sentez",
+        "Ürün yeniliği, süreç yeniliği, pazarlama yeniliği, organizasyonel yenilik",
+        "Değişime yol açan yenilik, değişimin sonucu olan yenilik, kopyalama, sentez",
+        "Değişime yol açan yenilik, ürün yeniliği, süreç yeniliği, kopyalama",
+        "Pazarlama yeniliği, sentez, organizasyonel yenilik, kopyalama"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi insan kaynakları seçiminin aşamalarından biri değildir?",
+      "opts": [
+        "İnsan kaynaklarının seçimi",
+        "İş analizlerinin yapılması",
+        "İnsan kaynakları tedariki",
+        "İnsan kaynakları planlaması",
+        "Besleyici yankının elde edilmesi"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi kapasite kullanım oranı ile aynı anlama gelmektedir?",
+      "opts": [
+        "Verimli kapasite",
+        "Doluluk oranı",
+        "Makul üretim derecesi",
+        "Çalışma derecesi",
+        "Rasyonel yönetim oranı"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi ortak girişim yöntemlerinden biri değildir?",
+      "opts": [
+        "İçeride doğrudan üretim",
+        "Dışarıda doğrudan üretim",
+        "Yönetim hizmetleri sözleşmesi",
+        "Sözleşmeli üretim",
+        "Doğrudan satış ve pazarlama"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi yatay büyüme şekillerinden biridir?",
+      "opts": [
+        "Örgütsel büyüme",
+        "Ürün farklılaştırması",
+        "Fiziksel büyüme",
+        "Geriye doğru dikey büyüme",
+        "Ekonomik büyüme"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 15,
+      "q": "İşgörenlerin kendilerinden beklenenleri ne ölçüde gerçekleştirdiklerini tespit etmeye yönelik sürece ne ad verilir?",
+      "opts": [
+        "Performans değerlendirmesi",
+        "İnsan kaynakları planlaması",
+        "Tedarik",
+        "Disiplin",
+        "İnsan kaynakları seçimi"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 16,
+      "q": "Halkla ilişkilerin temelinde aşağıdakilerden hangisi yatar?",
+      "opts": [
+        "Geri bildirim",
+        "İletişim",
+        "Örgütlenme",
+        "Süreklilik",
+        "Kâr"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi AR-GE tanımına uygun değildir?",
+      "opts": [
+        "Çalışmalarına ölçme ve izleme faaliyetleri dâhil değildir.",
+        "Doğasında zihinsel sermaye üretmek vardır.",
+        "Başlıca işlevlerinden biri işletmelerin kâr edebilirliğini arttırmaktır.",
+        "İşletmelerin yeni ürünler, süreçler ya da hizmetleri iyileştirmek üzere yaptığı faaliyetlerdir.",
+        "Veri toplama, analiz etme ve yorumlama faaliyetlerini içerir."
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 18,
+      "q": "Bazı endüstrilerin devlet tarafından, bazılarının ise özel sektör tarafından sahiplenilip işletilmesine dayalı sistem aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sosyalizm",
+        "Kapitalizm",
+        "Güdümlü ekonomi",
+        "Modern ekonomik sistem",
+        "Karma ekonomik sistem"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi kişisel satış çabaları arasında yer almaz?",
+      "opts": [
+        "Örnek ürün (eşantiyon) dağıtımları",
+        "Ürün tanıtımları",
+        "Fuar ve sergilerdeki tanıtımlar",
+        "TV reklamları",
+        "Teşvik programları"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf"
+    },
+    {
+      "qNum": 20,
+      "q": "İşletmenin faaliyet konusu mal ya da hizmetleri üretebilmesi için gerekli araç-gereç, makine ve teçhizatın seçimi ve yerleştirilmesine ilişkin çabalar hangi başlık altında toplanmaktadır?",
+      "opts": [
+        "Ekonomik araştırma",
+        "Sosyal araştırma",
+        "Finansal araştırma",
+        "Yasal araştırma",
+        "Teknik araştırma"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Bütünleme",
+      "kaynak_dosya": "ISL1107.BÜTÜNLEME25.26.pdf",
+      "aciklama": "CEVAP AN NAHTARI"
+    }
+  ]
+}
