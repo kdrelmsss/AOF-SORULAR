@@ -1,0 +1,244 @@
+{
+  "ders": "Genel Muhasebe",
+  "sinav": "2025-2026 Yaz Okulu ve Mezuniyet Üç Ders Sınavı",
+  "dosya_kodu": "ISL1101.YAZ25.26",
+  "soru_sayisi": 20,
+  "notlar": "PDF metninde 2. soru yer almamaktadır, ancak cevap anahtarında 2-C olarak belirtilmiştir.",
+  "sorular": [
+    {
+      "soru_no": 1,
+      "soru_metni": "Bir işletme zamanında tahsil edemediği senetleri yenisi ile değiştirdiğinde yeni senet ile eski senet arasında oluşan tutar farkı hangi hesapta izlenir?",
+      "secenekler": {
+        "A": "642 Faiz Gelirleri",
+        "B": "643 Komisyon Gelirleri",
+        "C": "671 Önceki Dönem Gelir ve Kârları",
+        "D": "646 Kambiyo Kârları",
+        "E": "780 Finansman Giderleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 2,
+      "soru_metni": null,
+      "secenekler": {},
+      "dogru_cevap": "C",
+      "not": "Soru metni PDF çıktısında bulunmamaktadır."
+    },
+    {
+      "soru_no": 3,
+      "soru_metni": "Ticari mal hareketlerini \"Aralıklı Envanter Yöntemi\"ne göre izleyen işletmede aşağıdaki hesaplardan hangisi dönem içinde işlem görmez?",
+      "secenekler": {
+        "A": "610 satıştan iadeler hs.",
+        "B": "621 satılan ticari malların maliyeti hs.",
+        "C": "600 yurt içi satışlar hs.",
+        "D": "153 ticari mallar hs.",
+        "E": "611 satıştan iadeler hs."
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 4,
+      "soru_metni": "I. Uzun vadeli amaçlarla veya yasal zorunluluklar nedeniyle elde tutulan uzun vadeli menkul kıymetlerle veya paraya dönüşme niteliğini kaybetmiş uzun vadeli menkul kıymetler bu grupta izlenir.\nII. Diğer bir işletmeye veya bağlı ortaklığa ortak olmak amacıyla edinilen sermaye payları bu grupta yer alır.\nIII. İşletmeye kısa vadeli olarak ortak olmak amacıyla satın alınan hisse senedinin yazıldığı hesaptır.\nYukarıdakilerden hangisi ya da hangileri Mali Duran Varlıklar hesap grubunun özellikleri arasında yer alır?",
+      "secenekler": {
+        "A": "Yalnız I",
+        "B": "II ve III",
+        "C": "I ve III",
+        "D": "Yalnız II",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 5,
+      "soru_metni": "Aralıklı Envanter yönteminde; \"Ticari mallar satın alındığı zaman maliyet bedeliyle ... hesabının borç tarafına kaydedilir\".\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "ticari mallar",
+        "B": "satılan ticari malların maliyeti",
+        "C": "banka",
+        "D": "yurtiçi satışlar",
+        "E": "kasa"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 6,
+      "soru_metni": "İşletmenin brüt ticari kârdan mali kâra geçiş tablosu düzenlenerek aşağıdakilerden hangisi hesaplanır?",
+      "secenekler": {
+        "A": "Ticari kazancı",
+        "B": "Ortakların kâr payı",
+        "C": "Mali kârı",
+        "D": "Ticari kârı",
+        "E": "Sermaye payı"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 7,
+      "soru_metni": "\"Birinci ve ikinci sınıf tüccarlar, kazancı basit usulde tespit edilenlerle defter tutmak mecburiyetinde olan serbest meslek erbabı ve çiftçiler, vergiden muaf esnafa yaptırdıkları işler veya onlardan satın aldıkları mallar için işi yapana veya malı satana imza ettirecekleri belgedir.\"\nTanımı yapılan muhasebe belgesi aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Sevk irsaliyesi",
+        "B": "Emre yazılı senet",
+        "C": "Fatura",
+        "D": "Müstahsil makbuzu",
+        "E": "Gider pusulası"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 8,
+      "soru_metni": "Yıl içinde 193 peşin ödenen vergiler hesabının borcuna yazılan peşin ödenmiş vergiler, yıl sonunda hangi hesaba devredilir?",
+      "secenekler": {
+        "A": "570 geçmiş yıl kârı hesabına",
+        "B": "590 dönem kârı hesabına",
+        "C": "500 sermaye hesabına",
+        "D": "371 dönem kârının peşin ödenen vergi ve diğer yükümlülükleri hesabına",
+        "E": "370 dönem kârı vergi ve yasal yük karşılıkları hesabına"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 9,
+      "soru_metni": "Tekdüzen hesap planında \"bir yıl içinde paraya dönüşebilecek değerlerin\" izlendiği hesap sınıfı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Duran varlıklar",
+        "B": "Uzun vadeli borçlar",
+        "C": "Dönen varlıklar",
+        "D": "Kısa vadeli borçlar",
+        "E": "Öz kaynaklar"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 10,
+      "soru_metni": "I. Dönem sonu envanteri fiilî durumları ile defter kayıtları karşılaştırılır ve gerekli düzeltme kaydı yapılır.\nII. Gelir ve gider hesaplarının tümü kâr veya zarar hesabına devredilir.\nIII. Duran varlıklar için vergi kanunlarına uygun şekilde, amortisman hesaplanır ve bunlarla ilgili muhasebe kayıtları yapılır.\nYukarıdakilerden hangisi ya da hangileri kesin mizan düzenlenmeden önce özel olarak yapılan işlemler kapsamında değerlendirilir?",
+      "secenekler": {
+        "A": "II ve III",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "I,II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 11,
+      "soru_metni": "İşletmelerin girecekleri ihaleler için yatırmaları gereken teminat bedelini bankanın üstlenmeyi garanti ettiğine dair belgeye ... denir.\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": {
+        "A": "poliçe",
+        "B": "borç senedi",
+        "C": "teminat mektubu",
+        "D": "bono",
+        "E": "hatır senedi"
+      },
+      "dogru_cevap": "C"
+    },
+    {
+      "soru_no": 12,
+      "soru_metni": "Aşağıdakilerden hangisi bir yıldan kısa sürede ödenecek senetsiz borçların izlendiği hesabın adıdır?",
+      "secenekler": {
+        "A": "320 Satıcılar",
+        "B": "421 Borç Senetleri",
+        "C": "322 Borç Senetleri Reeskontu",
+        "D": "420 satıcılar",
+        "E": "321 Borç Senetleri"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 13,
+      "soru_metni": "Mükelleflerden gerçek kişilerin sadece Türkiye'de elde ettikleri kazanç ve iratların tamamı üzerinden vergilendirilmesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Vergilendirme",
+        "B": "Tam mükellefiyet",
+        "C": "Matrahlandırma",
+        "D": "Dar mükellefiyet",
+        "E": "Yarım mükellefiyet"
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 14,
+      "soru_metni": "\"Muhasebede hesabın şekli, iki taraflı bir cetveldir.\"\nBu cetvel yaygın olarak aşağıda verilen hangi harf ile sembolize edilmektedir?",
+      "secenekler": {
+        "A": "F",
+        "B": "1",
+        "C": "H",
+        "D": "L",
+        "E": "T"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 15,
+      "soru_metni": "Muhasebe temel denklemi aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "secenekler": {
+        "A": "Varlıklar = Borçlar - Sermaye",
+        "B": "Varlıklar = Borçlar + Sermaye",
+        "C": "Varlıklar =Sermaye- Borçlar",
+        "D": "Borçlar = Varlıklar + Sermaye",
+        "E": "Sermaye = Borçlar + Varlıklar"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 16,
+      "soru_metni": "Aşağıdakilerden hangisi ticari borçlar grubunda yer alan pasif düzenleyici bir hesaptır?",
+      "secenekler": {
+        "A": "Satıcılar Hesabı",
+        "B": "Alıcılar Hesabı",
+        "C": "Alacak Senetleri Hesabı",
+        "D": "Alınan Depozito Ve Teminatlar Hesabı",
+        "E": "Borç Senetleri Reeskontu Hesabı"
+      },
+      "dogru_cevap": "E"
+    },
+    {
+      "soru_no": 17,
+      "soru_metni": "Aşağıdakilerden hangisi kolektif şirketlerin özelliklerinden biri değildir?",
+      "secenekler": {
+        "A": "Ortakların tüzel kişilerden oluşması",
+        "B": "Ticari bir işletmenin işletilme maksadının olması",
+        "C": "Ortakların gerçek kişilerden oluşması",
+        "D": "Şirket ortaklarına karşı ortakların sınırsız sorumlu olması",
+        "E": "Bir ticaret unvanının bulunması"
+      },
+      "dogru_cevap": "A"
+    },
+    {
+      "soru_no": 18,
+      "soru_metni": "İşletmenin varlık ve kaynakları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "İşletmenin kuruluşunda ortakların işletmeye bıraktığı para, bina, mal, araç-gereç gibi iktisadi değerlerin tümüne varlıklar denir.",
+        "B": "İşletme; üretim faktörlerini bilinçli ve sistemli olarak bir araya toplayan ve insanın ihtiyaçlarını karşılamak üzere mal ya da hizmet üreten ekonomik birimlerdir.",
+        "C": "İşletme sahip ve ortaklarının veya üçüncü kişilerin işletmeye koydukları varlıklar üzerindeki haklarına sermaye denir.",
+        "D": "Pazarlama fonksiyonu, İşletmelerde parasal işlemlerin kaydedilmesi, sınıflandırılıp özet rapor şekline dönüştürülmesidir.",
+        "E": "Üretim faktörleri ise emek, sermaye, toprak ve girişimcidir."
+      },
+      "dogru_cevap": "D"
+    },
+    {
+      "soru_no": 19,
+      "soru_metni": "Aşağıdakilerden hangisi gelir tablosu ilkeleri arasında yer alır?",
+      "secenekler": {
+        "A": "Sermaye yedeklerinin gelir unsuru olarak gelir tablosuna alınmaması ilkesi",
+        "B": "Uygun maliyet dağılım ilkesi",
+        "C": "Azalan öz kaynağın belirtilmesi ilkesi",
+        "D": "Borçların özelliklerine göre ayrılma ilkesi",
+        "E": "Zararın indirilmesi ilkesi"
+      },
+      "dogru_cevap": "B"
+    },
+    {
+      "soru_no": 20,
+      "soru_metni": "I. Çek üzerindeki alacak hakkının bir başkasına devredilmesi için yapılan işleme ciro denir.\nII. Aynı bankada hesabı bulunan kişilerin hesapları arasında yapılan aktarma işlemine virman denir.\nIII. Bir ödeme yapmak amacıyla, banka hesabına dayalı olarak çek düzenlemek, imzalamak işlemine, çek keşide etmek denir.\nYukarıda verilen tanımlardan hangisi ya da hangileri doğrudur?",
+      "secenekler": {
+        "A": "I ve III",
+        "B": "I, II ve III",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "B"
+    }
+  ]
+}
