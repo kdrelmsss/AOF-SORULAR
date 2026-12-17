@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1105.final2122.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Bir ekonomide devletin mal ve hizmet alımı için yapmış\nolduğu harcamaya ne ad verilir?",
+      "opts": [
+        "Transfer harcaması",
+        "Cari harcama",
+        "Verimli harcama",
+        "Efektif harcama",
+        "Reel harcama"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Merkez Bankasının para arzını artırmak ya da azaltmak\namacıyla piyasadan menkul kıymet alması ya da piyasaya\nmenkul kıymet satması şeklinde uyguladığı politika\n............................... olarak adlandırılır.\nCümlede boş bırakılan yere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "açık piyasa işlemleri",
+        "reeskont oranı",
+        "zorunlu karşılık oranı",
+        "kısa vadeli faiz oranları",
+        "uzun vadeli faiz oranları"
+      ],
+      "ans": 0,
+      "aciklama": "Açık piyasa işlemleri; Merkez Bankasının para arzını artırmak ya da azaltmak amacıyla piyasadan menkul kıymet alması ya da piyasaya menkul kıymet satması şeklinde uyguladığı bir politikadır. Merkez Bankası açık piyasa alımlarında bulunmak suretiyle piyasaya para sürmekte ve piyasadaki likiditeyi artırmakta; açık piyasa satımlarında bulunarak da piyasadan para çekmekte ve piyasadaki likiditenin azalmasını sağlamaktadır."
+    },
+    {
+      "qNum": 3,
+      "q": "1929 yılındaki Büyük Buhran'a (Dünya Ekonomik Krizi) kadar\nbirçok ülkede uygulama sahası bulan iktisat okulu\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Klasik İktisat",
+        "Keynesyen İktisat",
+        "Yeni Klasik İktisat",
+        "Yeni Keynesyen İktisat",
+        "Monetarist İktisat"
+      ],
+      "ans": 0,
+      "aciklama": "1929 Ekonomik krizine kadar dünyada egemen olan iktisat öğretisi Klasik iktisat düşüncesidir. da Giriş esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi dış ticaret politikası araçları arasında\nyer almaz?",
+      "opts": [
+        "Damping",
+        "İthalat Yasakları",
+        "İhracat Yasakları",
+        "İthalat Kotaları",
+        "Dış Yardımlar"
+      ],
+      "ans": 4,
+      "aciklama": "Dış ticaret politikası araçları arasında en önemlisi gümrük tarifeleri olmasına rağmen, başka araçların da kullanılması söz konusudur. Bu araçların kimileri ise ihracata yöneliktir. Aşağıda diğer tarife dışı araçlar sıralanacak ve önemli görülen birkaçı açıklanacaktır: • İthalat ve ihracat yasakları • İthalat ve ihracat kotaları • Norm ve standartlar • İhracat vergileri • İhracat sübvansiyonları • Resmi ihracat sigortası • Direkt yatırımların teşviki • Uluslararası kartelleşme • Damping • Görünmez Engeller"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisinde Philips Eğrisi'ni tanımlayan\ndeğişkenler doğru olarak verilmiştir?",
+      "opts": [
+        "Enflasyon - Fiyat",
+        "İşsizlik - Fiyat",
+        "Devalüasyon - İşsizlik",
+        "Enflasyon - İşsizlik",
+        "Fiyat - Gelir"
+      ],
+      "ans": 3,
+      "aciklama": "Phlipps Eğrisi Enflasyonla işssizlik arasındaki iliişkiyi ele alır."
+    },
+    {
+      "qNum": 6,
+      "q": "Tüketicinin bütçesinin değişmesi durumunda tükettiği A ve B\nmallarına olan talebinin nasıl değişeceğini gösteren eğri\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Fiyat tüketim eğrisi",
+        "Tazmin edilmiş talep eğrisi",
+        "Ters talep eğrisi",
+        "Gelir tüketim eğrisi",
+        "Üretim imkânları eğrisi"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi tek üreticili piyasa türüdür?",
+      "opts": [
+        "Tam rekabet",
+        "Monopollü rekabet",
+        "Monopol",
+        "Pür Oligopol",
+        "Farklılaştırılmış Oligopol"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "İki mallı ve iki ülkeli bir modelde ülkelerin farklı üretim\nolanakları eğrisine sahip olmalarının nedeni olarak farklı faktör\ndonatımına sahip olmalarını gösteren teori aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Heckscher-Ohlin Teoremi",
+        "Rybczynski Teoremi",
+        "Monopolcü Rekabet Teorisi",
+        "Stolper-Samuelson Teoremi",
+        "Karşılaştırmalı Üstünlükler Teorisi"
+      ],
+      "ans": 0,
+      "aciklama": "Heckscher-Ohlin teorisi iki mallı ve iki ülkeli bir modelde, ülkelerin farklı üretim olanakları eğrisine sahip olmalarının nedeni olarak farklı faktör donatımına sahip olmalarını göstermektedir"
+    },
+    {
+      "qNum": 9,
+      "q": "Üç işçinin toplam ürününün 140, dört işçinin toplam\nürününün 160 olduğu bir üretim sürecinde, dördüncü işçinin\nortalama ürünü (APL) ve marjinal ürünü (MPL) sırasıyla kaçtır?",
+      "opts": [
+        "40 ve 20",
+        "20 ve 40",
+        "40 ve 40",
+        "40 ve 30",
+        "30 ve 20"
+      ],
+      "ans": 0,
+      "aciklama": "9. sayfadaki tabloyu incelemek açıklayıcı olacaktır."
+    },
+    {
+      "qNum": 10,
+      "q": "Mal ve hizmetlerin kullanılması sonucu tüketicilerin elde ettiği\ntatmin (mutluluk) hissi ................ olarak bilinmektedir.\nYukarıdaki tanımda boş bırakılan yere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "fayda",
+        "üretim",
+        "tüketim",
+        "ihtiyaç",
+        "piyasa"
+      ],
+      "ans": 0,
+      "aciklama": "Mal ve hizmetlerin kullanılması sonucu tüketicilerin elde ettiği tatmin (mutluluk) hissi fayda olarak bilinmektedir."
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi, ekonomide parasal dengenin\nsağlanamamasına bağlı olarak enflasyon sonucunu doğuran\nsebeplerden biri değildir?",
+      "opts": [
+        "Para arzının, talep edilen para miktarından fazla olması",
+        "Kişilerin ellerindeki para miktarının artması",
+        "Ekonomideki para fazlasının harcamaları yükseltmesi",
+        "Fiyatların genel seviyesinin yükselmesi",
+        "Kişilerin ellerindeki para miktarının azalması"
+      ],
+      "ans": 4,
+      "aciklama": "CEVAP E ŞIKKI OLARAK GÜNCELLENMİŞTİR."
+    },
+    {
+      "qNum": 12,
+      "q": "Dünyada insani gelişme indeksi aşağıdaki hangi değerler\narasındadır?",
+      "opts": [
+        "0-1",
+        "0-100",
+        "0-1000",
+        "0-10000",
+        "1-25000"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Klasik İktisat'ta kısa dönemde üretim düzeyini belirleyen\ntemel değişken aşağıdakilerden hangisidir?",
+      "opts": [
+        "Siyasi partilerin sayısı",
+        "Seçmenlerin sayısı",
+        "İş gücü miktarı",
+        "Talep miktarı",
+        "Ham madde miktarı"
+      ],
+      "ans": 2,
+      "aciklama": "Klasik modelde, kısa dönemde denge üretim düzeyini belirleyen temel değişken iş gücü miktarıdır. Bu nedenle, üretim düzeyi iş gücü piyasasında belirlenmektedir. Bu modele göre, üretim fonksiyonu aşağıdaki gibi yazılabilir."
+    },
+    {
+      "qNum": 14,
+      "q": "Bir ekonomide tasarruf ve yatırımların birbirine eşit olması\nvarsayımı altında bütçe açığı ile cari işlemler açığının birlikte\ngörülmesini ifade eden teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "İkiz Açık Teorisi",
+        "Üçüz Açık Teorisi",
+        "Devresel Teori",
+        "Emek-Değer Teorisi",
+        "Oyun Teorisi"
+      ],
+      "ans": 0,
+      "aciklama": "Ekonomide tasarruf ve yatırımların birbirine eşit olması varsayımı altında bütçe açığı ile cari işlemler açığı arasında paralel bir ilişkinin olması şeklinde özetlenmektedir."
+    },
+    {
+      "qNum": 15,
+      "q": "Nominal gayrisafi yurt içi hasıla kavramı ile ilgili olarak\naşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Temel bir yıl fiyatlarıyla hesaplanır.",
+        "Nihai mal ve hizmetleri kapsar.",
+        "Belli bir ülkede üretilen malları kapsar.",
+        "Yıpranma payını içerir.",
+        "Sadece hesaplandığı yıla ait üretim değerini kapsar."
+      ],
+      "ans": 0,
+      "aciklama": "“Nominal” kelimesi, hasılanın, ölçüldüğü yılın cari (geçerli) piyasa fiyatları ile hesaplandığını ve parasal bir değer olduğunu ifade etmektedir. “Gayrisafi” kelimesi, ilgili yılda üretilen toplam hasıladan, o miktar hasılayı üretmek için kullanılan makine, teçhizat, bina vb. üretim araçlarındaki yıpranma payının-amortismanın- çıkarılmadığını anlatmaktadır. “Yurtiçi” kelimesi ise hasılanın nerede ve kimler tarafından üretildiğini belirlemektedir. Vatandaşlık bağı aranmaksızın ülkede yerleşik olanların, ülke sınırları içinde ürettikleri nihai mal ve hizmetlerin hesaba katıldığını ifade etmektedir."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi kısa dönem toplam arz eğrisi ile ilgili\nolarak Pür Keynesyen Bakış'ı yansıtır?",
+      "opts": [
+        "Toplam arz eğrisi dikey eksene paraleldir.",
+        "Toplam arz sabitken toplam talep artışı enflasyona yol açar.",
+        "Toplam arz sabitken toplam talep artışı işsizliğe yol açar.",
+        "Toplam arz eğrisi yatay eksene paraleldir.",
+        "Toplam arz tam istihdam düzeyinde sabittir."
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Ülke grupları arasında mal ihracatının en yüksek olduğu bölge\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Kuzey Amerika",
+        "Orta ve Güney Amerika",
+        "Avrupa",
+        "Afrika",
+        "Orta Doğu"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Tüketicinin geliri 1000 TL iken 10 kg muz almaktadır. Gelir\n2000 TL’ye çıktığında satın alınan muz miktarı da 25 kg’a\nyükselmiştir.\nBuna göre talebin gelir esnekliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "0,15",
+        "0,015",
+        "1,5",
+        "15",
+        "150"
+      ],
+      "ans": 1,
+      "aciklama": "Gelir esnekliği formülü 16. sayfada bulunmaktadır. Miktardaki değişim/gelirdeki değişim ile sonuç bulunur. Yani (25-10)/(2000-1000)=15/1000=0,015"
+    },
+    {
+      "qNum": 19,
+      "q": "Ücret aşağıdaki hangi üretim faktörünün fiyatıdır?",
+      "opts": [
+        "Emek",
+        "Sermaye",
+        "Müteşebbis",
+        "Para",
+        "Toprak"
+      ],
+      "ans": 0,
+      "aciklama": "Üretimde kullanılan beşerî unsuru ifade eden işgücü ya da emek, üretime katılması karşılığında üretilen mal ve hizmeen bir pay alacaktır. Bu pay ücrettir. Ücret, emeğin fiyatıdır."
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi bir ülkede iktisadi gelişmeyi sağlayan\nfaktörlerden biri değildir?",
+      "opts": [
+        "İş gücü",
+        "Sermaye stoku artışı",
+        "Teknolojik değişim",
+        "Rant",
+        "Zihniyet"
+      ],
+      "ans": 3,
+      "aciklama": "Zihniyet, işgücü, sermaye stoku artışı, teknolojik değişim bir ülkede iktisadi gelişmeyi arran faktörlerdendir."
+    }
+  ]
+}

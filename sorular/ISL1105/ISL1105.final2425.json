@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1105.final2425.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Gümrük tarifelerinin makroekonomik etkileri ile ilgili olarak\naşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Yerli üreticiyi yabancı rakipleri karşısında korumaya yardımcı olur.",
+        "Yurt içi talebin yabancı mallara kayması sonucu yerli üretim azalır.",
+        "Yetersiz döviz kaynaklarının optimal kullanımını sağlar.",
+        "Tarife uygulaması ile yurt içinde korunan sektörlerde üretim artışı yaşanır.",
+        "İthal mallar üzerine konulan tarifeler dış açıkların azalmasına yardımcı olur. Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Klasik Model'de, kısa dönem denge üretim düzeyini belirleyen\ntemel değişken aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sermaye miktarı",
+        "Teknoloji düzeyi",
+        "Doğal kaynak arzı",
+        "İş gücü miktarı",
+        "Para arzı Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Devlet tarafından belirlenmiş bazı malların ithalatının\nsınırlandırılmasına ne ad verilir?",
+      "opts": [
+        "Etken koruma oranı",
+        "Damping",
+        "İthalat kotası",
+        "Görünmez engeller",
+        "Gümrük tarifesi Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Tam rekabet piyasası ile ilgili olarak aşağıdakilerden hangisi\nyanlıştır?",
+      "opts": [
+        "Kamusal denetim ve yönlendirme vardır.",
+        "Birbirinin aynısı (homojen) olan ürünler bulunur.",
+        "Bu piyasalara giriş-çıkış engeli yoktur.",
+        "Tüketiciler ve üreticiler birbirleri ve ürün hakkında bütün bilgiye sahiptir.",
+        "Çok sayıda üreticinin bulunduğu piyasalardır. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi \"Milletlerin Zenginliği\" adlı eseriyle\nKlasik İktisadın doğuşuna sebebiyet veren iktisatçıdır?",
+      "opts": [
+        "John Stuart Mill",
+        "Arthur Cecil Pigou",
+        "Adam Smith",
+        "David Ricardo",
+        "Thomas Malthus Doğru Cevap: (C) da Giriş esti için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi fiyat istikrarını temsil eden oranlar\nalabilir?",
+      "opts": [
+        "%9-11",
+        "%1-3",
+        "%12-15",
+        "%25-30",
+        "%15-20 Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Kişilerin, ileriye yönelik beklenmedik durumlarda kullanabilmek\nüzere bulundurmak istedikleri para miktarı aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Katılma talebi",
+        "Cari para talebi",
+        "İşlem amaçlı para talebi",
+        "İhtiyat amaçlı para talebi",
+        "Spekülasyon amaçlı para talebi Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "İkame malın fiyatının düşmesi durumunda talep eğrisi için\naşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Eğri üzerinde hareket edilir.",
+        "Dikleşir.",
+        "Sola paralel kayar.",
+        "Yatıklaşır.",
+        "Sağa paralel kayar. Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Rant, aşağıdaki üretim faktörlerinden hangisinin fiyatıdır?",
+      "opts": [
+        "Müteşebbis",
+        "Toprak",
+        "Tüketici",
+        "Sermaye",
+        "Emek Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi bir ülkede aynı miktar üretim faktörü\nkullanılarak daha fazla çıktı sağlayacak şekilde üretim\nyönteminde gerçekleşecek iyileşmeyi ifade etmektedir?",
+      "opts": [
+        "Teknolojik değişme",
+        "Firma sayısı",
+        "Toprak",
+        "İşgücü",
+        "Para Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Benzer gelir düzeyine sahip ülkelerin zevk ve tercihlerinin de\nbenzer olduğunu varsayan dış ticareti açıklamaya yönelik\nhipotez aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ölçek Ekonomileri Teorisi",
+        "Teknoloji Açığı Teorisi",
+        "Tercihlerde Benzerlik Hipotezi",
+        "Varlık Teorisi",
+        "Mamulün Hayat Seyri Teorisi Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Verginin kamu harcamalarını finanse etmek amacıyla alınması\nverginin hangi fonksiyonunu ifade eder?",
+      "opts": [
+        "Vasıtalı fonksiyonu",
+        "Vasıtasız fonksiyonu",
+        "Dolaysız fonksiyonu",
+        "Dolaylı fonksiyonu",
+        "Mali fonksiyonu Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "I. Temel üretim faktörleri homojendir.\nII. Farklı malların üretiminde faktör yoğunlukları aynı değildir.\nIII. Bir maldan ne kadar çok üretilmeye çalışılırsa, ilgili malın\nüretiminde gittikçe daha fazla faktör kullanılmakta ve bu da ilgili\nfaktörün verimliliğini düşürmektedir.\nYukarıdakilerden hangisi ya da hangileri Neoklasik Dış Ticaret\nTerosi'ne göre üretimde artan maliyet koşullarının geçerli\nolmasının dayanağı değildir?",
+      "opts": [
+        "I, II ve III",
+        "Yalnız I",
+        "I ve II",
+        "Yalnız II",
+        "II ve III Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Üretimine karar verilen bir mal için vazgeçilen diğer malın\nmiktarına ne ad verilir?",
+      "opts": [
+        "Fırsat maliyeti",
+        "Fiyat esnekliği",
+        "Üretim olanakları eğrisi",
+        "Talep",
+        "Kıtlık rantı Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Bir ekonominin üretim kapasitesi ve verimliliğinin artmasıyla\nbirlikte önceki dönemlere göre daha fazla mal ve hizmet\nüretmesine verilen ad aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ekonomik kalkınma",
+        "Yatırım artışı",
+        "Teknolojik gelişme",
+        "Verimlilik artışı",
+        "Ekonomik büyüme Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Ekonomide yer alan hane halklarının, firmaların ve devletin\nçeşitli fiyat düzeylerinde satın almak istedikleri mal ve hizmet\nmiktarını gösteren eğri aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ortalama talep eğrisi",
+        "Ortalama arz eğrisi",
+        "Marjinal tüketim eğrisi",
+        "Toplam talep eğrisi",
+        "Toplam arz eğrisi Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Bir maldan ilave tüketim yapmak istediğimizde aynı fayda\ndüzeyinde kalabilmek için, diğer maldan ne kadar vazgeçmemiz\ngerektiğini gösteren ölçüt aşağıdakilerden hangisidir?",
+      "opts": [
+        "Marjinal tasarruf oranı",
+        "Çapraz fiyat esnekliği",
+        "Engel eğrisi",
+        "Giffen paradoksu",
+        "Marjinal ikame oranı Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Toplam arz eğrisi sabitken toplam talep eğrisi sola doğru yer\ndeğiştirdiğinde aşağıdakilerden hangisi gerçekleşir?",
+      "opts": [
+        "Fiyatlar yükselir.",
+        "Toplam talep artar.",
+        "Hasıla artar.",
+        "Çıktı azalır.",
+        "Döviz kuru yükselir. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Ekonomide depresyonist baskıların hüküm sürdüğü bir\ndönemde, hükûmetlerin bütçe politikaları nasıl olmalıdır?",
+      "opts": [
+        "Depresyonist süreçlerde bütçe politikaları ile ekonomiye müdahale edilemez.",
+        "Depresyonist süreçte maliye politikaları etkin değildir.",
+        "Bütçe politikaları yalnızca enflasyonist süreçlerde kullanılabilir.",
+        "Depresyonist süreçlerde yalnızca para politikası araçları kullanılmalıdır.",
+        "Bütçe giderleri artırılmalıdır. Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Marjinal ürünün ortalama ürüne eşit olduğu bölgede\naşağıdakilerden hangisi geçerlidir?",
+      "opts": [
+        "Ortalama ürün maksimumdur.",
+        "Ortalama ürün 0'dır.",
+        "Toplam ürün azalmaktadır.",
+        "Marjinal ürün artandır.",
+        "Artan verim bölgesidir. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    }
+  ]
+}

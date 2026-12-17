@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2018-2019",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1105.ARA18.19.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "İktisadi karar vericilerin davranışlarını bir bütün olarak ele\nalan iktisat bilim dalı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Kalkınma iktisadı",
+        "Kamu iktisadı",
+        "Tüketim iktisadı",
+        "Mikro iktisat",
+        "Makro iktisat"
+      ],
+      "ans": 4,
+      "aciklama": "Makro iktisat: İktisadi karar vericilerinin toplam değerlerini, bir bütün olarak davranışlarını ele alır."
+    },
+    {
+      "qNum": 2,
+      "q": "Üretimin gerçekleştirilmesi için toplumun ve çevrenin\nkatlandığı maliyete ne ad verilir?",
+      "opts": [
+        "Özel maliyet",
+        "Arz maliyeti",
+        "Ticari maliyet",
+        "Marjinal maliyet",
+        "Sosyal maliyet"
+      ],
+      "ans": 4,
+      "aciklama": "Sosyal maliyet, üretimin gerçekleştirilmesi için toplumun ve çevrenin katlandığı maliyettir."
+    },
+    {
+      "qNum": 3,
+      "q": "İktisat biliminde önemli bir yeri olan Ulusların Zenginliği adlı\nkitabın yazarı kimdir?",
+      "opts": [
+        "Adam Smith",
+        "David Ricardo",
+        "Thomas Malthus",
+        "Alfred Marshall",
+        "F. Ysdiro Edgewort"
+      ],
+      "ans": 0,
+      "aciklama": "Yaşama eşlik eden ekonominin ve onu anlama çabasını içeren iktisadi düşüncenin tarihi, doğası gereği, insanlık kadar eski olmakla birlikte, iktisat, ancak Adam Smith 1776 yılında “Ulusların Zenginliği” adlı kitabını yazdığında bağımsız bir bilim dalı olarak kabul edilmiştir."
+    },
+    {
+      "qNum": 4,
+      "q": "Her bir tüketici ve üreticinin kendi yararını en yüksek\nseviyeye çıkarması sonucunda toplumun toplam yararının da\nen üst seviyeye çıkacağını varsayan düşünceye ne ad verilir?",
+      "opts": [
+        "Talep kanunu",
+        "Eksik rekabet piyasası",
+        "Pozitif iktisat",
+        "Görünmez el prensibi",
+        "Fayda maksimizasyonu"
+      ],
+      "ans": 3,
+      "aciklama": "Her bir tüketici ve her bir üreticinin kendi yararını en yüksek seviyeye çıkarması sonucu da toplumun toplam yararının en üst seviyeye çıkaracağı varsayılır. Kişisel çıkarların kendiliğinden toplumu da en iyi duruma getireceği varsayımına “görünmez el prensibi” denir. ada Giriş esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Üretim sürecinde herhangi bir şekilde bedel ödemeksizin\nkullanılan üretim faktörleri hangi maliyet kapsamında\ndeğerlendirilir?",
+      "opts": [
+        "Özel maliyet",
+        "Açık maliyet",
+        "Örtülü maliyet",
+        "Ortalama maliyet",
+        "Toplam maliyet"
+      ],
+      "ans": 2,
+      "aciklama": "Örtülü maliyetler ise bedelsiz kullanılan üretim faktörlerinin karşılığıdır."
+    },
+    {
+      "qNum": 6,
+      "q": "Tüketiciye aynı fayda seviyesini sağlayan farklı mal\nbileşimlerinin geometrik yerini gösteren eğriye ne ad verilir?",
+      "opts": [
+        "Teklif eğrisi",
+        "Üretim olanakları eğrisi",
+        "Talep eğrisi",
+        "Arz eğrisi",
+        "Kayıtsızlık eğrisi"
+      ],
+      "ans": 4,
+      "aciklama": "Kayıtsızlık eğrileri her iki malın farklı miktarları tüketildiğinde elde edilen fayda seviyelerini gösteren eğrilerdir. Bir kayıtsızlık eğrisi tüketiciye aynı fayda seviyesini sağlayan farklı mal bileşimlerinin geometrik yeridir. Fayda seviyesini ifade etmede kullandığımızda kayıtsızlık eğrilerine eş fayda eğrileri diyoruz."
+    },
+    {
+      "qNum": 7,
+      "q": "Belli bir fiyaan satılmak istenen mal miktarının o fiyaan\ntüketicilerin almak istediği mal miktarından az olmasına ne ad\nverilir?",
+      "opts": [
+        "Denge fiyat",
+        "Talep fazlası",
+        "Eksik istihdam",
+        "Fırsat maliyeti",
+        "Arz fazlası"
+      ],
+      "ans": 1,
+      "aciklama": "Talep fazlası belli bir fiyaan satılmak istenen mal miktarının o fiyaan tüketicilerin almak istediği mal miktarından az olması demektir."
+    },
+    {
+      "qNum": 8,
+      "q": "Emeğin üretimde kullanılması karşılığında üretimden alacağı\npaya ne ad verilir?",
+      "opts": [
+        "Ücret",
+        "Kâr",
+        "Rant",
+        "Faiz",
+        "Ödenek"
+      ],
+      "ans": 0,
+      "aciklama": "Emeğin üretimde kullanılması (istihdamı) karşılığında üretimden alacağı paya ücret denir."
+    },
+    {
+      "qNum": 9,
+      "q": "Tam rekabet piyasaları ile ilgili olarak aşağıdakilerden hangisi\nyanlıştır?",
+      "opts": [
+        "Birbirinin aynısı (homojen) olan ürünler bulunur.",
+        "Çok sayıda üreticinin bulunduğu piyasalardır.",
+        "Bu piyasalara giriş-çıkış engeli yoktur.",
+        "Kamusal denetim ve yönlendirme vardır.",
+        "Tüketiciler ve üreticiler birbirleri ve ürün hakkında bütün bilgiye sahiptir."
+      ],
+      "ans": 3,
+      "aciklama": "Tam rekabet piyasaları şu dört koşulun bir arada sağlanması durumunda tanımlanabilir: Homojen Ürün, Atomisite, Mobilite ve Açıklık. Bu piyasalar, birbirinin aynısı (homojen) olan ürünlerin çok sayıda (atomisite) üreticisinin bulunduğu piyasalardır. Bu piyasalara giriş – çıkış engelleri (mobilite) yoktur. Gerek üretici firmalar ve gerekse tüketiciler istedikleri gibi üretip – üretmeme, ya da satın alıp – almama imkânlara sahiptirler. Ayrıca, tüketiciler ve üreticiler birbirleri hakkında, ürün hakkında, kısaca piyasada var olan tüm bilgiye sahiptirler ya da kolayca ulaşabilirler (açıklık)."
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi makro iktisadın kapsamı içinde yer\nalmaz?",
+      "opts": [
+        "Hasıla düzeyi",
+        "Firma dengesi",
+        "Fiyat istikrarı",
+        "Ekonomik büyüme",
+        "Dış açıklar"
+      ],
+      "ans": 1,
+      "aciklama": "Firma dengesi mikro iktisadın içinde incelenir."
+    },
+    {
+      "qNum": 11,
+      "q": "Monopollü rekabet piyasaları ile ilgili olarak aşağıdakilerden\nhangisi yanlıştır?",
+      "opts": [
+        "Atıl kapasite sorununa sahiptir.",
+        "Üretim miktarı monopolden fazla, tam rekabeen azdır.",
+        "Fiyat, monopolden düşüktür, tam rekabeen fazladır.",
+        "Ekonomik kâr uzun dönemde bulunmamaktadır.",
+        "Her bir firmanın kararları piyasa üzerinde etkilidir."
+      ],
+      "ans": 4,
+      "aciklama": "Monopollü rekabet piyasaları, monopolde olduğu gibi, âtıl kapasite (dolaysıyla etkin faktör kullanımının sağlanamaması) sorununa sahiptir. Bununla birlikte, üretim miktarı monopolden fazla, tam rekabeen azdır. Fiyat ise monopolden düşüktür, tam rekabeen fazladır. Ekonomik kâr da uzun dönemde bulunmamaktadır. Ama tam rekabete göre daha yüksek maliyetlere sahiptir."
+    },
+    {
+      "qNum": 12,
+      "q": "Bir maldan ilave tüketim yapmak istediğimizde aynı fayda\ndüzeyinde kalabilmek için, diğer maldan ne kadar\nvazgeçmemiz gerektiğini gösteren ölçüt aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Çapraz fiyat esnekliği",
+        "Engel eğrisi",
+        "Marjinal tasarruf oranı",
+        "Marjinal ikame oranı",
+        "Giffen paradoksu"
+      ],
+      "ans": 3,
+      "aciklama": "Marjinal ikame oranı, bir maldan ilave tüketim yapmak istediğimizde, aynı fayda düzeyinde kalabilmek için, diğer maldan ne kadar vazgeçmemiz gerektiğini gösterir."
+    },
+    {
+      "qNum": 13,
+      "q": "Bir ülkenin sınırları içinde, belirli bir yılda üretilen nihai mal ve\nhizmetlerin, aynı yılın piyasa fiyatları ile hesaplanmasıyla elde\nedilen parasal değere ne ad verilir?",
+      "opts": [
+        "Enflasyon",
+        "Bütçe dengesi",
+        "Nominal GSYH",
+        "Reel GSYH",
+        "Büyüme oranı"
+      ],
+      "ans": 2,
+      "aciklama": "Nominal Gayrisafi Yurtiçi Hasıla (Nominal GSYH): Bir ülkenin sınırları içinde, belirli bir yılda üretilen nihai mal ve hizmetlerin, aynı yılın piyasa fiyatları ile hesaplanan toplam parasal değerine nominal GSYH denir."
+    },
+    {
+      "qNum": 14,
+      "q": "Ekonomide fiyatlar genel düzeyinin sürekli artmasına ne ad\nverilir?",
+      "opts": [
+        "Enflasyon",
+        "Stagflasyon",
+        "Deflasyon",
+        "Revalüasyon",
+        "Devalüasyon"
+      ],
+      "ans": 0,
+      "aciklama": "Ekonomide fiyatlar genel düzeyinin sürekli artmasına enflasyon denir."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi üretim faktörlerinden biri değildir?",
+      "opts": [
+        "Toprak (doğal kaynaklar)",
+        "Sermaye",
+        "Emek",
+        "Devlet",
+        "Girişimci (müteşebbis)"
+      ],
+      "ans": 3,
+      "aciklama": "Kıt kaynakları (veya üretim faktörlerini) dört ana grupta toplarız. Toprak ya da doğal kaynaklar, sermaye, işgücü ya da emek ve müteşebbis."
+    },
+    {
+      "qNum": 16,
+      "q": "Üretimine karar verilen bir mal için vazgeçilen diğer malın\nmiktarına ne ad verilir?",
+      "opts": [
+        "Üretim olanakları eğrisi",
+        "Fırsat maliyeti",
+        "Fiyat esnekliği",
+        "Talep",
+        "Kıtlık rantı"
+      ],
+      "ans": 1,
+      "aciklama": "Fırsat maliyeti, üretimine karar verilen bir mal için vazgeçilen diğer malın miktarıdır."
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi talep edilen mal miktarını belirleyen\nfaktörlerden biri değildir?",
+      "opts": [
+        "Üretim faktörlerinin fiyatları",
+        "Tüketicinin geliri",
+        "Tüketicinin zevk ve tercihleri",
+        "Tüketicinin satın aldığı diğer malların fiyatları",
+        "Malın kendi fiyatı"
+      ],
+      "ans": 0,
+      "aciklama": "Talep edilen miktarı (QDa) etkileyen faktörler şeklinde ifade edebileceğimiz bu değişkenler genel olarak şöyle belirtilebilir: • Malın kendi fiyatı (Pa) • Tüketicinin geliri (I) • Tüketicinin zevk ve tercihleri (T) • Tüketicinin satın aldığı diğer malların fiyatları (Pb) • Tüketici sayısı (N) • Tüketicilerin malın ilerideki fiyatına ilişkin beklentileri (Pt) Tüketicilerin gelecekteki gelir beklentileridir"
+    },
+    {
+      "qNum": 18,
+      "q": "İlave iş gücü kullanıldığında toplam üründe ne kadar değişme\n(artış) olacağını gösteren kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "Toplam ürün",
+        "Marjinal ürün",
+        "Ortalama ürün",
+        "Dengeli ürün",
+        "Tam ürün"
+      ],
+      "ans": 1,
+      "aciklama": "Marjinal ürün, ilave işgücü kullanıldığında toplam üründe ne kadar değişme (artış) olacağını gösterir."
+    },
+    {
+      "qNum": 19,
+      "q": "Serbest piyasa ekonomilerinde üretimi planlayan, organize\neden ve yöneten kimdir?",
+      "opts": [
+        "Bürokrat",
+        "Bankacı",
+        "Müteşebbis",
+        "Tüketici",
+        "Siyasi otorite"
+      ],
+      "ans": 2,
+      "aciklama": "Serbest piyasa ekonomilerinde üretimi planlayan, organize eden ve yöneten müteşebbislerdir."
+    },
+    {
+      "qNum": 20,
+      "q": "Tüketicinin gelirinde ortaya çıkacak değişmelerin onun\ntalebini ne seviyede etkileyeceğini ölçmek için hangi esneklik\nyöntemi kullanılır?",
+      "opts": [
+        "Talebin fiyat esnekliği",
+        "Arzın fiyat esnekliği",
+        "Talebin gelir esnekliği",
+        "Çapraz fiyat esnekliği",
+        "Arzın gelir esnekliği"
+      ],
+      "ans": 2,
+      "aciklama": "Tüketicinin gelirinde ortaya çıkacak değişmelerin onun talebini ne seviyede etkileyeceğini ölmek için talebin gelir esnekliği kullanılır."
+    }
+  ]
+}

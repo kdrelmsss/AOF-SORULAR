@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ISL1105.YAZ2324.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi az gelişmiş ülkelerin temel\nözelliklerinden biri değildir?",
+      "opts": [
+        "İnsani gelişme endeksinin 0'a yakın olması",
+        "İnsani gelişme endeksinin 1'e yakın olması",
+        "Gelir düzeyinin düşüklüğü",
+        "Gelir dağılımı dengesizliği ve yoksulluk",
+        "Eğitim seviyesinin düşüklüğü Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Piyasa dengesine ilişkin aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Piyasada arz ve talebin kesiştiği noktada, piyasa fiyatı oluşur.",
+        "Herhangi bir fiyaa eğer satıcıların satmak istedikleri miktar alıcıların almak istedikleri miktarı aşıyorsa arz fazlası ortaya çıkar.",
+        "Piyasadaki talep fazlası fiyatlar üzerinde yukarı yönlü baskı oluşturur.",
+        "Piyasadaki arz ve talep fazlası sonucunda, fiyatlar asla denge fiyatına yakınsamaz.",
+        "Piyasadaki arz fazlası fiyatlar üzerinde aşağı yönlü baskı oluşturur. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi dış ticaret politikasının amaçlarından\nbiri değildir?",
+      "opts": [
+        "Ekonomide kendi kendine yeterliliği sağlayabilmek",
+        "Döviz açığının giderilmesi",
+        "Fiyatlar genel seviyesini düşürülmesi",
+        "Ekonomik istikrar",
+        "İktisadi kalkınma Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Kişisel çıkarların kendiliğinden toplumu da en iyi duruma\ngetireceği varsayımına ne ad verilir?",
+      "opts": [
+        "Görünmez el prensibi",
+        "Fon tasarrufu",
+        "Fırsat maliyeti",
+        "Ceteris paribus",
+        "Optimizasyon Doğru Cevap: (A) da Giriş esti için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "I. Katı Ücret Modeli\nII. Katı Fiyat Modeli\nIII. Eksik Bilgi Modeli\nYukarıdakilerden hangisi ya da hangileri arz eğrisinin kısa\ndönemde pozitif olmasını açıklayan iktisadi görüşlerden biridir?",
+      "opts": [
+        "I ve II",
+        "Yalnız II",
+        "I, II ve III",
+        "Yalnız I",
+        "II ve III Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "A malının fiyatında %10 artış olduğunda talep edilen miktar %5\ndüştüğüne göre, A malının talebinin fiyat esnekliği\naşağıdakilerden hangisidir?",
+      "opts": [
+        "-0.5",
+        "-1.5",
+        "-0.2",
+        "-10",
+        "-1 Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Kayıtsızlık eğrisi üzerinde alınan bir noktanın eğimi, o noktadaki\nhangi değeri vermektedir?",
+      "opts": [
+        "Tüketici dengesini",
+        "Malların fiyatları oranını",
+        "Satın alma gücünü",
+        "Marjinal faydayı",
+        "Marjinal ikame oranını Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Ekonomide fiyatlar genel düzeyinin sürekli artmasına ne ad\nverilir?",
+      "opts": [
+        "Devalüasyon",
+        "Enflasyon",
+        "Deflasyon",
+        "Revalüasyon",
+        "Stagflasyon Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "I. Mal piyasalarının alıcıları olan tüketiciler faktör piyasalarının\nsatıcılarıdırlar.\nII. Mal piyasalarının satıcıları olan üreticiler faktör piyasalarının\nalıcılarıdırlar.\nIII. Firmaların üretmekte oldukları mallara olan talep artıyorsa\nfirmalarında üretim faktörü talebi artar.\nFaktör piyasaları ile alakalı yukarıdakilerden hangisi ya da\nhangileri doğrudur?",
+      "opts": [
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III",
+        "I ve III",
+        "Yalnız I Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "I. Zora dayalı\nII. Karşılıksız\nIII. Geçici\nYukarıdakilerden hangisi ya da hangileri borçlanmanın temel\nözelliğidir?",
+      "opts": [
+        "I, II ve III",
+        "Yalnız III",
+        "I ve II",
+        "Yalnız II",
+        "Yalnız I Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Aynı üretim seviyesinde kalmak kaydıyla iki faktörün birbiri\nyerine kullanılabilme (ikame edilebilme) derecesini\naşağıdakilerden hangisi göstermektedir?",
+      "opts": [
+        "Bütçe doğrusu",
+        "Talep esnekliği",
+        "Kayıtsızlık eğrisi",
+        "Marjinal ikame oranı",
+        "Marjinal teknik ikame oranı Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Bir ekonominin sahip olduğu kısa dönem üretim fonkiyonuna\nilişkin aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Üretim fonksiyonunda, üretim faktörleri ile mal ve hizmetlerin fiziki miktarları söz konusudur.",
+        "Bir üretim fonksiyonunda; emek, sermaye, toprak ve girişimci üretim faktörleri olarak tanımlanır.",
+        "Üretim fonksiyonu, kullanılan üretim faktörleri ile elde edilen mal ve hizmet miktarları arasındaki ilişkidir.",
+        "Üretim fonksiyonu, kısa dönemde üretim faktörlerinden emek ve sermayenin değişken olabileceğini ifade etmektedir.",
+        "Bir üretim fonksiyonu üretim faktörleri kullanılarak bir ekonominin üretebileceği maksimum mal ve hizmet miktarını gösterir. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "1969 yılında M. Kemp tarafından özellikle sanayi ürünlerinin\nticaretini açıklamak için geliştirilen teori aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Monopollü Rekabet Teorisi",
+        "Teknoloji Açığı Teorisi",
+        "Ölçek Ekonomileri Teorisi",
+        "Tercihlerde Benzerlik Hipotezi",
+        "Mamulün Hayat Seyri Teorisi Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Devletin kamu harcamalarını finanse etmek için fertlerden\ntopladığı vergilerin fertlerin tüketim, tasarruf ve yatırım\nkararlarını minimum düzeyde etkileyecek bir yapıda olması\nnasıl nitelendirilir?",
+      "opts": [
+        "Subjektif vergi",
+        "Eşit vergi",
+        "Objektif vergi",
+        "Tarafsız vergi",
+        "Adil vergi Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi tek üreticili piyasa türüdür?",
+      "opts": [
+        "Tam rekabet",
+        "Monopol",
+        "Farklılaştırılmış oligopol",
+        "Monopollü rekabet",
+        "Pür oligopol Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Tam rekabet piyasasında bir firmanın talep eğrisi ile ilgili\naşağıdaki bilgilerden hangisi doğrudur?",
+      "opts": [
+        "Tam rekabet piyasasında bir firmanın talep eğrisi sonsuz esnektir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi içbükeydir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi birim esnektir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi ikizkenar hiperbolik şeklindedir.",
+        "Tam rekabet piyasasında bir firmanın talep eğrisi fiyat eksenine paraleldir. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Piyasa ekonomilerinin her zaman kendilerini düzeltecek bir\nmekanizmaya sahip olmadığı, yani düşük işsizlik ve yüksek\nüretim düzeylerini her zaman garanti edemeyeceği biçimindeki\ntemel tez hangi iktisatçıya aittir?",
+      "opts": [
+        "Adam Smith",
+        "Milton Friedman",
+        "Slmon Kuznets",
+        "David Ricardo",
+        "John Maynard Keynes Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Tam rekabet piyasasında fiyat (P), marjinal gelir (MR), ortalama\ngelir (AR) ilişkisi hakkında aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "P=MR=AR",
+        "P>MR=AR",
+        "P>AR>MR",
+        "P=MR>AR",
+        "P>MR>AR Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Merkez Bankasınca özel olarak açık piyasa işlemlerinde\nkullanılmak üzere, ihraç edilen menkul kıymet türü\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Hazine kefaletine haiz bono",
+        "Tahvil",
+        "Bono",
+        "Likidite senedi",
+        "Devlet tahvili Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi piyasadaki temel karar verici\nbirimlerden biri değildir?",
+      "opts": [
+        "Hane halkları",
+        "Dış âlem",
+        "Devlet",
+        "Firmalar",
+        "İktisatçılar Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1105.FİNAL2526.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. İş gücü\nII. Sermaye stoku\nIII. Zihniyet\nYukarıdakilerden hangisi ya da hangileri iktisadi gelişmeyi\nsağlayan maddi unsurlardandır?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "Yalnız I",
+        "I, II ve III",
+        "Yalnız III Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "İhtiyaçlar ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "İnsan ihtiyaçlarının tatmin edilmesinde kullanılan mal ve hizmetlerin elde edilmesi işlemine tüketim denmektedir.",
+        "İnsan ihtiyaçlarını tatmin etmede kullanılan her şeye mal ve hizmet denmektedir.",
+        "İhtiyaçlar karşılanmadığında üzüntü ve acı veren, karşılandığında ise mutluluk veren hislerdir.",
+        "Fayda, ihtiyaçların karşılanması amacıyla mal ve hizmetlerin tüketilmesi sonunda elde edilen tatmini ifade etmektedir.",
+        "Üretim faktörleri mal ve hizmetleri üretmek için ihtiyaç duyulan kıt kaynakları ifade etmektedir. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi tarifelerin makroekonomik etkilerinden\nbiri değildir?",
+      "opts": [
+        "Millî gelir artışı",
+        "Yerli üretimin korunması",
+        "Dış ödemeler bilançosuna etkisi",
+        "İstihdam artışı",
+        "Döviz kaynaklarının maksimum kullanımı Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Bankalara Türk lirası ve yabancı paralar cinsinden yatırılan\nparalar aşağıdakilerden hangisidir?",
+      "opts": [
+        "Dolaşımdaki para",
+        "Mevduat",
+        "Kar",
+        "Faiz",
+        "Gelir Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Sermaye piyasalarında tasarruf arzı ve talebinin kesiştiği\nnoktada oluşan denge fiyata ne ad verilir?",
+      "opts": [
+        "Faiz",
+        "Opsiyon",
+        "Ücret",
+        "Rant",
+        "Kâr Doğru Cevap: (A) da Giriş esti için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "En az bir üretim faktörünün sabit olduğu süre aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Üretim dönemi",
+        "Gerekli dönem",
+        "Kısa dönem",
+        "Tüketim dönemi",
+        "Uzun dönem Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Tam rekabet piyasasında faaliyet gösteren bir firma için kısa\ndönem üretimde optimum seviyenin yakalanması aşağıdaki\ndurumların hangisinde geçerli olur?",
+      "opts": [
+        "P < AVC",
+        "MR = MC",
+        "MR < MC",
+        "P < ATC",
+        "MC > TR Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "İş bölümü ve uzmanlaşmanın getirdiği yüksek üretim artışına\n\"Milletlerin Zenginliği\" isimli eserinde verdiği örnekle dikkat\nçeken iktisatçılardan biri aşağıdakilerden hangisidir?",
+      "opts": [
+        "Adam Smith",
+        "John Maynard Keynes",
+        "John Stuart Mill",
+        "David Ricardo",
+        "Alfred Marshall Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "\"Küçük bir ülke için dünya fiyatlarının veri olması durumunda\nülkenin sahip olduğu faktörlerden birinin artması hâlinde, bu\nfaktörün yoğun olarak kullanıldığı malda üretim artacak ancak\nbu durum diğer malın (malların) üretiminin azalmasıyla\nmümkün olacaktır.\" görüşünü savunan teori aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Neoklasik Dış Ticaret Teorisi",
+        "Karşılaştırmalı Üstünlükler Teorisi",
+        "Faktör Fiyatları Eşitliği Teoremi",
+        "Rybczynski Teoremi",
+        "Mutlak Üstünlük Teorisi Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Engel eğrisinin eğiminin pozitif olduğu malların niteliği\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Mal, ikame maldır.",
+        "Mal, giffen malıdır.",
+        "Mal, normal maldır.",
+        "Mal, düşük maldır.",
+        "Mal, zorunlu maldır. Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Servetin değerindeki değişimlerin hane halklarının satın alma\ngüçlerini değiştirerek tüketim harcamalarını ve toplam harcama\ndüzeyini değiştirmesi aşağıdaki kavramlardan hangisiyle ifade\nedilir?",
+      "opts": [
+        "Dışlama etkisi",
+        "Pigou etkisi",
+        "Çarpan etkisi",
+        "Dış ticaret etkisi",
+        "Dönüşüm etkisi Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi sermayeye ödenen paydır?",
+      "opts": [
+        "Amortisman",
+        "Rant",
+        "Faiz",
+        "Ücret",
+        "Kâr Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Talep edilen miktarın arz edilen miktara eşitlendiği fiyata ne ad\nverilir?",
+      "opts": [
+        "Denge miktarı",
+        "Talep fazlası",
+        "Mal kıtlığı",
+        "Denge fiyatı",
+        "Arz fazlası Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Ekonomik büyümenin temel ölçütü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Yatırım artışı",
+        "İşsizliğin azalması",
+        "Reel millî gelir artışı",
+        "Fiyat istikrarı",
+        "Nominal millî gelir artışı Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Müteşebbisle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Müteşebbis dışındaki diğer üretim girdileri alınıp satılabilen faktörlerdir.",
+        "Serbest piyasa ekonomilerinde üretimi planlayan, organize eden ve yöneten müteşebbislerdir.",
+        "Müteşebbisler, diğer üç üretim faktörünü bir araya getirerek ne üretileceğine; nasıl, nerede, ne kadar ve kimlere üretileceğine karar verirler.",
+        "Müteşebbis üretim faaliyetleri sonucunda rant elde etmektedir.",
+        "Müteşebbisin ne piyasası ne de fiyatı vardır. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Klasik Model'de, kısa dönem denge üretim düzeyini belirleyen\ntemel değişken aşağıdakilerden hangisidir?",
+      "opts": [
+        "İş gücü miktarı",
+        "Para arzı",
+        "Teknoloji düzeyi",
+        "Sermaye miktarı",
+        "Doğal kaynak arzı Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Kişilerin, menkul değer ve malların zaman içerisindeki fiyat\ndeğişimlerinden kazanç sağlama ve yatırım fırsatlarından\nyararlanmaya yönelik olarak bulundurmak istedikleri para\nmiktarına ne ad verilir?",
+      "opts": [
+        "İhtiyat amaçlı para talebi",
+        "Sağlık amaçlı para talebi",
+        "İşlem amaçlı para talebi",
+        "Spekülasyon amaçlı para talebi",
+        "Gelir amaçlı para talebi Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi fiyat istikrarını temsil eden oranlar\nalabilir?",
+      "opts": [
+        "%12-15",
+        "%9-11",
+        "%15-20",
+        "%25-30",
+        "%1-3 Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Piyasa ekonomilerinin her zaman kendilerini düzeltecek bir\nmekanizmaya sahip olmadığını ve aynı zamanda düşük işsizlik\nve yüksek üretim düzeylerini her zaman garanti edemeyeceği\ntemel tezini ileri süren iktisatçı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Adam Smith",
+        "Milton Friedman",
+        "David Ricardo",
+        "Karl Marx",
+        "John Maynard Keynes Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "I. Piyasa ekonomisinin gelişmemiş olması gelir dağılımını\nbozmaktadır.\nII. Gelir dağılımının bozuk olması yoksul nüfusun toplam nüfus\niçerisindeki payını artırmaktadır.\nIII. Ülkelerdeki rekabeen beklenen fonksiyonlar\ngerçekleşmeyince başka problemler de yaşanmaktadır.\nYukarıdakilerden hangisi ya da hangileri piyasa ekonomisine\nters düşen politikaların üç temel özelliğinden biridir?",
+      "opts": [
+        "II ve III",
+        "I ve II",
+        "I ve III",
+        "Yalnız I",
+        "I, II ve III Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    }
+  ]
+}

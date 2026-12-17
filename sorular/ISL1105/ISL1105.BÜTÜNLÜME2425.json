@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1105.BÜTÜNLÜME2425.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi fiyatların değişken olduğu bir\nekonomide harcama birimlerinin söz konusu fiyat değişimlerine\nvermiş oldukları tepkiyi göstermektedir?",
+      "opts": [
+        "Toplam arz",
+        "Toplam gelir",
+        "Toplam kaynak",
+        "Toplam talep",
+        "Toplam fayda Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Ekonomik karar birimlerinin üretim, tüketim, yatırım ve tasarruf\ngibi kararlarında dikkate almaya gerek duymayacakları ölçüde\ndüşük ve sürdürülebilen enflasyon oranı aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Fiyat farkı",
+        "Fiyat istikrarı",
+        "Maliye politikası",
+        "Para politikası",
+        "Karar mekanizması Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "I. Ekonomide enflasyonist dönemlerde toplam talebi tam çalışma\nseviyesindeki toplam arzla dengelemek\nII. Ekonominin tam çalışma seviyesinde dengede olduğu\ndönemlerde bu dengeyi korumak\nIII. Ekonominin deflasyonist dönemlerinde toplam talebi,\nekonominin tam çalışma düzeyinde ürettiği mal ve hizmetleri\nabsorbe edecek hâle getirmek\nYukarıdakilerden hangisi ya da hangileri iktisadi istikrarın\nsağlanmasında kamu harcamalarının fonksiyonları arasında yer\nalır?",
+      "opts": [
+        "I ve III",
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I, II ve III Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Keynes'in \"Temel Psikolojik Kanunu\" aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Gelir düzeyi yükseldikçe tüketim artar, ancak tüketimdeki artış gelirdeki artıştan daha düşük kalır.",
+        "Gelir düzeyi yükseldikçe tüketim etkilenmemektedir.",
+        "Gelir düzeyi yükseldikçe tüketimdeki artış ile gelirdeki artış eşitlenir.",
+        "Gelir düzeyi yükseldikçe yalnızca tasarruflar artar.",
+        "Gelir düzeyi yükseldikçe yatırımlar artar. Doğru Cevap: (A) da Giriş esti için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Emeğin üretimde kullanılması karşılığında üretimden alacağı\npaya ne ad verilir?",
+      "opts": [
+        "Faiz",
+        "Kâr",
+        "Ödenek",
+        "Rant",
+        "Ücret Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Tüketicinin geliri 100 birimden 200 birime çıkarken bir maldan\naldığı miktar da 15 birimden 20 birime çıkıyor ise talebin gelir\nesnekliği nedir?",
+      "opts": [
+        "1.00",
+        "3.00",
+        "0.33",
+        "1.13",
+        "2.33 Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "I. Eğer faizler yüksek ise şimdiki harcamalar ertelenir ve daha\nfazla tasarruf edilir.\nII. Eğer faizler yüksek ise tasarruf sahipleri, ihtiyaçlarını\nerteleyerek karşılığında faiz geliri elde ederler.\nIII. Faizlerin düşmesi hâlinde elde edilecek faiz geliri\nazalacağından dolayı insanlar gelirlerini tasarruf etmek yerine\nharcamayı tercih edeceklerdir.\nFaiz ve tasarruf arasındaki ilişkiyle ilgili olarak yukarıdakilerden\nhangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız II",
+        "Yalnız I",
+        "I ve II",
+        "I, II ve III",
+        "II ve III Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Toplam, ortalama ve marjinal ürünle ilgili aşağıdaki ifadelerden\nhangisi yanlıştır?",
+      "opts": [
+        "Marjinal ürün artan bir seyir izliyorsa artan verim kanunu, azalan seyir izliyorsa azalan verim kanunu geçerlidir.",
+        "Ortalama ürün çalışan işçi başına düşen ürün miktarını göstermektedir.",
+        "Marjinal ürün artan bir seyir izliyorsa, üretimdeki artış oranı iş gücündeki artış oranından daha düşüktür.",
+        "Marjinal ürün ilave iş gücünün toplam ürüne yaptığı katkıyı ifade etmektedir.",
+        "Üretim esnekliği (elastikiyeti) marjinal ürünün ortalama ürüne oranlanması ile elde edilmektedir. Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Tam rekabet piyasasında faaliyet gösteren bir firma için kısa\ndönemde toplam gelirin toplam maliyeti aşan kısmına ne ad\nverilir?",
+      "opts": [
+        "Aşırı kâr",
+        "Özel maliyet",
+        "Marjinal ürün",
+        "Minimum kâr",
+        "Ekonomik kâr Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi Karşılaştırmalı Üstünlükler Teorisi'nin\neksikliklerinden biri değildir?",
+      "opts": [
+        "Emek hareketlerinin ülkeler arasında sınırlanmadığını varsaymıştır.",
+        "Aynı miktar emeği kullanan ülkelerin, neden farklı düzeylerde bir üretim miktarına ulaştığı açıklanamamıştır.",
+        "Üretimin sabit maliyet koşullarında gerçekleşeceğini varsaymıştır.",
+        "Emeğin sektörler arasında tam olarak yer değiştirebileceğini varsaymıştır.",
+        "Tek üretim ve maliyet faktörü olarak emeği esas almaktadır. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Bir ülkenin hiç dış ticaret yapmadan tükettiği bütün ürünleri\nkendisinin karşılamasına ne ad verilir?",
+      "opts": [
+        "Liberalizm",
+        "Otarşi",
+        "Otokrasi",
+        "Genç Endüstriler Tezi",
+        "Korumacılık Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdaki nedenlerden hangisi toplam talebin azalarak yer\ndeğiştirmesine neden olmaz?",
+      "opts": [
+        "İthalatın artması",
+        "Firmaların yatırım harcamalarının azalması",
+        "İhracatın artması",
+        "Hane halklarının tüketim harcamalarının azalması",
+        "Kamu harcamalarının kısılması Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Monopollü rekabet piyasası ile ilgili aşağıdakilerden hangisi\nyanlıştır?",
+      "opts": [
+        "Piyasa fiyatı tam rekabeekinden düşüktür.",
+        "Piyasada farklılaştırılmış mallar üretilir.",
+        "İki adet talep eğrisi bulunmaktadır.",
+        "Firmalar satışlarını artırmak için reklam yapar.",
+        "Piyasada atıl kapasite bulunmaktadır. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "I. Bölünebilir olma\nII. Kolay taşınabilme\nIII. Çabuk deforme olmama\nYukarıdakilerden hangisi ya da hangileri paranın sahip olması\ngereken özellikler arasında yer alır?",
+      "opts": [
+        "Yalnız III",
+        "I ve II",
+        "II ve III",
+        "I, II ve III",
+        "Yalnız I Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Yatırımlar, nüfus artışı ve teknolojik gelişmenin karşılıklı\netkileşimlerinin büyüme üzerindeki etkilerini ele alan büyüme\nmodeli aşağıdakilerden hangisidir?",
+      "opts": [
+        "Harrod Domar Modeli",
+        "Sosyalist Büyüme Modeli",
+        "Klasik Büyüme Modeli",
+        "Rostow Modeli",
+        "Solow Modeli Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "I. Geliri artan tüketiciler normal malları daha fazla satın alırken,\ndüşük malları daha az satın almaktadırlar.\nII. Geliri azalan tüketiciler düşük malları daha az satın\nalmaktadırlar.\nIII. Fiyat değişmeleri tüketicinin parasal gelirini etkilememesine\nrağmen, satın alma gücünü değiştirmektedir.\nYukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve III",
+        "Yalnız II",
+        "I ve II Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Üretim faktörleri ve ara girdilerin üreticilere sunulduğu\npiyasalara ne ad verilir?",
+      "opts": [
+        "Mal ve hizmet piyasaları",
+        "Serbest piyasa",
+        "Döviz piyasası",
+        "Faktör piyasaları",
+        "Geçiş piyasası Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Devletin ekonomiye sistemli olarak müdahale etme fikrini ilk\nolarak savunan iktisatçı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Keynes",
+        "Ricardo",
+        "Adam Smith",
+        "Say",
+        "Malthus Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi sermayeye ödenen paydır?",
+      "opts": [
+        "Rant",
+        "Faiz",
+        "Amortisman",
+        "Ücret",
+        "Kâr Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi bir üretim faktörü değildir?",
+      "opts": [
+        "Müteşebbis",
+        "Fiyat",
+        "Sermaye",
+        "Toprak",
+        "İş gücü Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    }
+  ]
+}

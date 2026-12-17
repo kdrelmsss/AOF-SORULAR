@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ISL1105.final2324.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Toplam arz eğrisi sabitken toplam talebin azalması\naşağıdakilerden hangisine yol açar?",
+      "opts": [
+        "Fiyatlar değişmez.",
+        "Fiyatlar azalır.",
+        "Hasıla artar.",
+        "Hasıla değişmez.",
+        "Fiyatlar artar."
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi toplam talebin azalmasına neden olan\nfaktörler arasında yer almaz?",
+      "opts": [
+        "Tüketim harcamalarının azalması",
+        "Kamu harcamlarının azalması",
+        "Yatırım harcamalarının azalması",
+        "İhracatın azalması",
+        "Vergilerin azalması"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Bir malın fiyatı artarken satın alınan miktarının azalacağını ya da\nfiyat azalırken miktarın artacağını gösteren kanun\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Marjinal tüketim",
+        "Talep kanunu",
+        "Satış kanunu",
+        "Fiyat kanunu",
+        "Arz kanunu"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 2 Talep kanunu da dediğimiz bu durum, bir malın fiyatı artarken satın alınan miktarının azalacağını ya da fiyat azalırken miktarın artacağını gösterir."
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi dış ticaret politikasının amaçları\narasında yer almaz?",
+      "opts": [
+        "Dünya ekonomisi ile bütünleşme",
+        "Döviz açığının giderilmesi",
+        "İktisadi kalkınma",
+        "Ticaret hadlerinin iyileşmesi",
+        "Bütçe açığı yoluyla millî gelir artışı sağlama"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 13 da Giriş esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Toplam ürünün maksimum olduğu noktada marjinal ürün\nhakkında aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "2'den büyüktür.",
+        "0'dır.",
+        "1 ile 2 arasındadır.",
+        "1'dir.",
+        "Maksimumdur."
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 6,
+      "q": "Keynes'in \"Temel Psikolojik Kanunu\" aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Gelir düzeyi yükseldikçe yatırımlar artar.",
+        "Gelir düzeyi yükseldikçe yalnızca tasarruflar artar.",
+        "Gelir düzeyi yükseldikçe tüketimdeki artış ile gelirdeki artış eşitlenir.",
+        "Gelir düzeyi yükseldikçe tüketim artar, ancak tüketimdeki artış gelirdeki artıştan daha düşük kalır.",
+        "Gelir düzeyi yükseldikçe tüketim etkilenmemektedir."
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 8 Gelir düzeyi yükseldikçe tüketim artar, ancak tüketimdeki artış gelirdeki artıştan daha düşük kalır. Keynes bunu \"Temel Psikolojik Kanun\" olarak değerlendirmiştir."
+    },
+    {
+      "qNum": 7,
+      "q": "Merkez Bankası tarafından rezerv oranının %25 olarak\nbelirlendiği bir ekonomideki 100 TL'lik bir rezerv artışı vadesiz\nmevduaa ne kadar artışa neden olur?",
+      "opts": [
+        "300 TL",
+        "400 TL",
+        "375 TL",
+        "200 TL",
+        "425 TL"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 11 Kaydi para çarpanı= 1/Vadesiz mevduat zorunlu rezerv oranı = 1/0.25=4 Vadesiz mevduat tutarındaki değişme= Kaydi para çarpanı x Banka rezervlerindeki değişme = 4*100= 400 TL"
+    },
+    {
+      "qNum": 8,
+      "q": "Bir ülkenin hiç dış ticaret yapmadan tükettiği bütün ürünleri\nkendisinin karşılaması başka bir ifadeyle ekonomilerini kendi\nkendine yeterli hâle getirmelerine ne ad verilir?",
+      "opts": [
+        "Korumacılık",
+        "Otokrasi",
+        "Liberalizm",
+        "Otarşi",
+        "Genç Endüstriler Tezi"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 9,
+      "q": "Her bir tüketici ve üreticinin kendi yararını en yüksek seviyeye\nçıkarması sonucunda toplumun toplam yararının da en üst\nseviyeye çıkacağını varsayan düşünceye ne ad verilir?",
+      "opts": [
+        "Görünmez El Prensibi",
+        "Pozitif İktisat",
+        "Talep Kanunu",
+        "Fayda Maksimizasyonu",
+        "Eksik Rekabet Piyasası"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 1 Her bir tüketici ve her bir üreticinin kendi yararını en yüksek seviyeye çıkarması sonucu da toplumun toplam yararının en üst seviyeye çıkaracağı varsayılır. Kişisel çıkarların kendiliğinden toplumu da en iyi duruma getireceği varsayımına “görünmez el prensibi” denir."
+    },
+    {
+      "qNum": 10,
+      "q": "1929 yılındaki Büyük Buhran'a (Dünya Ekonomik Krizi) kadar\nbirçok ülkede uygulama sahası bulan iktisat okulu\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Klasik İktisat",
+        "Keynesyen İktisat",
+        "Yeni Klasik İktisat",
+        "Monetarist İktisat",
+        "Yeni Keynesyen İktisat"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 8 1929 Ekonomik krizine kadar dünyada egemen olan iktisat öğretisi Klasik iktisat düşüncesidir."
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi dış ticaretin nedenleri arasında\nsayılamaz?",
+      "opts": [
+        "Ticarete açılmadan önceki nispi fiyat farklılıkları",
+        "Devamlı ve geçici mevcudiyet veya mevcudiyetsizlik sonucu ülkenin mal temininde yaşanan zorluklar",
+        "Yerli ve yabancı üreticiler tarafından yapılan pazar bölümlendirilmesi",
+        "Kısa vadede hasadın kötü gitmesi, grevler ya da ekonomideki geçici arz-talep dengesizliklerinin mevcudiyeti",
+        "Ülkelerin üretimde mal farklılaştırmasına gitmek istememeleri"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 12 Devamlı ve geçici mevcudiyet veya mevcudiyetsizlik sonucu ülkenin mal temininde yaşanan zorluklar, yerli ve yabancı üreticiler tarafından yapılan pazar bölümlendirilmesi, ticarete açılmadan önceki nispi fiyat farklılıkları nedeniyle ticaret yapılmaktadır."
+    },
+    {
+      "qNum": 12,
+      "q": "Klasik Büyüme Modeli'nde ekonominin durgunluğa girmesini\ngeciktiren temel faktör aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sermaye",
+        "Beşerî sermaye",
+        "Teknolojik değişme",
+        "Doğal kaynaklar",
+        "Emek"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 13,
+      "q": "İktisat biliminde önemli bir yeri olan \"Ulusların Zenginliği\" adlı\nkitabın yazarı kimdir?",
+      "opts": [
+        "Thomas Malthus",
+        "F. Ysdiro Edgewort",
+        "Adam Smith",
+        "Alfred Marshall",
+        "David Ricardo"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 7 Yaşama eşlik eden ekonominin ve onu anlama çabasını içeren iktisadi düşüncenin tarihi, doğası gereği, insanlık kadar eski olmakla birlikte, iktisat, ancak Adam Smith 1776 yılında “Ulusların Zenginliği” adlı kitabını yazdığında bağımsız bir bilim dalı olarak kabul edilmiştir."
+    },
+    {
+      "qNum": 14,
+      "q": "Merkez Bankasının para arzını artırmak ya da azaltmak amacıyla\npiyasadan menkul kıymet alması ya da piyasaya menkul kıymet\nsatması şeklinde uyguladığı politika aşağıdakilerden hangisidir?",
+      "opts": [
+        "Faiz koridoru",
+        "Reeskont oranı",
+        "Kısa vadeli faiz oranları",
+        "Açık piyasa işlemleri",
+        "Zorunlu rezerv (karşılık) oranı"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 11 Açık piyasa işlemleri, Merkez Bankasının para arzını artırmak ya da azaltmak amacıyla piyasadan menkul kıymet alması ya da piyasaya menkul kıymet satması şeklinde uygulanan bir politikadır."
+    },
+    {
+      "qNum": 1,
+      "q": "000.000 TL iken, bu değer 2022 yılında 1.200.000 TL'ye\nyükselmişse reel GSMH büyüme hızı ne kadardır?",
+      "opts": [
+        "0.22",
+        "0.15",
+        "0.16",
+        "0.3",
+        "0.2"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 14 Reel GSMH büyüme hızı= (1.200.000-1.000.000)/1.000.000 = 0.2"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi Kardinalistler olarak bilinen\niktisatçılardan biri değildir?",
+      "opts": [
+        "F. Y. Edgeworth",
+        "C. Menger",
+        "L. Walras",
+        "W. S. Jevons",
+        "H. H. Gossen"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 3 Kardinalistler olarak bilinen iktisatçıların bazıları şunlardır: H. H. Gossen (1810-1858), W. S. Jevons (1835-1882), L. Walras (1810-1934), C. Menger (1841- 1921). F. Y. Edgeworth ise Ordinalist iktisatçılar arasında yer almaktadır."
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi vergilerin sınıflandırılmasında en fazla\nkabul gören ve en çok geçerli olan tasnif şeklidir?",
+      "opts": [
+        "Dolaylı-Dolaysız Vergiler",
+        "Subjektif-Objektif Vergiler",
+        "Şahsi-Gayrişahsi Vergiler",
+        "Gelir-Harcama-Servet Vergileri",
+        "Vasıtalı-Vasıtasız Vergiler"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 10 Gelir servet ve harcama vergiler vergilerin sınıflandırılmasında en fazla kabul gören tasniflerdir."
+    },
+    {
+      "qNum": 18,
+      "q": "Faiz aşağıdaki hangi üretim faktörünün fiyatıdır?",
+      "opts": [
+        "Toprak",
+        "Emek",
+        "Sermaye",
+        "Müteşebbis",
+        "Girişimci"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 6 Sermaye piyasalarında tasarruf arzı (tasarruf arz edenler tüketicilerdir) ile tasarruf talebi (tasarruf talep edenler üreticilerdir) karşılaşmaktadır. Oluşan denge fiyatı tasarrufların değişim fiyatı olan faizlerdir."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi Karşılaştırmalı Üstünlükler Teorisi'nin\neksikliklerinden biri değildir?",
+      "opts": [
+        "Ülkeler arasında iş gücü ücretlerinin farklı olmasını gerektirdiği için emek hareketlerinin ülkeler arasında sınırlandığını varsaymıştır.",
+        "Emeğin sektörler arasında tam olarak yer değiştirebileceğini ve üretimin sabit maliyet koşullarında gerçekleşeceğini varsaymıştır.",
+        "Pazarlama maliyetlerinin de sıfır kabul edilmesi önemli bir eksikliktir.",
+        "Aynı miktar emeği kullanan ülkelerin, neden farklı düzeylerde bir üretim miktarına ulaştığını da açıklamamıştır.",
+        "Tek üretim ve maliyet faktörü olarak emeği esas almaktadır."
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 12 Pazarlama değil ulaştırma maliyetlerinin de sıfır kabul edilmesi önemli bir eksikliktir."
+    },
+    {
+      "qNum": 20,
+      "q": "Ekonomide depresyonist baskıların hüküm sürdüğü bir\ndönemde, hükûmetlerin bütçe politikaları nasıl olmalıdır?",
+      "opts": [
+        "Bütçe giderleri artırılmalıdır.",
+        "Depresyonist süreçlerde yalnızca para politikası araçları kullanılmalıdır.",
+        "Depresyonist süreçte maliye politikaları etkin değildir.",
+        "Depresyonist süreçlerde bütçe politikaları ile ekonomiye müdahale edilemez.",
+        "Bütçe politikaları yalnızca enflasyonist süreçlerde kullanılabilir."
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 10 Ekonomide depresyonist baskıların hüküm sürdüğü bir dönemde ise bütçenin giderlerini artırmak, buna mukabil gelirlerini azaltmak şeklinde formüle edilebilecek bir bütçe uygulamaya konulacaktır."
+    }
+  ]
+}

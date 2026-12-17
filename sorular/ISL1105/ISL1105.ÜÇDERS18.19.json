@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2018-2019",
+  "examType": "Üç Ders Sınavı",
+  "kaynak_dosya": "ISL1105.ÜÇDERS18.19.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Tam rekabet piyasasında fiyat (P), marjinal gelir (MR),\nortalama gelir (AR) ilişkisi hakkında aşağıdakilerden hangisi\ndoğrudur?",
+      "opts": [
+        "P>MR>AR",
+        "P>MR=AR",
+        "P=MR>AR",
+        "P=MR=AR",
+        "P>AR>MR"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi sermayeye ödenen paydır?",
+      "opts": [
+        "Ücret",
+        "Kâr",
+        "Rant",
+        "Faiz",
+        "Amortisman"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Karşılaştırmalı üstünlükler teorisi aşağıdakilerden hangisi\ntarafından geliştirilmiştir?",
+      "opts": [
+        "Adam Smith",
+        "David Ricardo",
+        "Thomas Malthus",
+        "Eli Heckscher",
+        "Bertil Ohlin"
+      ],
+      "ans": 1,
+      "aciklama": "Karşılaştırmalı Üstünlükler Teorisi 1817 yılında David Ricardo tarafından ortaya atılmıştır."
+    },
+    {
+      "qNum": 4,
+      "q": "Teknoloji Açığı Teorisi aşağıdaki iktisatçılardan hangisi\ntarafından geliştirilmiştir?",
+      "opts": [
+        "R.Vernon",
+        "D.Ricardo",
+        "M.U.Posner",
+        "I.Kravis",
+        "D.Hume"
+      ],
+      "ans": 2,
+      "aciklama": "Teknoloji Açığı Teorisi: 1961 yılında M.U. Posner tarafından ortaya atılan bu teorem, karşılaştırmalı maliyet üstünlüğü kavramına teknolojiyi de katmaktadır."
+    },
+    {
+      "qNum": 5,
+      "q": "A malının fiyatı arğında B malının talebi azaldığına göre, A ve\nB mallarına ilişkin olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Tamamlayıcı mallardır",
+        "İkame mallardır",
+        "İlişkisiz mallardır",
+        "Normal mallardır",
+        "Düşük mallardır"
+      ],
+      "ans": 0,
+      "aciklama": "ada Giriş esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Gayrisafi yurt içi hasılanın ölçümü ülkemizde hangi kurum\ntarafından yapılmaktadır?",
+      "opts": [
+        "Türkiye Cumhuriyeti Merkez Bankası",
+        "Kalkınma Bakanlığı",
+        "Yerel Yönetimler",
+        "Maliye Bakanlığı",
+        "Türkiye İstatistik Kurumu"
+      ],
+      "ans": 4,
+      "aciklama": "GSYH ülkemizde Türkiye İstatistik Kurumu (TÜİK) tarafından birincil veri kullanılarak hesaplanmaktadır."
+    },
+    {
+      "qNum": 7,
+      "q": "İkame malın fiyatının düşmesi durumunda talep eğrisi için\naşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Sağa paralel kayar.",
+        "Sola paralel kayar.",
+        "Dikleşir.",
+        "Yatıklaşır.",
+        "Eğri üzerinde hareket edilir."
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Klasik iktisaa para arzı değişikliğinin reel değişkenler (gelir ve\nistihdam) üzerinde hiçbir etkisinin olmaması durumuna ne ad\nverilir?",
+      "opts": [
+        "Terkip hatası",
+        "Klasik dikotomi",
+        "Dinamik analiz",
+        "Domino etkisi",
+        "Gresham kanunu"
+      ],
+      "ans": 1,
+      "aciklama": "Klasik iktisaa para arzı değişikliğinin reel değişkenler (gelir ve istihdam gibi) üzerinde hiçbir etkisinin olmaması durumuna da \"klasik dikotomi\" denir."
+    },
+    {
+      "qNum": 9,
+      "q": "Sınırsız insan ihtiyaçlarını sınırlı kaynaklarla karşılamanın\nyollarını araştıran bilim dalına ne ad verilir?",
+      "opts": [
+        "İktisat",
+        "Muhasebe",
+        "Oryantasyon",
+        "Maliye",
+        "Yönetim"
+      ],
+      "ans": 0,
+      "aciklama": "Sınırsız insan ihtiyaçlarını sınırlı kaynaklarla karşılamanın yollarını araştıran bilim dalına iktisat (ekonomi) denilmektedir."
+    },
+    {
+      "qNum": 10,
+      "q": "Reel döviz kuru düştüğünde aşağıdakilerden hangisi meydana\ngelmez?",
+      "opts": [
+        "İhracat azalır.",
+        "İthalat artar.",
+        "Yabancılar için Türk mallları pahalı hâle gelir.",
+        "İthal mallar yerli halk için ucuzlar.",
+        "Önceki döneme göre dış ticaree fazla ortaya çıkar."
+      ],
+      "ans": 4,
+      "aciklama": "reel kurun düşmesi (R↘), ihracatı yabancılar için pahalılaştırarak azaltırken, ithalatı yerli halk için ucuzlatarak artırma (M↗) etkisi gösterir ve dış ticaret açığı ortaya çıkar."
+    },
+    {
+      "qNum": 11,
+      "q": "Vergilemede mükelleflerin şahsi ve ailevi durumlarının\ndikkate alınmadığı yani doğrudan vergi konusunun hedef\nolarak alındığı vergiler nasıl adlandırılır?",
+      "opts": [
+        "Dolaylı vergiler",
+        "Objektif veya gayrişahsi vergiler",
+        "Dolaysız vergiler",
+        "Servet vergileri",
+        "Sübjektif ya da şahsi vergiler"
+      ],
+      "ans": 1,
+      "aciklama": "vergilemede mükelleflerin şahsi ve ailevi durumlarının dikkate alınmadığı yani doğrudan vergi konusunun hedef olarak alındığı vergiler objektif veya gayri şahsi vergiler olarak adlandırılmaktadır."
+    },
+    {
+      "qNum": 12,
+      "q": "Sermaye hasıla katsayısının 6 olduğu bir ülkede, millî gelirin\nyıllık %5 düzeyinde artması için ekonomide marjinal tasarruf\neğilimi ne kadar olmalıdır?",
+      "opts": [
+        "%5",
+        "%15",
+        "%18",
+        "%24",
+        "%30"
+      ],
+      "ans": 4,
+      "aciklama": "g=s/k , 0.05=s/6 , s=0.30"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi tarife dışı dış ticaret politikası\naraçlarından biri değildir?",
+      "opts": [
+        "İthalat ve ihracat yasakları",
+        "İhracat vergileri",
+        "Görünmez Engeller",
+        "Manipülasyon",
+        "İthalat ve ihracat kotaları"
+      ],
+      "ans": 3,
+      "aciklama": "İnsanların kendi bilgilerini veya istemedikleri halde karşısındakini etkilemek için bilgileri değiştirerek, ekleyip ya da çıkartarak değiştirmesidir. Finansal ve psikolojik alanda sık kullanılır."
+    },
+    {
+      "qNum": 14,
+      "q": "Sermaye piyasalarında tasarruf arzı ve talebinin kesiştiği\nnoktada oluşan denge fiyata ne ad verilir?",
+      "opts": [
+        "Kâr",
+        "Rant",
+        "Opsiyon",
+        "Ücret",
+        "Faiz"
+      ],
+      "ans": 4,
+      "aciklama": "Sermaye piyasalarında tasarruf arzı (tasarruf arz edenler tüketicilerdir) ile tasarruf talebi (tasarruf talep edenler üreticilerdir) karşılaşmaktadır. Oluşan denge fiyatı tasarrufların değişim fiyatı olan faizlerdir."
+    },
+    {
+      "qNum": 15,
+      "q": "Makro ve mikro iktisat ayrımı ilk olarak aşağıdaki\ndönemlerden hangisinde ortaya çıkmıştır?",
+      "opts": [
+        "2000’li yılların başlarında",
+        "İlk insanlarla birlikte",
+        "1750-1800 arası dönemde",
+        "1900-1930’lu yıllarda",
+        "1980’den sonra"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisinin üretim çeşitlerinden olduğu\nsöylenemez?",
+      "opts": [
+        "Şekil yönünden üretim",
+        "Zaman yönünden üretim",
+        "Bölüşüm yönünden üretim",
+        "Mekân yönünden üretim",
+        "Mülkiyet yönünden üretim"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Bir ekonomide fiyatlar genel seviyesinin dolaşımdaki para\nmiktarına; para miktarının ise değerli maden arzına bağlı\nolduğunu ileri süren teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "Pigou Etkisi",
+        "Mutlak Üstünlükler Teorisi",
+        "Faktör Fiyatları Eşitliği Teoremi",
+        "Paraşüt Teorisi",
+        "Leontief Paradoksu"
+      ],
+      "ans": 3,
+      "aciklama": "Leon Walras’ın ileri sürdüğü Paraşüt Teorisi’ne göre, bir ekonomide fiyatlar genel seviyesi, dolaşımdaki para miktarına; para miktarı ise değerli maden arzına bağlıdır."
+    },
+    {
+      "qNum": 18,
+      "q": "Toplam talep aşağıdaki durumların hangisinde artarak yer\ndeğiştirir?",
+      "opts": [
+        "Hane halklarının tüketim harcamalarının azalması",
+        "Firmaların yatırım harcamalarının azalması",
+        "Kamu harcamalarının kısılması",
+        "İthalatın artması",
+        "İhracatın artması"
+      ],
+      "ans": 4,
+      "aciklama": "İhracatın artması toplam talebin artmasına yol açar."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi üretim faktörü değildir?",
+      "opts": [
+        "Toprak",
+        "Doğal kaynak",
+        "Emek",
+        "Sermaye",
+        "Firma"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Devlet tarafından belirlenmiş bazı malların ithalatının\nsınırlandırılmasına ne ad verilir?",
+      "opts": [
+        "İthalat kotası",
+        "Damping",
+        "Görünmez engeller",
+        "Gümrük tarifesi",
+        "Etken koruma oranı"
+      ],
+      "ans": 0,
+      "aciklama": "İthalat kotası devlet tarafından belirlenmiş bazı ithal mallarının sınırlandırılmasını ön gören bir uygulamadır. Burada ülkenin uluslararası ticari ilişkileri doğrudan doğruya kontrol altına alınmış olur."
+    }
+  ]
+}

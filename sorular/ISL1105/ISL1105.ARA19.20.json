@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2019-2020",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1105.ARA19.20.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Üretim olanakları eğrisinin altında kalan bölge ile ilgili olarak\naşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Kaynaklar etkin kullanılmaktadır.",
+        "Kapasite aşımı söz konusudur.",
+        "Âtıl kapasite vardır.",
+        "Fırsat maliyetini vermektedir.",
+        "Yatay eksendeki mal üretimi daha fazladır."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "A malı yatay, B malı düşey eksende gösterilmek üzere, A\nmalının fiyatının artması durumunda bütçe doğrusu nasıl\ndeğişir?",
+      "opts": [
+        "Sağa paralel kayar.",
+        "Sola paralel kayar.",
+        "Dikleşir.",
+        "Yatıklaşır.",
+        "Eğri üzerinde hareket edilir."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi tek üreticili piyasa türüdür?",
+      "opts": [
+        "Tam rekabet",
+        "Monopollü rekabet",
+        "Monopol",
+        "Pür oligopol",
+        "Farklılaştırılmış oligopol"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Toplam ürünün maksimum olduğu noktada marjinal ürün\nhakkında aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Maksimumdur.",
+        "Minimumdur.",
+        "0’dır.",
+        "1'den büyüktür.",
+        "1’dir."
+      ],
+      "ans": 2,
+      "aciklama": "da Giriş esti için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Bir maldan ilave tüketim yaptıkça, o malın faydasının sürekli\nolarak azalmasına ne ad verilir?",
+      "opts": [
+        "Talep Fazlası",
+        "Fayda Maksimizasyonu",
+        "Ordinal Fayda Teorisi",
+        "Kardinal Fayda Teorisi",
+        "Azalan Marjinal Fayda İlkesi"
+      ],
+      "ans": 4,
+      "aciklama": "İlave tüketimin faydasının sürekli azalmasına azalan marjinal fayda ilkesi diyoruz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi rasyonel bir tüketicinin tercihlerine\nyön veren ilkeler arasında yer almaz?",
+      "opts": [
+        "Tam bilgi",
+        "Seçicilik",
+        "Tutarlılık",
+        "Eksik bilgi",
+        "Çok malın aza tercih edilmesi"
+      ],
+      "ans": 3,
+      "aciklama": "Bu farklılıklara rağmen tüm tüketicilerin tercihlerindeki rasyonellik şu temel ilkeleri ifade eder. • Eksiksiz bilgi, • Tercihler arasında tutarlılık ve seçicilik, • Bir malın çoğunun azına tercih edilmesi."
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi tüketici talebini etkileyen faktörler\narasında yer almaz?",
+      "opts": [
+        "Tüketici zevk ve tercihleri",
+        "Teknolojik gelişmeler",
+        "Tüketici sayısı",
+        "Tüketici geliri",
+        "İlgili malların fiyat değişmeleri"
+      ],
+      "ans": 1,
+      "aciklama": "Talebi etkileyen faktörlerden tüketici geliri, tüketici sayısı, zevk ve tercihleri ya da ilgili malların fiyat değişmeleri talebi değiştirecektir."
+    },
+    {
+      "qNum": 8,
+      "q": "Ara girdilerin üreticilere sunulduğu piyasalar aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Mal piyasaları",
+        "Hizmet piyasaları",
+        "Para piyasaları",
+        "Faktör piyasaları",
+        "Tahvil piyasaları"
+      ],
+      "ans": 3,
+      "aciklama": "Nihai mal ve hizmetlerin tüketicilere sunulduğu piyasalara mal ve hizmet piyasaları; üretim faktörleri ve ara girdilerin üreticilere sunulduğu piyasalara ise faktör piyasaları denilmektedir."
+    },
+    {
+      "qNum": 9,
+      "q": "Faktör piyasalarında alınıp satılmadığı için piyasa fiyatı\nolmayan faktör aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sermaye",
+        "Doğal kaynak",
+        "İş gücü",
+        "Müteşebbis",
+        "Toprak"
+      ],
+      "ans": 3,
+      "aciklama": "Müteşebbis dışındaki diğer üretim faktörleri alınıp satılabilen faktörlerdir. Dolayısıyla, sermaye, toprak ve işgücü piyasası olan ve fiyatı oluşan üretim faktörleridir. Hâlbuki, herhangi bir girişimci pazarı yoktur. Girişimci fiyatı da yoktur. Diğer üretim faktörlerinin piyasaları ve fiyatları olmasına rağmen, girişimcinin ne piyasası ne de fiyatı yoktur."
+    },
+    {
+      "qNum": 10,
+      "q": "Toplam ürün miktarının kullanılan iş gücü miktarına bölünmesi\nile elde edilen ürün türü aşağıdakilerden hangisidir?",
+      "opts": [
+        "Marjinal ürün",
+        "Toplam ürün",
+        "Fiziki ürün",
+        "Ortalama ürün",
+        "Ekonomik ürün"
+      ],
+      "ans": 3,
+      "aciklama": "Toplam ürün miktarının kullanılan işgücüne bölünmesi ile ortalama ürün elde edilir. Ortalama ürün, kullanılan her bir işgücü başına düşen ürün miktarıdır. Şu eşitlikle bulunabilir: P=p/=/"
+    },
+    {
+      "qNum": 11,
+      "q": "Uzun dönemde aşağıdaki maliyet çeşitlerinden hangisi yer\nalmaz?",
+      "opts": [
+        "Marjinal maliyet",
+        "Ortalama değişken maliyet",
+        "Toplam değişken maliyet",
+        "Toplam maliyet",
+        "Ortalama sabit maliyet"
+      ],
+      "ans": 4,
+      "aciklama": "Üretici sabit üretim faktörleri bulunmadığına göre tüm maliyetler değişken maliyetlerden ibarettir."
+    },
+    {
+      "qNum": 12,
+      "q": "Hasılanın ölçümü ile ilgili olarak aşağıdakilerden hangisi\nyanlıştır?",
+      "opts": [
+        "Üç aylık veri kullanılarak TÜİK tarafından hesaplanır.",
+        "Ekonomideki her bir harcama, bir başkası için aynı miktarda gelir yaratır.",
+        "Tek bir yöntemle ölçülür.",
+        "Suç teşkil eden faaliyetler hasıla hesabında gözardı edilir.",
+        "Ev hanımlarının ürettikleri hizmetler hasıla içinde yer almaz."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "A malının fiyatında %10 artış olduğunda talep edilen miktar %\n5 düştüğüne göre, A malının talebinin fiyat esnekliği\naşağıdakilerden hangisidir?",
+      "opts": [
+        "-0.2",
+        "-0.5",
+        "-1",
+        "-1.5",
+        "-5"
+      ],
+      "ans": 1,
+      "aciklama": "Talep edilen miktarın fiyat değişmelerinden hangi oranda etkilendiğini talebin fiyat esnekliği ile ölçeriz. Talebin fiyat esnekliği, bir malın fiyatında oluşacak %1 değişmenin o maldan talep edilen miktarda oluşturacağı % değişmeye denir. %5 bölü %10 dan; -0.5 bulunur."
+    },
+    {
+      "qNum": 14,
+      "q": "Faktör talebi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "Doğrudan taleptir.",
+        "Türev taleptir.",
+        "Nihai taleptir.",
+        "Tüketici talebidir.",
+        "Faktör arzına bağlıdır."
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Endüstri ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Endüstri aynı malı üreten firmalar topluluğuna verilen isimdir.",
+        "Endüstri büyüdükçe daha fazla faktör talep eder.",
+        "Endüstri için faktör arz eğrisi pozitif eğimlidir.",
+        "Endüstri büyüdükçe faktör fiyatları artar.",
+        "Endüstride kullanılan faktörler sınırsız sayıdadır."
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi tam rekabet piyasasını yansıtan\nözelliklerden biri değildir?",
+      "opts": [
+        "Ekonomik birimler piyasa hakkında tam bilgi sahibidir.",
+        "Piyasaya giriş ve çıkışta engellerle karşılaşılmaz.",
+        "Piyasada az sayıda üretici vardır.",
+        "Piyasada üretime ya da ticarete konu olan mallar homojendir.",
+        "Bireysel ekonomik birimler piyasa fiyatını etkileyemez."
+      ],
+      "ans": 2,
+      "aciklama": "Piyasada ÇOK SAYIDA üretici bulunduğu için her bir firmanın toplam arz içindeki payı son derece küçüktür."
+    },
+    {
+      "qNum": 17,
+      "q": "Kayıtsızlık eğrileri ile ilgili olarak aşağıdakilerden hangisi\nyanlıştır?",
+      "opts": [
+        "Kayıtsızlık eğrilerinin eğimleri her noktada sabittir.",
+        "Negatif eğimlidirler.",
+        "N sayıda kayıtsızlık eğrisi bulunur.",
+        "Orjine göre dış bükeydirler.",
+        "Birbirlerini kesmezler."
+      ],
+      "ans": 0,
+      "aciklama": "Orijine dış bükeydirler. Kayıtsızlık eğrileri negatif eğimleri yanında orijine de dış bükeydirler. Her bir malın ilave tüketimi ile marjinal faydası azalacağı için ikame edilmesi de gittikçe güçleşecektir. İkamenin güçleşmesi kayıtsızlık eğrilerini orijine dış bükey hâle getirecektir."
+    },
+    {
+      "qNum": 18,
+      "q": "Tam rekabet piyasasında faaliyet gösteren bir firma için kısa\ndönem üretimde optimum seviyenin yakalanması aşağıdaki\ndurumların hangisinde geçerli olur?",
+      "opts": [
+        "P < ATC",
+        "P < AVC",
+        "MC > TR",
+        "MR = MC",
+        "MR < MC"
+      ],
+      "ans": 3,
+      "aciklama": "Firmaların marjinal gelirlerini marjinal maliyetlerine eşitleyen üretim miktarları optimum üretim miktarlarıdır."
+    },
+    {
+      "qNum": 19,
+      "q": "Tüketicinin bütçe doğrusunun değişimine yol açan iki temel\nneden aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "opts": [
+        "Arz miktarı ve malın fiyatındaki değişim",
+        "Teknolojik gelişmeler ve tüketici gelirindeki değişim",
+        "Malların fiyatı ve tüketici gelirindeki değişim",
+        "Tüketici tercihleri ve arz miktarındaki değişim",
+        "Kamusal müdahaleler ve yapısal değişimler"
+      ],
+      "ans": 2,
+      "aciklama": "Bütçe doğrusu iki temel nedenle değişebilir. Birincisi, malların birinin fiyatının değişmesi, ikincisi tüketici gelirinin değişmesidir."
+    },
+    {
+      "qNum": 20,
+      "q": "Emek, sermaye ve doğal kaynak gibi faktörlerin mal ve\nhizmete dönüştürülmesine ne ad verilir?",
+      "opts": [
+        "Tüketim",
+        "Büyüme",
+        "Kalkınma",
+        "Üretim",
+        "Dış ticaret"
+      ],
+      "ans": 3,
+      "aciklama": "Üretim; üretim faktörlerinin mal ve hizmete dönüştürülmesidir."
+    }
+  ]
+}

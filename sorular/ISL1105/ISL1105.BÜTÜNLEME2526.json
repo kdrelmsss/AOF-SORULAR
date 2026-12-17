@@ -1,0 +1,269 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2024-2025",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ISL1105.BÜTÜNLEME2526.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. İş gücü\nII. Sermaye stoku\nIII. Zihniyet\nYukarıdakilerden hangisi ya da hangileri iktisadi gelişmeyi\nsağlayan maddi unsurlardandır?",
+      "opts": [
+        "Yalnız I",
+        "I, II ve III",
+        "Yalnız II",
+        "I ve II",
+        "Yalnız III Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi Klasik İktisadın temel varsayımlarından\nbiri değildir?",
+      "opts": [
+        "Ekonomi sürekli tam istihdam üretim düzeyinde dengededir.",
+        "Ekonomide rekabetçi piyasalar vardır.",
+        "Ulusların zenginliği reel faktörlere bağlı değildir.",
+        "Her arz kendi talebini yaratır.",
+        "Ücretler ve fiyatlar hem aşağı hem de yukarı yönde esnektir. Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Faizler düştüğünde aşağıdakilerden hangisi olmaz?",
+      "opts": [
+        "Tasarruflar azalır.",
+        "Sermaye arzı azalır.",
+        "Tasarruf talebi artar.",
+        "Sermaye arzı artar.",
+        "İnsanların tasarruf yapma istekleri azalır. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "I. Resmi ihracat sigortası\nII. Damping\nIII. Görünmez engeller\nYukarıdakilerden hangisi ya da hangileri diğer tarife dışı\naraçlardan biridir?",
+      "opts": [
+        "I, II ve III",
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "Yalnız III Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Toplam üretim miktarının 600 birim olduğu bir işletmenin toplam\nmaliyeti 500 TL'dir. İşletmenin toplam sabit maliyeti ise 200\nTL'dir.\nBu koşullarda işletmenin ürettiği her bir ürün başına düşen\nortalama değişken maliyet (AVC) kaç TL'dir?",
+      "opts": [
+        "2,5 TL",
+        "2 TL",
+        "0,5 TL",
+        "1 TL",
+        "1,5 TL Doğru Cevap: (C) da Giriş esti için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Bir ekonominin üretim kapasitesi ve verimliliğinin artmasıyla\nbirlikte önceki dönemlere göre daha fazla mal ve hizmet\nüretmesine ne ad verilir?",
+      "opts": [
+        "Enflasyon",
+        "Ekonomik büyüme",
+        "Spekülasyon",
+        "Bütçe dengesi",
+        "Devalüasyon Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi toplam talep eğrisini sola doğru\nkaydıran faktörlerden biri değildir?",
+      "opts": [
+        "Kamu harcamalarının artması",
+        "İhracatın azalması",
+        "Vergi oranlarının artması",
+        "İthalatın artması",
+        "Hane halklarının tüketim harcamalarının azalması Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi maliye politikasının araçlarından\nbiri değildir?",
+      "opts": [
+        "Kamu harcamaları",
+        "Faizlerin yükseltilmesi",
+        "Bütçe",
+        "Borçlanma",
+        "Vergiler Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Serbest ticaret sonucu ülkenin bolca sahip olduğu malların\nticareti ve üretimi artacağı için, ilgili malın üretiminde yoğun\nolarak kullanılan üretim faktörünün millî gelir içerisindeki\npayının artıracağını ileri süren teori aşağıdakilerden hangisidir?",
+      "opts": [
+        "Yetişkin İşgücü Teorisi",
+        "Rybczynski Teoremi",
+        "Tercihlerde Benzerlik Teoremi",
+        "Mamulün Hayat Seyri Teorisi",
+        "Stolper-Samuelson Teoremi Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Belli miktarda değerli madenin ödeme emrini yazılı olarak ifade\neden kâğıt makbuzlara verilen isim aşağıdakilerden hangisidir?",
+      "opts": [
+        "Madeni para",
+        "Hakiki para",
+        "Temsili para",
+        "Kâğıt para",
+        "Somut para Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "İktisat biliminde önemli bir yeri olan \"Ulusların Zenginliği\" adlı\nkitabın yazarı kimdir?",
+      "opts": [
+        "David Ricardo",
+        "Thomas Malthus",
+        "F. Ysdiro Edgewort",
+        "Alfred Marshall",
+        "Adam Smith Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi senyoraj geliri elde etme imkânı\nsağlayan para sistemidir?",
+      "opts": [
+        "İtibari para",
+        "Madeni para",
+        "Temsili para",
+        "Metal para",
+        "Mal para Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "I. Devamlı ve geçici mevcudiyet veya mevcudiyetsizlik sonucu\nülkenin mal temininde yaşanan zorluklar\nII. Yerli ve yabancı üreticiler tarafından yapılan pazar\nbölümlendirilmesi\nIII. Ticarete açılmadan önceki nispi fiyat farklılıkları\nYukarıdakilerden hangisi ya da hangileri ülkelerin birbirleri ile\nticaret yapmalarına yol açan nedenler arasında yer alır?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "I, II ve III",
+        "II ve III",
+        "Yalnız I Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Aşğıdakilerden hangisi toplam talebin artması sonucu\nekonomide oluşan enflasyonu tanımlamaktadır?",
+      "opts": [
+        "Talep enflasyonu",
+        "Arz enflasyonu",
+        "Yerleşik enflasyon",
+        "Kronik (müzmin) enflasyon",
+        "Maliyet enflasyonu Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Kişisel çıkarların kendiliğinden toplumu da en iyi duruma\ngetireceği varsayımına ne ad verilir?",
+      "opts": [
+        "Fırsat maliyeti",
+        "Fon tasarrufu",
+        "Optimizasyon",
+        "Görünmez el prensibi",
+        "Ceteris paribus Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Tüketicinin geliri ile satın alınan mal miktarı arasındaki ilişkiyi\ngösteren eğriye ne ad verilir?",
+      "opts": [
+        "Arz eğrisi",
+        "Engel eğrisi",
+        "Marjinal fayda eğrisi",
+        "Bireysel tüketim eğrisi",
+        "Toplam fayda eğrisi Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi firmanın monopol güce sahip olmasını\nengeller?",
+      "opts": [
+        "Firmanın anahtar üretim faktörüne sahip olması",
+        "Malın yakın ikamesinin bulunmaması",
+        "Malın kullanımla tükenebilmesi",
+        "Piyasalara giriş çıkışın serbest olması",
+        "Malın depolanabilir olması Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "I. Sosyokültürel koşullar\nII. Aşiret sistemi\nIII. Kast sistemi\nYukarıdakilerden hangisi ya da hangileri pazar ekonomisine\ngeçişi zorlaştırmaktadır?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Q =f(P ) şeklinde tanımlanan talep fonksiyonuna göre, A\nA A\nmalının fiyatı değişirse talep eğrisi için aşağıdakilerden hangisi\ndoğrudur? (Q=Talep edilen miktar, P=Fiyat)",
+      "opts": [
+        "Dikleşir.",
+        "Eğri üzerinde hareket edilir.",
+        "Yatıklaşır.",
+        "Yukarı paralel kayar.",
+        "Aşağı paralel kayar. Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Bir ülkenin hiç dış ticaret yapmadan tükettiği bütün ürünleri\nkendisinin karşılamasına ne ad verilir?",
+      "opts": [
+        "Liberalizm",
+        "Korumacılık",
+        "Genç Endüstriler Tezi",
+        "Otokrasi",
+        "Otarşi Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    }
+  ]
+}
