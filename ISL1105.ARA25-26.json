@@ -1,0 +1,289 @@
+{
+  "courseCode": "ISL1105",
+  "ders_adi": "İktisada Giriş",
+  "year": "2025-2026",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ISL1105.ARA25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Tüketiciye aynı fayda seviyesini sağlayan farklı mal bileşimlerinin geometrik yerine ne ad verilir?",
+      "opts": [
+        "Bütçe doğrusu",
+        "Fiyat tüketim eğrisi",
+        "Üretim imkânları eğrisi",
+        "Kayıtsızlık eğrisi",
+        "Gelir tüketim eğrisi"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi üretim faktörlerinden biri değildir?",
+      "opts": [
+        "Sermaye",
+        "Devlet",
+        "Girişimci (müteşebbis)",
+        "Toprak (doğal kaynaklar)",
+        "Emek"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 3,
+      "q": "Monopollü rekabet piyasası ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Piyasa fiyatı tam rekabettekinden düşüktür.",
+        "Piyasada atıl kapasite bulunmaktadır.",
+        "İki adet talep eğrisi bulunmaktadır.",
+        "Firmalar satışlarını artırmak için reklam yapar.",
+        "Piyasada farklılaştırılmış mallar üretilir."
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 4,
+      "q": "Tüketicinin çeşitli fiyat seviyelerinde almak isteyeceği mal miktarlarını gösteren eğri aşağıdakilerden hangisidir?",
+      "opts": [
+        "Arz eğrisi",
+        "Fiyat eğrisi",
+        "Gelir eğrisi",
+        "Tüketici tercihleri eğrisi",
+        "Talep eğrisi"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 5,
+      "q": "Rant, aşağıdaki üretim faktörlerinden hangisinin fiyatıdır?",
+      "opts": [
+        "Emek",
+        "Sermaye",
+        "Tüketici",
+        "Toprak",
+        "Müteşebbis"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 6,
+      "q": "Hasılanın ölçümü ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Ekonomideki her bir harcama, bir başkası için aynı miktarda gelir yaratır.",
+        "Tek bir yöntemle ölçülür.",
+        "Üç aylık veri kullanılarak TÜİK tarafından hesaplanır.",
+        "Ev hanımlarının ürettikleri hizmetler hasıla içinde yer almaz.",
+        "Suç teşkil eden faaliyetler hasıla hesabında gözardı edilir."
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi tüketici dengesini ifade etmektedir?",
+      "opts": [
+        "Malların fiyatları oranının marjinal ikame oranına eşit olması hâlinde",
+        "Malların fiyatları oranının marjinal ikame oranından büyük olması hâlinde",
+        "Malların fiyatları oranının marjinal ikame oranından küçük olması hâlinde",
+        "Malların fiyatları oranının marjinal ikame oranının yarısı kadar olması hâlinde",
+        "Malların fiyatları oranının marjinal ikame oranının iki katı kadar olması hâlinde"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisinde farklılaştırılmış mal üreten piyasalar doğru şekilde verilmiştir?",
+      "opts": [
+        "Tam rekabet ve pür oligopol piyasaları",
+        "Pür oligopol ve monopollü rekabet piyasaları",
+        "Monopollü rekabet ve farklılaştırılmış oligopol piyasaları",
+        "Tam rekabet ve farklılaştırılmış oligopol piyasaları",
+        "Monopol ve tam rekabet piyasaları"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 9,
+      "q": "Toprak ve rant ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Rant, toprağın tabiattaki bulunduğu şekliyle üretimde kullanılmasının karşılığıdır.",
+        "Eğer toprak talebi azalırsa rantların da derhâl düşeceğini söyleyebiliriz.",
+        "Toprak fiyatı (rant) toprak talebine bağlı olarak artar ya da azalır.",
+        "Toprak faktörünün miktarının sabit olması rantı doğurur.",
+        "Toprak arzı sabit olduğu için rantı belirleyen tek faktör toprak talebi değildir."
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi piyasadaki temel karar verici birimler arasında yer almaz?",
+      "opts": [
+        "Firmalar",
+        "Devlet",
+        "Kamuoyu araştırma şirketleri",
+        "Hanehalkları",
+        "Dış âlem"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 11,
+      "q": "Toplam ürünün maksimum olduğu noktada marjinal ürün hakkında aşağıdakilerden hangisi doğrudur?",
+      "opts": [
+        "1'dir.",
+        "1 ile 2 arasındadır.",
+        "Maksimumdur.",
+        "0'dır.",
+        "2'den büyüktür."
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdaki etkenlerden hangisi arz eğrisinin sola doğru kaymasına yol açar?",
+      "opts": [
+        "Üretim faktörlerinin fiyatlarındaki artış",
+        "Malın kendi fiyatının artması",
+        "Malın kendi fiyatının değişmemesi",
+        "Tamamlayıcı mallardan birinin fiyatının artması",
+        "Üretim faktörlerinin fiyatlarındaki düşüş"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 13,
+      "q": "Sınırsız insan ihtiyaçlarını sınırlı kaynaklarla karşılamanın yollarını araştıran bilim dalına ne ad verilir?",
+      "opts": [
+        "Oryantasyon",
+        "Muhasebe",
+        "Maliye",
+        "İktisat",
+        "Yönetim"
+      ],
+      "ans": 3,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 14,
+      "q": "................................ bir ekonomide üretilen toplam mal ve hizmet miktarının zaman içinde artması demektir. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "opts": [
+        "İstihdam",
+        "Enflasyon",
+        "Dış açık",
+        "Yoksulluk",
+        "Ekonomik büyüme"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 15,
+      "q": "Hasıla, istihdam ve işsizlik arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?",
+      "opts": [
+        "İstihdam ve hasıla artarken işsizlik artar.",
+        "İstihdam ve hasıla artarken işsizlik azalır.",
+        "İstihdam, hasıla ve işsizlik arasında bir ilişki yoktur.",
+        "İstihdam ve hasıla azalırken işsizlik azalır.",
+        "İstihdam ve hasıla arasında bir ilişki varken işsizlikle bunlar arasında ilişki yoktur."
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 16,
+      "q": "Müteşebbisi üretim yapması için teşvik eden, aşağıdakilerden hangisidir?",
+      "opts": [
+        "Firma sahibi olma isteği",
+        "Toprak sahibi olması",
+        "Sermaye sahibi olması",
+        "Şehirde oturma isteği",
+        "Kâr etme isteği"
+      ],
+      "ans": 4,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi tek üreticili piyasa türüdür?",
+      "opts": [
+        "Monopollü rekabet",
+        "Farklılaştırılmış oligopol",
+        "Monopol",
+        "Pür oligopol",
+        "Tam rekabet"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi talep edilen mal miktarını belirleyen faktörlerden biri değildir?",
+      "opts": [
+        "Malın kendi fiyatı",
+        "Üretim faktörlerinin fiyatları",
+        "Tüketicinin satın aldığı diğer malların fiyatları",
+        "Tüketicinin geliri",
+        "Tüketicinin zevk ve tercihleri"
+      ],
+      "ans": 1,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdaki kavramlardan hangisi kayıtsızlık (farksızlık, eş fayda) eğrisinin eğimini göstermektedir?",
+      "opts": [
+        "Marjinal Teknik İkame Oranı",
+        "Tam Kapasite",
+        "Marjinal İkame Oranı",
+        "Marjinal Tasarruf Oranı",
+        "Marjinal Dönüşüm Oranı"
+      ],
+      "ans": 2,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    },
+    {
+      "qNum": 20,
+      "q": "I. Birbirlerini kesmezler.\nII. Orijine dış bükeydir.\nIII. Her biri farklı üretim düzeyini ifade eder.\nEş ürün eğrileri ile ilgili olarak yukarıdakilerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "I, II ve III",
+        "I ve II",
+        "Yalnız III",
+        "Yalnız II",
+        "Yalnız I"
+      ],
+      "ans": 0,
+      "year": "2025-2026",
+      "examType": "Ara Sınav (Vize)"
+    }
+  ]
+}
