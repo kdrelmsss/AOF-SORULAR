@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2025-2026",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ORT1001.BÜTÜNLEME25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi açık eğitim kaynaklarına herhangi bir\ntelif ücreti ödemeden, özel izin almadan özgürce erişebilme ve\nkullanabilmeye izin veren lisanstır?",
+      "opts": [
+        "Patent",
+        "Demo",
+        "Telif hakkı",
+        "Beta",
+        "Creative Common Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "I. Özel eğitim gereksinimi duyan bireylerin ihtiyacını karşılama\nII. Eğitimde fırsat eşitliği sağlama\nIII. Kablosuz bant genişliği\nIV. Bireysel öğrenmeyi destekleme\nYukarıda verilenlerden hangisi ya da hangileri öğrenme ve\nöğretme sürecine sunduğu katkı ve imkânlardandır?",
+      "opts": [
+        "I, II ve IV",
+        "I, II ve III",
+        "I, II, III ve IV",
+        "I ve II",
+        "Yalnız I Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "I. Evrensel bilgi paylaşım ortamı sağlamak\nII. Eğitimcilere kaynak çeşitliliği sunmak\nIII. Kaynak kalitesini sürekli koruma\nYukarıda verilenlerden hangisi ya da hangileri açık eğitim\nkaynaklarının bireylere sunduğu avantajlardandır?",
+      "opts": [
+        "I, II ve III",
+        "Yalnız I",
+        "II ve III",
+        "I ve II",
+        "Yalnız II Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi kaynak ve alıcının aynı zaman dilimi\niçerisinde yer almadığı, herhangi bir zaman dilimi içerisinde\nteknoloji aracılığıyla sürece dâhil olduğu iletişim türüdür?",
+      "opts": [
+        "Yüz yüze",
+        "Eş zamanlı olmayan",
+        "Geleneksel",
+        "Eş zamanlı",
+        "Hibrit Doğru Cevap: (B) Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi bir web tarayıcısı değildir?",
+      "opts": [
+        "Microso Edge",
+        "Safari",
+        "Mozilla Firefox",
+        "Yandex",
+        "Microso Defender Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdaki iOS işletim sisteminin bölümlerinden hangisi\nkullanıcılara en yakın katman olarak bilinir?",
+      "opts": [
+        "Medya Katmanı",
+        "Core Servis Katmanı",
+        "Sistem Katmanı",
+        "Cocoa Touch Katmanı",
+        "Core OS Katmanı Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Excel çalışma sayfası ……….. ve ………… dan oluşmaktadır. Bunların\nkesiştiği kutucuklar ise …………. olarak adlandırılmaktadır.\nCümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangileri\ngetirilmelidir?",
+      "opts": [
+        "Satır, sütun, çalışma sayfası",
+        "Satırlar, sütunlar, hücre",
+        "Satır, sütun, Excel kutusu",
+        "Hücreler, kenarlıklar, çalışma sayfası",
+        "Şekil, resim, şekil yazısı Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi içsel bir donanımdır?",
+      "opts": [
+        "Modem",
+        "Yazıcı",
+        "CD-DVD sürücüler",
+        "Mikrofon",
+        "Hoparlör Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Word programında kopyalanan bir metnin veya nesnenin\nyapıştırılması için kullanılan kısayol tuş bileşeni aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "CTRL+V",
+        "CTRL+C",
+        "CTRL+T",
+        "CTRL+P",
+        "CTRL+K Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "\"Olası problemleri görebilme, değerlendirebilme, doğru yanlış\nayrımını yapabilme yeteneği\" olarak tanımlanan kavram\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Bilgi",
+        "Veritabanı",
+        "Bilgelik",
+        "Enformasyon",
+        "Veri Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "I. Başlık/Konu (Subject)\nII. Ek (Aachment)\nIII. Teknik İmkânlar (Tecnical opportunity)\nIV. Gönderen/Kimden (From)\nYukarıda verilenlerden hangisi ya da hangileri e-posta\nbileşenlerindendir?",
+      "opts": [
+        "II ve IV",
+        "II ve III",
+        "I, II ve III",
+        "I ve II",
+        "I, II ve IV Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Word programında sayfa arka plan rengini değiştirmeyi\nsağlayan komut hangi sekmede yer alır?",
+      "opts": [
+        "Tasarım",
+        "Düzen",
+        "Giriş",
+        "Görünüm",
+        "Başvurular Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi ÖYS ders tasarımının yapıldığı ders\niçerik alanında yapılan ayarlamalardan biri değildir?",
+      "opts": [
+        "Yardım kılavuzları",
+        "Ders adının belirlenmesi",
+        "Canlı ders bağlantıları",
+        "Dersteki etkinliklerin genel takvimi",
+        "Dış yardımcı linkler Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Açık ve uzaktan öğretim bireye esneklik, özgürlük, bireysel\nöğrenme imkânı tanıması bazı durumlarda dezavantaja\ndönüşebilir. Bu kadar özgür ve esnek bir ortamda birey kendini\nyönetmez ve zaman planlaması yapamaz ve görevlerini yerine\ngetiremezse eğitim sürecinden yeterli verimi alması zor olabilir.\nParagraa bahsedilen durum aşağıda verilen açık ve uzaktan\nöğretimin dezavantajlarından hangisi ile ilgilidir?",
+      "opts": [
+        "Teknik beceri ve deneyim ihtiyacı",
+        "Anlık geribildirim",
+        "Bireysel yönetim",
+        "Sosyal etkileşim zayıflığı",
+        "Uzaktan öğretimin her ders için uygun olmaması Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemi'nde yer\nalmaz?",
+      "opts": [
+        "İçerik",
+        "Yönetici",
+        "Öğrenen",
+        "Eğitimci",
+        "Veli Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "A1: 5\nA2: 6\nA3: 5\nA4: 2\nA5: 8\nYukarıda A1 ile A5 hücreleri arasındaki değerler\ngösterilmektedir. Buna göre A6 hücresine “=MİN(A1:A5)”\nformülü yazılırsa A6 hücresinde hangi sonuç görüntülenir?",
+      "opts": [
+        "8",
+        "2",
+        "5",
+        "6",
+        "HATA (5) Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi mobil teknolojilerin eğitim-öğretim\nsüreçlerinde sunmuş olduğu bir takım potansiyel faydalardan\nbiri değildir?",
+      "opts": [
+        "Taşınabilirlik",
+        "Anında iletişim",
+        "Sınırlı depolama kapasitesi",
+        "Aktif katılım",
+        "Kolay erişim Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi ücretli bir öğrenim yönetim sistemine\nörnektir?",
+      "opts": [
+        "Blackboard",
+        "Sakai",
+        "Google Classroom",
+        "Zoom",
+        "Moodle Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Ekle sekmesi kullanılarak aşağıdakilerden hangisi eklenemez?",
+      "opts": [
+        "Bağlantı",
+        "Çizimler",
+        "Tablo",
+        "Tema",
+        "Grafik Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Metin dokümanlarının oluşturulmasına, düzenlenmesine,\nkaydedilmesine, görüntülenmesine ve yazdırılmasına olanak\ntanıyan programlara ne ad verilir?",
+      "opts": [
+        "Mizanpaj programları",
+        "Veri tabanı yazılımları",
+        "Sunu programları",
+        "Kelime işlemci",
+        "Hesap tablosu Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    }
+  ]
+}

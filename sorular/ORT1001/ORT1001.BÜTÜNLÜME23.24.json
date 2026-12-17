@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2023-2024",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ORT1001.BÜTÜNLÜME23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "I. Eğitimde fırsat eşitliği sağlaması\nII. Yaşam boyu öğrenmenin niteliğini artırması\nIII. Bireylere bilgi ve becerilerini güncelleme fırsatı sağlaması\nYukarıdakilerden hangisi ya da hangileri MOOC'ların (Kitlesel\nAçık Çevrimiçi Kurslar) kullanıcılarına sağladığı faydalar arasında\nyer alır?",
+      "opts": [
+        "Yalnız I",
+        "I ve III",
+        "I, II ve III",
+        "Yalnız II",
+        "II ve III"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 2,
+      "q": "Excel programında \"=D1+D2+D3+D4+D5+D6\" formülü\naşağıdakilerden hangisi ile aynıdır?",
+      "opts": [
+        "=TOPLA(D1).(D6)",
+        "=TOPLA(D1:D6)",
+        "=TOPLA(D1),(D6)",
+        "=TOPLA(D1.D6)",
+        "=TOPLA(D1,D6)"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9 =TOPLA(D1:D6) ile aynıdır. \":\" işareti iki hücre arasındaki tüm hücreleri içerir."
+    },
+    {
+      "qNum": 3,
+      "q": "Word 2021'de Dosya menüsünde yer alan Belgeyi İncele\nseçeneği kullanılarak aşağıdakilerden hangisi yapılabilir?",
+      "opts": [
+        "Belgeyi son olarak işaretleme",
+        "Belgeye şifre ekleme",
+        "Belgeyi salt okunur hâle getirme",
+        "Erişebilirliği denetleme",
+        "Kaydedilmemiş belgeleri kurtarma"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi blog uygulamalarından biri değildir?",
+      "opts": [
+        "Wordpress",
+        "Tumblr",
+        "Blogger",
+        "Medium",
+        "Whatsapp"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 12"
+    },
+    {
+      "qNum": 5,
+      "q": "Word programında bir metnin sola hizalı şekilde yazılmasını\nsağlayan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+H",
+        "CTRL+G",
+        "CTRL+D",
+        "CTRL+R",
+        "CTRL+L"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 6 Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi kötü amaçlı bir yazılım değildir?",
+      "opts": [
+        "Firmware",
+        "Spam",
+        "Truva atı",
+        "Solucan",
+        "Trojan"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi Excel programında kullanılan\nfonksiyonlardan biri değildir?",
+      "opts": [
+        "ORTALAMA",
+        "EĞER",
+        "EĞER_ORTALAMA",
+        "EĞERSAY",
+        "TOPLA"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi çevrimiçi öğrenme ortamlarında, eş\nzamanlı öğrenme ortamlarından biri değildir?",
+      "opts": [
+        "Sanal Sınıflar",
+        "Web Günceleri",
+        "Canlı Dersler",
+        "Telekonferans",
+        "Video Konferans"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 11 •Eş Zamanlı Çevrimiçi Öğrenme Ortamları: Canlı Dersler, Sanal Sınıflar, Telekonferans, Video konferans, Canlı Sohbet/Tartışma Panelleri vb. •Eş Zamanlı Olmayan Çevrimiçi Öğrenme Ortamları: Eposta, Video, Sunum, Web günceleri (Blog), Podcast, Forum, Radyo, Televizyon vb."
+    },
+    {
+      "qNum": 9,
+      "q": "Verilerin belli bir işleme tabi tutularak anlamlı bir hâle\ngetirilmesi sonucunda aşağıdakilerden hangisi oluşur?",
+      "opts": [
+        "Ağ",
+        "Veritabanı",
+        "Bilgelik",
+        "Bilgi",
+        "Enformasyon"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 10,
+      "q": "I. TÜBİTAK-ULAKBİM tarafından desteklenmektedir.\nII. Kurulmadan dahi çalışmaya başlayabilir.\nIII. Birçok dil desteği vardır.\nYukarıdakilerden hangisi ya da hangileri Pardus işletim\nsisteminin öne çıkan özellikleri arasında yer alır?",
+      "opts": [
+        "I, II ve III",
+        "II ve III",
+        "Yalnız I",
+        "I ve II",
+        "Yalnız II"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 11,
+      "q": "Açık ve uzaktan öğretim bireye esneklik, özgürlük, bireysel\nöğrenme imkânı tanıması bazı durumlarda dezavantaja\ndönüşebilir. Bu kadar özgür ve esnek bir ortamda birey kendini\nyönetmez ve zaman planlaması yapamaz ve görevlerini yerine\ngetiremezse eğitim sürecinden yeterli verimi alması zor olabilir.\nParagraa bahsedilen durum aşağıda verilen açık ve uzaktan\nöğretimin dezavantajlarından hangisi ile ilgilidir?",
+      "opts": [
+        "Sosyal etkileşim zayıflığı",
+        "Bireysel yönetim",
+        "Uzaktan öğretimin her ders için uygun olmaması",
+        "Teknik beceri ve deneyim ihtiyacı",
+        "Anlık geribildirim"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemleri'nde ders\nile ilgili ayarlar arasında yer alır?",
+      "opts": [
+        "Öğrenme çıktılarının belirtilmesi",
+        "Benzersiz dersin kodunun belirlenmesi",
+        "Sistem kullanım rehberlerine yönlendirme",
+        "Gezinme menüsünün kullanılabilir olması",
+        "Canlı ders bağlantılarına tıklama"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "I. Belirli bir lokasyona bağlı kalmadan eğitim içeriğine erişim\nsunar.\nII. Dinamik olarak oluşturulan hizmetlerden yararlanmaya olanak\nsağlar.\nIII. Zamana ve mekâna bağımlıdır.\nIV. Kullanıcı üretkenliğini ve verimliliğini artırır.\nMobil öğrenme ile ilgili yukarıdakilerden hangileri doğrudur?",
+      "opts": [
+        "II, III ve IV",
+        "III ve IV",
+        "I, II, III ve IV",
+        "I, II ve IV",
+        "I, II ve III"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Hücreleri Biçimlendir menüsünde aşağıdaki sekmelerden\nhangisi yoktur?",
+      "opts": [
+        "Hizalama sekmesi",
+        "Sayı sekmesi",
+        "Dolgu sekmesi",
+        "Veri sekmesi",
+        "Yazı tipi sekmesi"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 8 Veri sekmesi yoktur."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi Excel programının bileşenlerinden\nbiri değildir?",
+      "opts": [
+        "Dikdörtgen Hücre Bloğu",
+        "Formül Çubuğu",
+        "Menü Şerit Bloğu",
+        "Dosya menüsü",
+        "Başlık çubuğu"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 8"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi karşı tarafa mesaj gönderirken bu\nmesajlara grafik eklenmesine izin veren mobil\nteknolojilerdendir?",
+      "opts": [
+        "MMS",
+        "SMS",
+        "MP3",
+        "WAP",
+        "GPRS"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 17,
+      "q": "Word programında tüm belgenin arkasına şirket logosu, sloganı\nvb. bilgileri silik bir biçimde bastırmaya yarayan özellik\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Son not",
+        "Baskı Önizleme",
+        "Filigran",
+        "Dipnot",
+        "Grafik"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi web konferans sistemlerinin\navantajlarından biridir?",
+      "opts": [
+        "Öğrencilerin mikrofon veya kameraya sahip olmasını gerektirmemesi",
+        "Teknik olarak görüntü kalitesinin düşük olması",
+        "Farklı içeriklerin paylaşılabilmesi",
+        "Bağlantı hızının yavaş olması",
+        "Konuşma ve görmede sıkıntılar yaşanması"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Eğitimin genellikle bilgisayar gibi elektronik medya ve cihazların\neğitim, iletişim ve etkileşim için eş zamanlı ve eş zamansız\nolarak kullanıldığı öğrenme etkinliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "Mobil öğrenme",
+        "Harmanlanmış öğrenme",
+        "Canlı sınıf etkinliği",
+        "Sınıf içi öğrenme",
+        "E-öğrenme"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 20,
+      "q": "Öğrenme Yönetim Sistemi kurulurken aşağıdaki adımlardan\nhangisinin yapılmasına ihtiyaç duyulmaz?",
+      "opts": [
+        "Uygun ÖYS seçiminin belirlenmesi",
+        "Kurulum amacının belirlenmesi",
+        "Hedef kitle analizi",
+        "Raporların incelenmesi",
+        "İhtiyaçların belirlenmesi"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 10"
+    }
+  ]
+}

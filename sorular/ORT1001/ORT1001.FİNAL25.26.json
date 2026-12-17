@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2025-2026",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ORT1001.FİNAL25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Excel programında yer alan sekmelerdeki gruplar\naşağıdakilerden hangisinde doğru verilmiştir?",
+      "opts": [
+        "Sayfa Düzeni Sekmesi: Temalar, Çizimler, Sayfa yapısı",
+        "Gözden Geçir Sekmesi: Açıklamalar, Makrolar, Göster",
+        "Görünüm Sekmesi: Veri Araçları, Yazım, Açıklamalar",
+        "Veri Sekmesi: Bağlantılar, Metin, Destek",
+        "Formüller Sekmesi: İşlev kitaplığı, Tanımlı adlar, Formül denetleme Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Word 2021'de Dosya menüsünde yer alan Paylaş seçeneği\nkullanılarak aşağıdakilerden hangisi yapılamaz?",
+      "opts": [
+        "Belge e-posta olarak gönderilebilir.",
+        "Belge blog yayını hâline getirilebilir.",
+        "Belgeye erişim bağlantısı oluşturulabilir.",
+        "Belgeye erişim kısıtlanabilir.",
+        "Belge başka kişilerle paylaşılabilir. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Word programında bölüm sonu ekleyip yeni bölümü aynı\nsayfada başlatan kesmeler özelliği aşağıdakilerden hangisidir?",
+      "opts": [
+        "Metin kaydırma",
+        "Sürekli",
+        "Sonraki sayfa",
+        "Sütun",
+        "Çi sayfa Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdaki fonksiyonlardan hangisi belirlenen kurala göre farklı\nsonuçların oluşabildiği fonksiyondur?",
+      "opts": [
+        "EĞER",
+        "ORTALAMA",
+        "KOSULLU_BİCİMLENDİRME",
+        "TOPLAMA",
+        "BAĞ_DEĞ_SAY Doğru Cevap: (A) Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi ikinci kuşak bilgisayarların temel\nözellikleri arasında yer alır?",
+      "opts": [
+        "Entegre devreler",
+        "Transistörler",
+        "Vakumlu tüpler",
+        "Mikroişlemciler",
+        "Delikli kartlar Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "………...................; farklı programlama dilleri ile oluşturulan,\nprogram kütüphanelerinin yetersiz olduğu durumlarda\nprogramcılara esneklik sağlayan çeşitli komut setleridir.\nCümlede boş bırakılan yere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "Dosyalar",
+        "Ofis ürünleri",
+        "Virüsler",
+        "Trojanlar",
+        "Makrolar Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "I. İçerik ve ekran paylaşma paneli\nII. Sohbet paneli\nIII. Elektronik beyaz tahta uygulaması\nIV. İfade (emoji) paneli\nYukarıda verilenlerden hangisi ya da hangileri sanal sınıf\nplaormlarında yer alan özelliklerdendir?",
+      "opts": [
+        "I, II ve III",
+        "I, II, III ve IV",
+        "Yalnız I",
+        "I ve II",
+        "II ve III Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Kendi öğrenmesini yönetme rolü aşağıdaki açık ve uzaktan\neğitimde rol alan paydaşlardan hangisine aittir?",
+      "opts": [
+        "İçerik geliştiriciler",
+        "Ölçme değerlendirme uzmanları",
+        "Öğretici",
+        "Bilgi işlem uzmanları",
+        "Öğrenci Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Türkiye'de kurumsal anlamda kurulan ilk MOOC plaormu\naşağıdakilerden hangisidir?",
+      "opts": [
+        "AtademiX",
+        "Akadema",
+        "Khan Academy (Türkiye)",
+        "Microso Akademi",
+        "BilgeİŞ Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Açık ve uzaktan öğretimde kullanılan materyaller arasında olan e-\nkitaplar, animasyonlar, videolar, sesli okumaların hazırlanmasında\nöğretim tasarımcısı, grafikerler, ses ve video uzmanları,\nkameramanlar, senaryo geliştiriciler gibi alanında uzman kişiler\ngörev alır.\nAçıklamada bahsedilen açık ve uzaktan öğretim paydaşı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Ölçme Değerlendirme Uzmanları",
+        "İçerik Geliştiriciler",
+        "Öğretici",
+        "Bilgi İşlem Uzmanları",
+        "Destek Sağlayıcılar Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi lisanslı ÖYS'lerdendir?",
+      "opts": [
+        "Sakai",
+        "Moodle",
+        "Blackboard",
+        "Canvas",
+        "Olat Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi Truva Atı'nın özelliklerinden biri\ndeğildir?",
+      "opts": [
+        "Truva Atları, sistemine bulaştıkları kullanıcının kişisel bilgilerine erişmek amacıyla kullanılmaktadır.",
+        "Zamana veya eyleme bağlı olarak çalışan virüs türüdür.",
+        "Kullanıcıya cazip bir program şeklinde sunularak veya asıl programların kopyaları içine gizlenerek sisteme bulaşmaktadır.",
+        "Bilgisayarın hızlı çalışmasına yol açarak enerji tüketimini artırır ve donanımına zarar verir.",
+        "Truva Atı virüsleri aslında bir dosya sistemi virüsü değildir. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Bilgisayardaki seslerin çalışmasını ve bunların bilgisayar\nhoparlörüne gönderilmesini sağlayan donanım birimi\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Kamera",
+        "Mikrofon",
+        "Yazıcı",
+        "Bluetooth",
+        "Ses kartı Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi bütün donanım birimlerinin doğrudan\nveya dolaylı olarak üzerine bağlandığı elektronik karr?",
+      "opts": [
+        "RAM bellekler",
+        "Klavye",
+        "Monitör",
+        "Anakart",
+        "Sabit disk Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Dünyadaki kişisel bilgisayarlarda en çok kullanılan işletim\nsistemi aşağıdakilerden hangisidir?",
+      "opts": [
+        "Windows",
+        "MacOS",
+        "Ubuntu",
+        "Linux",
+        "Android Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "I. Bağlantı hızının yavaş olması\nII. Vücut dilini anlayabilme olanağı\nIII. Konuşma ve görme olanağı\nIV. Öğrencilerin teknik eksikliklerinin olması (mikrofon, kamera)\nYukarıdakilerden hangisi ya da hangileri web konferans\nsistemlerinin sunduğu avantajlardandır?",
+      "opts": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II, III ve IV",
+        "Yalnız II Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi kelime işlemci yazılımlarından\nbiri değildir?",
+      "opts": [
+        "Google Sheets",
+        "LibreOffice Writer",
+        "Microso Word",
+        "iWork Pages",
+        "Calligra Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Word programında belgenin tümüne satır numarası eklemek\niçin kullanılan komut hangi sekmede yer alır?",
+      "opts": [
+        "Giriş",
+        "Başvurular",
+        "Görünüm",
+        "Düzen",
+        "Tasarım Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "I. Her zaman ve her yerde öğrenme\nII. Yaşam boyu öğrenme\nIII. Eğitimde fırsat eşitliği\nIV. Çoklu ortam unsurlarıyla destekli öğrenme\nYukarıdakilerden hangisi ya da hangileri mobil teknolojilerin\nöğrenme ve öğretme sürecine birtakım katkı ve\nimkanlardandır?",
+      "opts": [
+        "Yalnız I",
+        "I ve III",
+        "I, II, III ve IV",
+        "Yalnız II",
+        "I, III ve IV Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Word programında metinlerin seslendirilmesi işlevini gören sesli\noku komutu aşağıdaki sekmelerin hangisinde yer alır?",
+      "opts": [
+        "Başvurular",
+        "Tasarım",
+        "Gözden geçir",
+        "Giriş",
+        "Görünüm Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    }
+  ]
+}

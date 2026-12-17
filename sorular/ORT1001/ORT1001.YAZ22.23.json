@@ -1,0 +1,256 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2022-2023",
+  "examType": "Yaz Okulu",
+  "kaynak_dosya": "ORT1001.YAZ22.23.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemi'nde yer\nalmaz?",
+      "opts": [
+        "Öğrenen",
+        "Eğitimci",
+        "Yönetici",
+        "İçerik",
+        "Veli"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 2,
+      "q": "Herhangi bir mekanik araca ihtiyaç duyulmayan veri işleme\nevresi aşağıdakilerden hangisidir?",
+      "opts": [
+        "El yordamıyla veri işleme",
+        "Mekanik veri işleme",
+        "Elektromekanik veri işleme",
+        "Mantıksal veri işleme",
+        "Elektronik veri işleme"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 4,
+      "q": "Aşağıdakilerden hangisi açık eğitim kaynaklarına herhangi bir\ntelif ücreti ödemeden, özel izin almadan özgürce erişebilme ve\nkullanabilmeye izin veren lisanstır?",
+      "opts": [
+        "Patent",
+        "Telif hakkı",
+        "Creative Common",
+        "Beta",
+        "Demo"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi mobil öğrenmenin öğrenenlere\nsunduğu faydalardan biri değildir?",
+      "opts": [
+        "Yerleşik öğrenme",
+        "Kişiselleştirilmiş öğrenme",
+        "Klasik öğrenme",
+        "Otantik öğrenme",
+        "Bağlama duyarlı öğrenme"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 13 Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Bilgisayardaki seslerin çalışmasını ve bunların bilgisayar\nhoparlörüne gönderilmesini sağlayan donanım birimi\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Ses kartı",
+        "Mikrofon",
+        "Bluetooth",
+        "Kamera",
+        "Yazıcı"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 7,
+      "q": "Yapılacak işlemin bir defa ve kalıcı olarak kaydedildiği bilgisayar\nsınıfı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Genel amaçlı dijital bilgisayarlar",
+        "Özel amaçlı dijital bilgisayarlar",
+        "Analog bilgisayarlar",
+        "Hibrid bilgisayarlar",
+        "Sayısal bilgisayarlar"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 8,
+      "q": "Word 2021'de Dosya menüsünde yer alan Belgeyi Koru seçeneği\nkullanılarak aşağıdakilerden hangisi yapılabilir?",
+      "opts": [
+        "Belgeyi inceleme",
+        "Dijital imza ekleme",
+        "Erişebilirliği denetleme",
+        "Uyumluluğu denetleme",
+        "Belgeyi paylaşma"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi bir web tarayıcısı değildir?",
+      "opts": [
+        "Safari",
+        "Microso Edge",
+        "Yandex",
+        "Mozilla Firefox",
+        "Microso Defender"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 10,
+      "q": "Word programında bir metnin yazı tipi boyutunu değiştirmek\niçin kullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+SHIFT+P",
+        "CTRL+SHIFT+Y",
+        "ALT+SHIFT+P",
+        "ALT+SHIFT+Y",
+        "CTRL+ALT+P"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 11,
+      "q": "A3 sütununda yer alan sayısal verinin ondalıktan sonra 3\nbasamak görüntülenmesi için hangi ayarlamaların yapılması\ngerekmektedir?",
+      "opts": [
+        "Hücre biçimlendirmesindeki “Sayı” sekmesinde yer alan “Metin” seçeneğinden gerekli ayarlamalar yapılmalıdır.",
+        "Hücre biçimlendirmesindeki “Hizalama” sekmesinde yer alan “Dikey” seçeneğinden gerekli ayarlamalar yapılmalıdır.",
+        "Hücre biçimlendirmesindeki “Kenarlık” sekmesinden gerekli ayarlamalar yapılmalıdır.",
+        "Hücre biçimlendirmesindeki “Yazı Tipi” sekmesinden gerekli ayarlamalar yapılmalıdır.",
+        "Hücre biçimlendirmesindeki “Sayı” sekmesinde yer alan “Bilimsel” seçeneğinden gerekli ayarlamalar yapılmalıdır."
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 8"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi Excel programında kullanılan\nfonksiyonlardan biri değildir?",
+      "opts": [
+        "TOPLA",
+        "ORTALAMA",
+        "EĞER",
+        "EĞERSAY",
+        "EĞER_ORTALAMA"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi mobil cihazların öğrenmedeki önemli\nrollerinden biri değildir?",
+      "opts": [
+        "Yazılımların hızla güncellenmesi",
+        "Aktif bir şekilde öğrenmeye katılabilme",
+        "Sınıf içi veya dışı her yerde ve her zaman iletişim sağlama",
+        "Ödev, belge, video, ses vb. çoklu ortam destekli materyaller paylaşma",
+        "Akran veya eğitmenlerle etkileşime girebilme"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 14,
+      "q": "Word programında belge içerisinde bölümler oluşturmaya\nyarayan özellik aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sütunlar",
+        "Kesmeler",
+        "Heceleme",
+        "Boyutlandırma",
+        "Yönlendirme"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi eş zamanlı olmayan öğrenme\nortamlarından biri değildir?",
+      "opts": [
+        "E-posta",
+        "Web günceleri (Blog)",
+        "Podcast",
+        "Forum",
+        "Videokonferans"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdaki Android işletim sisteminin bölümlerinden hangisi\nLinux temel kodlarını barındırmaktadır?",
+      "opts": [
+        "Çekirdek",
+        "Android Runtime",
+        "Kütüphaneler",
+        "Uygulama Çatısı",
+        "Uygulama Katmanı"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 17,
+      "q": "Word programında bir metnin sola hizalı şekilde yazılmasını\nsağlayan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+R",
+        "CTRL+G",
+        "CTRL+L",
+        "CTRL+D",
+        "CTRL+H"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 6"
+    },
+    {
+      "qNum": 18,
+      "q": "Word programında sayfaların boyutlarını ayarlamak için\nkullanılan komut aşağıdaki hangi sekmede yer alır?",
+      "opts": [
+        "Düzen",
+        "Giriş",
+        "Başvurular",
+        "Tasarım",
+        "Görünüm"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi kelime işlemci yazılımlarından\nbiri değildir?",
+      "opts": [
+        "Google Sheets",
+        "LibreOffice Writer",
+        "Calligra",
+        "iWork Pages",
+        "Microso Word"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi kaynak ve alıcının aynı zaman dilimi\niçerisinde yer almadığı, herhangi bir zaman dilimi içerisinde\nteknoloji aracılığıyla sürece dâhil olduğu iletişim türüdür?",
+      "opts": [
+        "Eş zamanlı olmayan",
+        "Hibrit",
+        "Yüz yüze",
+        "Geleneksel",
+        "Eş zamanlı"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 12"
+    }
+  ]
+}

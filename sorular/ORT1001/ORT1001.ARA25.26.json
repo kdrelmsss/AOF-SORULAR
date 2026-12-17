@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2025-2026",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ORT1001.ARA25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Word programında yatay yöndeki belgeyi dikey konuma\ngetirmek için kullanılan sekme aşağıdakilerden hangisidir?",
+      "opts": [
+        "Başvurular",
+        "Görünüm",
+        "Giriş",
+        "Tasarım",
+        "Düzen Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi Linux işletim sistemlerindendir?",
+      "opts": [
+        "Android",
+        "Windows",
+        "Ubuntu",
+        "MacOS",
+        "İOS Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Word programında etkin sekme üzerindeki komutlar arasında\ngezinmeyi sağlayan kısayol tuş bileşeni aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "F10+SHIFT",
+        "F10+TAB",
+        "F10+CTRL",
+        "F10+ALT",
+        "F10+ALT GR Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "I. Adres çubuğu\nII. Açılış sayfası\nIII. Gizli sekme\nIV. Web geçmişi\nYukarıdakilerden hangileri web tarayıcılara ait genel özellikler\narasında yer alır?",
+      "opts": [
+        "II ve IV",
+        "I, III ve IV",
+        "II, III ve IV",
+        "I, II, III ve IV",
+        "II ve III Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi devlet kurumlarının kullandığı internet\nadresi uzatısıdır?",
+      "opts": [
+        ".edu",
+        ".k12",
+        ".dev",
+        ".trz",
+        ".gov Doğru Cevap: (E) Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Anakartlar üzerinde genellikle birbirine paralel olarak\nyerleştirilen iletken tellerinden oluşan yapı aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "BIOS",
+        "Chip",
+        "Veri yolları",
+        "Pil",
+        "Port Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Bilgisayarlar arasında iletişim sağlanarak kolaylıkla veri\npaylaşımı yapılabilmesine, yazıcı ve tarayıcı gibi aygıtların ortak\nbir şekilde kullanılabilmesine olanak tanıyan yapı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Analog bilgisayar sistemleri",
+        "Ağ sistemleri",
+        "Merkezi bilgisayar sistemleri",
+        "Dijital bilgisayar sistemleri",
+        "Mikrobilgisayar sistemleri Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi kullanıcıların mobil cihazları,\nbilgisayarları ve diğer elektronik cihazları arasında birkaç\nmetrelik mesafede iletişim kurabilmelerini sağlayan ağ sistemi\ntürüdür?",
+      "opts": [
+        "Yerel alan ağı",
+        "Yüksek ölçekli ağ",
+        "Orta ölçekli ağ",
+        "Geniş alan ağı",
+        "Kişisel alan ağı Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Word programında bir metnin veya nesnenin biçimsel özellikleri\nkopyalandıktan sonra yapıştırılması için kullanılan kısayol tuş\nbileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+ SHIFT+T",
+        "CTRL+ SHIFT+P",
+        "CTRL+SHIFT+K",
+        "CTRL+ SHIFT+V",
+        "CTRL+ SHIFT+C Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Özgür, açık kaynak kodlu ve ücretsiz dağıtılan işletim sistemi\nailesi hangisidir?",
+      "opts": [
+        "Windows XP",
+        "MacOS Ventura",
+        "Windows 11",
+        "Windows NT",
+        "Linux Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Word programında belge içerisinde bölümler oluşturmaya\nyarayan özellik aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sütunlar",
+        "Boyutlandırma",
+        "Kesmeler",
+        "Yönlendirme",
+        "Heceleme Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "1946 yılında ABD ordusu tarafından kullanılan onluk sayı\ntabanına dayalı ilk genel kullanım amaçlı bilgisayar olarak\nbilinen cihaz aşağıdakilerden hangisidir?",
+      "opts": [
+        "IBS 360 OS",
+        "Delikli Kartlar",
+        "UNIX",
+        "ENIAC",
+        "Windows Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Word programında bir metnin veya nesnenin kopyalanması için\nkullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+P",
+        "CTRL+V",
+        "CTRL+C",
+        "CTRL+T",
+        "CTRL+K Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi uygulama yazılımlarına örnek değildir?",
+      "opts": [
+        "DropBox Paper",
+        "MacOs Monterey",
+        "Google Dokümanlar",
+        "Adobe Illustrator",
+        "Ms Word Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Word programında yapılan değişikliklerin otomatik olarak\nkaydedilmesi, değişen kısımların farklı renklerle\ngösterilmesi, kayıt altına alınması ve gösterilmesi için aşağıdaki\nhangi sekme ve komutlar ile izleme başlatılır?",
+      "opts": [
+        "Gözden Geçir sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır.",
+        "Başvurular sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Giriş sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Gözden Geçir sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Giriş sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır. Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "\"Açık belge metni\" olarak adlandırılan ve kelime işlemcilere\nstandart dosya biçimi sunan kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "odt",
+        "pdf",
+        "xml",
+        "docx",
+        "xps Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Word 2021'de Dosya menüsünde yer alan Yazdır seçeneği\nkullanılarak aşağıdakilerden hangisi yapılamaz?",
+      "opts": [
+        "Sayfa yapısı penceresine erişilebilir.",
+        "Yazım denetimi yapılabilir.",
+        "Sayfa boyutu ayarlanabilir.",
+        "Harmanlama özelliği kullanılabilir.",
+        "Geçerli seçim yazdırılabilir. Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "İnternet tarayıcısında bağlanmak istenilen web sayfasının\nadresinin yazıldığı alan aşağıdakilerden hangisidir?",
+      "opts": [
+        "Adres çubuğu",
+        "Tarayıcı geçmişi",
+        "Hakkında",
+        "Yeni sekme",
+        "Gizli sekme Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Kullanıcılara, aynı dosya üzerinde çalışabilecekleri, aynı yazılımı\nve donanımı kullanabilecekleri bir ortam sağlayan yapı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Ağ sistemleri",
+        "Analog bilgisayar sistemleri",
+        "Mikrobilgisayar sistemleri",
+        "Merkezi bilgisayar sistemleri",
+        "Dijital bilgisayar sistemleri Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi içsel donanım birimlerinden biri\ndeğildir?",
+      "opts": [
+        "Klavye",
+        "İşlemci",
+        "Sabit disk",
+        "RAM bellek",
+        "Anakart Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    }
+  ]
+}

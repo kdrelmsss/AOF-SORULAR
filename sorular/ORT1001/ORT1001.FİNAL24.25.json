@@ -1,0 +1,256 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2024-2025",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ORT1001.FİNAL24.25.pdf",
+  "questions": [
+    {
+      "qNum": 2,
+      "q": "Excel programını yeni öğrenen Ahmet A4 hücresine “=(A1+ A2+\nA3)/3” formülünü yazmıştır. Ahmet aşağıdaki fonksiyonlardan\nhangisini kullanarak bu işlemi daha kısa bir şekilde yapabilir?",
+      "opts": [
+        "EGERSAY",
+        "TOPLAMA",
+        "BAG_DEG_SAY",
+        "ORTALAMA",
+        "EGER Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Word programında yapılan değişikliklerin otomatik olarak\nkaydedilmesi, değişen kısımların farklı renklerle\ngösterilmesi, kayıt altına alınması ve gösterilmesi için aşağıdaki\nhangi sekme ve komutlar ile izleme başlatılır?",
+      "opts": [
+        "Gözden Geçir sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Başvurular sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Giriş sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır.",
+        "Giriş sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Gözden Geçir sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "“=TOPLA(C3:C6)” fonksiyonunun açılımı aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "=C4+C5",
+        "=(C3+C6)/2",
+        "=C3+C4+C5+C6",
+        "=C3+C6",
+        "=(C3+C4+C5+C6)/2 Doğru Cevap: (C) Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemlerinin (ÖYS)\nsistem düzeyindeki rollerdendir?",
+      "opts": [
+        "Öğrenci",
+        "Misafir",
+        "Düzenleme yapamayan eğitimci",
+        "Eğitimci",
+        "Tema/Arayüz sorumlusu Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Verilerin belli bir işleme tabi tutularak anlamlı bir hâle\ngetirilmesi sonucunda aşağıdakilerden hangisi oluşur?",
+      "opts": [
+        "Veritabanı",
+        "Enformasyon",
+        "Bilgelik",
+        "Ağ",
+        "Bilgi Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Word 2021'de Dosya menüsünde yer alan Belgeyi Koru seçeneği\nkullanılarak aşağıdakilerden hangisi yapılabilir?",
+      "opts": [
+        "Belgeyi paylaşma",
+        "Erişebilirliği denetleme",
+        "Uyumluluğu denetleme",
+        "Belgeyi inceleme",
+        "Dijital imza ekleme Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Belirli gönüllü topluluklar tarafından geliştirilmiş ücretsiz\nÖğrenme Yönetim Sistemleri aşağıdakilerden hangisidir?",
+      "opts": [
+        "Açık Yönetimli ÖYS'ler",
+        "Açık Kaynak Kodlu ÖYS'ler",
+        "Açık Merkezli ÖYS'ler",
+        "Açık Lisanslı ÖYS'ler",
+        "Açık Sistemli ÖYS'ler Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "I. Dosya transfer etme\nII. Hiperlinkler gönderme\nIII. Video chat yapma\nIV. Sesli/görüntülü dosya gönderme\nYukarıdakilerden hangisi ya da hangileri anlık mesajlaşma\nuygulamalarının sunduğu olanaklar arasında yer alır?",
+      "opts": [
+        "I, II, III ve IV",
+        "Yalnız II",
+        "I, III ve IV",
+        "I ve III",
+        "Yalnız I Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Excel programında satır ve sütunların kesiştiği kutucuklar ne ile\nadlandırılmaktadır?",
+      "opts": [
+        "Formül",
+        "Excel alanı",
+        "Harf",
+        "Rakam",
+        "Hücre Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi iletişim sürecinin öğelerinden değildir?",
+      "opts": [
+        "Alıcı",
+        "Kanal",
+        "Teknoloji",
+        "Kaynak",
+        "Geri bildirim Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi mobil teknolojiler arasında yer almaz?",
+      "opts": [
+        "Dijital asistanlar",
+        "Akıllı telefonlar",
+        "Giyilebilir teknolojiler",
+        "Tabletler",
+        "Masaüstü bilgisayar Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Açık ve uzaktan öğretimde kullanılan materyaller arasında olan e-\nkitaplar, animasyonlar, videolar, sesli okumaların hazırlanmasında\nöğretim tasarımcısı, grafikerler, ses ve video uzmanları,\nkameramanlar, senaryo geliştiriciler gibi alanında uzman kişiler\ngörev alır.\nAçıklamada bahsedilen açık ve uzaktan öğretim paydaşı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "İçerik Geliştiriciler",
+        "Öğretici",
+        "Destek Sağlayıcılar",
+        "Ölçme Değerlendirme Uzmanları",
+        "Bilgi İşlem Uzmanları Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Kullanıcının yaptığı rutin işleri daha hızlı ve otomatik\nyapabilmesi için aşağıdaki hangi gruptaki komutları kullanılması\ngerekmektedir?",
+      "opts": [
+        "Pencere",
+        "Değişiklikler",
+        "Yazım",
+        "Makrolar",
+        "Sırala ve Filtre Uygula Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi sistem yazılımlarından biri değildir?",
+      "opts": [
+        "Pardus",
+        "Ms Word",
+        "MacOS",
+        "Ubuntu",
+        "Windows 10 Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi devlet kurumlarının kullandığı internet\nadresi uzatısıdır?",
+      "opts": [
+        ".dev",
+        ".trz",
+        ".k12",
+        ".gov",
+        ".edu Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Farklı mekânlarda bulunan öğretici ve öğrenenlerin aynı anda\nweb destekli cihazlarla katılım sağladıkları öğrenme ortamı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Karma",
+        "Eş zamanlı",
+        "Eş zamanlı olmayan",
+        "Yüz yüze",
+        "Geleneksel Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi eş zamanlı olmayan öğrenme\nortamlarından biri değildir?",
+      "opts": [
+        "Web günceleri (Blog)",
+        "Podcast",
+        "E-posta",
+        "Videokonferans",
+        "Forum Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Word programında kalın, italik, sola hizala ve yazı tipi komutları\naşağıdaki sekmelerin hangisinde yer alır?",
+      "opts": [
+        "Ekle",
+        "Çiz",
+        "Giriş",
+        "Düzen",
+        "Tasarım Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "I. Transistörlerin geliştirilmesi ile bilgisayar teknolojisi yeni bir\ndöneme girmiştir.\nII. Entegre devreler ile boyutları küçülen bilgisayarlar daha çok\nkişi tarafından ulaşılabilir olmuştur.\nIII. Bilgisayarlar entegre devre ve yonga setlerinin etkisiyle daha\nda küçülmüş ve yaygınlaşmıştır.\nİşletim sistemlerinin tarihçesi ile ilgili olarak yukarıdaki\nifadelerden hangisi ya da hangileri doğrudur?",
+      "opts": [
+        "Yalnız II",
+        "Yalnız I",
+        "I, II ve III",
+        "I ve II",
+        "II ve III Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    }
+  ]
+}

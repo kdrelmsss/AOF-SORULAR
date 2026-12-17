@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2023-2024",
+  "examType": "Final (Dönem Sonu)",
+  "kaynak_dosya": "ORT1001.FİNAL23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Özgür, açık kaynak kodlu ve ücretsiz dağıtılan işletim sistemi\nailesi hangisidir?",
+      "opts": [
+        "Windows NT",
+        "Linux",
+        "Windows XP",
+        "MacOS Ventura",
+        "Windows 11"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi öğrenen perspektifinden mobil\nöğrenmenin faydalarından biri değildir?",
+      "opts": [
+        "Öğrenme performansını iyileştirme",
+        "Yerleşik öğrenme sağlama",
+        "Otantik öğrenme sağlama",
+        "Öğrenme deneyimini iyileştirme",
+        "İş yüklerini artırma"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Aşağıdakilerden hangisi ikinci kuşak bilgisayarların temel\nözellikleri arasında yer alır?",
+      "opts": [
+        "Mikroişlemciler",
+        "Delikli kartlar",
+        "Vakumlu tüpler",
+        "Entegre devreler",
+        "Transistörler"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 4,
+      "q": "Excel çalışma kitabında A5 hücresine girilen verilerin “Tarih ve\nSaat” biçiminde ayarlanması istenmektedir. A5 hücresine girilen\nverilerin “Tarih ve Saat” formatında olmasını sağlamak için\naşağıdakilerden hangisi kullanılmalıdır?",
+      "opts": [
+        "Hücre Tanımlama",
+        "Hücre Biçimlendirme",
+        "Hücre Birleştirme",
+        "Hücre Hizalama",
+        "Hücre Dolgusu"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 8"
+    },
+    {
+      "qNum": 5,
+      "q": "Mesajın aynı formaa başka bir adrese ya da adreslere\ngönderilebildiği ancak bu alana yazılan adreslerin gizli tutulduğu\nve alıcılar tarafından görülemediği e-posta alanı aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Başlık/Konu",
+        "Gizli Karbon Kopya",
+        "Alıcı",
+        "Mesaj/İleti Gövdesi",
+        "Gönderen/Kimden"
+      ],
+      "ans": 1,
+      "aciklama": "Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "I. Dot Pitch\nII. Çözünürlük\nIII. Tazeleme hızı\nYukarıdakilerden hangisi ya da hangileri görüntü kalitesi\nüzerinde etkisi olan seçenekler arasında yer alır?",
+      "opts": [
+        "I, II ve III",
+        "I ve III",
+        "Yalnız I",
+        "II ve III",
+        "I ve II"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi çevrim içi ders çalışma araçlarının genel\nözelliklerinden biri değildir?",
+      "opts": [
+        "Bireyler kendi geliştirdikleri araç ve uygulamaları paylaşabilmektedir.",
+        "Akran öğrenmeyi sağlayıcı etkinlikleri desteklemektedir.",
+        "Öğrenenlerin dijital ve web teknolojilere karşı düşkünlüklerini artırmaktadır.",
+        "Öğrenenlere kendi hızında öğrenme ortamı sunmaktadır.",
+        "Öğrenenlerin kendi çalışma disiplinlerine uygun esnek ve bağımsız çalışma ortamı sunmaktadır."
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 8,
+      "q": "Excel programı ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Hesap tablo programı olarak adlandırılmaktadır.",
+        "Word programında yer alan tüm tablo biçimlendirme işlemleri Excel programından farklıdır.",
+        "Tablo satır ve sütunlardan oluşmaktadır.",
+        "Satır ve sütunların kesiştiği her bir alan hücre olarak adlandırılmaktadır.",
+        "Hücreler içerisine yazılacak formüller ile birçok hesaplama işlemi yapılabilmektedir."
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "32 kişilik sınıf listesinde derse katılım, ödev notu, vize sınavı ve\nfinal sınavı notlarının her birinde 85 üzerinde kaç not olduğunun\nsayısı hangi fonksiyon ile belirlenebilir?",
+      "opts": [
+        "EĞER",
+        "MİN",
+        "MAK",
+        "ORTALAMA",
+        "EĞERSAY"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Excel'de hücre aralığını belirtmek için kullanılan işaret\naşağıdakilerden hangisidir?",
+      "opts": [
+        ")",
+        ";",
+        ".",
+        "(",
+        ":"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 11,
+      "q": "Açık ve uzaktan öğretim faaliyetlerinin yönetildiği, internet\nüzerinden erişilen ve neredeyse tüm öğretim süreçlerinin\nyönetildiği yazılımlara ne denir?",
+      "opts": [
+        "E- kitaplar",
+        "Bilgi işlem merkezi",
+        "Öğrenim yönetim sistemleri",
+        "Açıköğretim sistemi",
+        "Canlı sınıf yazılımları"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemi'nin eş\nzamanlı modülleri arasında yer alır?",
+      "opts": [
+        "Beyaz tahta aracı",
+        "Duyuru modülü",
+        "Dâhilî mesajlaşma modülü",
+        "Tartışma forumu",
+        "Porolyo modülü"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Öğretim Yönetim Sistemi'nde (ÖYS) öğrenen ve eğitimcinin aynı\nanda bağlanıp ders işleyebileceği modül aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Duyuru modülü",
+        "Anlık mesajlaşma modülü",
+        "Dosya paylaşım modülü",
+        "Canlı ders modülü",
+        "Porolyo modülü"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 14,
+      "q": "Galerisinde hazır kitap şablonları bulunduran ve elektronik\nkitapların kolay bir şekilde tasarlanmasına imkân tanıyan kelime\nişlemci programı aşağıdakilerden hangisidir?",
+      "opts": [
+        "LibreOffice",
+        "Microso Word",
+        "iWork Pages",
+        "Google Docs",
+        "Apache OpenOffice"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi bireyler tarafından sıklıkla kullanılan\nmobil öğrenme teknolojilerinden biri değildir?",
+      "opts": [
+        "Dijital sözlükler",
+        "Akıllı telefonlar",
+        "Sanal gerçeklik",
+        "Küçük tabletler",
+        "Görüntü/ses kaydediciler"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 16,
+      "q": "Word programında sayfa arka plan rengini değiştirmeyi\nsağlayan komut hangi sekmede yer alır?",
+      "opts": [
+        "Başvurular",
+        "Görünüm",
+        "Giriş",
+        "Tasarım",
+        "Düzen"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi kendi öğrenme sürecini yapılandırmak\nisteyen bireylerin kolayca erişebileceği, ders içeriği\noluşturabileceği, çeşitli öğrenme aktiviteleri yoluyla iş birlikleri\nveya tartışmalara katılabileceği, iletişim kurabileceği, sosyal\nmedya araçlarını eğitim süreçlerine dâhil eden yapının adıdır?",
+      "opts": [
+        "Çevrimiçi Ders Çalışma Araçları",
+        "Videolar",
+        "Çevrimiçi Dersler",
+        "Kitlesel Açık Çevrimiçi Kurslar (MOOC)",
+        "Açık Eğitim Kaynakları"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Genel olarak iletim yöntem veya ortamını (medya) içeren ve\niletilerin sözlü, sözsüz, durağan ya da hareketli görseller\nbiçimlerinde aktarıldığı iletişim ögesi aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Kanal",
+        "Geri bildirim",
+        "Mesaj",
+        "İletişim engelleri",
+        "Kaynak"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 12 Kanal, genel olarak iletim yöntem veya ortamını (medya) içerir. İletiler, sözlü, sözsüz, durağan ya da hareketli görseller biçimlerinde aktarılabilmektedir."
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi Truva atının özelliklerinden biri\ndeğildir?",
+      "opts": [
+        "Bilgisayarın hızlı çalışmasına yol açarak enerji tüketimini artırır ve donanımına zarar verir.",
+        "Zamana veya eyleme bağlı olarak çalışan virüs türüdür.",
+        "Truva atları, sistemine bulaştıkları kullanıcının kişisel bilgilerine erişmek amacıyla kullanılmaktadır.",
+        "Truva atı virüsleri aslında bir dosya sistemi virüsüdür.",
+        "Kullanıcıya cazip bir program şeklinde sunularak veya asıl programların kopyaları içine gizlenerek sisteme bulaşmaktadırlar."
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 20,
+      "q": "Word programında oluşturulan belgeyi kaydetmek için\nkullanılan kısa yol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+Z",
+        "CTRL+D",
+        "CTRL+K",
+        "CTRL+S",
+        "CTRL+C"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 6"
+    }
+  ]
+}

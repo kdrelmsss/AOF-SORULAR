@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2024-2025",
+  "examType": "Bütünleme",
+  "kaynak_dosya": "ORT1001.BÜTÜNLEME24.25.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Word 2021’de Dosya menüsünde yer alan Yazdır seçeneği\nkullanılarak aşağıdakilerden hangisi yapılamaz?",
+      "opts": [
+        "Geçerli sayfa yazdırılabilir.",
+        "Yazıcı seçimi yapılabilir.",
+        "Belge sorunları denetlenebilir.",
+        "Kenar boşlukları ayarlanabilir.",
+        "Sayfa yönlendirmesi ayarlanabilir."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi Excel programında kullanılan\nfonksiyonlardan biri değildir?",
+      "opts": [
+        "ORTALAMA",
+        "EĞER_ORTALAMA",
+        "TOPLA",
+        "EĞERSAY",
+        "EĞER"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Excel programında seçilmiş hücre ve hücrelerin kilitlenmesi\niçin hangi işlem yapılması gerekmektedir?",
+      "opts": [
+        "Hücre seçildikten sonra kırmızı dolgu ile doldurulmalıdır.",
+        "Hücre biçimlendirme bölümünden “Sayı” ayarlamaları yapılmalıdır.",
+        "Hücre Biçimlendirmeden “Koruma” ayarlamaları yapılmalıdır.",
+        "Kilitlenmesi gereken hücre ya da hücrelere kenarlık eklenmelidir.",
+        "Hücre seçildikten sonra “Gizli” seçeneği seçilmelidir."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Word programında şerie yer alan komutlara klavyeden\nerişmek için kullanılan tuş aşağıdakilerden hangisidir?",
+      "opts": [
+        "ALT",
+        "ALT GR",
+        "SHIFT",
+        "TAB",
+        "CTRL"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Murat çalıştığı kuruma yeni bir Öğrenme Yönetim Sistemi\nkurulmasını istemektedir. Yazılım geliştiriciden bu doğrultuda\nçalışma yapmasını ve bu kurulumun gerçekleştirilmesini\nistemektedir.\nYazılım geliştiricinin ÖYS seçimi yaparken aşağıdakilerden\nhangisine dikkat etmesine gerek yoktur?",
+      "opts": [
+        "İçerik ve hedef kitleye uygun olmasına",
+        "Erişilebilir olmasına",
+        "Sade bir tasarım olmasına",
+        "Tüm modülleri içeriyor olmasına",
+        "Esnek yapıda olmasına"
+      ],
+      "ans": 3,
+      "aciklama": "Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi çevrimiçi ders çalışma araçlarından biri\ndeğildir?",
+      "opts": [
+        "StudyBlue",
+        "Unity",
+        "Quizlet",
+        "XMind",
+        "Evernote"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Aşağıdakilerden hangisi MOOC uygulamalarında kursların\nücretsiz olma, katılım için ön koşul gerektirmeme ve\nkaynaklara erişim olanağı sunma özelliğini ifade eden\nkavramdır?",
+      "opts": [
+        "Kitlesellik",
+        "Geleneksellik",
+        "Kurs",
+        "Açıklık",
+        "Çevrimiçi"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi eş zamanlı olmayan iletişim\nsüreçlerinin sunduğu avantajlardan biri değildir?",
+      "opts": [
+        "Cevap vermeden önce düşünme süresinin olması",
+        "Katılımcı sayısında sınırlandırma olmaması",
+        "Her zaman her yerde katılım imkânı",
+        "Materyallere kolay erişim imkânı",
+        "İzolasyon hissinin yüksek olması"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Ram bellekler ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Elektrik kesintisinde üzerindeki bilgiler silinir.",
+        "Statik RAM’ler, Ram bellek çeşitlerinden biridir.",
+        "Bilgisayarın performansı üzerinde bir etkisi yoktur.",
+        "Dinamik RAM’ler, Ram bellek çeşitlerinden biridir.",
+        "Bilgisayarın çalışma durumuna göre üzerindeki veriler değiştirilebilir."
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Word programında belgeye içindekiler tablosu eklemek için\nkullanılan sekme aşağıdakilerden hangisidir?",
+      "opts": [
+        "Başvurular",
+        "Ekle",
+        "Giriş",
+        "Tasarım",
+        "Düzen"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Virüslerle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "opts": [
+        "Virüs bulaştığını tespit ettiğiniz bir bilgisayardaki etkinliklerinizi durdurmanız gerekmektedir.",
+        "Kullanıcının kişisel bilgilerine erişmek, banka bilgilerini elde etmek veya buna benzer zarar verebilecek dosyalarına ulaşmak amacıyla kullanılan kötü amaçlı yazılımlara trojan denir.",
+        "Boot sektör virüslerinin bulaşması için sürücünün aktif hâle gelmesi yeterlidir.",
+        "Kullanıcının isteği dışında kendisine gelen elektronik postalara solucan denir.",
+        "Truva atları, zamana veya eyleme bağlı olarak çalışan virüs türleridir."
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Bilgisayarlar arasında iletişim sağlanarak kolaylıkla veri\npaylaşımı yapılabilmesine, yazıcı ve tarayıcı gibi aygıtların ortak\nbir şekilde kullanılabilmesine olanak tanıyan yapı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Dijital bilgisayar sistemleri",
+        "Ağ sistemleri",
+        "Analog bilgisayar sistemleri",
+        "Merkezi bilgisayar sistemleri",
+        "Mikrobilgisayar sistemleri"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi web konferans sistemlerinden\nbiri değildir?",
+      "opts": [
+        "Pinterest",
+        "Big Blue Buon",
+        "Adobe Connect",
+        "Zoom",
+        "Google Meet"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Ayşe çalıştığı kurumda 65 yaş üzerinde olanların “Sokağa\nçıkma yasağı var.”, 65 yaş altında olanların ise “Sokağa çıkma\nyasağı yok.” olarak belirtmek istiyor. Ayşe bu işlemi\nyapabilmek için aşağıdaki formüllerden hangisini yazmalıdır?\n(Personel yaş bilgileri C sütununda yer almaktadır)",
+      "opts": [
+        "=EĞER_YAS(C1<65; “Sokağa çıkma yasağı var”; “Sokağa çıkma yasağı yok”)",
+        "=EĞER(C1<65; “Sokağa çıkma yasağı var”; “Sokağa çıkma yasağı yok”)",
+        "=EĞERSAY(C1<65; “Sokağa çıkma yasağı var”; “Sokağa çıkma yasağı yok”)",
+        "=EĞER(C1>65; “Sokağa çıkma yasağı var”; “Sokağa çıkma yasağı yok”)",
+        "=EĞER_ORTALA(C1<65; “Sokağa çıkma yasağı var”; “Sokağa çıkma yasağı yok”)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Word programında bir metnin sağa hizalı şekilde yazılmasını\nsağlayan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+L",
+        "CTRL+D",
+        "CTRL+G",
+        "CTRL+H",
+        "CTRL+R"
+      ],
+      "ans": 4,
+      "aciklama": "Doğru cevap C iken E olmuştur."
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi bir virüs türü değildir?",
+      "opts": [
+        "Truva atı",
+        "Casus yazılımlar",
+        "Solucanlar",
+        "Ön yükleme virüsleri",
+        "Scriptler"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi öğrenim yönetim sistemlerinde\nbulunması gereken özelliklerinden biri değildir?",
+      "opts": [
+        "Yönetilebilirlik",
+        "Anlık geribildirim",
+        "Ulaşılabilirlik",
+        "Birlikte çalışılabilirlik",
+        "Süreklilik"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Excel tablosunda D sütununda öğrencilerin geçme ve kalma\ndurumu yer almaktadır. Dersi geçen öğrencilerin hücrelerinin\narka planında yeşil, kalanların ise kırmızı renkle boyanması\nistenmektedir.\nBunun için aşağıdakilerden hangisi kullanılabilir?",
+      "opts": [
+        "Dolgu",
+        "Koruma",
+        "Hizalama",
+        "Sayı",
+        "Kenarlık"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "I. TÜBİTAK-ULAKBİM tarafından desteklenmektedir.\nII. Kurulmadan dahi çalışmaya başlayabilir.\nIII. Birçok dil desteği vardır.\nYukarıdakilerden hangisi ya da hangileri Pardus İşletim\nSistemi'nin öne çıkan özellikleri arasında yer alır?",
+      "opts": [
+        "Yalnız II",
+        "I ve II",
+        "Yalnız I",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi bireyler tarafından sıklıkla kullanılan\nmobil öğrenme teknolojilerinden biri değildir?",
+      "opts": [
+        "Küçük tabletler",
+        "Görüntü/ses kaydediciler",
+        "Akıllı telefonlar",
+        "Dijital sözlükler",
+        "Sanal gerçeklik"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    }
+  ]
+}

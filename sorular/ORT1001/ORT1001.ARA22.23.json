@@ -1,0 +1,256 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2022-2023",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ORT1001.ARA22.23.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Word programında etkin sekme üzerindeki komutlar arasında\ngezinmeyi sağlayan kısayol tuş bileşeni aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "F10+ALT",
+        "F10+ALT GR",
+        "F10+TAB",
+        "F10+CTRL",
+        "F10+SHIFT"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Metin dokümanlarının oluşturulmasına, düzenlenmesine,\nkaydedilmesine, görüntülenmesine ve yazdırılmasına olanak\ntanıyan programlara ne ad verilir?",
+      "opts": [
+        "Kelime işlemci",
+        "Hesap tablosu",
+        "Sunu programları",
+        "Veri tabanı yazılımları",
+        "Mizanpaj programları"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Word program penceresinde görünüm düğmeleri kullanılarak\naşağıdakilerden hangisi yapılabilir?",
+      "opts": [
+        "Belge, okuma modunda görüntülenebilir.",
+        "Belge, birden çok sayfa hâlinde görüntülenebilir.",
+        "Belge yazdırılabilir.",
+        "Düzenleme alanı yakınlaştırılabilir.",
+        "Düzenleme alanı kaydırılabilir."
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi içsel donanım birimlerinden biri\ndeğildir?",
+      "opts": [
+        "Anakart",
+        "İşlemci",
+        "RAM bellek",
+        "Sabit disk",
+        "Klavye"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Word programında oluşturulan belgeyi kaydetmek için\nkullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+C",
+        "CTRL+S",
+        "CTRL+Z",
+        "CTRL+D",
+        "CTRL+K"
+      ],
+      "ans": 1,
+      "aciklama": "Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 7,
+      "q": "1946 yılında ABD ordusu tarafından kullanılan onluk sayı\ntabanına dayalı ilk genel kullanım amaçlı bilgisayar olarak\nbilinen cihaz aşağıdakilerden hangisidir?",
+      "opts": [
+        "Windows",
+        "ENIAC",
+        "Delikli Kartlar",
+        "IBS 360 OS",
+        "UNIX"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Kullanıcı ile bilgisayar arasındaki iletişimi sağlayan, kullanıcının\nisteklerine göre donanım ve yazılım kaynaklarını düzenleyen\nsisteme ne ad verilir?",
+      "opts": [
+        "Donanım sistemi",
+        "Denetim masası",
+        "İşletim sistemi",
+        "Bilgi iletişim teknolojileri",
+        "Mobil teknolojiler"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdakilerden hangisi bütün donanım birimlerinin doğrudan\nveya dolaylı olarak üzerine bağlandığı elektronik karr?",
+      "opts": [
+        "Monitör",
+        "Anakart",
+        "Sabit disk",
+        "Klavye",
+        "RAM bellekler"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi bir işletim sistemi değildir?",
+      "opts": [
+        "Windows",
+        "Linux",
+        "Pardus",
+        "ENIAC",
+        "MacOS"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Aşağıdakilerden hangisi verinin enformasyona\ndönüştürülmesi sürecindeki aşamalardan biri değildir?",
+      "opts": [
+        "Amaca yöneltme",
+        "Biçimlendirme",
+        "Kategorize etme",
+        "Hesaplama",
+        "Özetleme"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Verilerin belli bir işleme tabi tutularak anlamlı bir hâle\ngetirilmesi sonucunda aşağıdakilerden hangisi oluşur?",
+      "opts": [
+        "Ağ",
+        "Enformasyon",
+        "Bilgi",
+        "Bilgelik",
+        "Veritabanı"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Aşağıdakilerden hangisi devlet kurumlarının kullandığı\ninternet adresi uzatısıdır?",
+      "opts": [
+        ".gov",
+        ".edu",
+        ".k12",
+        ".dev",
+        ".trz"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Grafik oluşturmada kullanılan verilerin yazıldığı program\naşağıdakilerden hangisidir?",
+      "opts": [
+        "PowerPoint",
+        "Access",
+        "Excel",
+        "Publisher",
+        "Outlook"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Metinler, sözcükler, rakamlar, sayılar, olaylar, resimler vb.\nşekilde gösterilen ham gerçeklikler aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "Veri",
+        "Enformasyon",
+        "Bilgi",
+        "Bilgelik",
+        "İşlemci"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi anakart üzerine kasa dışından veya\nkablo ile dolaylı olarak bağlanan donanım birimlerine ne ad\nverilir?",
+      "opts": [
+        "Dışsal donanım",
+        "İçsel donanım",
+        "Sabit disk",
+        "Kasa",
+        "İşlemci"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi kelime işlemci yazılımlarından\nbiri değildir?",
+      "opts": [
+        "Google Sheets",
+        "LibreOffice Writer",
+        "Calligra",
+        "iWork Pages",
+        "Microso Word"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Çeşitli verileri görselleştirerek daha anlaşılır bir şekilde sunan\nöge aşağıdakilerden hangisidir?",
+      "opts": [
+        "Resim",
+        "Tablo",
+        "Grafik",
+        "Şekil",
+        "Simge"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Aşağıdakilerden hangisi bir virüs türü değildir?",
+      "opts": [
+        "Solucanlar",
+        "Ön yükleme virüsleri",
+        "Truva atı",
+        "Casus yazılımlar",
+        "Scriptler"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "\"Açık belge metni\" olarak adlandırılan ve kelime işlemcilere\nstandart dosya biçimi sunan kavram aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "pdf",
+        "odt",
+        "xps",
+        "xml",
+        "docx"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    }
+  ]
+}

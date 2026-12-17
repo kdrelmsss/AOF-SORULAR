@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2024-2025",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ORT1001.ARA24.25.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Aşağıdakilerden hangisi veri işlemenin evreleri arasında yer\nalmaz?",
+      "opts": [
+        "Mantıksal veri işleme",
+        "El yordamıyla veri işleme",
+        "Mekanik veri işleme",
+        "Elektromekanik veri işleme",
+        "Elektronik veri işleme Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi bütün donanım birimlerinin doğrudan\nveya dolaylı olarak üzerine bağlandığı elektronik karr?",
+      "opts": [
+        "Monitör",
+        "Anakart",
+        "Klavye",
+        "Sabit disk",
+        "RAM bellekler Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "\"Olası problemleri görebilme, değerlendirebilme, doğru yanlış\nayrımını yapabilme yeteneği\" olarak tanımlanan kavram\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Bilgi",
+        "Enformasyon",
+        "Bilgelik",
+        "Veri",
+        "Veritabanı Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "Word programında belgeye dipnot eklemek için kullanılan\nkomut hangi sekmede yer alır?",
+      "opts": [
+        "Tasarım",
+        "Başvurular",
+        "Giriş",
+        "Ekle",
+        "Düzen Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Klavye üzerindeki harflerin dizilimine göre belirlenen klavye\ntürleri aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+      "opts": [
+        "A ve Z klavyeler",
+        "C ve B klavyeler",
+        "Q ve F klavyeler",
+        "J ve P klavyeler",
+        "T ve O klavyeler Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Aşağıdakilerden hangisi bir işletim sistemi değildir?",
+      "opts": [
+        "Windows",
+        "Linux",
+        "Pardus",
+        "MacOS",
+        "ENIAC Doğru Cevap: (E) Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Kullanıcı hareketlerinin takip edilmemesi ve gizli kalmasının\nistenildiği durumlarda kullanılan tarayıcı özelliği hangisidir?",
+      "opts": [
+        "Gizli sekme",
+        "Web geçmişi",
+        "Görünüm",
+        "Araçlar",
+        "Yeni sekme Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Word 2021'de Dosya menüsünde yer alan Paylaş seçeneği\nkullanılarak aşağıdakilerden hangisi yapılamaz?",
+      "opts": [
+        "Belge xps olarak gönderilebilir.",
+        "Belge web tarayıcısında görüntülenebilecek hâle getirilebilir.",
+        "Belgeye düzenleme kısıtı getirilebilir.",
+        "Belge pdf olarak gönderilebilir.",
+        "Belge internet faksı olarak gönderilebilir. Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "\"Açık belge metni\" olarak adlandırılan ve kelime işlemcilere\nstandart dosya biçimi sunan kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "odt",
+        "pdf",
+        "xps",
+        "xml",
+        "docx Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisinde delikli kartlar kullanılarak veri\nişleme yapılmıştır?",
+      "opts": [
+        "Mantıksal veri işleme",
+        "Elektromekanik veri işleme",
+        "Elektronik veri işleme",
+        "El yordamıyla veri işleme",
+        "Mekanik veri işleme Doğru Cevap: (B)"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Word programı penceresinde görünüm düğmeleri kullanılarak\naşağıdakilerden hangisi yapılabilir?",
+      "opts": [
+        "Belge, okuma modunda görüntülenebilir.",
+        "Düzenleme alanı kaydırılabilir.",
+        "Belge, birden çok sayfa hâlinde görüntülenebilir.",
+        "Belge yazdırılabilir.",
+        "Düzenleme alanı yakınlaştırılabilir. Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "Word programında sayfalara kenarlık eklemek için kullanılan\nkomut hangi sekmede yer alır?",
+      "opts": [
+        "Giriş",
+        "Ekle",
+        "Başvurular",
+        "Görünüm",
+        "Tasarım Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Word programında oluşturulan belgeyi kaydetmek için\nkullanılan kısa yol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+Z",
+        "CTRL+K",
+        "CTRL+D",
+        "CTRL+S",
+        "CTRL+C Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Kaydediciler (registers) verileri depolarken aşağıdaki sayı\nsistemlerinden hangisini kullanırlar?",
+      "opts": [
+        "Decimal",
+        "Quinary",
+        "Binary",
+        "Hexadecimal",
+        "Octal Doğru Cevap: (C)"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdaki Android işletim sisteminin bölümlerinden hangisi\nLinux temel kodlarını barındırmaktadır?",
+      "opts": [
+        "Çekirdek",
+        "Android Runtime",
+        "Kütüphaneler",
+        "Uygulama Çatısı",
+        "Uygulama Katmanı Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "Aşağıdakilerden hangisi bir web tarayıcısı değildir?",
+      "opts": [
+        "Safari",
+        "Mozilla Firefox",
+        "Yandex",
+        "Microso Defender",
+        "Microso Edge Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Word programında belgeye filigran eklemek için kullanılan\nsekme aşağıdakilerden hangisidir?",
+      "opts": [
+        "Giriş",
+        "Çiz",
+        "Ekle",
+        "Tasarım",
+        "Düzen Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "Aşağıdakilerden hangisi Apple iOS İşletim Sistemi katmanı\ndeğildir?",
+      "opts": [
+        "Uygulama Katmanı",
+        "Core OS Katmanı",
+        "Core Servis Katmanı",
+        "Medya Katmanı",
+        "Cocoa Touch Katmanı Doğru Cevap: (A)"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Word programında tema, filigran ve sayfa rengi komutları\naşağıdaki sekmelerin hangisinde yer alır?",
+      "opts": [
+        "Giriş",
+        "Ekle",
+        "Çiz",
+        "Düzen",
+        "Tasarım Doğru Cevap: (E)"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Bilgisayar sistemindeki sabit diskin ön yükleme (Master Boot\nRecord – MBR) bölümüne yazılarak çalışan virüs\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Solucan",
+        "Makro virüsleri",
+        "Casus yazılım",
+        "Ön yükleme virüsü",
+        "Trojan Doğru Cevap: (D)"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    }
+  ]
+}

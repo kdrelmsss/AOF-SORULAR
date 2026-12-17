@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2021-2022",
+  "examType": "Üç Ders Sınavı",
+  "kaynak_dosya": "ORT1001.ÜÇ DERS21.22.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Belgede bulunan bir ifadeye açıklama eklemek için aşağıdaki\nhangi sekme kullanılmalıdır?",
+      "opts": [
+        "Gözden Geçir",
+        "Başvurular",
+        "Görünüm",
+        "Sayfa Düzeni",
+        "Ekle"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 11"
+    },
+    {
+      "qNum": 2,
+      "q": "Excel’de veri girişinin yapıldığı kutulara hücre denir. Hücrelerin\noluşturduğu satırlar …………, sütunlar ise ………… ile tanımlanır.\nParagraa boş bırakılan yerlere sırasıyla aşağıdakilerden\nhangisi getirilmelidir?",
+      "opts": [
+        "semboller - rakamlar",
+        "rakamlar - semboller",
+        "semboller - harfler",
+        "harfler - rakamlar",
+        "rakamlar - harfler"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 12 Excel’de veri girişinin yapıldığı kutulara hücre denir. Hücrelerin oluşturduğu satırlar rakamlar, sütunlar ise harfler ile tanımlanır."
+    },
+    {
+      "qNum": 3,
+      "q": "Word programında hazırlanan bir belgenin standart dosya\nuzantısı aşağıdakilerden hangisidir?",
+      "opts": [
+        ".xlsx",
+        ".docx",
+        ".pdf",
+        ".aac",
+        ".png"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 8 Kaydetme Seçenekleri Kayıt türü değiştirilmez ise standart olarak Office 2016 Word belgesi olarak (dosya adı.docx) kayıt gerçekleştirilir"
+    },
+    {
+      "qNum": 4,
+      "q": "I. CD Okuma\nII. DVD Okuma\nIII. DVD Yazma\nYukarıdakilerden hangisi ya da hangileri DVD okuyucunun\nözelliklerindendir?",
+      "opts": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 2 Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Excel programı üzerinde yer alan ''Ekle'' menüsünden\naşağıdakilerden hangisi eklenemez?",
+      "opts": [
+        "Formüller",
+        "Tablolar",
+        "Çizimler",
+        "Bağlantılar",
+        "Metin"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 12 Ekle sekmesi Excel’e eklenebilecek resim, grafik, özet tablo ve köprü gibi işlevleri içerir. Ekle sekmesinde 5 grup yer alır. Bunlar; Tablolar, Çizimler, Grafikler, Bağlantılar ve Metin gruplarıdır."
+    },
+    {
+      "qNum": 6,
+      "q": "Belgeye resim, grafik vb. görselleri dâhil etmede kullanılan\nçizimler grubu aşağıdaki hangi sekmede yer alır?",
+      "opts": [
+        "Giriş",
+        "Ekle",
+        "Sayfa Düzeni",
+        "Başvurular",
+        "Gözden Geçir"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 10 Resim Eklemek Word programında belgeye resim eklemek için Ekle sekmesi kullanılır. Çizimler grubunun içinde yer alan Resim seçeneği kullanılarak belgeye resim eklenebilir"
+    },
+    {
+      "qNum": 7,
+      "q": "Windows içerisindeki önemli programlardan biri olan sistem\n.............................. programı ile sistemde daha önce belirlenmiş\nbir tarihe dönülerek, sistem hataları kolayca giderilebilir. Bu\nişlemden dosya ve programlar etkilenmez.\nParagraa boş bırakılan yerlere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "arama bulma",
+        "silme taşıma",
+        "destekleme",
+        "geri yükleme",
+        "yönetme"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 7 Windows içerisindeki önemli programlardan biri olan sistem geri yükleme programı ile sistemde daha önceki bir tarihte oluşturulan geri yükleme noktasına dönülerek sistem hataları kolayca giderilebilir. Bu işlemden dosya ve programlar etkilenmez."
+    },
+    {
+      "qNum": 8,
+      "q": "Fare ile birden fazla ardışık nesnenin seçilmesinde; nesnelerin\nbirincisini fare ile işaretledikten sonra klavyeden .............\ntuşuna basılı tutularak son nesnenin tıklanması ile arada kalan\ntüm nesneler seçilmiş olur. Seçilecek nesneler ardışık değilse ilk\nnesne fare ile işaretlendikten sonra klavyeden ........... tuşuna\nbasılı tutularak diğer nesneler fare ile tıklanır.\nPragraa boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "ALT – SHIFT",
+        "ALT GR – PRINT SCREEN",
+        "CTRL – ALT GR",
+        "INSERT - TAB",
+        "SHIFT – CTRL"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 5 Birden fazla ardışık nesnenin seçilmesinde ise nesnelerin birincisini fare ile işaretledikten sonra klavyeden SHIFT tuşuna basılı tutularak son nesnenin tıklanması ile arada kalan tüm nesneler seçilmiş olur. Seçilecek nesneler ardışık değilse ilk nesne fare ile işaretlendikten sonra klavyeden CTRL tuşuna basılı tutularak diğer nesneler fare ile tıklanır."
+    },
+    {
+      "qNum": 9,
+      "q": "Windows işletim sistemlerinde Windows XP’yi hangi versiyon\ntakip etmiştir?",
+      "opts": [
+        "Windows Vista",
+        "Windows Millenium Edition",
+        "Windows 2000",
+        "Windows 7",
+        "Windows 8"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 3 Windows 95’i takiben Windows 98, Windows Millenium Edition (ME), Windows 2000, Windows XP, Windows Vista, Windows 7 ve Windows 8 üretildi. Windows işletim sistemlerinin en son sürümü Windows 10’dur."
+    },
+    {
+      "qNum": 10,
+      "q": "Resim stilleri içerisinde aşağıdakilerden hangisi yer almaz?",
+      "opts": [
+        "Çerçeve",
+        "Kenarları eğilimli arka plan",
+        "Metal çerçeve",
+        "Gölge dikdörtgeni",
+        "Resim renk sayısı"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 10"
+    },
+    {
+      "qNum": 11,
+      "q": "Word programında belgede yapılan değişikliklerin kayıt altına\nalınması ve gösterilmesi için kullanılan seçenek\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Gözden Geçir",
+        "Kabul Et",
+        "Değişiklikleri İzle",
+        "Reddet",
+        "İzlemeyi Kilitle"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 11 Word 2016 programında belgede yapılan değişikliklerin kayıt altına alınması ve gösterilmesi için Değişiklikleri İzle seçeneği kullanılır"
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi bilgileri dosya, klasör ve sürücü adı\nverilen yapılar altında saklayan ve yazılım donanım iletişimini\nyöneten yazılımlardır?",
+      "opts": [
+        "Özel amaçlı yazılımlar",
+        "Genel amaçlı yazılımlar",
+        "Uygulama yazılımları",
+        "İşletim sistemi yazılımları",
+        "Veritabanı yazılımları"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 4 Windows işletim sistemindeki sürücülerin C harfinden başlanarak isimlendirildiği görülür. Klasör: Dosya:"
+    },
+    {
+      "qNum": 13,
+      "q": "=B4+B5+B6+B7 işleminin eş değeri aşağıdakilerden hangisidir?",
+      "opts": [
+        "=TOPLA(B4;B7)",
+        "=TOPLA(B4,B7)",
+        "=TOPLAMA(B4:B7)",
+        "=TOPLA(B4:B7)",
+        "=TOPLAMA(B4;B7)"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 14,
+      "q": "Donanım üzerindeki PnP (plug and play) işaretinin anlamı\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Konum ayarla",
+        "Aygıt ekle",
+        "Yazılımı güncelle",
+        "Varsayılanı kullan",
+        "Tak kullan"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 6 Windows’un takılan yeni donanımı otomatik olarak algılayıp gerekli dosyaları varsa kendiliğinden yükleyerek donanımı kullanıma hazır hale getirmesidir. Bu işlem Tak Kullan (PnP: plug and play) özellikli donanımlar için geçerlidir. Bu tür donanım üzerinde PnP işareti bulunur."
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi Excel programında kullanılan bir grafik\ntürü değildir?",
+      "opts": [
+        "Çizgi",
+        "Pasta",
+        "Alan",
+        "Yüzey",
+        "Denklem"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 14"
+    },
+    {
+      "qNum": 16,
+      "q": "(A25E) sayısının onluk tabana çevrimi aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "47658",
+        "42356",
+        "36052",
+        "31426",
+        "41566"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 1 (A25E)16= (Ex160)+ (5x161)+ (2x162)+(Ax163) (A25E)16= (14x160)+ (5x161)+(2x162)+ (10x163) (A25E)16= (14x1)+ (5x16)+(2x256)+(10x4096) (A25E)16= 41.566"
+    },
+    {
+      "qNum": 17,
+      "q": "Seçilen metindeki yazı tipi boyutu, biçimi ve yazı tipi gibi\nözelliklerinin başka bir metinde yapıştırılması aşağıdaki hangi\naraç ile yapılır?",
+      "opts": [
+        "Belge özellikleri",
+        "Biçim boyacısı",
+        "Biçimlendirmesi",
+        "Numaralandırma",
+        "Stiller"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 9"
+    },
+    {
+      "qNum": 18,
+      "q": "Word programında maddeleme işlemini iptal etmek için\naşağıdakilerden hangisi yapılmalıdır?",
+      "opts": [
+        "Enter tuşuna basılmalıdır.",
+        "Otomatik iptal edilir.",
+        "Kenarlık eklenilerek.",
+        "Esc tuşuna basılmalıdır.",
+        "Enter tuşuna iki defa basılmalıdır."
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 9 Maddeleme işlemini iptal etmek için iki defa Enter tuşuna basmak yeterlidir."
+    },
+    {
+      "qNum": 19,
+      "q": "Excel’de =ORTALAMA(B1:B5) işleminin açılımı aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "=(B1+B5)/2",
+        "=B1/B5",
+        "=B5/B1",
+        "=(B1+B2+B3+B4+B5)/2",
+        "=(B1+B2+B3+B4+B5)/5"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 13"
+    },
+    {
+      "qNum": 20,
+      "q": "Belirli bir kritere uyan verileri görüntülerken diğer verilerin\ngizlenmesini sağlamak için aşağıdaki işlemlerden hangisi\nyapılmaktadır?",
+      "opts": [
+        "Sıralama",
+        "Filtreleme",
+        "Ölçek belirleme",
+        "Koşullu biçimlendirme",
+        "Alan belirleme"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 14 Sıralama işlemi eldeki verilerin belirli bir kritere göre yeniden sıralanması için kullanılır. Sıralama işlemleri sütunlar ve satırlar üzerinde yapılabilir. Filtreleme işlemi temel olarak belirli bir kritere uyan verileri görüntülerken diğer verilerin gizlenmesini sağlamaktadır. Filtreleme işlemi ile uzun tablolar istenilen kriterlere göre kısaltılabilir. Bu sayede sadece işlem yapılacak veriler görüntülenerek yapılan işlemlerde zaman kaybı önlenir."
+    }
+  ]
+}

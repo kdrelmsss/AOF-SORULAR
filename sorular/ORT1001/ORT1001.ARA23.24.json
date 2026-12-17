@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2023-2024",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ORT1001.ARA23.24.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Word'de hazırlanan bir tablo ile ilgili olarak aşağıdakilerden\nhangisi yanlıştır?",
+      "opts": [
+        "Tablolar, satır ve sütunlardan oluşur.",
+        "Tablolar, verileri düzenli bir biçimde sunmak için kullanılan yapılardır.",
+        "Tablo içerisindeki veriler düz metin biçimine dönüştürülebilir.",
+        "Tasarım sekmesindeki tablolar grubunda yer alan tablo düğmesi ile tablo ekle menüsü görüntülenir.",
+        "Metin kolaylıkla tabloya dönüştürülebilir."
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 7 Ekle sekmesindeki tablolar grubunda yer alan tablo düğmesi ile tablo ekle menüsü görüntülenir."
+    },
+    {
+      "qNum": 2,
+      "q": "Bilgisayardaki seslerin çalışmasını ve bunların bilgisayar\nhoparlörüne gönderilmesini sağlayan donanım birimi\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Kamera",
+        "Yazıcı",
+        "Bluetooth",
+        "Ses kartı",
+        "Mikrofon"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 2"
+    },
+    {
+      "qNum": 3,
+      "q": "İki tabanlı sayı sisteminin kullanıldığı bilgisayar türü\naşağıdakilerden hangisidir?",
+      "opts": [
+        "Dijital bilgisayarlar",
+        "Mikrobilgisayarlar",
+        "Merkezî bilgisayarlar",
+        "Analog bilgisayarlar",
+        "Hibrid bilgisayarlar"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 1 Sayısal bilgisayarlar olarak da adlandırılan dijital bilgisayarlar işlem yaparken iki tabanlı sayı sistemini kullanır ve buna göre sonuç verir."
+    },
+    {
+      "qNum": 4,
+      "q": "I. Sekmeler ve komutlar olmak üzere iki ana bileşenden\noluşmaktadır.\nII. Üst sırada 10 temel sekme vardır.\nIII. Her sekme birbiriyle ilişkili ögeleri bir arada barındıran birkaç\ngruptan oluşur.\nMS Word'de yer alan şerit yapısı ile ilgili olarak yukarıdakilerden\nhangisi ya da hangileri doğrudur?",
+      "opts": [
+        "I ve II",
+        "Yalnız II",
+        "II ve III",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "ans": 2,
+      "aciklama": "Teknolojileri I nolojileri I testi için ayrılan kısmına işaretleyiniz."
+    },
+    {
+      "qNum": 5,
+      "q": "Word programında yapılan değişikliklerin otomatik olarak\nkaydedilmesi, değişen kısımların farklı renklerle\ngösterilmesi, kayıt altına alınması ve gösterilmesi için\naşağıdakilerden hangi sekme ve komutlar ile izleme başlatılır?",
+      "opts": [
+        "Giriş sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır.",
+        "Gözden Geçir sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Başvurular sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Giriş sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Gözden Geçir sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır."
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 7 Gözden Geçir sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır. Bu işlemin ardından yapılan tüm ekleme ve silme işlemleri izlemeye alınmaktadır."
+    },
+    {
+      "qNum": 6,
+      "q": "Türkiye' nin ilk yerli ve millî işletim sisteminin adı nedir?",
+      "opts": [
+        "Fedora",
+        "Red Hat",
+        "Pardus",
+        "Linux",
+        "Ubuntu"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 7,
+      "q": "Kullanıcının isteği dışında kendisine gelen elektronik postalar\n....................… olarak adlandırılmaktadır.\nCümlede boş bırakılan yere aşağıdakilerden hangisi\ngetirilmelidir?",
+      "opts": [
+        "solucan",
+        "spyware",
+        "spam",
+        "firmware",
+        "truva atı"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 8,
+      "q": "Metinler, sözcükler, rakamlar, sayılar, olaylar, resimler vb.\nşekilde gösterilen ham gerçeklikler aşağıdakilerden hangisidir?",
+      "opts": [
+        "Bilgelik",
+        "İşlemci",
+        "Veri",
+        "Bilgi",
+        "Enformasyon"
+      ],
+      "ans": 2,
+      "aciklama": "Unite: 1"
+    },
+    {
+      "qNum": 9,
+      "q": "Aşağıdaki Android işletim sisteminin bölümlerinden hangisi\nLinux temel kodlarını barındırmaktadır?",
+      "opts": [
+        "Çekirdek",
+        "Kütüphaneler",
+        "Uygulama Çatısı",
+        "Uygulama Katmanı",
+        "Android Runtime"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 3"
+    },
+    {
+      "qNum": 10,
+      "q": "Aşağıdakilerden hangisi kullanıcının haberi ve onayı olmadan\nsisteme yüklenerek yayılan, bilgi çalma veya rahatsız etmek için\nhazırlanmış kötü amaçlı yazılımlara örnek verilemez?",
+      "opts": [
+        "Casus yazılımlar",
+        "Norton",
+        "Çöp e-posta",
+        "Truva atı",
+        "Solucan"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Android işletim sisteminde doğrudan Java programlama dili ile\nyazılmış uygulamaları içeren bölüm aşağıdakilerden hangisidir?",
+      "opts": [
+        "Android Runtime",
+        "Uygulama Çatısı",
+        "Kütüphaneler",
+        "Çekirdek",
+        "Uygulama Katmanı"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 3 • Uygulama Katmanı: Android işletim sisteminde doğrudan Java programlama dili ile yazılmış uygulamaları içeren kısımdır."
+    },
+    {
+      "qNum": 12,
+      "q": "Aşağıdakilerden hangisi kullanıcıların mobil cihazları,\nbilgisayarları ve diğer elektronik cihazları arasında birkaç\nmetrelik mesafede iletişim kurabilmelerini sağlayan ağ sistemi\ntürüdür?",
+      "opts": [
+        "Kişisel alan ağı",
+        "Orta ölçekli ağ",
+        "Yüksek ölçekli ağ",
+        "Yerel alan ağı",
+        "Geniş alan ağı"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 1 Kişisel alan ağı (Personal Area Network-PAN), kullanıcıların mobil cihazları, bilgisayarları ve diğer elektronik cihazları arasında birkaç metrelik mesafede iletişim kurabilmelerini sağlayan ağdır."
+    },
+    {
+      "qNum": 13,
+      "q": "Word programında belgeye içindekiler tablosu eklemek için\nkullanılan sekme aşağıdakilerden hangisidir?",
+      "opts": [
+        "Başvurular",
+        "Ekle",
+        "Giriş",
+        "Düzen",
+        "Tasarım"
+      ],
+      "ans": 0,
+      "aciklama": "Unite: 7"
+    },
+    {
+      "qNum": 14,
+      "q": "Word 2021'de Dosya menüsünde yer alan Paylaş seçeneği\nkullanılarak aşağıdakilerden hangisi yapılamaz?",
+      "opts": [
+        "Belge e-posta olarak gönderilebilir.",
+        "Belgeye erişim kısıtlanabilir.",
+        "Belgeye erişim bağlantısı oluşturulabilir.",
+        "Belge başka kişilerle paylaşılabilir.",
+        "Belge blog yayını hâline getirilebilir."
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 15,
+      "q": "Aşağıdakilerden hangisi kelime işlemci programlarından biri\nolan LibreOffice Writer'ın temel özelliklerinden biri değildir?",
+      "opts": [
+        "Varsayılan “odt” dosya biçiminin yanı sıra “docx”, “r” gibi biçimleri destekler.",
+        "İki belgeyi karşılaştırabilir ve değişiklikleri izleyebilir.",
+        "HTML ve XHTML belgelerini düzenleyebilir.",
+        "Belgede imzalama ve şifreleme işlemlerini yapabilir.",
+        "Sadece pdf formatında dışa aktarım yapabilir."
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "İnternet tarayıcısında bağlanmak istenilen web sayfasının\nadresinin yazıldığı alan aşağıdakilerden hangisidir?",
+      "opts": [
+        "Hakkında",
+        "Tarayıcı geçmişi",
+        "Yeni sekme",
+        "Adres çubuğu",
+        "Gizli sekme"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 4"
+    },
+    {
+      "qNum": 17,
+      "q": "Aşağıdakilerden hangisi uygulama yazılımlarına örnek olamaz?",
+      "opts": [
+        "Google Dokümanlar",
+        "Ms Word",
+        "Adobe Illustrator",
+        "DropBox Paper",
+        "MacOs Monterey"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "MS Word'de klavye kullanılarak etkin alana ait alt menüyü\ngösteren tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "ALT",
+        "Shi + F10",
+        "Boşluk Çubuğu/Enter",
+        "F10 + Tab",
+        "F10 + Sol Ok - Sağ Ok"
+      ],
+      "ans": 1,
+      "aciklama": "Unite: 6 Shi + F10 :Etkin alana ait alt menüyü gösterir."
+    },
+    {
+      "qNum": 19,
+      "q": "Herhangi bir kelime işlemci programında oluşturulan belgelerin\nbaşka kelime işlemciler tarafından açılmasına olanak tanıyan\ndosya biçimi aşağıdakilerden hangisidir?",
+      "opts": [
+        "xps",
+        "xml",
+        "pdf",
+        "odt",
+        "docx"
+      ],
+      "ans": 3,
+      "aciklama": "Unite: 5"
+    },
+    {
+      "qNum": 20,
+      "q": "Word programında kopyalanan bir metnin veya nesnenin\nyapıştırılması için kullanılan kısayol tuş bileşeni aşağıdakilerden\nhangisidir?",
+      "opts": [
+        "CTRL+K",
+        "CTRL+C",
+        "CTRL+P",
+        "CTRL+T",
+        "CTRL+V"
+      ],
+      "ans": 4,
+      "aciklama": "Unite: 6"
+    }
+  ]
+}
