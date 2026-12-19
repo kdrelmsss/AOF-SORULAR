@@ -302,7 +302,7 @@
           "B": "Geniş alan ağları (WAN)",
           "C": "Metropol alan ağları (MAN)",
           "D": "Özel sanal ağlar (VPN)",
-          "E": "Eşdüzey (P2P) ağlar A"
+          "E": "Eşdüzey (P2P) ağlar"
         },
         "answer": "D"
       },
@@ -416,7 +416,7 @@
           "B": "VirtualBox",
           "C": "Pardus",
           "D": "Android",
-          "E": "macOS A"
+          "E": "macOS"
         },
         "answer": "B"
       },
@@ -536,7 +536,7 @@
           "B": "Optimizasyon",
           "C": "Süreklilik",
           "D": "Tutarlılık",
-          "E": "Güvenlik A"
+          "E": "Güvenlik"
         },
         "answer": "C"
       },
@@ -656,7 +656,7 @@
           "B": "iOS",
           "C": "Windows mobile",
           "D": "Symbian",
-          "E": "HarmonyOS A"
+          "E": "HarmonyOS"
         },
         "answer": "A"
       },
