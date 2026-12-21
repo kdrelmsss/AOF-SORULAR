@@ -1,0 +1,726 @@
+[
+  {
+    "source_file": "B111.ARA25-26.pdf",
+    "course": "TEMEL BİLGİ TEKNOLOJİLERİ",
+    "session": "2025-2026 GÜZ ARA - A",
+    "booklet": "A",
+    "total_questions": 60,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Bilgi ile sıkça karıştırılan ve hızlı tüketilen bir veri çözümlemesi çıktısı olan kavrama ne ad verilir?",
+        "options": {
+          "A": "Bilgi",
+          "B": "Veri",
+          "C": "Bilgelik",
+          "D": "Enformasyon",
+          "E": "Bilişim"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 2,
+        "question": "Bilginin geçici olarak tutulması görevini gören ve anahtar sözcüğü \"geçici işleme\" olan bellek türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Gizil bellek",
+          "B": "Bilişsel bellek",
+          "C": "Kısa süreli bellek",
+          "D": "Duyusal bellek",
+          "E": "Uzun süreli bellek"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 3,
+        "question": "Tanıtım amacıyla bir süreliğine ücretsiz olan ve süre dolduğunda kullanıma devam etmek için lisans hakkının satın alınması zorunlu olan yazılım türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Özgür yazılım",
+          "B": "Ücretsiz (freeware) yazılım",
+          "C": "Demo (shareware) yazılım",
+          "D": "Lisanslı yazılım",
+          "E": "Ön sürüm (Beta) yazılım"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 4,
+        "question": "Hipermetin (hypertext) ve hipermedya (hypermedia) denilen ve metin, ses, video, grafik ve benzeri ögelerin yalnızca tek başlarına ele alınmadığı ve çeşitli yönlendirme bağlantılarını içerdikleri hâliyle şekillenen sistem aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "UDP",
+          "B": "HTTP",
+          "C": "Sosyal Medya",
+          "D": "E-Posta",
+          "E": "World Wide Web EKNOLOJİLERİ A"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 5,
+        "question": "Yerel alan ağlarından (LAN) belirli ölçüde daha geniş olan, büyük iş yerlerinde, üniversitelerde veya devlet dairelerinin farklı şubeleri arasında ele alınan ağ türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Depolama alan ağları (SAN)",
+          "B": "Geniş alan ağları (WAN)",
+          "C": "Özel sanal ağlar (VPN)",
+          "D": "Metropol alan ağları (MAN)",
+          "E": "Eşdüzey (P2P) ağlar"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 6,
+        "question": "Bilgisayarı oluşturan fiziksel tüm parçalara ne ad verilir?",
+        "options": {
+          "A": "Yazılım",
+          "B": "Donanım",
+          "C": "Çevre birimi",
+          "D": "Sistem birimi",
+          "E": "Merkezî işlem birimi"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 7,
+        "question": "Ses dalgalarını elektriksel titreşimlere dönüştürerek ortamdaki sesleri ses kartı aracılığıyla bilgisayar ortamına aktaran girdi birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Çizici",
+          "B": "Hoparlör",
+          "C": "Projeksiyon cihazı",
+          "D": "Mikrofon",
+          "E": "Ekran kartı"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 8,
+        "question": "Fotokopi makinelerinde olduğu gibi kuru mürekkebin bulunduğu tonerin kâğıt üzerine aktarımı ile çıktıların alındığı, baskı kalitesi ve baskı hızı çok yüksek olan yazıcı türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "3D yazıcılar",
+          "B": "Mürekkep püskürtmeli yazıcılar",
+          "C": "Nokta vuruşlu yazıcılar",
+          "D": "Lazer yazıcılar",
+          "E": "Çiziciler"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 9,
+        "question": "Bilgisayarın omurgası olarak tanımlanan ve tüm donanım birimlerinin birbirleriyle veri iletişimini sağlayan sistem birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Güç bağlantı noktası",
+          "B": "Anakart",
+          "C": "Ekran kartı",
+          "D": "Merkezî işlem birimi",
+          "E": "Sabit disk"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 10,
+        "question": "Anlam ifade eden en küçük veri birimi olan ve 8 Bit'in bir araya gelmesiyle oluşan ölçü birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Bayt",
+          "B": "Bit",
+          "C": "Kilobayt",
+          "D": "Terabayt",
+          "E": "Petabayt"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 11,
+        "question": "Yazılımların sınıflandırıldığı iki temel kategori aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Sistem ve uygulama yazılımı",
+          "B": "Ofis ve medya yazılımı",
+          "C": "Donanım ve BIOS yazılımı",
+          "D": "İnternet ve ağ yazılımı",
+          "E": "İşletim sistemi ve sürücü yazılımı"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 12,
+        "question": "İşletim sisteminin donanım birimlerini kontrol ettiği kısım aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Grafik arayüzü",
+          "B": "Kullanıcı arayüzü",
+          "C": "Kabuk",
+          "D": "Hizmet yazılımı",
+          "E": "Çekirdek"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 13,
+        "question": "1991 yılında Linus Benedict Torvalds tarafından tasarlanmaya başlanan açık kaynak kodlu işletim sistemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Linux",
+          "B": "Windows",
+          "C": "macOS",
+          "D": "Android",
+          "E": "MS-DOS"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 14,
+        "question": "Bilgisayar sistemlerinde mevcut bulunan fiziksel donanımları kullanarak sanal makinelerin oluşturulması işlemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Sanallaştırma",
+          "B": "Kaynak yönetimi",
+          "C": "Dosya transferi",
+          "D": "Bellek yönetimi",
+          "E": "Grafik arayüzü"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 15,
+        "question": "Microsoft firmasının geliştirdiği Windows Pro işletim sistemi yüklü ve 64-bit işlemcili bilgisayarlarda kullanılan sanallaştırma yazılımı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "iOS",
+          "B": "Hyper-V",
+          "C": "VirtualBox",
+          "D": "MS-DOS",
+          "E": "VMware Workstation Player A"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 16,
+        "question": "Metin belgelerinin oluşturulup düzenlenmesine ve kaydedilip yazdırılmasına olanak tanıyan elektronik cihaz ya da yazılımlara ne ad verilir?",
+        "options": {
+          "A": "Yazılım geliştirme aracı",
+          "B": "Sunum aracı",
+          "C": "Kelime işlemci",
+          "D": "Sanallaştırma aracı",
+          "E": "Hesap tablosu"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 17,
+        "question": "Microsoft Word’te Gezinti Bölmesi olarak adlandırılan ve belgeye genel bir bakış sağlayan başlıkları bir arada görme işlevinin, Google Docs’taki karşılığı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kontrol listesi",
+          "B": "Paragraf boşluğu",
+          "C": "Doküman sekmeleri",
+          "D": "Bağlı nesneler",
+          "E": "Giriş araçları"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 18,
+        "question": "Microsoft Word uygulamasında belge metninin arka planında ve tüm sayfalarda yer alan, yazara veya kuruma özel tanımlayıcı metin veya resimlere ne ad verilir?",
+        "options": {
+          "A": "Dipnot",
+          "B": "Altbilgi",
+          "C": "Yer işareti",
+          "D": "Tema",
+          "E": "Filigran"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 19,
+        "question": "Microsoft Word uygulamasında yapılan bir işlemi geri alma işlevini gerçekleştiren klavye kısayolu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CTRL+Y",
+          "B": "CTRL+Z",
+          "C": "CTRL+F",
+          "D": "CTRL+K",
+          "E": "CTRL+P"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 20,
+        "question": "Bir Word belgesi açıldığında kaç farklı bölümden oluştuğunu anlamaya yarayan ve Giriş sekmesi Paragraf menü grubunda yer alan düğme aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Girintiyi azalt",
+          "B": "Çok düzeyli liste",
+          "C": "Kenarlıklar",
+          "D": "Hizalama",
+          "E": "Tümünü göster"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 21,
+        "question": "Ackoff tarafından 1989 yılında tanımlanan bilgi hiyerarşisinin dört temel unsuru aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Veri, enformasyon, bilgi, bilgelik",
+          "B": "Veri, bilgi, bilişim, enformasyon",
+          "C": "Bilgelik, yapay zeka, enformasyon, veri",
+          "D": "Makine öğrenmesi, bilgi, bilgelik, bilişim",
+          "E": "Bilişim, veri, bilgi, bilgelik"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 22,
+        "question": "------- bir bilgisayarın işlevsel çalışmasını sağlayan komut temelli işlemlerle oluşturulan programların bütünüdür. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Bilişim",
+          "B": "Donanım",
+          "C": "Bilgi",
+          "D": "Veri Tabanı",
+          "E": "Yazılım"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 23,
+        "question": "Geliştiricilerin yazılımın eksikliklerini belirlemek amacıyla bir süre kullanıma sürdüğü yazılım türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Lisanslı yazılım",
+          "B": "Ücretsiz (freeware) yazılım",
+          "C": "Ön sürüm (Beta) yazılım",
+          "D": "Özgür yazılım",
+          "E": "Demo (shareware) yazılım"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 24,
+        "question": "Aşağıdakilerden hangisi ağ cihazlarını görüntüleyip yönetmeye yarayan yönetim protokollerinden biridir?",
+        "options": {
+          "A": "SNMP (Basit Ağ Yönetim Protokolü)",
+          "B": "SSL (Güvenli Soket Katmanı)",
+          "C": "SFTP (Güvenli Dosya Transferi Protokolü)",
+          "D": "IRC (İnternet Aktarmalı Sohbet)",
+          "E": "IP (İnternet Protokolü)"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 25,
+        "question": "Yerel internet servis sağlayıcı ile kurumsal yerel ağlar arasında güvenli bir tünel üzerinden veri iletimi gerçekleştirerek çalışan ağ türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Depolama alan ağları (SAN)",
+          "B": "Geniş alan ağları (WAN)",
+          "C": "Metropol alan ağları (MAN)",
+          "D": "Özel sanal ağlar (VPN)",
+          "E": "Eşdüzey (P2P) ağlar"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 26,
+        "question": "Bilgisayar sistemlerinde veri iletmek veya komut girmek amacıyla kullanılan, klavye ve fare gibi parçaları içeren donanım birimleri aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Yazılım birimleri",
+          "B": "Girdi birimleri",
+          "C": "Çıktı birimleri",
+          "D": "Sistem birimleri",
+          "E": "Depolama birimleri"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 27,
+        "question": "Bir belge üzerindeki resim, yazı, çizim veya nesnenin görüntüsünün bilgisayar ortamına aktarılması için kullanılan girdi birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Optik okuyucu",
+          "B": "Joystick",
+          "C": "Barkod okuyucu",
+          "D": "Tarayıcı",
+          "E": "Web kamerası"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 28,
+        "question": "Karbonlu kâğıtlar kullanılarak birden fazla nüshalı çıktıların tek seferde alınabildiği, iğneli veya iğne vuruşlu yazıcı olarak da adlandırılan yazıcı türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Çok fonksiyonlu yazıcı",
+          "B": "Nokta vuruşlu yazıcılar",
+          "C": "Lazer yazıcılar",
+          "D": "Mürekkep püskürtmeli yazıcılar",
+          "E": "3D yazıcılar"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 29,
+        "question": "Bu soru iptal edilmiştir.",
+        "options": {},
+        "answer": "İ"
+      },
+      {
+        "number": 30,
+        "question": "Bilgisayarlarda, merkezi işlem biriminin işlemleri yaparken verileri geçici olarak sakladığı alanı sağlayan sistem birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "HDD",
+          "B": "SSD",
+          "C": "CPU",
+          "D": "RAM",
+          "E": "Flash bellek"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 31,
+        "question": "Donanım kaynaklarını yöneten ve donanımların kullanıcıların istediği amaç doğrultusunda işlemleri yapmasını sağlayan yazılımlar aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kelime işlemciler",
+          "B": "Hizmet yazılımları",
+          "C": "Uygulama yazılımları",
+          "D": "Optik sürücüler",
+          "E": "İşletim sistemleri"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 32,
+        "question": "İşletim sisteminin genel olarak barındırdığı iki farklı kısımdan biri olan ve kullanıcıların işlemleri gerçekleştirmek için kullandıkları arayüz aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Kabuk",
+          "B": "BIOS",
+          "C": "Çekirdek",
+          "D": "Komut istemi",
+          "E": "Yonga seti"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 33,
+        "question": "-------, bilgisayar sistemlerine genellikle zarar vermek amacıyla programcılar tarafından geliştirilen yazılımlardır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+        "options": {
+          "A": "Uygulama yazılımı",
+          "B": "Aygıt sürücüsü",
+          "C": "İşletim sistemi",
+          "D": "Hizmet yazılımı",
+          "E": "Virüs"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 34,
+        "question": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) bünyesinde geliştirilen Linux temelli özgür ve açık kaynak kodlu millî işletim sistemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Fedora",
+          "B": "Ubuntu",
+          "C": "Pardus",
+          "D": "Mint",
+          "E": "Kali Linux"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 35,
+        "question": "Aşağıdakilerden hangisi sanal makine oluşturmak için kullanılan sanallaştırma yazılımlarından biridir?",
+        "options": {
+          "A": "MS-DOS",
+          "B": "VirtualBox",
+          "C": "Pardus",
+          "D": "Android",
+          "E": "macOS"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 36,
+        "question": "Kişisel bilgisayarların yaygınlaşmasıyla yazma görevi odaklı yazılımların yerini aldığı donanım aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Monitörler",
+          "B": "Teleksler",
+          "C": "Daktilolar",
+          "D": "Tarayıcılar",
+          "E": "Hesap makineleri"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 37,
+        "question": "Microsoft Word yazılımında Giriş sekmesinde yer alan ve metinlere yönelik yazı tipi/boyutu ayarlama, vurgulama işlemleri, maddeleştirme, numaralandırma ve hizalama işlemlerini gerçekleştiren menü grupları aşağıdakilerden hangileridir?",
+        "options": {
+          "A": "Pano ve Ekle",
+          "B": "Düzenleme ve Eklentiler",
+          "C": "Stiller ve Düzenleme",
+          "D": "Sayfalar ve Eklentiler",
+          "E": "Yazı Tipi ve Paragraf"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 38,
+        "question": "Metnin standart ilerleyişini ve akışını bozmadan belirli bir metin için ek açıklamalar yapmak veya yönlendirme eklemek amacıyla yazım alanı dışında kullanılan, numaralandırılmış yazım tarzı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Üstbilgi",
+          "B": "Dipnot",
+          "C": "Alıntı (Atıf)",
+          "D": "Paragraf aralığı",
+          "E": "Durum çubuğu"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 39,
+        "question": "Microsoft Word uygulamasında belgede bir metin arama işlevini gerçekleştiren klavye kısayolu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CTRL+Y",
+          "B": "CTRL+K",
+          "C": "CTRL+F",
+          "D": "CTRL+Z",
+          "E": "CTRL+P"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 40,
+        "question": "Sayfa kenar boşlukları, yönlendirme, boyut ve sütun ayarlarının yapıldığı Microsoft Word sekmesi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Tasarım sekmesi",
+          "B": "Görünüm sekmesi",
+          "C": "Giriş sekmesi",
+          "D": "Düzen sekmesi",
+          "E": "Başvurular sekmesi"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 41,
+        "question": "Geleneksel yöntemlerle işlenmesi ve çözümlenmesi zor olan yüksek hacimli veri kümesine ne ad verilir?",
+        "options": {
+          "A": "Bilgi",
+          "B": "Büyük veri",
+          "C": "Enformasyon",
+          "D": "Semantik bellek",
+          "E": "Ham öge"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 42,
+        "question": "Bilgiyi deneyimsel kılarak yerinde ve zamanında kullanmayla yakından ilişkili olan ve yüksek bir olgunlaşmayı ifade eden bilgi hiyerarşisi ögesi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Veri",
+          "B": "Enformasyon",
+          "C": "Büyük veri",
+          "D": "Bilişim",
+          "E": "Bilgelik"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 43,
+        "question": "Kaynak kodlarını dışarıya tamamen açan, geliştirme ve geliştirildiği hâliyle isim hakkı gözetmeksizin toplum yararına paylaşılmasına izin veren yazılım türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Lisanslı yazılım",
+          "B": "Kapalı kaynak kodlu yazılım",
+          "C": "Demo (shareware) yazılım",
+          "D": "Ön sürüm (Beta) yazılım",
+          "E": "Özgür yazılım"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 44,
+        "question": "Sunucu ve tarayıcının iletişime geçmesine olanak tanıyan temel protokol aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "SFTP (güvenli dosya transferi protokolü)",
+          "B": "SNMP (basit ağ yönetim protokolü)",
+          "C": "HTTP (hiper metin transfer protokolü)",
+          "D": "UDP (kullanıcı veri bloğu iletişim kuralları)",
+          "E": "TCP (transmisyon kontrol protokolü)"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 45,
+        "question": "Aşağıdakilerden hangisi veri tabanlarını işlevsel olarak kullanmak için dikkat edilmesi gereken temalardan biri değildir?",
+        "options": {
+          "A": "Güncellik",
+          "B": "Optimizasyon",
+          "C": "Süreklilik",
+          "D": "Tutarlılık",
+          "E": "Güvenlik"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 46,
+        "question": "Bilgisayara veri girişi yapabilmek için kullanılan, üzerinde harf, rakam, noktalama işareti ve sembol gibi karakterler bulunan temel donanım birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Işıklı kalem",
+          "B": "Klavye",
+          "C": "Mikrofon",
+          "D": "Fare",
+          "E": "Tarayıcı"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 47,
+        "question": "Bilgisayarlarda üretilen verilerin kullanıcılara iletilmesinde yararlanılan, ekran, yazıcı, hoparlör gibi donanım birimleri aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Girdi birimleri",
+          "B": "Taşınabilir birimler",
+          "C": "Sistem birimleri",
+          "D": "Çıktı birimleri",
+          "E": "Dahili birimler"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 48,
+        "question": "Bilgisayarlarda kontrol, aritmetik ve mantık işlemlerini yaparak bilgisayar sistemini yöneten ve girdi birimlerinden gelen verilerin çözümlenmesini sağlayan en önemli donanım birimi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Ekran Kartı",
+          "B": "Anakart",
+          "C": "Ana Bellek",
+          "D": "Güç Kaynağı",
+          "E": "Merkezî İşlem Birimi"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 49,
+        "question": "Anakart üzerinde sabit bulunan, üzerinde bulunan bilgilerin silinemediği, değiştirilemediği ve sadece okunduğu kalıcı bellek türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "ROM",
+          "B": "RAM",
+          "C": "Ön bellek",
+          "D": "Sabit disk",
+          "E": "Flash bellek"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 50,
+        "question": "Masaüstü veya dizüstü bilgisayarlardan daha güçlü donanımsal özelliklere sahip olan ve ağ üzerinden birden çok kullanıcının erişerek işlem yapabildiği özel bilgisayar türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Sunucu",
+          "B": "Transistör",
+          "C": "Tablet",
+          "D": "Dizüstü",
+          "E": "Netbook"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 51,
+        "question": "Fiziksel tüm parçaların kullanıcı amaçları doğrultusunda gerekli işlemleri yapabilmesine olanak tanıyan programlar aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Mikrodenetleyici",
+          "B": "Donanım",
+          "C": "Dijital cihaz",
+          "D": "Yazılım",
+          "E": "Yarı iletken malzeme"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 52,
+        "question": "Bilgisayarın açılışı sırasında yürütülmesi gereken işlemleri gerçekleştiren ve donanım ayarlarını kontrol eden yazılım aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "BIOS",
+          "B": "Çekirdek",
+          "C": "Kabuk",
+          "D": "Uygulama yazılımı",
+          "E": "Komut satırı arayüzü"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 53,
+        "question": "İşletim sistemi çekirdeği ile donanım birimi arasındaki iletişimi sağlayan yapı aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Uygulama yazılımı",
+          "B": "Virüs",
+          "C": "Mikro kod",
+          "D": "Aygıt sürücüsü",
+          "E": "Hizmet yazılımı"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 54,
+        "question": "Yazılımı oluşturan kaynak kodların kullanıcılarla ücretsiz paylaşıldığı, kaynak kodlar üzerinde değişiklik yapılabilmesine izin verilen ve Genel Kamu Lisansı (GPL) ile koruma altına alınan yazılım türü aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Ticari işletim sistemi",
+          "B": "Uygulama yazılımı",
+          "C": "Açık kaynak kodlu yazılım",
+          "D": "Hizmet yazılımı",
+          "E": "Kapalı kaynak kodlu yazılım"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 55,
+        "question": "2024 Kasım ayına ait Statcounter verilerine göre dünya genelinde mobil işletim sistemi pazar payı en yüksek olan işletim sistemi aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Android",
+          "B": "iOS",
+          "C": "Windows mobile",
+          "D": "Symbian",
+          "E": "HarmonyOS"
+        },
+        "answer": "A"
+      },
+      {
+        "number": 56,
+        "question": "Kelime işlemcilerde farklı işlevlere sahip sekmeleri içeren üst erişim yapısına ne ad verilir?",
+        "options": {
+          "A": "Sekme",
+          "B": "Şerit",
+          "C": "Alt menü",
+          "D": "Ek pencere",
+          "E": "Düğme"
+        },
+        "answer": "B"
+      },
+      {
+        "number": 57,
+        "question": "Microsoft Word’de İçindekiler tablosu oluşturma, dipnot ekleme ve kaynakça hazırlama işlemlerinin gerçekleştirildiği sekme aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "Düzen",
+          "B": "Ekle",
+          "C": "Başvurular",
+          "D": "Tasarım",
+          "E": "Giriş"
+        },
+        "answer": "C"
+      },
+      {
+        "number": 58,
+        "question": "I. Yazı Tipi II. Tablolar III.Paragraf IV.Stiller Yukarıdakilerden hangileri doğrudan metinlerle ilişkili uygulamalardandır?",
+        "options": {
+          "A": "I ve II",
+          "B": "II ve IV",
+          "C": "I, II ve III",
+          "D": "I,III ve IV",
+          "E": "II, III ve IV"
+        },
+        "answer": "D"
+      },
+      {
+        "number": 59,
+        "question": "Microsoft Word uygulamasında belgedeki bir ögeyi kopyalamak için kullanılan klavye kısayolu aşağıdakilerden hangisidir?",
+        "options": {
+          "A": "CTRL+P",
+          "B": "CTRL+K",
+          "C": "CTRL+Y",
+          "D": "CTRL+Z",
+          "E": "CTRL+C"
+        },
+        "answer": "E"
+      },
+      {
+        "number": 60,
+        "question": "Bir konuya başka bir eserdeki içerikten bahsedilerek gerçekleşen değinme biçimlerinin her birine ne ad verilir?",
+        "options": {
+          "A": "Alıntı (Atıf)",
+          "B": "Alt bilgi",
+          "C": "Üstbilgi",
+          "D": "Paragraf aralığı",
+          "E": "Durum çubuğu"
+        },
+        "answer": "A"
+      }
+    ],
+    "answer_key_note": "60.(cid:1)Sorunun cevabı A olarak güncellenmiştir. Tarih: 12.12.2025"
+  }
+]
