@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "soru": "Aşağıdakilerden hangisi veri işlemenin evreleri arasında yer almaz?",
+    "secenekler": {
+      "A": "Mantıksal veri işleme",
+      "B": "El yordamıyla veri işleme",
+      "C": "Mekanik veri işleme",
+      "D": "Elektromekanik veri işleme",
+      "E": "Elektronik veri işleme"
+    },
+    "cevap": "A"
+  },
+  {
+    "id": 2,
+    "soru": "Aşağıdakilerden hangisi bütün donanım birimlerinin doğrudan veya dolaylı olarak üzerine bağlandığı elektronik karttır?",
+    "secenekler": {
+      "A": "Monitör",
+      "B": "Anakart",
+      "C": "Klavye",
+      "D": "Sabit disk",
+      "E": "RAM bellekler"
+    },
+    "cevap": "B"
+  },
+  {
+    "id": 3,
+    "soru": "\"Olası problemleri görebilme, değerlendirebilme, doğru yanlış ayrımını yapabilme yeteneği\" olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Bilgi",
+      "B": "Enformasyon",
+      "C": "Bilgelik",
+      "D": "Veri",
+      "E": "Veritabanı"
+    },
+    "cevap": "C"
+  },
+  {
+    "id": 4,
+    "soru": "Word programında belgeye dipnot eklemek için kullanılan komut hangi sekmede yer alır?",
+    "secenekler": {
+      "A": "Tasarım",
+      "B": "Başvurular",
+      "C": "Giriş",
+      "D": "Ekle",
+      "E": "Düzen"
+    },
+    "cevap": "B"
+  },
+  {
+    "id": 5,
+    "soru": "Klavye üzerindeki harflerin dizilimine göre belirlenen klavye türleri aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "secenekler": {
+      "A": "A ve Z klavyeler",
+      "B": "C ve B klavyeler",
+      "C": "Q ve F klavyeler",
+      "D": "J ve P klavyeler",
+      "E": "T ve O klavyeler"
+    },
+    "cevap": "C"
+  },
+  {
+    "id": 6,
+    "soru": "Aşağıdakilerden hangisi bir işletim sistemi değildir?",
+    "secenekler": {
+      "A": "Windows",
+      "B": "Linux",
+      "C": "Pardus",
+      "D": "MacOS",
+      "E": "ENIAC"
+    },
+    "cevap": "E"
+  },
+  {
+    "id": 7,
+    "soru": "Kullanıcı hareketlerinin takip edilmemesi ve gizli kalmasının istenildiği durumlarda kullanılan tarayıcı özelliği hangisidir?",
+    "secenekler": {
+      "A": "Gizli sekme",
+      "B": "Web geçmişi",
+      "C": "Görünüm",
+      "D": "Araçlar",
+      "E": "Yeni sekme"
+    },
+    "cevap": "A"
+  },
+  {
+    "id": 8,
+    "soru": "Word 2021'de Dosya menüsünde yer alan Paylaş seçeneği kullanılarak aşağıdakilerden hangisi yapılamaz?",
+    "secenekler": {
+      "A": "Belge xps olarak gönderilebilir.",
+      "B": "Belge web tarayıcısında görüntülenebilecek hâle getirilebilir.",
+      "C": "Belgeye düzenleme kısıtı getirilebilir.",
+      "D": "Belge pdf olarak gönderilebilir.",
+      "E": "Belge internet faksı olarak gönderilebilir."
+    },
+    "cevap": "C"
+  },
+  {
+    "id": 9,
+    "soru": "\"Açık belge metni\" olarak adlandırılan ve kelime işlemcilere standart dosya biçimi sunan kavram aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "odt",
+      "B": "pdf",
+      "C": "xps",
+      "D": "xml",
+      "E": "docx"
+    },
+    "cevap": "A"
+  },
+  {
+    "id": 10,
+    "soru": "Aşağıdakilerden hangisinde delikli kartlar kullanılarak veri işleme yapılmıştır?",
+    "secenekler": {
+      "A": "Mantıksal veri işleme",
+      "B": "Elektromekanik veri işleme",
+      "C": "Elektronik veri işleme",
+      "D": "El yordamıyla veri işleme",
+      "E": "Mekanik veri işleme"
+    },
+    "cevap": "B"
+  },
+  {
+    "id": 11,
+    "soru": "Word programı penceresinde görünüm düğmeleri kullanılarak aşağıdakilerden hangisi yapılabilir?",
+    "secenekler": {
+      "A": "Belge, okuma modunda görüntülenebilir.",
+      "B": "Düzenleme alanı kaydırılabilir.",
+      "C": "Belge, birden çok sayfa hâlinde görüntülenebilir.",
+      "D": "Belge yazdırılabilir.",
+      "E": "Düzenleme alanı yakınlaştırılabilir."
+    },
+    "cevap": "A"
+  },
+  {
+    "id": 12,
+    "soru": "Word programında sayfalara kenarlık eklemek için kullanılan komut hangi sekmede yer alır?",
+    "secenekler": {
+      "A": "Giriş",
+      "B": "Ekle",
+      "C": "Başvurular",
+      "D": "Görünüm",
+      "E": "Tasarım"
+    },
+    "cevap": "E"
+  },
+  {
+    "id": 13,
+    "soru": "Word programında oluşturulan belgeyi kaydetmek için kullanılan kısa yol tuş bileşeni aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "CTRL+Z",
+      "B": "CTRL+K",
+      "C": "CTRL+D",
+      "D": "CTRL+S",
+      "E": "CTRL+C"
+    },
+    "cevap": "D"
+  },
+  {
+    "id": 14,
+    "soru": "Kaydediciler (registers) verileri depolarken aşağıdaki sayı sistemlerinden hangisini kullanırlar?",
+    "secenekler": {
+      "A": "Decimal",
+      "B": "Quinary",
+      "C": "Binary",
+      "D": "Hexadecimal",
+      "E": "Octal"
+    },
+    "cevap": "C"
+  },
+  {
+    "id": 15,
+    "soru": "Aşağıdaki Android işletim sisteminin bölümlerinden hangisi Linux temel kodlarını barındırmaktadır?",
+    "secenekler": {
+      "A": "Çekirdek",
+      "B": "Android Runtime",
+      "C": "Kütüphaneler",
+      "D": "Uygulama Çatısı",
+      "E": "Uygulama Katmanı"
+    },
+    "cevap": "A"
+  },
+  {
+    "id": 16,
+    "soru": "Aşağıdakilerden hangisi bir web tarayıcısı değildir?",
+    "secenekler": {
+      "A": "Safari",
+      "B": "Mozilla Firefox",
+      "C": "Yandex",
+      "D": "Microsoft Defender",
+      "E": "Microsoft Edge"
+    },
+    "cevap": "D"
+  },
+  {
+    "id": 17,
+    "soru": "Word programında belgeye filigran eklemek için kullanılan sekme aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Giriş",
+      "B": "Çiz",
+      "C": "Ekle",
+      "D": "Tasarım",
+      "E": "Düzen"
+    },
+    "cevap": "D"
+  },
+  {
+    "id": 18,
+    "soru": "Aşağıdakilerden hangisi Apple iOS İşletim Sistemi katmanı değildir?",
+    "secenekler": {
+      "A": "Uygulama Katmanı",
+      "B": "Core OS Katmanı",
+      "C": "Core Servis Katmanı",
+      "D": "Medya Katmanı",
+      "E": "Cocoa Touch Katmanı"
+    },
+    "cevap": "A"
+  },
+  {
+    "id": 19,
+    "soru": "Word programında tema, filigran ve sayfa rengi komutları aşağıdaki sekmelerin hangisinde yer alır?",
+    "secenekler": {
+      "A": "Giriş",
+      "B": "Ekle",
+      "C": "Çiz",
+      "D": "Düzen",
+      "E": "Tasarım"
+    },
+    "cevap": "E"
+  },
+  {
+    "id": 20,
+    "soru": "Bilgisayar sistemindeki sabit diskin ön yükleme (Master Boot Record – MBR) bölümüne yazılarak çalışan virüs aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Solucan",
+      "B": "Makro virüsleri",
+      "C": "Casus yazılım",
+      "D": "Ön yükleme virüsü",
+      "E": "Trojan"
+    },
+    "cevap": "D"
+  }
+]
