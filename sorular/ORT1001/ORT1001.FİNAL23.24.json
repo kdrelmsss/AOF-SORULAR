@@ -1,0 +1,250 @@
+{
+  "course_code": "ORT1001",
+  "course_name": "Temel Bilgi Teknolojileri I",
+  "year": "2023-2024",
+  "exam_type": "Final (Dönem Sonu)",
+  "booklet": "A",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Özgür, açık kaynak kodlu ve ücretsiz dağıtılan işletim sistemi\nailesi hangisidir?",
+      "options": {
+        "A": "Windows NT",
+        "B": "Linux",
+        "C": "Windows XP",
+        "D": "MacOS Ventura",
+        "E": "Windows 11"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 2,
+      "question": "Aşağıdakilerden hangisi öğrenen perspektifinden mobil\nöğrenmenin faydalarından biri değildir?",
+      "options": {
+        "A": "Öğrenme performansını iyileştirme",
+        "B": "Yerleşik öğrenme sağlama",
+        "C": "Otantik öğrenme sağlama",
+        "D": "Öğrenme deneyimini iyileştirme",
+        "E": "İş yüklerini artırma"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 3,
+      "question": "Aşağıdakilerden hangisi ikinci kuşak bilgisayarların temel\nözellikleri arasında yer alır?",
+      "options": {
+        "A": "Mikroişlemciler",
+        "B": "Delikli kartlar",
+        "C": "Vakumlu tüpler",
+        "D": "Entegre devreler",
+        "E": "Transistörler"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 4,
+      "question": "Excel çalışma kitabında A5 hücresine girilen verilerin “Tarih ve\nSaat” biçiminde ayarlanması istenmektedir. A5 hücresine girilen\nverilerin “Tarih ve Saat” formatında olmasını sağlamak için\naşağıdakilerden hangisi kullanılmalıdır?",
+      "options": {
+        "A": "Hücre Tanımlama",
+        "B": "Hücre Biçimlendirme",
+        "C": "Hücre Birleştirme",
+        "D": "Hücre Hizalama",
+        "E": "Hücre Dolgusu"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 5,
+      "question": "Mesajın aynı formaa başka bir adrese ya da adreslere\ngönderilebildiği ancak bu alana yazılan adreslerin gizli tutulduğu\nve alıcılar tarafından görülemediği e-posta alanı aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Başlık/Konu",
+        "B": "Gizli Karbon Kopya",
+        "C": "Alıcı",
+        "D": "Mesaj/İleti Gövdesi",
+        "E": "Gönderen/Kimden"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 6,
+      "question": "I. Dot Pitch\nII. Çözünürlük\nIII. Tazeleme hızı\nYukarıdakilerden hangisi ya da hangileri görüntü kalitesi\nüzerinde etkisi olan seçenekler arasında yer alır?",
+      "options": {
+        "A": "I, II ve III",
+        "B": "I ve III",
+        "C": "Yalnız I",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 7,
+      "question": "Aşağıdakilerden hangisi çevrim içi ders çalışma araçlarının genel\nözelliklerinden biri değildir?",
+      "options": {
+        "A": "Bireyler kendi geliştirdikleri araç ve uygulamaları paylaşabilmektedir.",
+        "B": "Akran öğrenmeyi sağlayıcı etkinlikleri desteklemektedir.",
+        "C": "Öğrenenlerin dijital ve web teknolojilere karşı düşkünlüklerini artırmaktadır.",
+        "D": "Öğrenenlere kendi hızında öğrenme ortamı sunmaktadır.",
+        "E": "Öğrenenlerin kendi çalışma disiplinlerine uygun esnek ve bağımsız çalışma ortamı sunmaktadır."
+      },
+      "answer": "C"
+    },
+    {
+      "number": 8,
+      "question": "Excel programı ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Hesap tablo programı olarak adlandırılmaktadır.",
+        "B": "Word programında yer alan tüm tablo biçimlendirme işlemleri Excel programından farklıdır.",
+        "C": "Tablo satır ve sütunlardan oluşmaktadır.",
+        "D": "Satır ve sütunların kesiştiği her bir alan hücre olarak adlandırılmaktadır.",
+        "E": "Hücreler içerisine yazılacak formüller ile birçok hesaplama işlemi yapılabilmektedir."
+      },
+      "answer": "B"
+    },
+    {
+      "number": 9,
+      "question": "32 kişilik sınıf listesinde derse katılım, ödev notu, vize sınavı ve\nfinal sınavı notlarının her birinde 85 üzerinde kaç not olduğunun\nsayısı hangi fonksiyon ile belirlenebilir?",
+      "options": {
+        "A": "EĞER",
+        "B": "MİN",
+        "C": "MAK",
+        "D": "ORTALAMA",
+        "E": "EĞERSAY"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 10,
+      "question": "Excel'de hücre aralığını belirtmek için kullanılan işaret\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": ")",
+        "B": ";",
+        "C": ".",
+        "D": "(",
+        "E": ":"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 11,
+      "question": "Açık ve uzaktan öğretim faaliyetlerinin yönetildiği, internet\nüzerinden erişilen ve neredeyse tüm öğretim süreçlerinin\nyönetildiği yazılımlara ne denir?",
+      "options": {
+        "A": "E- kitaplar",
+        "B": "Bilgi işlem merkezi",
+        "C": "Öğrenim yönetim sistemleri",
+        "D": "Açıköğretim sistemi",
+        "E": "Canlı sınıf yazılımları"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 12,
+      "question": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemi'nin eş\nzamanlı modülleri arasında yer alır?",
+      "options": {
+        "A": "Beyaz tahta aracı",
+        "B": "Duyuru modülü",
+        "C": "Dâhilî mesajlaşma modülü",
+        "D": "Tartışma forumu",
+        "E": "Porolyo modülü"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 13,
+      "question": "Öğretim Yönetim Sistemi'nde (ÖYS) öğrenen ve eğitimcinin aynı\nanda bağlanıp ders işleyebileceği modül aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Duyuru modülü",
+        "B": "Anlık mesajlaşma modülü",
+        "C": "Dosya paylaşım modülü",
+        "D": "Canlı ders modülü",
+        "E": "Porolyo modülü"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 14,
+      "question": "Galerisinde hazır kitap şablonları bulunduran ve elektronik\nkitapların kolay bir şekilde tasarlanmasına imkân tanıyan kelime\nişlemci programı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "LibreOffice",
+        "B": "Microsoft Word",
+        "C": "iWork Pages",
+        "D": "Google Docs",
+        "E": "Apache OpenOffice"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 15,
+      "question": "Aşağıdakilerden hangisi bireyler tarafından sıklıkla kullanılan\nmobil öğrenme teknolojilerinden biri değildir?",
+      "options": {
+        "A": "Dijital sözlükler",
+        "B": "Akıllı telefonlar",
+        "C": "Sanal gerçeklik",
+        "D": "Küçük tabletler",
+        "E": "Görüntü/ses kaydediciler"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 16,
+      "question": "Word programında sayfa arka plan rengini değiştirmeyi\nsağlayan komut hangi sekmede yer alır?",
+      "options": {
+        "A": "Başvurular",
+        "B": "Görünüm",
+        "C": "Giriş",
+        "D": "Tasarım",
+        "E": "Düzen"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 17,
+      "question": "Aşağıdakilerden hangisi kendi öğrenme sürecini yapılandırmak\nisteyen bireylerin kolayca erişebileceği, ders içeriği\noluşturabileceği, çeşitli öğrenme aktiviteleri yoluyla iş birlikleri\nveya tartışmalara katılabileceği, iletişim kurabileceği, sosyal\nmedya araçlarını eğitim süreçlerine dâhil eden yapının adıdır?",
+      "options": {
+        "A": "Çevrimiçi Ders Çalışma Araçları",
+        "B": "Videolar",
+        "C": "Çevrimiçi Dersler",
+        "D": "Kitlesel Açık Çevrimiçi Kurslar (MOOC)",
+        "E": "Açık Eğitim Kaynakları"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 18,
+      "question": "Genel olarak iletim yöntem veya ortamını (medya) içeren ve\niletilerin sözlü, sözsüz, durağan ya da hareketli görseller\nbiçimlerinde aktarıldığı iletişim ögesi aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Kanal",
+        "B": "Geri bildirim",
+        "C": "Mesaj",
+        "D": "İletişim engelleri",
+        "E": "Kaynak"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 19,
+      "question": "Aşağıdakilerden hangisi Truva atının özelliklerinden biri\ndeğildir?",
+      "options": {
+        "A": "Bilgisayarın hızlı çalışmasına yol açarak enerji tüketimini artırır ve donanımına zarar verir.",
+        "B": "Zamana veya eyleme bağlı olarak çalışan virüs türüdür.",
+        "C": "Truva atları, sistemine bulaştıkları kullanıcının kişisel bilgilerine erişmek amacıyla kullanılmaktadır.",
+        "D": "Truva atı virüsleri aslında bir dosya sistemi virüsüdür.",
+        "E": "Kullanıcıya cazip bir program şeklinde sunularak veya asıl programların kopyaları içine gizlenerek sisteme bulaşmaktadırlar."
+      },
+      "answer": "A"
+    },
+    {
+      "number": 20,
+      "question": "Word programında oluşturulan belgeyi kaydetmek için\nkullanılan kısa yol tuş bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CTRL+Z",
+        "B": "CTRL+D",
+        "C": "CTRL+K",
+        "D": "CTRL+S",
+        "E": "CTRL+C"
+      },
+      "answer": "D"
+    }
+  ]
+}

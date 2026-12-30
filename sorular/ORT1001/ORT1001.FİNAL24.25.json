@@ -1,0 +1,238 @@
+{
+  "course_code": "ORT1001",
+  "course_name": "Temel Bilgi Teknolojileri I",
+  "year": "2024-2025",
+  "exam_type": "Final (Dönem Sonu)",
+  "booklet": "A",
+  "total_questions": 19,
+  "questions": [
+    {
+      "number": 2,
+      "question": "Excel programını yeni öğrenen Ahmet A4 hücresine “=(A1+ A2+\nA3)/3” formülünü yazmıştır. Ahmet aşağıdaki fonksiyonlardan\nhangisini kullanarak bu işlemi daha kısa bir şekilde yapabilir?",
+      "options": {
+        "A": "EGERSAY",
+        "B": "TOPLAMA",
+        "C": "BAG_DEG_SAY",
+        "D": "ORTALAMA",
+        "E": "EGER"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 3,
+      "question": "Word programında yapılan değişikliklerin otomatik olarak\nkaydedilmesi, değişen kısımların farklı renklerle\ngösterilmesi, kayıt altına alınması ve gösterilmesi için aşağıdaki\nhangi sekme ve komutlar ile izleme başlatılır?",
+      "options": {
+        "A": "Gözden Geçir sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "B": "Başvurular sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "C": "Giriş sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır.",
+        "D": "Giriş sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "E": "Gözden Geçir sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır."
+      },
+      "answer": "A"
+    },
+    {
+      "number": 4,
+      "question": "“=TOPLA(C3:C6)” fonksiyonunun açılımı aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "=C4+C5",
+        "B": "=(C3+C6)/2",
+        "C": "=C3+C4+C5+C6",
+        "D": "=C3+C6",
+        "E": "=(C3+C4+C5+C6)/2"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 5,
+      "question": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemlerinin (ÖYS)\nsistem düzeyindeki rollerdendir?",
+      "options": {
+        "A": "Öğrenci",
+        "B": "Misafir",
+        "C": "Düzenleme yapamayan eğitimci",
+        "D": "Eğitimci",
+        "E": "Tema/Arayüz sorumlusu"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 6,
+      "question": "Verilerin belli bir işleme tabi tutularak anlamlı bir hâle\ngetirilmesi sonucunda aşağıdakilerden hangisi oluşur?",
+      "options": {
+        "A": "Veritabanı",
+        "B": "Enformasyon",
+        "C": "Bilgelik",
+        "D": "Ağ",
+        "E": "Bilgi"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 7,
+      "question": "Word 2021'de Dosya menüsünde yer alan Belgeyi Koru seçeneği\nkullanılarak aşağıdakilerden hangisi yapılabilir?",
+      "options": {
+        "A": "Belgeyi paylaşma",
+        "B": "Erişebilirliği denetleme",
+        "C": "Uyumluluğu denetleme",
+        "D": "Belgeyi inceleme",
+        "E": "Dijital imza ekleme"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 8,
+      "question": "Belirli gönüllü topluluklar tarafından geliştirilmiş ücretsiz\nÖğrenme Yönetim Sistemleri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Açık Yönetimli ÖYS'ler",
+        "B": "Açık Kaynak Kodlu ÖYS'ler",
+        "C": "Açık Merkezli ÖYS'ler",
+        "D": "Açık Lisanslı ÖYS'ler",
+        "E": "Açık Sistemli ÖYS'ler"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 9,
+      "question": "I. Dosya transfer etme\nII. Hiperlinkler gönderme\nIII. Video chat yapma\nIV. Sesli/görüntülü dosya gönderme\nYukarıdakilerden hangisi ya da hangileri anlık mesajlaşma\nuygulamalarının sunduğu olanaklar arasında yer alır?",
+      "options": {
+        "A": "I, II, III ve IV",
+        "B": "Yalnız II",
+        "C": "I, III ve IV",
+        "D": "I ve III",
+        "E": "Yalnız I"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 10,
+      "question": "Excel programında satır ve sütunların kesiştiği kutucuklar ne ile\nadlandırılmaktadır?",
+      "options": {
+        "A": "Formül",
+        "B": "Excel alanı",
+        "C": "Harf",
+        "D": "Rakam",
+        "E": "Hücre"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 11,
+      "question": "Aşağıdakilerden hangisi iletişim sürecinin öğelerinden değildir?",
+      "options": {
+        "A": "Alıcı",
+        "B": "Kanal",
+        "C": "Teknoloji",
+        "D": "Kaynak",
+        "E": "Geri bildirim"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 12,
+      "question": "Aşağıdakilerden hangisi mobil teknolojiler arasında yer almaz?",
+      "options": {
+        "A": "Dijital asistanlar",
+        "B": "Akıllı telefonlar",
+        "C": "Giyilebilir teknolojiler",
+        "D": "Tabletler",
+        "E": "Masaüstü bilgisayar"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 13,
+      "question": "Açık ve uzaktan öğretimde kullanılan materyaller arasında olan e-\nkitaplar, animasyonlar, videolar, sesli okumaların hazırlanmasında\nöğretim tasarımcısı, grafikerler, ses ve video uzmanları,\nkameramanlar, senaryo geliştiriciler gibi alanında uzman kişiler\ngörev alır.\nAçıklamada bahsedilen açık ve uzaktan öğretim paydaşı\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İçerik Geliştiriciler",
+        "B": "Öğretici",
+        "C": "Destek Sağlayıcılar",
+        "D": "Ölçme Değerlendirme Uzmanları",
+        "E": "Bilgi İşlem Uzmanları"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 14,
+      "question": "Kullanıcının yaptığı rutin işleri daha hızlı ve otomatik\nyapabilmesi için aşağıdaki hangi gruptaki komutları kullanılması\ngerekmektedir?",
+      "options": {
+        "A": "Pencere",
+        "B": "Değişiklikler",
+        "C": "Yazım",
+        "D": "Makrolar",
+        "E": "Sırala ve Filtre Uygula"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 15,
+      "question": "Aşağıdakilerden hangisi sistem yazılımlarından biri değildir?",
+      "options": {
+        "A": "Pardus",
+        "B": "Ms Word",
+        "C": "MacOS",
+        "D": "Ubuntu",
+        "E": "Windows 10"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 16,
+      "question": "Aşağıdakilerden hangisi devlet kurumlarının kullandığı internet\nadresi uzatısıdır?",
+      "options": {
+        "A": ".dev",
+        "B": ".trz",
+        "C": ".k12",
+        "D": ".gov",
+        "E": ".edu"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 17,
+      "question": "Farklı mekânlarda bulunan öğretici ve öğrenenlerin aynı anda\nweb destekli cihazlarla katılım sağladıkları öğrenme ortamı\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Karma",
+        "B": "Eş zamanlı",
+        "C": "Eş zamanlı olmayan",
+        "D": "Yüz yüze",
+        "E": "Geleneksel"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 18,
+      "question": "Aşağıdakilerden hangisi eş zamanlı olmayan öğrenme\nortamlarından biri değildir?",
+      "options": {
+        "A": "Web günceleri (Blog)",
+        "B": "Podcast",
+        "C": "E-posta",
+        "D": "Videokonferans",
+        "E": "Forum"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 19,
+      "question": "Word programında kalın, italik, sola hizala ve yazı tipi komutları\naşağıdaki sekmelerin hangisinde yer alır?",
+      "options": {
+        "A": "Ekle",
+        "B": "Çiz",
+        "C": "Giriş",
+        "D": "Düzen",
+        "E": "Tasarım"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 20,
+      "question": "I. Transistörlerin geliştirilmesi ile bilgisayar teknolojisi yeni bir\ndöneme girmiştir.\nII. Entegre devreler ile boyutları küçülen bilgisayarlar daha çok\nkişi tarafından ulaşılabilir olmuştur.\nIII. Bilgisayarlar entegre devre ve yonga setlerinin etkisiyle daha\nda küçülmüş ve yaygınlaşmıştır.\nİşletim sistemlerinin tarihçesi ile ilgili olarak yukarıdaki\nifadelerden hangisi ya da hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "Yalnız I",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "answer": "C"
+    }
+  ]
+}

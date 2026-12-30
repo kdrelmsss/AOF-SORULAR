@@ -1,0 +1,250 @@
+{
+  "course_code": "ORT1001",
+  "course_name": "Temel Bilgi Teknolojileri I",
+  "year": "2025-2026",
+  "exam_type": "Bütünleme",
+  "booklet": "A",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Aşağıdakilerden hangisi açık eğitim kaynaklarına herhangi bir\ntelif ücreti ödemeden, özel izin almadan özgürce erişebilme ve\nkullanabilmeye izin veren lisanstır?",
+      "options": {
+        "A": "Patent",
+        "B": "Demo",
+        "C": "Telif hakkı",
+        "D": "Beta",
+        "E": "Creative Common"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 2,
+      "question": "I. Özel eğitim gereksinimi duyan bireylerin ihtiyacını karşılama\nII. Eğitimde fırsat eşitliği sağlama\nIII. Kablosuz bant genişliği\nIV. Bireysel öğrenmeyi destekleme\nYukarıda verilenlerden hangisi ya da hangileri öğrenme ve\nöğretme sürecine sunduğu katkı ve imkânlardandır?",
+      "options": {
+        "A": "I, II ve IV",
+        "B": "I, II ve III",
+        "C": "I, II, III ve IV",
+        "D": "I ve II",
+        "E": "Yalnız I"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 3,
+      "question": "I. Evrensel bilgi paylaşım ortamı sağlamak\nII. Eğitimcilere kaynak çeşitliliği sunmak\nIII. Kaynak kalitesini sürekli koruma\nYukarıda verilenlerden hangisi ya da hangileri açık eğitim\nkaynaklarının bireylere sunduğu avantajlardandır?",
+      "options": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "Yalnız II"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 4,
+      "question": "Aşağıdakilerden hangisi kaynak ve alıcının aynı zaman dilimi\niçerisinde yer almadığı, herhangi bir zaman dilimi içerisinde\nteknoloji aracılığıyla sürece dâhil olduğu iletişim türüdür?",
+      "options": {
+        "A": "Yüz yüze",
+        "B": "Eş zamanlı olmayan",
+        "C": "Geleneksel",
+        "D": "Eş zamanlı",
+        "E": "Hibrit"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 5,
+      "question": "Aşağıdakilerden hangisi bir web tarayıcısı değildir?",
+      "options": {
+        "A": "Microsoft Edge",
+        "B": "Safari",
+        "C": "Mozilla Firefox",
+        "D": "Yandex",
+        "E": "Microsoft Defender"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 6,
+      "question": "Aşağıdaki iOS işletim sisteminin bölümlerinden hangisi\nkullanıcılara en yakın katman olarak bilinir?",
+      "options": {
+        "A": "Medya Katmanı",
+        "B": "Core Servis Katmanı",
+        "C": "Sistem Katmanı",
+        "D": "Cocoa Touch Katmanı",
+        "E": "Core OS Katmanı"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 7,
+      "question": "Excel çalışma sayfası ……….. ve ………… dan oluşmaktadır. Bunların\nkesiştiği kutucuklar ise …………. olarak adlandırılmaktadır.\nCümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangileri\ngetirilmelidir?",
+      "options": {
+        "A": "Satır, sütun, çalışma sayfası",
+        "B": "Satırlar, sütunlar, hücre",
+        "C": "Satır, sütun, Excel kutusu",
+        "D": "Hücreler, kenarlıklar, çalışma sayfası",
+        "E": "Şekil, resim, şekil yazısı"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 8,
+      "question": "Aşağıdakilerden hangisi içsel bir donanımdır?",
+      "options": {
+        "A": "Modem",
+        "B": "Yazıcı",
+        "C": "CD-DVD sürücüler",
+        "D": "Mikrofon",
+        "E": "Hoparlör"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 9,
+      "question": "Word programında kopyalanan bir metnin veya nesnenin\nyapıştırılması için kullanılan kısayol tuş bileşeni aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "CTRL+V",
+        "B": "CTRL+C",
+        "C": "CTRL+T",
+        "D": "CTRL+P",
+        "E": "CTRL+K"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 10,
+      "question": "\"Olası problemleri görebilme, değerlendirebilme, doğru yanlış\nayrımını yapabilme yeteneği\" olarak tanımlanan kavram\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bilgi",
+        "B": "Veritabanı",
+        "C": "Bilgelik",
+        "D": "Enformasyon",
+        "E": "Veri"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 11,
+      "question": "I. Başlık/Konu (Subject)\nII. Ek (Aachment)\nIII. Teknik İmkânlar (Tecnical opportunity)\nIV. Gönderen/Kimden (From)\nYukarıda verilenlerden hangisi ya da hangileri e-posta\nbileşenlerindendir?",
+      "options": {
+        "A": "II ve IV",
+        "B": "II ve III",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "I, II ve IV"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 12,
+      "question": "Word programında sayfa arka plan rengini değiştirmeyi\nsağlayan komut hangi sekmede yer alır?",
+      "options": {
+        "A": "Tasarım",
+        "B": "Düzen",
+        "C": "Giriş",
+        "D": "Görünüm",
+        "E": "Başvurular"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 13,
+      "question": "Aşağıdakilerden hangisi ÖYS ders tasarımının yapıldığı ders\niçerik alanında yapılan ayarlamalardan biri değildir?",
+      "options": {
+        "A": "Yardım kılavuzları",
+        "B": "Ders adının belirlenmesi",
+        "C": "Canlı ders bağlantıları",
+        "D": "Dersteki etkinliklerin genel takvimi",
+        "E": "Dış yardımcı linkler"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 14,
+      "question": "Açık ve uzaktan öğretim bireye esneklik, özgürlük, bireysel\nöğrenme imkânı tanıması bazı durumlarda dezavantaja\ndönüşebilir. Bu kadar özgür ve esnek bir ortamda birey kendini\nyönetmez ve zaman planlaması yapamaz ve görevlerini yerine\ngetiremezse eğitim sürecinden yeterli verimi alması zor olabilir.\nParagraa bahsedilen durum aşağıda verilen açık ve uzaktan\nöğretimin dezavantajlarından hangisi ile ilgilidir?",
+      "options": {
+        "A": "Teknik beceri ve deneyim ihtiyacı",
+        "B": "Anlık geribildirim",
+        "C": "Bireysel yönetim",
+        "D": "Sosyal etkileşim zayıflığı",
+        "E": "Uzaktan öğretimin her ders için uygun olmaması"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 15,
+      "question": "Aşağıdakilerden hangisi Öğrenme Yönetim Sistemi'nde yer\nalmaz?",
+      "options": {
+        "A": "İçerik",
+        "B": "Yönetici",
+        "C": "Öğrenen",
+        "D": "Eğitimci",
+        "E": "Veli"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 16,
+      "question": "A1: 5\nA2: 6\nA3: 5\nA4: 2\nA5: 8\nYukarıda A1 ile A5 hücreleri arasındaki değerler\ngösterilmektedir. Buna göre A6 hücresine “=MİN(A1:A5)”\nformülü yazılırsa A6 hücresinde hangi sonuç görüntülenir?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "5",
+        "D": "6",
+        "E": "HATA (5)"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 17,
+      "question": "Aşağıdakilerden hangisi mobil teknolojilerin eğitim-öğretim\nsüreçlerinde sunmuş olduğu bir takım potansiyel faydalardan\nbiri değildir?",
+      "options": {
+        "A": "Taşınabilirlik",
+        "B": "Anında iletişim",
+        "C": "Sınırlı depolama kapasitesi",
+        "D": "Aktif katılım",
+        "E": "Kolay erişim"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 18,
+      "question": "Aşağıdakilerden hangisi ücretli bir öğrenim yönetim sistemine\nörnektir?",
+      "options": {
+        "A": "Blackboard",
+        "B": "Sakai",
+        "C": "Google Classroom",
+        "D": "Zoom",
+        "E": "Moodle"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 19,
+      "question": "Ekle sekmesi kullanılarak aşağıdakilerden hangisi eklenemez?",
+      "options": {
+        "A": "Bağlantı",
+        "B": "Çizimler",
+        "C": "Tablo",
+        "D": "Tema",
+        "E": "Grafik"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 20,
+      "question": "Metin dokümanlarının oluşturulmasına, düzenlenmesine,\nkaydedilmesine, görüntülenmesine ve yazdırılmasına olanak\ntanıyan programlara ne ad verilir?",
+      "options": {
+        "A": "Mizanpaj programları",
+        "B": "Veri tabanı yazılımları",
+        "C": "Sunu programları",
+        "D": "Kelime işlemci",
+        "E": "Hesap tablosu"
+      },
+      "answer": "D"
+    }
+  ]
+}

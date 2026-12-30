@@ -1,0 +1,238 @@
+{
+  "course_code": "ORT1001",
+  "course_name": "Temel Bilgi Teknolojileri I",
+  "year": "2022-2023",
+  "exam_type": "Ara Sınav (Vize)",
+  "booklet": "A",
+  "total_questions": 19,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Word programında etkin sekme üzerindeki komutlar arasında\ngezinmeyi sağlayan kısayol tuş bileşeni aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "F10+ALT",
+        "B": "F10+ALT GR",
+        "C": "F10+TAB",
+        "D": "F10+CTRL",
+        "E": "F10+SHIFT"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 2,
+      "question": "Metin dokümanlarının oluşturulmasına, düzenlenmesine,\nkaydedilmesine, görüntülenmesine ve yazdırılmasına olanak\ntanıyan programlara ne ad verilir?",
+      "options": {
+        "A": "Kelime işlemci",
+        "B": "Hesap tablosu",
+        "C": "Sunu programları",
+        "D": "Veri tabanı yazılımları",
+        "E": "Mizanpaj programları"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 4,
+      "question": "Word program penceresinde görünüm düğmeleri kullanılarak\naşağıdakilerden hangisi yapılabilir?",
+      "options": {
+        "A": "Belge, okuma modunda görüntülenebilir.",
+        "B": "Belge, birden çok sayfa hâlinde görüntülenebilir.",
+        "C": "Belge yazdırılabilir.",
+        "D": "Düzenleme alanı yakınlaştırılabilir.",
+        "E": "Düzenleme alanı kaydırılabilir."
+      },
+      "answer": "A"
+    },
+    {
+      "number": 5,
+      "question": "Aşağıdakilerden hangisi içsel donanım birimlerinden biri\ndeğildir?",
+      "options": {
+        "A": "Anakart",
+        "B": "İşlemci",
+        "C": "RAM bellek",
+        "D": "Sabit disk",
+        "E": "Klavye"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 6,
+      "question": "Word programında oluşturulan belgeyi kaydetmek için\nkullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CTRL+C",
+        "B": "CTRL+S",
+        "C": "CTRL+Z",
+        "D": "CTRL+D",
+        "E": "CTRL+K"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 7,
+      "question": "1946 yılında ABD ordusu tarafından kullanılan onluk sayı\ntabanına dayalı ilk genel kullanım amaçlı bilgisayar olarak\nbilinen cihaz aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Windows",
+        "B": "ENIAC",
+        "C": "Delikli Kartlar",
+        "D": "IBS 360 OS",
+        "E": "UNIX"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 8,
+      "question": "Kullanıcı ile bilgisayar arasındaki iletişimi sağlayan, kullanıcının\nisteklerine göre donanım ve yazılım kaynaklarını düzenleyen\nsisteme ne ad verilir?",
+      "options": {
+        "A": "Donanım sistemi",
+        "B": "Denetim masası",
+        "C": "İşletim sistemi",
+        "D": "Bilgi iletişim teknolojileri",
+        "E": "Mobil teknolojiler"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 9,
+      "question": "Aşağıdakilerden hangisi bütün donanım birimlerinin doğrudan\nveya dolaylı olarak üzerine bağlandığı elektronik karr?",
+      "options": {
+        "A": "Monitör",
+        "B": "Anakart",
+        "C": "Sabit disk",
+        "D": "Klavye",
+        "E": "RAM bellekler"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 10,
+      "question": "Aşağıdakilerden hangisi bir işletim sistemi değildir?",
+      "options": {
+        "A": "Windows",
+        "B": "Linux",
+        "C": "Pardus",
+        "D": "ENIAC",
+        "E": "MacOS"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 11,
+      "question": "Aşağıdakilerden hangisi verinin enformasyona\ndönüştürülmesi sürecindeki aşamalardan biri değildir?",
+      "options": {
+        "A": "Amaca yöneltme",
+        "B": "Biçimlendirme",
+        "C": "Kategorize etme",
+        "D": "Hesaplama",
+        "E": "Özetleme"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 12,
+      "question": "Verilerin belli bir işleme tabi tutularak anlamlı bir hâle\ngetirilmesi sonucunda aşağıdakilerden hangisi oluşur?",
+      "options": {
+        "A": "Ağ",
+        "B": "Enformasyon",
+        "C": "Bilgi",
+        "D": "Bilgelik",
+        "E": "Veritabanı"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 13,
+      "question": "Aşağıdakilerden hangisi devlet kurumlarının kullandığı\ninternet adresi uzatısıdır?",
+      "options": {
+        "A": ".gov",
+        "B": ".edu",
+        "C": ".k12",
+        "D": ".dev",
+        "E": ".trz"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 14,
+      "question": "Grafik oluşturmada kullanılan verilerin yazıldığı program\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "PowerPoint",
+        "B": "Access",
+        "C": "Excel",
+        "D": "Publisher",
+        "E": "Outlook"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 15,
+      "question": "Metinler, sözcükler, rakamlar, sayılar, olaylar, resimler vb.\nşekilde gösterilen ham gerçeklikler aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Veri",
+        "B": "Enformasyon",
+        "C": "Bilgi",
+        "D": "Bilgelik",
+        "E": "İşlemci"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 16,
+      "question": "Aşağıdakilerden hangisi anakart üzerine kasa dışından veya\nkablo ile dolaylı olarak bağlanan donanım birimlerine ne ad\nverilir?",
+      "options": {
+        "A": "Dışsal donanım",
+        "B": "İçsel donanım",
+        "C": "Sabit disk",
+        "D": "Kasa",
+        "E": "İşlemci"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 17,
+      "question": "Aşağıdakilerden hangisi kelime işlemci yazılımlarından\nbiri değildir?",
+      "options": {
+        "A": "Google Sheets",
+        "B": "LibreOffice Writer",
+        "C": "Calligra",
+        "D": "iWork Pages",
+        "E": "Microsoft Word"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 18,
+      "question": "Çeşitli verileri görselleştirerek daha anlaşılır bir şekilde sunan\nöge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Resim",
+        "B": "Tablo",
+        "C": "Grafik",
+        "D": "Şekil",
+        "E": "Simge"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 19,
+      "question": "Aşağıdakilerden hangisi bir virüs türü değildir?",
+      "options": {
+        "A": "Solucanlar",
+        "B": "Ön yükleme virüsleri",
+        "C": "Truva atı",
+        "D": "Casus yazılımlar",
+        "E": "Scriptler"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 20,
+      "question": "\"Açık belge metni\" olarak adlandırılan ve kelime işlemcilere\nstandart dosya biçimi sunan kavram aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "pdf",
+        "B": "odt",
+        "C": "xps",
+        "D": "xml",
+        "E": "docx"
+      },
+      "answer": "B"
+    }
+  ]
+}

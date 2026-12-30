@@ -1,0 +1,250 @@
+{
+  "course_code": "ORT1001",
+  "course_name": "Temel Bilgi Teknolojileri I",
+  "year": "2023-2024",
+  "exam_type": "Yaz Okulu",
+  "booklet": "A",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "MS Word'de klavye kullanılarak etkin alana ait alt menüyü\ngösteren tuş bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "ALT",
+        "B": "Shift + F10",
+        "C": "Boşluk Çubuğu/Enter",
+        "D": "F10 + Sol Ok - Sağ Ok",
+        "E": "F10 + Tab"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 2,
+      "question": "Aşağıdakilerden hangisi mobil cihazların öğrenmedeki önemli\nrollerinden biri değildir?",
+      "options": {
+        "A": "Sınıf içi veya dışı her yerde ve her zaman iletişim sağlama",
+        "B": "Akran veya eğitmenlerle etkileşime girebilme",
+        "C": "Yazılımların hızla güncellenmesi",
+        "D": "Aktif bir şekilde öğrenmeye katılabilme",
+        "E": "Ödev, belge, video, ses vb. çoklu ortam destekli materyaller paylaşma"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 3,
+      "question": "Aşağıdakilerden hangisi karşı tarafa mesaj gönderirken bu\nmesajlara grafik eklenmesine izin veren mobil\nteknolojilerdendir?",
+      "options": {
+        "A": "MMS",
+        "B": "WAP",
+        "C": "MP3",
+        "D": "SMS",
+        "E": "GPRS"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 4,
+      "question": "Aşağıdakilerden hangisi kaynak ve alıcının aynı zaman dilimi\niçerisinde yer almadığı, herhangi bir zaman dilimi içerisinde\nteknoloji aracılığıyla sürece dâhil olduğu iletişim türüdür?",
+      "options": {
+        "A": "Geleneksel",
+        "B": "Hibrit",
+        "C": "Eş zamanlı",
+        "D": "Eş zamanlı olmayan",
+        "E": "Yüz yüze"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 5,
+      "question": "Genel olarak iletim yöntem veya ortamını (medya) içeren ve\niletilerin sözlü, sözsüz, durağan ya da hareketli görseller\nbiçimlerinde aktarıldığı iletişim ögesi aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Mesaj",
+        "B": "Kaynak",
+        "C": "Kanal",
+        "D": "İletişim engelleri",
+        "E": "Geri bildirim"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 6,
+      "question": "Aşağıdakilerden hangisi bir virüs türü değildir?",
+      "options": {
+        "A": "Ön yükleme virüsleri",
+        "B": "Truva atı",
+        "C": "Casus yazılımlar",
+        "D": "Solucanlar",
+        "E": "Scriptler"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 7,
+      "question": "32 kişilik sınıf listesinde derse katılım, ödev notu, vize sınavı ve\nfinal sınavı notlarının her birinde 85 üzerinde kaç not olduğunun\nsayısı hangi fonksiyon ile belirlenebilir?",
+      "options": {
+        "A": "MİN",
+        "B": "MAK",
+        "C": "EĞER",
+        "D": "EĞERSAY",
+        "E": "ORTALAMA"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 8,
+      "question": "Özgür, açık kaynak kodlu ve ücretsiz dağıtılan işletim sistemi\nailesi hangisidir?",
+      "options": {
+        "A": "Windows 11",
+        "B": "Linux",
+        "C": "Windows XP",
+        "D": "MacOS Ventura",
+        "E": "Windows NT"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 9,
+      "question": "Excel programı ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Tablo satır ve sütunlardan oluşmaktadır.",
+        "B": "Satır ve sütunların kesiştiği her bir alan hücre olarak adlandırılmaktadır.",
+        "C": "Word programında yer alan tüm tablo biçimlendirme işlemleri Excel programından farklıdır.",
+        "D": "Hücreler içerisine yazılacak formüller ile birçok hesaplama işlemi yapılabilmektedir.",
+        "E": "Hesap tablo programı olarak adlandırılmaktadır."
+      },
+      "answer": "C"
+    },
+    {
+      "number": 10,
+      "question": "Word programında bir metnin yazı tipi boyutunu değiştirmek\niçin kullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CTRL+SHIFT+Y",
+        "B": "CTRL+SHIFT+P",
+        "C": "CTRL+ALT+P",
+        "D": "ALT+SHIFT+P",
+        "E": "ALT+SHIFT+Y"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 11,
+      "question": "Aşağıdakilerden hangisi içsel bir donanımdır?",
+      "options": {
+        "A": "Modem",
+        "B": "Mikrofon",
+        "C": "Yazıcı",
+        "D": "CD-DVD sürücüler",
+        "E": "Hoparlör"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 12,
+      "question": "İnternet tarayıcısında bağlanmak istenilen web sayfasının\nadresinin yazıldığı alan aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tarayıcı geçmişi",
+        "B": "Gizli sekme",
+        "C": "Hakkında",
+        "D": "Yeni sekme",
+        "E": "Adres çubuğu"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 13,
+      "question": "Aşağıdakilerden hangisi Apple tarafından geliştirilmiş ve sayfa\nmizanpajı yapmak için de kullanılan kelime işlemci programıdır?",
+      "options": {
+        "A": "iWork Pages",
+        "B": "Dropbox Paper",
+        "C": "Apache OpenOffice Writer",
+        "D": "LibreOffice Writer",
+        "E": "Calligra"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 14,
+      "question": "Aşağıdakilerden hangisi kendi öğrenme sürecini yapılandırmak\nisteyen bireylerin kolayca erişebileceği, ders içeriği\noluşturabileceği, çeşitli öğrenme aktiviteleri yoluyla iş birlikleri\nveya tartışmalara katılabileceği, iletişim kurabileceği, sosyal\nmedya araçlarını eğitim süreçlerine dâhil eden yapının adıdır?",
+      "options": {
+        "A": "Çevrimiçi Dersler",
+        "B": "Kitlesel Açık Çevrimiçi Kurslar (MOOC)",
+        "C": "Çevrimiçi Ders Çalışma Araçları",
+        "D": "Açık Eğitim Kaynakları",
+        "E": "Videolar"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 15,
+      "question": "Aşağıdakilerden hangisi dördüncü kuşak bilgisayarların temel\nözelliklerinden biridir?",
+      "options": {
+        "A": "Delikli kartlar",
+        "B": "Transistörler",
+        "C": "Entegre devreler",
+        "D": "Mikroişlemciler",
+        "E": "Vakumlu tüpler"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 16,
+      "question": "George Siemens ve Stephen Downes'ın MOOC uygulaması\naşağıdaki kuramlardan hangisi üzerine kurulmuştur?",
+      "options": {
+        "A": "Davranışçı",
+        "B": "Bilişsel",
+        "C": "Bağlantıcı",
+        "D": "Yapıcı",
+        "E": "Duyuşsal"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 17,
+      "question": "Açıköğretim ve uzaktan eğitim programlarındaki en önemli fark\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Derslerin uzaktan yürütülmesi",
+        "B": "Özgür ve esnek erişim imkânı",
+        "C": "Kurumsal denetim",
+        "D": "Güncel teknolojilerin kullanılması",
+        "E": "Öğreticilerin rol alması"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 18,
+      "question": "Word programında yapılan değişikliklerin otomatik olarak\nkaydedilmesi, değişen kısımların farklı renklerle\ngösterilmesi, kayıt altına alınması ve gösterilmesi için\naşağıdakilerden hangi sekme ve komutlar ile izleme başlatılır?",
+      "options": {
+        "A": "Gözden Geçir sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "B": "Giriş sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "C": "Gözden Geçir sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır.",
+        "D": "Başvurular sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "E": "Giriş sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır."
+      },
+      "answer": "A"
+    },
+    {
+      "number": 19,
+      "question": "Açık ve uzaktan öğretim faaliyetlerinin yönetildiği, internet\nüzerinden erişilen ve neredeyse tüm öğretim süreçlerinin\nyönetildiği yazılımlara ne denir?",
+      "options": {
+        "A": "Canlı sınıf yazılımları",
+        "B": "Açıköğretim sistemi",
+        "C": "Bilgi işlem merkezi",
+        "D": "E- kitaplar",
+        "E": "Öğrenme yönetim sistemleri"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 20,
+      "question": "Öğrenme Yönetim Sistemleri (ÖYS)'de öğrenenlerin öz geçmiş\nve yetkinliklerinin yer aldığı modül aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Porolyo modülü",
+        "B": "Blog modülü",
+        "C": "Duyuru modülü",
+        "D": "Dahili mesajlaşma modülü",
+        "E": "Tartışma modülü"
+      },
+      "answer": "A"
+    }
+  ]
+}

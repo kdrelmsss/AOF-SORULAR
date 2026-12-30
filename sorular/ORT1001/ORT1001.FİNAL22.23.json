@@ -1,0 +1,202 @@
+{
+  "course_code": "ORT1001",
+  "course_name": "Temel Bilgi Teknolojileri I",
+  "year": "2022-2023",
+  "exam_type": "Final (Dönem Sonu)",
+  "booklet": "A",
+  "total_questions": 16,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Word programında bir metnin veya nesnenin kopyalanması\niçin kullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CTRL+K",
+        "B": "CTRL+P",
+        "C": "CTRL+T",
+        "D": "CTRL+C",
+        "E": "CTRL+V"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 2,
+      "question": "Excel 2021 için aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Önceki sürümleri ile benzerlik göstermektedir.",
+        "B": "Tablolar aracılığıyla çeşitli hesaplamalar yapılmaktadır.",
+        "C": "Satır ve sütunlardan oluşmaktadır.",
+        "D": "Formüller yazılarak çeşitli hesaplamalar yapılmaktadır.",
+        "E": "Herkes tarafından kullanılabilen ücretsiz yazılımdır."
+      },
+      "answer": "E"
+    },
+    {
+      "number": 3,
+      "question": "I. TÜBİTAK-ULAKBİM tarafından desteklenmektedir.\nII. Kurulmadan dahi çalışmaya başlayabilir.\nIII. Birçok dil desteği vardır.\nYukarıdakilerden hangisi ya da hangileri Pardus işletim\nsisteminin öne çıkan özelliklerindendir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 5,
+      "question": "Aşağıdakilerden hangisi blog ortamlarının kullanıcılarına\nsunduğu imkânlardan biri değildir?",
+      "options": {
+        "A": "Güncellemelerin pratik bir şekilde ve kısa sürede yapılabilmesi",
+        "B": "İzleyici ve kullanıcıların kolayca yorum yapabilmesi",
+        "C": "İçeriklerin anlık olarak binlerce kişiyle eş zamanlı olarak paylaşılabilmesi",
+        "D": "Aynı yerde ve anda katılma zorunluluğunun bulunması",
+        "E": "Ücretsiz kullanım ve farklı ek yazılımlara ihtiyaç duymama"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 6,
+      "question": "I. Eğitimde fırsat eşitliği sağlaması\nII. Yaşam boyu öğrenmenin niteliğini artırması\nIII. Bireylere bilgi ve becerilerini güncelleme fırsatı sağlaması\nYukarıdakilerden hangisi ya da hangileri MOOC’ların (Kitlesel\nAçık Çevrimiçi Kurslar) kullanıcılarına sağladığı faydalardandır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 7,
+      "question": "Aşağıdakilerden hangisi blog uygulamalarından biri değildir?",
+      "options": {
+        "A": "Medium",
+        "B": "Tumblr",
+        "C": "Whatsapp",
+        "D": "Blogger",
+        "E": "Wordpress"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 9,
+      "question": "Aşağıdakilerden hangisi öğrenme yönetim sistemlerinde yer\nalan kullanıcı rollerinden biri değildir?",
+      "options": {
+        "A": "Eğitimci",
+        "B": "Düzenleyen öğrenci",
+        "C": "Öğrenci",
+        "D": "Yönetici",
+        "E": "Misafir"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 10,
+      "question": "Aşağıdakilerden hangisi birinci kuşak bilgisayarların temel\nözellikleri arasında yer alır?",
+      "options": {
+        "A": "Vakumlu tüpler",
+        "B": "Transistörler",
+        "C": "Entegre devreler",
+        "D": "Mikroişlemciler",
+        "E": "Delikli kartlar"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 11,
+      "question": "Öğretim Yönetim Sistemi'nde (ÖYS) öğrenen ve eğitimcinin\naynı anda bağlanıp ders işleyebileceği modül aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Duyuru modülü",
+        "B": "Anlık mesajlaşma modülü",
+        "C": "Canlı ders modülü",
+        "D": "Porolyo modülü",
+        "E": "Dosya paylaşım modülü"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 12,
+      "question": "Galerisinde hazır kitap şablonları bulunduran ve elektronik\nkitapların kolay bir şekilde tasarlanmasına imkân tanıyan\nkelime işlemci programı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "LibreOffice",
+        "B": "Apache OpenOffice",
+        "C": "iWork Pages",
+        "D": "Google Docs",
+        "E": "Microsoft Word"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 13,
+      "question": "Aşağıdakilerden hangisi bireyler tarafından sıklıkla kullanılan\nmobil öğrenme teknolojilerinden biri değildir?",
+      "options": {
+        "A": "Görüntü/ses kaydediciler",
+        "B": "Sanal gerçeklik",
+        "C": "Dijital sözlükler",
+        "D": "Küçük tabletler",
+        "E": "Akıllı telefonlar"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 15,
+      "question": "Solucanlar (Worm) ile ilgili olarak aşağıdakilerden hangisi\nyanlıştır?",
+      "options": {
+        "A": "İnternet veya yerel ağlar üzerinde sistemden sisteme geçerek yayılma gösteren bir virüs türüdür.",
+        "B": "Bu virüs türünün öncelikli hedefi reklam veya bağlantı göstermektir.",
+        "C": "Sistemin yavaşlamasına, dosya ve veri kayıplarına, erişim hızının düşmesine sebebiyet vermektedir.",
+        "D": "Sistem üzerinde açık bulunan bir port aracılığıyla veya e- postalar üzerinden kendini transfer ederek diğer sistemlere bulaşmaktadırlar.",
+        "E": "Antivirüs yazılımı ve güvenlik duvarı kullanılarak korunulabilir."
+      },
+      "answer": "B"
+    },
+    {
+      "number": 16,
+      "question": "Aşağıdakilerden hangisi çevrim içi öğrenme ortamlarının\nöğrenenlere sunduğu avantajlardan biri değildir?",
+      "options": {
+        "A": "Eğitim süresince iletişim teknolojilerine bağımlı olma",
+        "B": "Farklı ortam ve teknolojik uygulama zenginliğine sahip eğitim ortamları sunma",
+        "C": "Öğrenmede esneklik ve serbestlik sağlama",
+        "D": "Bağımsız çalışma ortamı sunma",
+        "E": "Ulusal veya uluslararası düzeyde eğitim alma imkânı sağlama"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 18,
+      "question": "Muhasebede çalışan bir kişi müşterisine Excel 2021’de bir\ntablo oluşturmuştur. Müşterisinin bu Excel çalışma sayfasında\nA, Ö ve F sütunlarına yazılan verilerin görüntülenmesini\nistememektedir.\nBunun için aşağıdaki işlemlerden hangisi yapılırsa ilgili sütunlar\nmüşteri tarafından görüntülenemez?",
+      "options": {
+        "A": "A, Ö ve F sütunlarına kenarlık sekmesinden “Yok” seçeneğini seçme",
+        "B": "A, Ö ve F sütunlarını seçip “Gizle” seçeneğini seçme",
+        "C": "A, Ö ve F sütunlarını seçtikten sonra “Dolgu Yok” seçeneğini seçme",
+        "D": "A, Ö ve F sütunlarını seçtikten sonra “Koruma” seçeneğini seçme",
+        "E": "A, Ö ve F sütunlarını seçtikten sonra “Görünüm Yok” seçeneğini seçme"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 19,
+      "question": "Ram bellekler ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Statik RAM’ler, Ram bellek çeşitlerinden biridir.",
+        "B": "Dinamik RAM’ler, Ram bellek çeşitlerinden biridir.",
+        "C": "Elektrik kesintisinde üzerindeki bilgiler silinir.",
+        "D": "Bilgisayarın çalışma durumuna göre üzerindeki veriler değiştirilebilir.",
+        "E": "Bilgisayarın performansı üzerinde bir etkisi yoktur."
+      },
+      "answer": "E"
+    },
+    {
+      "number": 20,
+      "question": "Word programında belgeye içindekiler tablosu eklemek için\nkullanılan sekme aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Giriş",
+        "B": "Tasarım",
+        "C": "Ekle",
+        "D": "Başvurular",
+        "E": "Düzen"
+      },
+      "answer": "D"
+    }
+  ]
+}
