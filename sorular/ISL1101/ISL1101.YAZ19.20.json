@@ -1,0 +1,250 @@
+{
+  "course_code": "ISL1101",
+  "course_name": "Genel Muhasebe",
+  "year": "2019-2020",
+  "exam_type": "Yaz Okulu",
+  "booklet": "A",
+  "total_questions": 20,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Fatura düzenlemek zorunda olmayan çiçilerden alınan\nürünler için tüccar tarafından düzenlenerek çiçiye imzalatılan\nbelge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Poliçe",
+        "B": "Tahvil",
+        "C": "Hisse senedi",
+        "D": "Gider pusulası",
+        "E": "Müstahsil makbuzu"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 2,
+      "question": "Aşağıdaki bilgilerden hangisi bilançoda yer alır?",
+      "options": {
+        "A": "Faiz gelirleri",
+        "B": "Finansal giderler",
+        "C": "Satılan ticari malların maliyeti",
+        "D": "Dönem net kârı",
+        "E": "Yurt içi satışlar"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 3,
+      "question": "A. AKIN 10.000 TL nakit, 20.000 TL ticari mal ve 5.000 TL\nmüşteri çekini sermaye olarak koyarak AKIN Şirketi’ni\nkurmuştur. Kuruluşa ilişkin yevmiye kaydında aşağıdaki\nhesaplardan hangisinin kullanımı yanlıştır?",
+      "options": {
+        "A": "Kasa borçlu 10.000 TL",
+        "B": "Ticari Mallar borçlu 20.000 TL",
+        "C": "Alınan Çekler borçlu 5.000 TL",
+        "D": "Ödenmemiş Sermaye borçlu 35.000 TL",
+        "E": "Sermaye alacaklı 35.000 TL"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 4,
+      "question": "Bir işletmenin esas faaliyet konusuyla ilgili olarak yapmış\nolduğu mal ve hizmet alımlarında ortaya çıkan kısa vadeli ve\nuzun vadeli senetli veya senetsiz borçlarının izlendiği hesap\ngrubu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mali borçlar",
+        "B": "Ticari borçlar",
+        "C": "Finansal borçlar",
+        "D": "Personele borçlar",
+        "E": "Devlete borçlar"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 5,
+      "question": "Anonim şirketlerin sermaye payları karşılığı olarak çıkarılan ve\nsermaye temini için ihraç ettikleri ve kâr getirisi olan kıymetli\nevrak aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hisse senedi",
+        "B": "İntifa senedi",
+        "C": "Alacak senedi",
+        "D": "Tahvil",
+        "E": "Çek"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 6,
+      "question": "Nominal değerinin altında ihraç edilen tahvil, senet ve diğer\nmenkul kıymetlerin nominal değeri ile satış fiyatı arasındaki\nfarkın gelecek döneme ait olan kısımları aşağıdaki hesaplardan\nhangisinde izlenir?",
+      "options": {
+        "A": "Çıkarılmış Bonolar ve Senetler",
+        "B": "Tahvil Anapara Borç Taksit ve Faizleri",
+        "C": "Banka Kredileri",
+        "D": "Menkul Kıymetler İhraç Farkları",
+        "E": "Menkul Kıymetler Değer Düşüklüğü Karşılığı"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 7,
+      "question": "İşletme 3.000 TL değerindeki kredili alacağını nakden tahsil\netmiştir. Yapılacak yevmiye kaydında aşağıdaki hesaplardan\nhangisinin kullanımı doğrudur?",
+      "options": {
+        "A": "Alacak senetleri borçlu",
+        "B": "Bankalar alacaklı",
+        "C": "Alıcılar borçlu",
+        "D": "Satıcılar alacaklı",
+        "E": "Kasa borçlu"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 8,
+      "question": "Bilanço hesap sınıflaması içerisinde aşağıdaki hesaplardan\nhangisi yer almaz?",
+      "options": {
+        "A": "Dönen Varlıklar",
+        "B": "Duran Varlıklar",
+        "C": "Kısa Vadeli Yabancı Kaynaklar",
+        "D": "Öz Kaynaklar",
+        "E": "Nazım Hesaplar"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 9,
+      "question": "I. Genel Yönetim Giderleri\nII. Komisyon Giderleri\nIII. Gelecek Aylara Ait Gİderler\nIV. Pazarlama Satış Dağıtım Giderleri\nYukarıdakilerden hangileri faaliyet giderleridir?",
+      "options": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "III ve IV",
+        "D": "I ve IV",
+        "E": "I ve III"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 10,
+      "question": "Dönem sonunda sayarak, ölçerek, tartarak ve değerlendirerek\nişletmenin varlıklarını, alacaklarını ve borçlarını kesin ve\nayrıntılı olarak belirlemesine ne ad verilir?",
+      "options": {
+        "A": "Muhasebe işlemleri",
+        "B": "Muhasebe içi envanter",
+        "C": "Mizan çıkarmak",
+        "D": "Muhasebe dışı envanter",
+        "E": "Bilanço çıkarmak"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 11,
+      "question": "İşletmenin varlıkları yani kasadaki parası, alacakları, ticari malı,\ndemirbaşları, araçları vb. işletmenin hangi yapısını oluşturur?",
+      "options": {
+        "A": "Kaynak yapısını",
+        "B": "Finansal yapısını",
+        "C": "Bilanço yapısını",
+        "D": "Mali yapısını",
+        "E": "Ekonomik yapısını"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 12,
+      "question": "İşletmenin değerlerinde azalış meydana getiren işlemlere ne\ndenir?",
+      "options": {
+        "A": "Gider işlemleri",
+        "B": "Gelir işlemleri",
+        "C": "Mal alış işlemleri",
+        "D": "Duran varlık alış işlemleri",
+        "E": "Banka işlemleri"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 13,
+      "question": "Yalnız emekten veya emek ile sermayenin birleşmesinden\nelde edilen hâsılata ne denir?",
+      "options": {
+        "A": "Kazanç",
+        "B": "Gelir",
+        "C": "İrat",
+        "D": "Gider",
+        "E": "Kâr"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 14,
+      "question": "Bir işletmede ticari döngüyü oluşturan unsurlar\naşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "options": {
+        "A": "Para – Ticari Mal – Alacak",
+        "B": "Ticari Mal – Gelir – Borç",
+        "C": "Alacak – Para – Borç",
+        "D": "Borç – Gelir – Para",
+        "E": "Gider – Ticari Mal – Para"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 15,
+      "question": "Aşağıdakilerden hangisi duran varlık grubunda yer alan\nhesaplardan biridir?",
+      "options": {
+        "A": "Kasa",
+        "B": "Taşıtlar",
+        "C": "Mamuller",
+        "D": "Komisyon giderleri",
+        "E": "Borç senetleri"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 16,
+      "question": "Sürekli Envanter Yöntemi'nde her satıştan sonra\nborçlandırılan hesap, aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "153 Ticari Mallar Hesabı",
+        "B": "191 İndirilecek KDV Hesabı",
+        "C": "321 Borç Senetleri Hesabı",
+        "D": "320 Satıcılar Hesabı",
+        "E": "621 Satılan Ticari Mallar Maliyeti Hesabı"
+      },
+      "answer": "E"
+    },
+    {
+      "number": 17,
+      "question": "Üçüncü şahısların işletme varlıkları üzerindeki haklarına ne ad\nverilir?",
+      "options": {
+        "A": "Sermaye",
+        "B": "Alacaklar",
+        "C": "Borçlar",
+        "D": "Kâr",
+        "E": "Zarar"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 18,
+      "question": "Faaliyetine öteden beri devam eden işletmelerde 1 Ocakta\ndüzenlenen bilançoya ne denir?",
+      "options": {
+        "A": "İşletme bilançosu",
+        "B": "Dönem başı bilançosu",
+        "C": "Ara bilançosu",
+        "D": "Dönem sonu bilançosu",
+        "E": "Envanter bilançosu"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 19,
+      "question": "Gerçek usule tabi mükellefler tutacakları defterler yönünden\naşağıdaki sınıflardan hangilerine ayrılır?",
+      "options": {
+        "A": "1. sınıf tacirler - 2. sınıf tacirler",
+        "B": "Tacirler - tüccarlar",
+        "C": "Büyük firmalar - küçük firmalar",
+        "D": "Mal işletmeleri - hizmet işletmeleri",
+        "E": "1., 2. ve 3. sınıf tacirler"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 20,
+      "question": "Bir işletmenin kasasında bulunan alacak senetleri, aşağıdaki\nyardımcı hesaplardan hangisinde izlenmektedir?",
+      "options": {
+        "A": "Tahsildeki senetler",
+        "B": "Teminaaki senetler",
+        "C": "Takipteki senetler",
+        "D": "Cüzdandaki senetler",
+        "E": "Cirolu senetler"
+      },
+      "answer": "D"
+    }
+  ]
+}
