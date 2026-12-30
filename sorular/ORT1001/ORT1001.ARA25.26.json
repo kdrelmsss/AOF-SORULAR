@@ -1,0 +1,269 @@
+{
+  "courseCode": "ORT1001",
+  "ders_adi": "Temel Bilgi Teknolojileri I",
+  "year": "2025-2026",
+  "examType": "Ara Sınav (Vize)",
+  "kaynak_dosya": "ORT1001.ARA25.26.pdf",
+  "questions": [
+    {
+      "qNum": 1,
+      "q": "Word programında yatay yöndeki belgeyi dikey konuma getirmek için kullanılan sekme aşağıdakilerden hangisidir?",
+      "opts": [
+        "Başvurular",
+        "Görünüm",
+        "Giriş",
+        "Tasarım",
+        "Düzen"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 2,
+      "q": "Aşağıdakilerden hangisi Linux işletim sistemlerindendir?",
+      "opts": [
+        "Android",
+        "Windows",
+        "Ubuntu",
+        "MacOS",
+        "iOS"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 3,
+      "q": "Word programında etkin sekme üzerindeki komutlar arasında gezinmeyi sağlayan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "F10+SHIFT",
+        "F10+TAB",
+        "F10+CTRL",
+        "F10+ALT",
+        "F10+ALT GR"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 4,
+      "q": "I. Adres çubuğu\nII. Açılış sayfası\nIII. Gizli sekme\nIV. Web geçmişi\nYukarıdakilerden hangileri web tarayıcılara ait genel özellikler arasında yer alır?",
+      "opts": [
+        "II ve IV",
+        "I, III ve IV",
+        "II, III ve IV",
+        "I, II, III ve IV",
+        "II ve III"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 5,
+      "q": "Aşağıdakilerden hangisi devlet kurumlarının kullandığı internet adresi uzantısıdır?",
+      "opts": [
+        ".edu",
+        ".k12",
+        ".dev",
+        ".trz",
+        ".gov"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 6,
+      "q": "Anakartlar üzerinde genellikle birbirine paralel olarak yerleştirilen iletken tellerinden oluşan yapı aşağıdakilerden hangisidir?",
+      "opts": [
+        "BIOS",
+        "Chip",
+        "Veri yolları",
+        "Pil",
+        "Port"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 7,
+      "q": "Bilgisayarlar arasında iletişim sağlanarak kolaylıkla veri paylaşımı yapılabilmesine, yazıcı ve tarayıcı gibi aygıtların ortak bir şekilde kullanılabilmesine olanak tanıyan yapı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Analog bilgisayar sistemleri",
+        "Ağ sistemleri",
+        "Merkezi bilgisayar sistemleri",
+        "Dijital bilgisayar sistemleri",
+        "Mikrobilgisayar sistemleri"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 8,
+      "q": "Aşağıdakilerden hangisi kullanıcıların mobil cihazları, bilgisayarları ve diğer elektronik cihazları arasında birkaç metrelik mesafede iletişim kurabilmelerini sağlayan ağ sistemi türüdür?",
+      "opts": [
+        "Yerel alan ağı",
+        "Yüksek ölçekli ağ",
+        "Orta ölçekli ağ",
+        "Geniş alan ağı",
+        "Kişisel alan ağı"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 9,
+      "q": "Word programında bir metnin veya nesnenin biçimsel özellikleri kopyalandıktan sonra yapıştırılması için kullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+SHIFT+T",
+        "CTRL+SHIFT+P",
+        "CTRL+SHIFT+K",
+        "CTRL+SHIFT+V",
+        "CTRL+SHIFT+C"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 10,
+      "q": "Özgür, açık kaynak kodlu ve ücretsiz dağıtılan işletim sistemi ailesi hangisidir?",
+      "opts": [
+        "Windows XP",
+        "MacOS Ventura",
+        "Windows 11",
+        "Windows NT",
+        "Linux"
+      ],
+      "ans": 4,
+      "aciklama": ""
+    },
+    {
+      "qNum": 11,
+      "q": "Word programında belge içerisinde bölümler oluşturmaya yarayan özellik aşağıdakilerden hangisidir?",
+      "opts": [
+        "Sütunlar",
+        "Boyutlandırma",
+        "Kesmeler",
+        "Yönlendirme",
+        "Heceleme"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 12,
+      "q": "1946 yılında ABD ordusu tarafından kullanılan onluk sayı tabanına dayalı ilk genel kullanım amaçlı bilgisayar olarak bilinen cihaz aşağıdakilerden hangisidir?",
+      "opts": [
+        "IBS 360 OS",
+        "Delikli Kartlar",
+        "UNIX",
+        "ENIAC",
+        "Windows"
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 13,
+      "q": "Word programında bir metnin veya nesnenin kopyalanması için kullanılan kısayol tuş bileşeni aşağıdakilerden hangisidir?",
+      "opts": [
+        "CTRL+P",
+        "CTRL+V",
+        "CTRL+C",
+        "CTRL+T",
+        "CTRL+K"
+      ],
+      "ans": 2,
+      "aciklama": ""
+    },
+    {
+      "qNum": 14,
+      "q": "Aşağıdakilerden hangisi uygulama yazılımlarına örnek değildir?",
+      "opts": [
+        "Dropbox Paper",
+        "macOS Monterey",
+        "Google Dokümanlar",
+        "Adobe Illustrator",
+        "MS Word"
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 15,
+      "q": "Word programında yapılan değişikliklerin otomatik olarak kaydedilmesi, değişen kısımların farklı renklerle gösterilmesi, kayıt altına alınması ve gösterilmesi için aşağıdaki hangi sekme ve komutlar ile izleme başlatılır?",
+      "opts": [
+        "Gözden Geçir sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır.",
+        "Başvurular sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Giriş sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Gözden Geçir sekmesinin İzleme grubunda bulunan Değişiklikleri İzle düğmesi ile izleme başlatılır.",
+        "Giriş sekmesinde yer alan Değişiklikler grubundaki Kabul Et ile izleme başlatılır."
+      ],
+      "ans": 3,
+      "aciklama": ""
+    },
+    {
+      "qNum": 16,
+      "q": "\"Açık belge metni\" olarak adlandırılan ve kelime işlemcilere standart dosya biçimi sunan kavram aşağıdakilerden hangisidir?",
+      "opts": [
+        "odt",
+        "pdf",
+        "xml",
+        "docx",
+        "xps"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 17,
+      "q": "Word 2021'de Dosya menüsünde yer alan Yazdır seçeneği kullanılarak aşağıdakilerden hangisi yapılamaz?",
+      "opts": [
+        "Sayfa yapısı penceresine erişilebilir.",
+        "Yazım denetimi yapılabilir.",
+        "Sayfa boyutu ayarlanabilir.",
+        "Harmanlama özelliği kullanılabilir.",
+        "Geçerli seçim yazdırılabilir."
+      ],
+      "ans": 1,
+      "aciklama": ""
+    },
+    {
+      "qNum": 18,
+      "q": "İnternet tarayıcısında bağlanmak istenilen web sayfasının adresinin yazıldığı alan aşağıdakilerden hangisidir?",
+      "opts": [
+        "Adres çubuğu",
+        "Tarayıcı geçmişi",
+        "Hakkında",
+        "Yeni sekme",
+        "Gizli sekme"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 19,
+      "q": "Kullanıcılara, aynı dosya üzerinde çalışabilecekleri, aynı yazılımı ve donanımı kullanabilecekleri bir ortam sağlayan yapı aşağıdakilerden hangisidir?",
+      "opts": [
+        "Ağ sistemleri",
+        "Analog bilgisayar sistemleri",
+        "Mikrobilgisayar sistemleri",
+        "Merkezi bilgisayar sistemleri",
+        "Dijital bilgisayar sistemleri"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    },
+    {
+      "qNum": 20,
+      "q": "Aşağıdakilerden hangisi içsel donanım birimlerinden biri değildir?",
+      "opts": [
+        "Klavye",
+        "İşlemci",
+        "Sabit disk",
+        "RAM bellek",
+        "Anakart"
+      ],
+      "ans": 0,
+      "aciklama": ""
+    }
+  ]
+}
