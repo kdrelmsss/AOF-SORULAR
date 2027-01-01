@@ -1,0 +1,252 @@
+{
+  "exam": {
+    "institution": "Anadolu Üniversitesi - Açıköğretim Sistemi",
+    "term": "2023-2024 Öğretim Yılı Yaz Okulu Sınavı",
+    "course": "HALKLA İLİŞKİLER VE İLETİŞİM",
+    "code": "ILT103U.YAZ23-24",
+    "group": "A",
+    "total_questions": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tarafların genellikle kendiliğinden ve teklifsizce, nöbetleşe gönderici ve alıcı olduğu, jest veya mimiklerin de gizlenemediği, geri bildirimlerle birbirlerinin doğru algılandığı ortam aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Toplu ortam",
+        "B": "Arkadaş ortamı",
+        "C": "Aile ortamı",
+        "D": "Dijital ortam",
+        "E": "Yüz yüze ortam"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 2,
+      "question": "Kişilerarası ilişkilerin doğası gereği, karşılıklı olarak geliştirilen ilgi, samimiyet ve güven duygusu kişilerarası iletişimin önemini vurgulamaktadır. İletişimsizliğin sebep olduğu kişilik/kimlik aşağıdakilerden hangisi ile ilişkilidir?",
+      "options": {
+        "A": "Girişken kimlik",
+        "B": "Duyarsızlaşmış kişilik",
+        "C": "Toplumla içiçe geçmiş kişilik",
+        "D": "Baskın kimlik",
+        "E": "Sosyal kimlik"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "question": "Hedefi toplumla nitelikli bütünleşen, toplumsal sosyal olayların neden-sonuç ilişkisini kavrayan, diğer yandan da düşünce, duygu, tutum ve davranışları ile beğeni kazanarak, kabul edilmiş insan kimliğinin saygınlık ve onurunu elde etmek olan iletişimin ilk temel amacı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bilgi edinmek",
+        "B": "Paylaşmak",
+        "C": "Kişilik geliştirmek",
+        "D": "Etkilemek",
+        "E": "Varolmak"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdakilerden hangisi örgütlerdeki dış etkinliklerden biri değildir?",
+      "options": {
+        "A": "Lobi faaliyetleri",
+        "B": "Kongreler",
+        "C": "Reklam",
+        "D": "Dedikodu",
+        "E": "Politik konuşmalar"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "question": "Bireylerin bilinçli veya bilinçsiz olarak, diğer kişi veya kişilerin herhangi bir konuda duygu, düşünce ve davranışlarını değiştirme işlemine ne ad verilir?",
+      "options": {
+        "A": "Sosyal etki",
+        "B": "Sosyal tepki",
+        "C": "Sosyalleşme",
+        "D": "Sosyal uyum",
+        "E": "Sosyal işlem"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdakilerden hangisi kişisel ilişkilerde hataları, yanlışları ve eksiklikleri giderme fırsatı verir?",
+      "options": {
+        "A": "Bilgi akışı",
+        "B": "Değerlendirme",
+        "C": "Geribildirim",
+        "D": "Bilgileri paylaşma",
+        "E": "Düzeltme"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "question": "Mahrem alan ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Genel alanı kapsar.",
+        "B": "Bizim için özel olan kimseleri kapsar.",
+        "C": "Yasak olanları kapsar.",
+        "D": "Sınıf arkadaşlarını kapsar.",
+        "E": "Herkese açıktır."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 8,
+      "question": "Halkla ilişkiler sürecinin temel işlevleri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Araştırma, kuram, değerlendirme, yönelim",
+        "B": "Araştırma, çözümleme, yönelim, bilgi",
+        "C": "Araştırma, planlama, uygulama, yöneltme",
+        "D": "Araştırma, planlama, uygulama, değerlendirme",
+        "E": "Araştırma, planlama, teori, kuram"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "question": "Küresel nitelik kazanan akımlara rağmen insanlar düşünce, inanç, duygu, davranış ve algı olarak farklılaşmaktadır. Aşırı bireyselleşme ve uzmanlaşma sorunlarının temelinde de anlaşım ve uzlaşma ihtiyacı yatmaktadır. Bu ihtiyacın gerçekleşebilmesi için, bireyler bazında aşağıdaki güdülerden hangisinin desteklenmesi gerekir?",
+      "options": {
+        "A": "Duygusal yaratıcılık",
+        "B": "İnsani ihtiyaçlar",
+        "C": "Toplumsal duyarlık",
+        "D": "Bireysel içgüdüler",
+        "E": "Kişisel beceriler"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 10,
+      "question": "Bir düşünce, bir duygu ve bir davranışın benimsenmesini sağlama sürecine ne ad verilir?",
+      "options": {
+        "A": "İkna",
+        "B": "Özenti",
+        "C": "Özümseme",
+        "D": "Beğenme",
+        "E": "Kabullenme"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "question": "Kişinin kendisini başkalarının yerine koyabilme ve onları anlayabilme yeteneğine ne ad verilir?",
+      "options": {
+        "A": "Özveri",
+        "B": "Empati",
+        "C": "Sevgi",
+        "D": "Yakınlık",
+        "E": "Benzerlik"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "question": "Empatinin kökeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Anlaşım",
+        "B": "Özdeşleşme",
+        "C": "Sempati",
+        "D": "Ayrışma",
+        "E": "Özbilinç"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 13,
+      "question": "-------, bir kurumda çalışanların davranışlarını yönlendiren normlar, davranışlar, değerler, inançlar ve alışkanlıklar sistemidir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Bilişsel kültür",
+        "B": "Aile kültürü",
+        "C": "Kurum kültürü",
+        "D": "Ekonomi kültürü",
+        "E": "Toplum kültürü"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "question": "Organizasyonlarda bireyin gereksinimlerini tatmin etmesi için ortam yaratarak, etkileyerek ve isteklendirerek onu harekete geçirme sürecine ne ad verilir?",
+      "options": {
+        "A": "Sosyalizasyon",
+        "B": "Beklenti",
+        "C": "Doyum",
+        "D": "Motivasyon",
+        "E": "Oluşum"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "question": "Bir kişi hakkındaki genel görüşün, o kişinin diğer özellikleri hakkındaki beklentileri ve yargıları yönlendirmesine ne ad verilir?",
+      "options": {
+        "A": "Özdeşim",
+        "B": "Canayakınlık",
+        "C": "İçtenlik",
+        "D": "Taklit",
+        "E": "Halo etkisi"
+      },
+      "answer": "E"
+    },
+    {
+      "id": 16,
+      "question": "Aşağıdakilerden hangisi sosyal becerileri oluşturan yapılardan biri değildir?",
+      "options": {
+        "A": "Sosyal anlatımcılık",
+        "B": "Duyuşsal duyarlık",
+        "C": "Duyuşsal analiz",
+        "D": "Duyuşsal anlatımcılık",
+        "E": "Sosyal kontrol"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "question": "Zekâ, incelik ve pratikliği temsil eden renk aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sarı",
+        "B": "Yeşil",
+        "C": "Pembe",
+        "D": "Kırmızı",
+        "E": "Turuncu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdakilerden hangisi kişinin ikna edildiği davranış ve olaylar doğrultusunda gitmesi için düzenlenmiş basamaklardan biri değildir?",
+      "options": {
+        "A": "Kavrama aşamasına kadar desteklenmesi",
+        "B": "Sözel düzeyde uyum sağlaması",
+        "C": "Tarafın neyin tartışılacağını kavraması",
+        "D": "Kişiye savunucu iletişimin sunulması",
+        "E": "Sunulan materyale hedeflenmiş alıcının katılması"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "question": "Halkla ilişkiler sürecinde sorun çözme yerine sorunları önleyici iletişime ne ad verilir?",
+      "options": {
+        "A": "Yönetsel iletişim",
+        "B": "Proaktif iletişim",
+        "C": "Aktif iletişim",
+        "D": "Uzun vadeli iletişim",
+        "E": "Stratejik iletişim"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "question": "\"Algılama süreci sonunda belleğimiz, algılanan şeyin aslına uygun fotoğrafını değil, bir reprodüksiyonunu alır.\" Aşağıdakilerden hangisi bu süreçte rol almaz?",
+      "options": {
+        "A": "Kişinin uyku düzeni",
+        "B": "Kişinin gelecekle ilgili beklentileri",
+        "C": "Kişinin geçmiş yaşantıları",
+        "D": "Kişinin o andaki düşünceleri",
+        "E": "Kişinin o andaki duyguları"
+      },
+      "answer": "A"
+    }
+  ]
+}
